@@ -60,6 +60,7 @@ public class SecurityConfig {
                         .requestMatchers(HttpMethod.PATCH, "/api/qa/admin/feedbacks/**").hasRole("ADMIN")
                         .requestMatchers("/api/qa/admin/feedbacks/**").hasRole("ADMIN")
                         .requestMatchers("/api/qa/feedbacks/**").hasAnyRole("ADMIN", "EMPLOYEE")
+                        .requestMatchers("/api/eval/**").hasRole("ADMIN")
                         .anyRequest().authenticated()
                 )
                 .exceptionHandling(ex -> ex

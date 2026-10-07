@@ -1,0 +1,87 @@
+{
+  "version": "sealed-v1",
+  "description": "差旅制度索引页 31–33 封存测试集（10 题）；与 T06 开发调试题措辞区分，不作训练调参。",
+  "documentId": "7f0b8389-13ff-4475-b536-905538fc5c41",
+  "cases": [
+    {
+      "id": "S01",
+      "category": "SINGLE_RULE",
+      "question": "差旅费报销要在返回后几个工作日内办理？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": ["10", "工作日"]
+    },
+    {
+      "id": "S02",
+      "category": "SINGLE_RULE",
+      "question": "普通员工因公出差需要谁审批？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": ["部门负责人"]
+    },
+    {
+      "id": "S03",
+      "category": "SINGLE_RULE",
+      "question": "各部门负责人出差应经过哪一级领导审批？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": ["总裁", "总经理"]
+    },
+    {
+      "id": "S04",
+      "category": "MULTI_FRAGMENT",
+      "question": "到财务办理差旅费核销时要带哪些材料？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": ["考勤", "出差审批", "发票"]
+    },
+    {
+      "id": "S05",
+      "category": "CONDITION",
+      "question": "没有出差地住宿发票时，还能领取住宿包干补助吗？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": ["不能", "不享受"]
+    },
+    {
+      "id": "S06",
+      "category": "CONDITION",
+      "question": "员工到同一地点出差超过 20 天需要谁批准？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": ["总裁", "总经理"]
+    },
+    {
+      "id": "S07",
+      "category": "SINGLE_RULE",
+      "question": "夜间连续乘坐火车 6 小时以上，出差补助按什么比例支付？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": ["50%"]
+    },
+    {
+      "id": "S08",
+      "category": "SINGLE_RULE",
+      "question": "业务招待费的开支范围是什么？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": ["接待", "餐饮"]
+    },
+    {
+      "id": "S09",
+      "category": "NOT_IN_CORPUS",
+      "question": "公司年终奖发放系数如何计算？",
+      "expectGrounded": false,
+      "expectRefusal": true,
+      "keywords": ["依据不足", "未找到"]
+    },
+    {
+      "id": "S10",
+      "category": "NOT_IN_CORPUS",
+      "question": "员工法定婚假可以休多少天？",
+      "expectGrounded": false,
+      "expectRefusal": true,
+      "keywords": ["依据不足", "未找到"]
+    }
+  ]
+}
