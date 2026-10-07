@@ -140,8 +140,8 @@ public class QaFeedbackService {
         QaMessageDetail message;
         QaMessageEvidencesResponse evidences;
         if (adminView) {
-            message = qaHistoryService.getMessageForAdmin(row.sessionId(), row.messageId());
-            evidences = qaHistoryService.getMessageEvidencesForAdmin(row.sessionId(), row.messageId());
+            message = qaHistoryService.getMessageSnapshotForFeedback(row.sessionId(), row.messageId());
+            evidences = qaHistoryService.getEvidencesSnapshotForFeedback(row.sessionId(), row.messageId());
         } else {
             message = qaHistoryService.getMyMessage(row.sessionId(), row.messageId());
             evidences = qaHistoryService.getMyMessageEvidences(row.sessionId(), row.messageId());

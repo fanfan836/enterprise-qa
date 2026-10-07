@@ -56,6 +56,7 @@ public class SecurityConfig {
                         // 个人问答历史（仅本人会话）
                         .requestMatchers("/api/qa/sessions/**").hasAnyRole("ADMIN", "EMPLOYEE")
                         // 反馈：员工提交/查看自己的；管理员处理
+                        .requestMatchers(HttpMethod.PATCH, "/api/qa/admin/feedbacks/**").hasRole("ADMIN")
                         .requestMatchers("/api/qa/admin/feedbacks/**").hasRole("ADMIN")
                         .requestMatchers("/api/qa/feedbacks/**").hasAnyRole("ADMIN", "EMPLOYEE")
                         .anyRequest().authenticated()

@@ -131,19 +131,29 @@ onMounted(() => {
               {{ selected.linkedMessage.question }}
             </el-descriptions-item>
             <el-descriptions-item label="回答">
-              <span v-if="selected.linkedMessage.accessRestricted" class="restricted">
-                {{ selected.linkedMessage.restrictionReason }}
-              </span>
-              <span v-else>{{ selected.linkedMessage.answer }}</span>
+              {{ selected.linkedMessage.answer || '—' }}
             </el-descriptions-item>
           </el-descriptions>
 
-          <div class="section-title">引用来源（权限复核后）</div>
-          <el-empty
-            v-if="selected.linkedEvidences.accessRestricted"
-            :description="selected.linkedEvidences.restrictionReason || '不可展示'"
+          <el-alert
+            v-if="selected.linkedMessage.accessRestricted"
+            type="warning"
+            :closable="false"
+            show-icon
+            class="warn-alert"
+            :title="selected.linkedMessage.restrictionReason || '当前资料权限已变化'"
           />
-          <el-collapse v-else-if="selected.linkedEvidences.evidences.length">
+
+          <div class="section-title">引用来源（归档快照）</div>
+          <el-alert
+            v-if="selected.linkedEvidences.accessRestricted && selected.linkedEvidences.restrictionReason"
+            type="info"
+            :closable="false"
+            show-icon
+            class="warn-alert"
+            :title="selected.linkedEvidences.restrictionReason"
+          />
+          <el-collapse v-if="selected.linkedEvidences.evidences.length">
             <el-collapse-item
               v-for="ev in selected.linkedEvidences.evidences"
               :key="ev.chunkId"
@@ -216,6 +226,9 @@ onMounted(() => {
 }
 .form-block {
   margin-top: 16px;
+}
+.warn-alert {
+  margin: 12px 0;
 }
 .restricted {
   color: #b45309;

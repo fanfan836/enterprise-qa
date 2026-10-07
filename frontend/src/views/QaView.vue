@@ -99,22 +99,28 @@ function startNewSession() {
   question.value = ''
 }
 
-async function loadSessionHistory(sessionId: string) {
+async function refreshSessionSidebar(sessionId: string, clearMainPanel = true) {
   loadingHistoryDetail.value = true
   try {
     const detail = await getQaSession(sessionId)
     selectedHistorySession.value = detail
     currentSessionId.value = sessionId
     selectedId.value = detail.documentId
-    historyMessage.value = null
-    historyEvidences.value = []
-    historyCandidates.value = []
-    result.value = null
+    if (clearMainPanel) {
+      historyMessage.value = null
+      historyEvidences.value = []
+      historyCandidates.value = []
+      result.value = null
+    }
   } catch (error) {
     ElMessage.error(error instanceof Error ? error.message : '加载会话失败')
   } finally {
     loadingHistoryDetail.value = false
   }
+}
+
+async function loadSessionHistory(sessionId: string) {
+  await refreshSessionSidebar(sessionId, true)
 }
 
 async function loadHistoryMessage(sessionId: string, messageId: string) {
@@ -165,7 +171,7 @@ async function submitQuestion() {
     }
     await refreshSessions()
     if (currentSessionId.value) {
-      await loadSessionHistory(currentSessionId.value)
+      await refreshSessionSidebar(currentSessionId.value, false)
     }
   } catch (error) {
     errorMessage.value = error instanceof Error ? error.message : '问答失败'
@@ -184,13 +190,30 @@ watch(selectedId, (newId, oldId) => {
   }
 })
 
+function feedbackTarget() {
+  if (historyMessage.value && selectedHistorySession.value) {
+    return {
+      sessionId: selectedHistorySession.value.id,
+      messageId: historyMessage.value.id,
+    }
+  }
+  if (result.value?.sessionId && result.value.messageId) {
+    return {
+      sessionId: result.value.sessionId,
+      messageId: result.value.messageId,
+    }
+  }
+  return null
+}
+
 async function submitFeedback() {
-  if (!historyMessage.value || !selectedHistorySession.value) return
+  const target = feedbackTarget()
+  if (!target) return
   submittingFeedback.value = true
   try {
     await createFeedback({
-      sessionId: selectedHistorySession.value.id,
-      messageId: historyMessage.value.id,
+      sessionId: target.sessionId,
+      messageId: target.messageId,
       category: feedbackCategory.value,
       description: feedbackDescription.value.trim(),
     })
@@ -435,6 +458,13 @@ onMounted(() => {
                   {{ result.grounded ? '已生成' : '依据不足/拒答' }}
                 </el-tag>
                 <el-tag type="info" size="small">总耗时 {{ result.totalMs }} ms</el-tag>
+                <el-button
+                  v-if="result.sessionId && result.messageId"
+                  size="small"
+                  @click="feedbackDialogVisible = true"
+                >
+                  提交反馈
+                </el-button>
               </div>
             </div>
           </template>

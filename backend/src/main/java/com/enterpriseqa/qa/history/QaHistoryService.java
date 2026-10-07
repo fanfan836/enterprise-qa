@@ -157,6 +157,38 @@ public class QaHistoryService {
         );
     }
 
+    /** 反馈处理：展示归档快照，不因当前资料状态隐藏内容 */
+    public QaMessageDetail getMessageSnapshotForFeedback(String sessionId, String messageId) {
+        knowledgeBaseAccessService.requireAdmin();
+        QaHistoryRepository.QaMessageRow message = requireMessage(sessionId, messageId);
+        HistoricalContentAccess live = evaluateAccess(message.documentId());
+        if (!live.permitted()) {
+            return fullMessageDetail(
+                    message,
+                    true,
+                    "以下为反馈关联的归档内容。当前资料状态：" + live.reason()
+            );
+        }
+        return fullMessageDetail(message, false, null);
+    }
+
+    public QaMessageEvidencesResponse getEvidencesSnapshotForFeedback(String sessionId, String messageId) {
+        knowledgeBaseAccessService.requireAdmin();
+        QaHistoryRepository.QaMessageRow message = requireMessage(sessionId, messageId);
+        HistoricalContentAccess live = evaluateAccess(message.documentId());
+        String note = live.permitted()
+                ? null
+                : "以下为归档来源；当前资料状态：" + live.reason();
+        return new QaMessageEvidencesResponse(
+                message.id(),
+                message.documentId(),
+                !live.permitted(),
+                note,
+                message.candidates(),
+                message.evidences()
+        );
+    }
+
     private QaHistoryRepository.QaSessionRow requireOwnedSession(String sessionId) {
         String username = knowledgeBaseAccessService.currentUsername();
         return qaHistoryRepository.findSessionForUser(sessionId, username)
