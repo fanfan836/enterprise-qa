@@ -1,10 +1,13 @@
 package com.enterpriseqa.qa;
 
+import com.enterpriseqa.common.ApiException;
 import com.enterpriseqa.qa.dto.AskRequest;
 import com.enterpriseqa.qa.dto.AskResponse;
 import com.enterpriseqa.qa.history.QaHistoryService;
 import jakarta.validation.Valid;
 import org.springframework.http.MediaType;
+import org.springframework.security.core.context.SecurityContext;
+import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
@@ -46,7 +49,11 @@ public class QaController {
     ) {
         SseEmitter emitter = new SseEmitter(STREAM_TIMEOUT_MS);
         var context = qaHistoryService.loadConversationContext(request.sessionId(), id);
+        SecurityContext securityContext = SecurityContextHolder.createEmptyContext();
+        securityContext.setAuthentication(SecurityContextHolder.getContext().getAuthentication());
         CompletableFuture.runAsync(() -> {
+            SecurityContext previous = SecurityContextHolder.getContext();
+            SecurityContextHolder.setContext(securityContext);
             try {
                 AskResponse response = ragQaService.streamAsk(id, request, context, delta -> {
                     try {
@@ -59,7 +66,17 @@ public class QaController {
                 emitter.send(SseEmitter.event().name("done").data(saved));
                 emitter.complete();
             } catch (Exception ex) {
+                try {
+                    String message = ex instanceof ApiException api
+                            ? api.getMessage()
+                            : "流式问答失败";
+                    emitter.send(SseEmitter.event().name("error").data(message));
+                } catch (IOException ignored) {
+                    // client may have disconnected
+                }
                 emitter.completeWithError(ex);
+            } finally {
+                SecurityContextHolder.setContext(previous);
             }
         });
         return emitter;

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue'
 import { ElMessage } from 'element-plus'
+import PageHeader from '../components/PageHeader.vue'
 import {
   feedbackCategoryLabel,
   feedbackStatusLabel,
@@ -76,20 +77,17 @@ onMounted(() => {
 </script>
 
 <template>
-  <div v-loading="loading">
-    <el-alert
-      type="warning"
-      :closable="false"
-      show-icon
-      class="banner"
-      title="管理员反馈处理：可查看关联问答与来源；回复不修改制度原文，也不自动发布文档。"
+  <div class="page-stack" v-loading="loading">
+    <PageHeader
+      title="反馈处理"
+      subtitle="查看关联问答与来源；回复不修改制度原文，也不自动发布文档。"
     />
 
     <el-row :gutter="16">
       <el-col :span="9">
-        <el-card shadow="never">
+        <el-card shadow="never" class="glass-panel">
           <template #header>
-            <div class="card-header">
+            <div class="card-header-row">
               <span>全部反馈</span>
               <el-button size="small" @click="refresh">刷新</el-button>
             </div>
@@ -98,14 +96,14 @@ onMounted(() => {
           <div
             v-for="item in items"
             :key="item.id"
-            class="item"
+            class="list-item"
             :class="{ active: selected?.id === item.id }"
             @click="openDetail(item.id)"
           >
-            <div class="title">
+            <div class="list-item__title">
               {{ item.username }} · {{ feedbackCategoryLabel(item.category) }}
             </div>
-            <div class="meta">
+            <div class="list-item__meta">
               {{ feedbackStatusLabel(item.status) }} · {{ formatTime(item.updatedAt) }}
             </div>
           </div>
@@ -113,7 +111,7 @@ onMounted(() => {
       </el-col>
 
       <el-col :span="15">
-        <el-card v-if="selected" shadow="never">
+        <el-card v-if="selected" shadow="never" class="glass-panel">
           <template #header>处理反馈</template>
           <el-descriptions :column="2" border size="small" class="meta-block">
             <el-descriptions-item label="提交人">{{ selected.username }}</el-descriptions-item>
@@ -189,37 +187,10 @@ onMounted(() => {
 </template>
 
 <style scoped>
-.banner {
-  margin-bottom: 16px;
-}
-.card-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.item {
-  padding: 10px;
-  border: 1px solid #e5e7eb;
-  border-radius: 8px;
-  margin-bottom: 8px;
-  cursor: pointer;
-}
-.item.active,
-.item:hover {
-  border-color: #409eff;
-  background: #f0f7ff;
-}
-.title {
-  font-weight: 500;
-}
-.meta {
-  font-size: 12px;
-  color: #6b7280;
-  margin-top: 4px;
-}
 .section-title {
-  font-weight: 500;
+  font-weight: 600;
   margin: 16px 0 8px;
+  color: var(--eq-text);
 }
 .meta-block {
   margin-bottom: 8px;
@@ -229,8 +200,5 @@ onMounted(() => {
 }
 .warn-alert {
   margin: 12px 0;
-}
-.restricted {
-  color: #b45309;
 }
 </style>

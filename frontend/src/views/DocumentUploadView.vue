@@ -26,6 +26,7 @@ import {
   type VectorSearchHit,
 } from '../api/documents'
 import { listKnowledgeBases, type KnowledgeBaseSummary } from '../api/knowledgeBases'
+import PageHeader from '../components/PageHeader.vue'
 
 const documents = ref<DocumentSummary[]>([])
 const knowledgeBases = ref<KnowledgeBaseSummary[]>([])
@@ -250,13 +251,19 @@ onMounted(() => {
 </script>
 
 <template>
-  <div class="documents-page">
-    <el-card shadow="never" class="section-card">
+  <div class="page-stack">
+    <PageHeader
+      title="文档入库"
+      subtitle="上传 PDF、解析预览、设定入库页码范围并建立向量索引。"
+    >
+      <template #actions>
+        <el-tag type="info" effect="plain">文字型 PDF · 最大 20MB</el-tag>
+      </template>
+    </PageHeader>
+
+    <el-card shadow="never" class="glass-panel section-card">
       <template #header>
-        <div class="card-header">
-          <span>上传 PDF 文档</span>
-          <el-tag type="info">文字型 PDF · 最大 20MB</el-tag>
-        </div>
+        <span>上传 PDF 文档</span>
       </template>
 
       <el-form-item label="目标知识库" style="margin-bottom: 16px">
@@ -295,7 +302,7 @@ onMounted(() => {
 
     <el-row :gutter="16">
       <el-col :span="10">
-        <el-card shadow="never" class="section-card" v-loading="loadingList">
+        <el-card shadow="never" class="glass-panel section-card" v-loading="loadingList">
           <template #header>已上传文档</template>
           <el-empty v-if="documents.length === 0" description="暂无文档" />
           <el-table
@@ -333,7 +340,7 @@ onMounted(() => {
       </el-col>
 
       <el-col :span="14">
-        <el-card shadow="never" class="section-card" v-loading="loadingDetail">
+        <el-card shadow="never" class="glass-panel section-card" v-loading="loadingDetail">
           <template #header>正文预览</template>
 
           <el-empty v-if="!selectedDocument" description="请选择左侧文档查看预览" />
@@ -510,36 +517,24 @@ onMounted(() => {
 </template>
 
 <style scoped>
-.documents-page {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
 .section-card {
   margin-bottom: 0;
 }
 
-.card-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-}
-
 .upload-inner {
-  padding: 12px 0;
+  padding: 16px 0;
 }
 
 .upload-title {
   margin: 0 0 8px;
-  font-size: 15px;
-  color: #1f2a37;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--eq-text);
 }
 
 .upload-hint {
   margin: 0;
-  color: #6b7280;
+  color: var(--eq-text-muted);
   font-size: 13px;
   line-height: 1.6;
 }
@@ -587,13 +582,13 @@ onMounted(() => {
 
 .chunk-meta {
   margin: 0 0 8px;
-  color: #6b7280;
+  color: var(--eq-text-muted);
   font-size: 13px;
 }
 
 .hint {
   margin: 8px 0 0;
-  color: #6b7280;
+  color: var(--eq-text-muted);
   font-size: 13px;
 }
 </style>

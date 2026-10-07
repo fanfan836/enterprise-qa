@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue'
 import { ElMessage } from 'element-plus'
+import PageHeader from '../components/PageHeader.vue'
 import {
   feedbackCategoryLabel,
   feedbackStatusLabel,
@@ -46,21 +47,18 @@ onMounted(() => {
 </script>
 
 <template>
-  <div v-loading="loading">
-    <el-alert
-      type="info"
-      :closable="false"
-      show-icon
-      class="banner"
-      title="查看您提交的问答反馈及管理员处理结果。"
+  <div class="page-stack" v-loading="loading">
+    <PageHeader
+      title="我的反馈"
+      subtitle="查看您提交的问答反馈及管理员处理结果。"
     />
 
     <el-row :gutter="16">
       <el-col :span="10">
-        <el-card shadow="never">
+        <el-card shadow="never" class="glass-panel">
           <template #header>
-            <div class="card-header">
-              <span>我的反馈</span>
+            <div class="card-header-row">
+              <span>反馈列表</span>
               <el-button size="small" @click="refresh">刷新</el-button>
             </div>
           </template>
@@ -68,12 +66,12 @@ onMounted(() => {
           <div
             v-for="item in items"
             :key="item.id"
-            class="item"
+            class="list-item"
             :class="{ active: selected?.id === item.id }"
             @click="openDetail(item.id)"
           >
-            <div class="title">{{ feedbackCategoryLabel(item.category) }}</div>
-            <div class="meta">
+            <div class="list-item__title">{{ feedbackCategoryLabel(item.category) }}</div>
+            <div class="list-item__meta">
               {{ feedbackStatusLabel(item.status) }} · {{ formatTime(item.createdAt) }}
             </div>
           </div>
@@ -81,7 +79,7 @@ onMounted(() => {
       </el-col>
 
       <el-col :span="14">
-        <el-card v-if="selected" shadow="never">
+        <el-card v-if="selected" shadow="never" class="glass-panel">
           <template #header>反馈详情</template>
           <el-descriptions :column="1" border size="small">
             <el-descriptions-item label="分类">
@@ -122,37 +120,10 @@ onMounted(() => {
 </template>
 
 <style scoped>
-.banner {
-  margin-bottom: 16px;
-}
-.card-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.item {
-  padding: 10px;
-  border: 1px solid #e5e7eb;
-  border-radius: 8px;
-  margin-bottom: 8px;
-  cursor: pointer;
-}
-.item.active,
-.item:hover {
-  border-color: #409eff;
-  background: #f0f7ff;
-}
-.title {
-  font-weight: 500;
-}
-.meta {
-  font-size: 12px;
-  color: #6b7280;
-  margin-top: 4px;
-}
 .section-title {
-  font-weight: 500;
+  font-weight: 600;
   margin: 16px 0 8px;
+  color: var(--eq-text);
 }
 .restricted {
   color: #b45309;

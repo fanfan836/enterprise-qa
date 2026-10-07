@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue'
 import { ElMessage } from 'element-plus'
+import PageHeader from '../components/PageHeader.vue'
 import {
   createKnowledgeBase,
   knowledgeBaseStatusLabel,
@@ -104,14 +105,17 @@ onMounted(() => {
 </script>
 
 <template>
-  <div class="kb-page" v-loading="loading">
-    <el-card shadow="never">
-      <template #header>
-        <div class="card-header">
-          <span>知识库管理</span>
-          <el-button type="primary" @click="openCreate">新建知识库</el-button>
-        </div>
+  <div class="page-stack" v-loading="loading">
+    <PageHeader
+      title="知识库管理"
+      subtitle="创建、启用与授权知识库；员工仅能访问已授权且启用的资料。"
+    >
+      <template #actions>
+        <el-button type="primary" @click="openCreate">新建知识库</el-button>
       </template>
+    </PageHeader>
+
+    <el-card shadow="never" class="glass-panel">
 
       <el-alert
         type="info"
@@ -182,25 +186,13 @@ onMounted(() => {
 </template>
 
 <style scoped>
-.kb-page {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.card-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
 .hint {
   margin-bottom: 0;
 }
 
 .hint-text {
   margin: 0 0 12px;
-  color: #6b7280;
+  color: var(--eq-text-muted);
   font-size: 13px;
 }
 </style>

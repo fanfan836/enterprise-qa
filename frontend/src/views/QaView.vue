@@ -261,13 +261,15 @@ onMounted(() => {
 
 <template>
   <div class="qa-page" v-loading="loadingList">
-    <el-alert
-      type="info"
-      :closable="false"
-      show-icon
-      class="banner"
-      title="多轮 + 流式问答：追问带入最近 3 轮上下文；答案逐字输出。切换文档将开始新会话。"
-    />
+    <div class="feature-strip glass-panel">
+      <span class="strip-item">多轮上下文</span>
+      <span class="strip-dot">·</span>
+      <span class="strip-item">流式生成</span>
+      <span class="strip-dot">·</span>
+      <span class="strip-item">混合检索</span>
+      <span class="strip-dot">·</span>
+      <span class="strip-item muted">切换文档将新建会话</span>
+    </div>
 
     <div class="qa-layout">
       <el-card shadow="never" class="history-card" v-loading="loadingSessions">
@@ -378,11 +380,6 @@ onMounted(() => {
             show-icon
             :title="errorMessage"
           />
-        </el-card>
-
-        <el-card v-if="asking" shadow="never" class="section-card">
-          <el-skeleton :rows="5" animated />
-          <p class="hint">正在检索候选片段并调用本地模型生成回答，请勿重复提交…</p>
         </el-card>
 
         <el-card
@@ -513,7 +510,9 @@ onMounted(() => {
             </el-descriptions-item>
           </el-descriptions>
 
-          <div class="answer-box">{{ result.answer }}</div>
+          <div class="answer-box" :class="{ 'streaming-cursor': asking && result.answer }">
+            {{ result.answer || (asking ? '正在思考…' : '') }}
+          </div>
 
           <div class="evidence-title">回答引用来源</div>
           <p class="hint">仅展示回答正文中实际出现的引用编号所对应片段。</p>
@@ -562,13 +561,36 @@ onMounted(() => {
 .qa-page {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 18px;
+}
+
+.feature-strip {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 18px;
+  border-radius: var(--eq-radius-full);
+  font-size: 13px;
+}
+
+.strip-item {
+  color: var(--eq-text-secondary);
+  font-weight: 500;
+}
+
+.strip-item.muted {
+  color: var(--eq-text-muted);
+}
+
+.strip-dot {
+  color: var(--eq-text-muted);
 }
 
 .qa-layout {
   display: grid;
   grid-template-columns: 300px 1fr;
-  gap: 16px;
+  gap: 18px;
   align-items: start;
 }
 
@@ -587,18 +609,24 @@ onMounted(() => {
 }
 
 .session-item {
-  padding: 10px 12px;
-  border: 1px solid #e5e7eb;
-  border-radius: 8px;
+  padding: 12px 14px;
+  border: 1px solid var(--eq-border);
+  border-radius: var(--eq-radius-sm);
   margin-bottom: 8px;
   cursor: pointer;
-  background: #fff;
+  background: rgba(255, 255, 255, 0.9);
+  transition: all var(--eq-transition);
 }
 
-.session-item:hover,
+.session-item:hover {
+  border-color: rgba(14, 165, 233, 0.35);
+  transform: translateX(2px);
+}
+
 .session-item.active {
-  border-color: #409eff;
-  background: #f0f7ff;
+  border-color: var(--eq-primary);
+  background: linear-gradient(135deg, rgba(14, 165, 233, 0.1), rgba(99, 102, 241, 0.06));
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.12);
 }
 
 .session-title {
@@ -678,13 +706,16 @@ onMounted(() => {
 
 .answer-box {
   white-space: pre-wrap;
-  line-height: 1.7;
-  padding: 14px 16px;
-  background: #f8fafc;
-  border: 1px solid #e5e7eb;
-  border-radius: 8px;
-  color: #1f2a37;
+  line-height: 1.8;
+  padding: 20px 22px;
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+  border: 1px solid var(--eq-border);
+  border-radius: var(--eq-radius-md);
+  color: var(--eq-text);
   margin-bottom: 16px;
+  font-size: 15px;
+  min-height: 64px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
 }
 
 .evidence-title {

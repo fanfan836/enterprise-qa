@@ -8,29 +8,38 @@ const route = useRoute()
 const router = useRouter()
 const auth = useAuthStore()
 
+const isLoginPage = computed(() => route.path === '/login')
+
 const pageSubtitle = computed(() => {
-  if (route.path === '/login') {
-    return '登录 · 管理员 / 员工'
+  if (route.path === '/login') return '安全登录 · 企业知识库'
+  if (route.path === '/knowledge-bases') return '知识库管理 · 启停与授权'
+  if (route.path === '/documents') return '文档入库 · 解析 · 索引 · 发布'
+  if (route.path === '/qa') return '多轮流式问答 · 证据可追溯'
+  if (route.path === '/feedback') return '我的反馈 · 处理进度'
+  if (route.path === '/admin/feedback') return '反馈处理 · 管理员回复'
+  if (route.path === '/admin/eval') return '封存测试集 · 效果评估'
+  return '企业制度智能问答 · 本地知识库'
+})
+
+const navItems = computed(() => {
+  const items = [{ to: '/', label: '首页', icon: '⌂' }]
+  if (auth.isAdmin.value) {
+    items.push(
+      { to: '/knowledge-bases', label: '知识库', icon: '◫' },
+      { to: '/documents', label: '文档', icon: '▤' },
+    )
   }
-  if (route.path === '/knowledge-bases') {
-    return '知识库管理 · 启停与员工授权（管理员）'
+  items.push(
+    { to: '/qa', label: '问答', icon: '✦' },
+    { to: '/feedback', label: '反馈', icon: '◎' },
+  )
+  if (auth.isAdmin.value) {
+    items.push(
+      { to: '/admin/feedback', label: '处理', icon: '✎' },
+      { to: '/admin/eval', label: '评估', icon: '◈' },
+    )
   }
-  if (route.path === '/documents') {
-    return '文档上传 · 按页解析 · 索引（管理员）'
-  }
-  if (route.path === '/qa') {
-    return '多轮 + 流式 RAG 问答 · 历史归档 · 证据追溯'
-  }
-  if (route.path === '/feedback') {
-    return '问答反馈 · 查看处理进度'
-  }
-  if (route.path === '/admin/feedback') {
-    return '反馈处理 · 管理员回复'
-  }
-  if (route.path === '/admin/eval') {
-    return '封存测试集 · 批量评估（管理员）'
-  }
-  return '本地知识库问答系统 · 开发中'
+  return items
 })
 
 onMounted(() => {
@@ -47,138 +56,208 @@ async function handleLogout() {
 </script>
 
 <template>
-  <div class="layout">
-    <header class="header">
-      <div>
-        <h1>企业制度智能问答系统</h1>
-        <p class="subtitle">{{ pageSubtitle }}</p>
+  <div class="app-shell" :class="{ 'app-shell--login': isLoginPage }">
+    <header v-if="!isLoginPage" class="topbar glass-panel">
+      <div class="brand">
+        <div class="brand-mark">EQ</div>
+        <div>
+          <h1 class="brand-title">企业制度智能问答</h1>
+          <p class="brand-sub">{{ pageSubtitle }}</p>
+        </div>
       </div>
-      <div class="right">
-        <nav v-if="auth.isAuthenticated.value" class="nav">
-          <router-link to="/" class="nav-link" active-class="active">首页</router-link>
+
+      <div class="topbar-actions">
+        <nav v-if="auth.isAuthenticated.value" class="nav-pills">
           <router-link
-            v-if="auth.isAdmin.value"
-            to="/knowledge-bases"
-            class="nav-link"
-            active-class="active"
+            v-for="item in navItems"
+            :key="item.to"
+            :to="item.to"
+            class="nav-pill"
+            active-class="nav-pill--active"
           >
-            知识库
-          </router-link>
-          <router-link
-            v-if="auth.isAdmin.value"
-            to="/documents"
-            class="nav-link"
-            active-class="active"
-          >
-            文档上传
-          </router-link>
-          <router-link to="/qa" class="nav-link" active-class="active">智能问答</router-link>
-          <router-link to="/feedback" class="nav-link" active-class="active">我的反馈</router-link>
-          <router-link
-            v-if="auth.isAdmin.value"
-            to="/admin/feedback"
-            class="nav-link"
-            active-class="active"
-          >
-            反馈处理
-          </router-link>
-          <router-link
-            v-if="auth.isAdmin.value"
-            to="/admin/eval"
-            class="nav-link"
-            active-class="active"
-          >
-            效果评估
+            <span class="nav-icon">{{ item.icon }}</span>
+            {{ item.label }}
           </router-link>
         </nav>
-        <div v-if="auth.user.value" class="user-box">
-          <span class="user-text">
-            {{ auth.user.value.displayName }}
-            <el-tag size="small" type="info">{{ auth.user.value.role }}</el-tag>
-          </span>
-          <el-button size="small" @click="handleLogout">退出</el-button>
+
+        <div v-if="auth.user.value" class="user-chip">
+          <span class="user-name">{{ auth.user.value.displayName }}</span>
+          <el-tag size="small" effect="plain" round>{{ auth.user.value.role }}</el-tag>
+          <el-button size="small" round plain @click="handleLogout">退出</el-button>
         </div>
-        <router-link v-else-if="route.path !== '/login'" to="/login" class="nav-link">登录</router-link>
+        <router-link v-else-if="route.path !== '/login'" to="/login" class="nav-pill nav-pill--cta">
+          登录
+        </router-link>
       </div>
     </header>
 
-    <main class="main">
-      <router-view />
+    <main class="main-content">
+      <router-view v-slot="{ Component }">
+        <transition name="page-fade" mode="out-in">
+          <component :is="Component" />
+        </transition>
+      </router-view>
     </main>
   </div>
 </template>
 
 <style scoped>
-.layout {
-  max-width: 1180px;
+.app-shell {
+  max-width: 1280px;
   margin: 0 auto;
-  padding: 32px 20px 48px;
+  padding: 20px 24px 48px;
+  min-height: 100vh;
 }
 
-.header {
+.app-shell--login {
+  max-width: none;
+  padding: 0;
+}
+
+.topbar {
+  position: sticky;
+  top: 16px;
+  z-index: 100;
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  margin-bottom: 24px;
+  gap: 20px;
+  padding: 14px 20px;
+  margin-bottom: 28px;
+  border-radius: var(--eq-radius-lg);
 }
 
-.header h1 {
-  margin: 0 0 8px;
-  font-size: 28px;
-  font-weight: 600;
-  color: #1f2a37;
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
 }
 
-.subtitle {
+.brand-mark {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #0ea5e9, #6366f1);
+  color: #fff;
+  font-weight: 700;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(14, 165, 233, 0.35);
+  flex-shrink: 0;
+}
+
+.brand-title {
   margin: 0;
-  color: #6b7280;
-  font-size: 14px;
+  font-size: 18px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  color: var(--eq-text);
+  line-height: 1.3;
 }
 
-.right {
+.brand-sub {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: var(--eq-text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 280px;
+}
+
+.topbar-actions {
   display: flex;
   align-items: center;
   gap: 12px;
   flex-shrink: 0;
 }
 
-.nav {
+.nav-pills {
   display: flex;
-  gap: 8px;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
 }
 
-.nav-link {
-  padding: 8px 14px;
-  border-radius: 8px;
-  color: #374151;
-  background: #fff;
-  border: 1px solid #e5e7eb;
-  font-size: 14px;
-  text-decoration: none;
-}
-
-.nav-link.active {
-  color: #fff;
-  background: #409eff;
-  border-color: #409eff;
-}
-
-.user-box {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.user-text {
+.nav-pill {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  color: #374151;
+  gap: 5px;
+  padding: 8px 14px;
+  border-radius: var(--eq-radius-full);
   font-size: 13px;
+  font-weight: 500;
+  color: var(--eq-text-secondary);
+  background: transparent;
+  border: 1px solid transparent;
+  transition: all var(--eq-transition);
 }
 
-.main {
-  min-height: 400px;
+.nav-pill:hover {
+  color: var(--eq-primary-dark);
+  background: rgba(14, 165, 233, 0.08);
+}
+
+.nav-pill--active {
+  color: #fff !important;
+  background: linear-gradient(135deg, var(--eq-primary), #6366f1) !important;
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+}
+
+.nav-pill--cta {
+  background: var(--eq-primary-soft);
+  color: var(--eq-primary-dark);
+}
+
+.nav-icon {
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.user-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 8px;
+  border-left: 1px solid var(--eq-border);
+}
+
+.user-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--eq-text);
+}
+
+.main-content {
+  min-height: 420px;
+}
+
+@media (max-width: 900px) {
+  .topbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .topbar-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nav-pills {
+    justify-content: flex-start;
+  }
+
+  .user-chip {
+    border-left: none;
+    padding-left: 0;
+    justify-content: space-between;
+  }
+
+  .brand-sub {
+    max-width: none;
+  }
 }
 </style>
