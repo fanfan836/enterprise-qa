@@ -53,6 +53,11 @@ public class SecurityConfig {
                         .requestMatchers(HttpMethod.GET, "/api/documents").hasAnyRole("ADMIN", "EMPLOYEE")
                         // 员工与管理员均可问答
                         .requestMatchers(HttpMethod.POST, "/api/documents/*/ask").hasAnyRole("ADMIN", "EMPLOYEE")
+                        // 个人问答历史（仅本人会话）
+                        .requestMatchers("/api/qa/sessions/**").hasAnyRole("ADMIN", "EMPLOYEE")
+                        // 反馈：员工提交/查看自己的；管理员处理
+                        .requestMatchers("/api/qa/admin/feedbacks/**").hasRole("ADMIN")
+                        .requestMatchers("/api/qa/feedbacks/**").hasAnyRole("ADMIN", "EMPLOYEE")
                         .anyRequest().authenticated()
                 )
                 .exceptionHandling(ex -> ex

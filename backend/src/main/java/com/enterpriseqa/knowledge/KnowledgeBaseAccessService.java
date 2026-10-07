@@ -105,4 +105,34 @@ public class KnowledgeBaseAccessService {
             throw new ApiException(HttpStatus.FORBIDDEN, "仅管理员可执行此操作");
         }
     }
+
+    /**
+     * 历史问答内容展示时的权限复核：知识库存在/启用、授权、文档已发布。
+     */
+    public HistoricalContentAccess evaluateHistoricalContentAccess(DocumentRecord record) {
+        if (record == null) {
+            return HistoricalContentAccess.deny("关联资料已不存在");
+        }
+        String knowledgeBaseId = record.getKnowledgeBaseId();
+        if (knowledgeBaseId == null || knowledgeBaseId.isBlank()) {
+            if (!isAdmin()) {
+                return HistoricalContentAccess.deny("当前无权查看该资料");
+            }
+        } else {
+            var kb = knowledgeBaseRepository.findById(knowledgeBaseId);
+            if (kb.isEmpty()) {
+                return HistoricalContentAccess.deny("关联知识库不存在");
+            }
+            if (kb.get().status() != KnowledgeBaseStatus.ENABLED) {
+                return HistoricalContentAccess.deny("知识库已停用");
+            }
+            if (!isAdmin() && !knowledgeBaseRepository.hasGrant(knowledgeBaseId, currentUsername())) {
+                return HistoricalContentAccess.deny("当前无权查看该资料");
+            }
+        }
+        if (record.getPublishStatus() != DocumentPublishStatus.PUBLISHED) {
+            return HistoricalContentAccess.deny("资料已下架或未发布，历史内容暂不可展示");
+        }
+        return HistoricalContentAccess.permit();
+    }
 }

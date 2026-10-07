@@ -27,6 +27,7 @@ public class DocumentRecord {
     private Instant indexedAt;
     private DocumentPublishStatus publishStatus = DocumentPublishStatus.DRAFT;
     private Instant publishedAt;
+    private String publishedBy;
     private Instant unpublishedAt;
     private Instant uploadedAt;
     private Instant parsedAt;
@@ -213,6 +214,14 @@ public class DocumentRecord {
 
     public void setPublishedAt(Instant publishedAt) {
         this.publishedAt = publishedAt;
+    }
+
+    public String getPublishedBy() {
+        return publishedBy;
+    }
+
+    public void setPublishedBy(String publishedBy) {
+        this.publishedBy = publishedBy;
     }
 
     public Instant getUnpublishedAt() {

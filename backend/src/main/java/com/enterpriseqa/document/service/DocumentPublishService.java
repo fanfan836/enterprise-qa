@@ -42,6 +42,7 @@ public class DocumentPublishService {
 
         record.setPublishStatus(DocumentPublishStatus.PUBLISHED);
         record.setPublishedAt(Instant.now());
+        record.setPublishedBy(knowledgeBaseAccessService.currentUsername());
         record.setUnpublishedAt(null);
         documentRepository.save(record);
         return DocumentDetailResponse.from(record);
@@ -86,6 +87,7 @@ public class DocumentPublishService {
                 || record.getPublishStatus() == DocumentPublishStatus.UNPUBLISHED) {
             record.setPublishStatus(DocumentPublishStatus.DRAFT);
             record.setPublishedAt(null);
+            record.setPublishedBy(null);
             record.setUnpublishedAt(null);
         } else if (record.getPublishStatus() == null) {
             record.setPublishStatus(DocumentPublishStatus.DRAFT);

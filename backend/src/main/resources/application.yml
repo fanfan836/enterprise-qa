@@ -25,6 +25,9 @@ management:
       show-details: never
 
 app:
+  auth:
+    # 本地开发默认启用演示账号；生产环境须设为 false（见 application-prod.yml）
+    seed-demo-users: ${APP_AUTH_SEED_DEMO_USERS:true}
   storage:
     base-dir: ${APP_STORAGE_BASE_DIR:./data}
     files-subdir: files

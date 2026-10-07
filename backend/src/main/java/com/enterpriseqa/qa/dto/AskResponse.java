@@ -20,7 +20,10 @@ public record AskResponse(
         /** 送入模型的检索候选（诊断用，不等于回答依据） */
         List<Evidence> candidates,
         /** 回答中实际引用到的证据；依据不足时为空 */
-        List<Evidence> evidences
+        List<Evidence> evidences,
+        /** 持久化会话标识；未落库时为 null */
+        String sessionId,
+        String messageId
 ) {
     public record Evidence(
             int citation,

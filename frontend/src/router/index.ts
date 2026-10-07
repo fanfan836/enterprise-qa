@@ -4,6 +4,8 @@ import DocumentUploadView from '../views/DocumentUploadView.vue'
 import QaView from '../views/QaView.vue'
 import LoginView from '../views/LoginView.vue'
 import KnowledgeBaseView from '../views/KnowledgeBaseView.vue'
+import FeedbackView from '../views/FeedbackView.vue'
+import AdminFeedbackView from '../views/AdminFeedbackView.vue'
 import { useAuthStore } from '../stores/auth'
 
 const router = createRouter({
@@ -28,6 +30,18 @@ const router = createRouter({
       name: 'qa',
       component: QaView,
       meta: { roles: ['ADMIN', 'EMPLOYEE'] },
+    },
+    {
+      path: '/feedback',
+      name: 'feedback',
+      component: FeedbackView,
+      meta: { roles: ['ADMIN', 'EMPLOYEE'] },
+    },
+    {
+      path: '/admin/feedback',
+      name: 'admin-feedback',
+      component: AdminFeedbackView,
+      meta: { roles: ['ADMIN'] },
     },
   ],
 })

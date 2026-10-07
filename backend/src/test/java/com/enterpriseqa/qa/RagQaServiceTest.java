@@ -84,7 +84,7 @@ class RagQaServiceTest {
         when(chatService.chat(anyString(), anyString()))
                 .thenReturn("应在出差返回后 10 个工作日内办理报销手续。[1]");
 
-        var response = ragQaService.ask(record.getId(), new AskRequest("出差回来几天内报销？", 3));
+        var response = ragQaService.ask(record.getId(), new AskRequest("出差回来几天内报销？", 3, null));
 
         assertThat(response.grounded()).isTrue();
         assertThat(response.answer()).contains("10");
@@ -106,7 +106,7 @@ class RagQaServiceTest {
         when(chatService.chat(anyString(), anyString()))
                 .thenReturn("依据不足，未找到足够制度依据");
 
-        var response = ragQaService.ask(record.getId(), new AskRequest("年终奖怎么算？", 3));
+        var response = ragQaService.ask(record.getId(), new AskRequest("年终奖怎么算？", 3, null));
 
         assertThat(response.grounded()).isFalse();
         assertThat(response.candidates()).hasSize(1);
@@ -125,7 +125,7 @@ class RagQaServiceTest {
                 "需提交考勤审批结果、出差审批单及有效差旅费发票。[1]\n证据[3]不适用于本问题。"
         );
 
-        var response = ragQaService.ask(record.getId(), new AskRequest("报销提交什么？", 3));
+        var response = ragQaService.ask(record.getId(), new AskRequest("报销提交什么？", 3, null));
 
         assertThat(response.evidences()).hasSize(1);
         assertThat(response.evidences().get(0).citation()).isEqualTo(1);
@@ -137,7 +137,7 @@ class RagQaServiceTest {
         record.setIndexStatus(DocumentIndexStatus.NOT_INDEXED);
         documentRepository.save(record);
 
-        assertThatThrownBy(() -> ragQaService.ask(record.getId(), new AskRequest("问题", 3)))
+        assertThatThrownBy(() -> ragQaService.ask(record.getId(), new AskRequest("问题", 3, null)))
                 .isInstanceOf(ApiException.class)
                 .hasMessageContaining("尚未建立有效索引");
     }

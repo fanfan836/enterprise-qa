@@ -8,7 +8,8 @@ import org.springframework.context.annotation.Configuration;
         AppStorageProperties.class,
         AppIndexProperties.class,
         OllamaProperties.class,
-        AppRagProperties.class
+        AppRagProperties.class,
+        AppAuthProperties.class
 })
 public class AppConfig {
 }

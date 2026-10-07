@@ -111,7 +111,9 @@ public class RagQaService {
                     0,
                     System.currentTimeMillis() - started,
                     List.of(),
-                    List.of()
+                    List.of(),
+                    null,
+                    null
             );
         }
 
@@ -169,7 +171,9 @@ public class RagQaService {
                 generationMs,
                 System.currentTimeMillis() - started,
                 candidates,
-                cited
+                cited,
+                null,
+                null
         );
     }
 

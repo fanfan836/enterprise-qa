@@ -1,5 +1,6 @@
 package com.enterpriseqa.auth;
 
+import com.enterpriseqa.config.AppAuthProperties;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.boot.ApplicationArguments;
@@ -18,15 +19,18 @@ public class AuthUserSeedInitializer implements ApplicationRunner {
     private final JdbcTemplate jdbcTemplate;
     private final AppUserRepository appUserRepository;
     private final PasswordEncoder passwordEncoder;
+    private final AppAuthProperties appAuthProperties;
 
     public AuthUserSeedInitializer(
             JdbcTemplate jdbcTemplate,
             AppUserRepository appUserRepository,
-            PasswordEncoder passwordEncoder
+            PasswordEncoder passwordEncoder,
+            AppAuthProperties appAuthProperties
     ) {
         this.jdbcTemplate = jdbcTemplate;
         this.appUserRepository = appUserRepository;
         this.passwordEncoder = passwordEncoder;
+        this.appAuthProperties = appAuthProperties;
     }
 
     @Override
@@ -43,6 +47,11 @@ public class AuthUserSeedInitializer implements ApplicationRunner {
                 )
                 """);
         jdbcTemplate.execute("CREATE INDEX IF NOT EXISTS idx_app_users_username ON app_users (username)");
+
+        if (!appAuthProperties.isSeedDemoUsers()) {
+            log.info("Demo user seeding disabled (app.auth.seed-demo-users=false)");
+            return;
+        }
 
         if (appUserRepository.count() > 0) {
             return;

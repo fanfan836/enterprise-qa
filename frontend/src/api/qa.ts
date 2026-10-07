@@ -28,17 +28,20 @@ export interface AskResult {
   totalMs: number
   candidates: AskEvidence[]
   evidences: AskEvidence[]
+  sessionId: string | null
+  messageId: string | null
 }
 
 export async function askDocument(
   documentId: string,
   question: string,
   topK = 5,
+  sessionId?: string | null,
 ): Promise<AskResult> {
   const response = await apiFetch(`/api/documents/${documentId}/ask`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ question, topK }),
+    body: JSON.stringify({ question, topK, sessionId: sessionId ?? null }),
   })
   if (!response.ok) {
     await parseApiError(response)

@@ -39,6 +39,7 @@ class DocumentPublishServiceTest {
         chunkRepository = new InMemoryChunkRepository();
         KnowledgeBaseAccessService accessService = mock(KnowledgeBaseAccessService.class);
         when(accessService.isAdmin()).thenReturn(true);
+        when(accessService.currentUsername()).thenReturn("admin");
         publishService = new DocumentPublishService(documentRepository, chunkRepository, accessService);
     }
 
@@ -66,6 +67,7 @@ class DocumentPublishServiceTest {
 
         assertThat(response.publishStatus()).isEqualTo(DocumentPublishStatus.PUBLISHED);
         assertThat(response.publishedAt()).isNotNull();
+        assertThat(documentRepository.findById("doc-2").orElseThrow().getPublishedBy()).isEqualTo("admin");
     }
 
     private DocumentRecord indexedRecord(String id) {

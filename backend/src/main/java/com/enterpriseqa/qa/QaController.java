@@ -2,6 +2,7 @@ package com.enterpriseqa.qa;
 
 import com.enterpriseqa.qa.dto.AskRequest;
 import com.enterpriseqa.qa.dto.AskResponse;
+import com.enterpriseqa.qa.history.QaHistoryService;
 import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -14,9 +15,11 @@ import org.springframework.web.bind.annotation.RestController;
 public class QaController {
 
     private final RagQaService ragQaService;
+    private final QaHistoryService qaHistoryService;
 
-    public QaController(RagQaService ragQaService) {
+    public QaController(RagQaService ragQaService, QaHistoryService qaHistoryService) {
         this.ragQaService = ragQaService;
+        this.qaHistoryService = qaHistoryService;
     }
 
     @PostMapping("/{id}/ask")
@@ -24,6 +27,7 @@ public class QaController {
             @PathVariable String id,
             @Valid @RequestBody AskRequest request
     ) {
-        return ragQaService.ask(id, request);
+        AskResponse response = ragQaService.ask(id, request);
+        return qaHistoryService.recordExchange(id, request, response);
     }
 }
