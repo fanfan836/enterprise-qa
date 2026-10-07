@@ -6,6 +6,7 @@ import LoginView from '../views/LoginView.vue'
 import KnowledgeBaseView from '../views/KnowledgeBaseView.vue'
 import FeedbackView from '../views/FeedbackView.vue'
 import AdminFeedbackView from '../views/AdminFeedbackView.vue'
+import AdminEvalView from '../views/AdminEvalView.vue'
 import { useAuthStore } from '../stores/auth'
 
 const router = createRouter({
@@ -41,6 +42,12 @@ const router = createRouter({
       path: '/admin/feedback',
       name: 'admin-feedback',
       component: AdminFeedbackView,
+      meta: { roles: ['ADMIN'] },
+    },
+    {
+      path: '/admin/eval',
+      name: 'admin-eval',
+      component: AdminEvalView,
       meta: { roles: ['ADMIN'] },
     },
   ],

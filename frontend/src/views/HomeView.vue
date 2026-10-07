@@ -76,12 +76,12 @@ onUnmounted(() => {
     <template #header>功能模块</template>
     <el-table
       :data="[
-        { name: '智能问答（单轮 RAG + 历史）', status: '已可用', link: '/qa' },
+        { name: '智能问答（多轮 + 流式 RAG）', status: '已可用', link: '/qa' },
         { name: '文档上传 / 索引 / 发布', status: '已可用', link: '/documents' },
         { name: '知识库与员工授权', status: '已可用', link: '/knowledge-bases' },
         { name: '登录与两角色鉴权', status: '已可用', link: '/login' },
         { name: '问答反馈闭环', status: '已可用', link: '/feedback' },
-        { name: '实验评价', status: '待开发' },
+        { name: '封存测试集评估', status: '已可用', link: '/admin/eval' },
       ]"
       style="width: 100%"
     >

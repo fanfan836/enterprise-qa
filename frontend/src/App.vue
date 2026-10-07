@@ -19,13 +19,16 @@ const pageSubtitle = computed(() => {
     return '文档上传 · 按页解析 · 索引（管理员）'
   }
   if (route.path === '/qa') {
-    return '单轮 RAG 问答 · 历史归档 · 证据追溯'
+    return '多轮 + 流式 RAG 问答 · 历史归档 · 证据追溯'
   }
   if (route.path === '/feedback') {
     return '问答反馈 · 查看处理进度'
   }
   if (route.path === '/admin/feedback') {
     return '反馈处理 · 管理员回复'
+  }
+  if (route.path === '/admin/eval') {
+    return '封存测试集 · 批量评估（管理员）'
   }
   return '本地知识库问答系统 · 开发中'
 })
@@ -78,6 +81,14 @@ async function handleLogout() {
             active-class="active"
           >
             反馈处理
+          </router-link>
+          <router-link
+            v-if="auth.isAdmin.value"
+            to="/admin/eval"
+            class="nav-link"
+            active-class="active"
+          >
+            效果评估
           </router-link>
         </nav>
         <div v-if="auth.user.value" class="user-box">

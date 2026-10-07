@@ -112,7 +112,8 @@ set -a; source ../.env; set +a   # 在 backend 目录时
 | POST | `/api/documents/{id}/index` | 建立索引（分块 + 嵌入 + pgvector） |
 | GET | `/api/documents/{id}/chunks` | 有效片段列表 |
 | POST | `/api/documents/search` | 检索（默认 hybrid：向量 + BM25 + RRF） |
-| POST | `/api/documents/{id}/ask` | 单轮 RAG 问答（检索 + qwen3:4b 生成） |
+| POST | `/api/documents/{id}/ask/stream` | 流式 RAG 问答（SSE） |
+| POST | `/api/eval/run` | 封存测试集批量评估（管理员） |
 
 ## 检索配置（阶段 B）
 
