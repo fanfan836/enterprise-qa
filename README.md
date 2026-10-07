@@ -123,6 +123,8 @@ set -a; source ../.env; set +a   # 在 backend 目录时
 | `APP_RAG_CANDIDATE_MULTIPLIER` | `3` | 混合检索每路召回倍数 |
 | `APP_RAG_TOP_K` | `5` | 最终送入模型的证据条数 |
 | `APP_RAG_MAX_DISTANCE` | `0.75` | 纯向量模式距离上限 |
+| `APP_RAG_MULTI_TURN_ENABLED` | `true` | 多轮追问改写检索并带入历史 |
+| `APP_RAG_MAX_CONTEXT_TURNS` | `3` | 多轮带入的最近对话轮数 |
 
 修改 Java 代码后须重启后端生效。
 

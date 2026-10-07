@@ -1,10 +1,12 @@
 package com.enterpriseqa.qa.history;
 
 import com.enterpriseqa.common.ApiException;
+import com.enterpriseqa.config.AppRagProperties;
 import com.enterpriseqa.document.model.DocumentRecord;
 import com.enterpriseqa.document.repository.DocumentRepository;
 import com.enterpriseqa.knowledge.HistoricalContentAccess;
 import com.enterpriseqa.knowledge.KnowledgeBaseAccessService;
+import com.enterpriseqa.qa.conversation.ConversationTurn;
 import com.enterpriseqa.qa.dto.AskRequest;
 import com.enterpriseqa.qa.dto.AskResponse;
 import com.enterpriseqa.qa.history.dto.QaMessageDetail;
@@ -27,15 +29,37 @@ public class QaHistoryService {
     private final QaHistoryRepository qaHistoryRepository;
     private final KnowledgeBaseAccessService knowledgeBaseAccessService;
     private final DocumentRepository documentRepository;
+    private final AppRagProperties ragProperties;
 
     public QaHistoryService(
             QaHistoryRepository qaHistoryRepository,
             KnowledgeBaseAccessService knowledgeBaseAccessService,
-            DocumentRepository documentRepository
+            DocumentRepository documentRepository,
+            AppRagProperties ragProperties
     ) {
         this.qaHistoryRepository = qaHistoryRepository;
         this.knowledgeBaseAccessService = knowledgeBaseAccessService;
         this.documentRepository = documentRepository;
+        this.ragProperties = ragProperties;
+    }
+
+    public List<ConversationTurn> loadConversationContext(String sessionId, String documentId) {
+        if (sessionId == null || sessionId.isBlank() || !ragProperties.isMultiTurnEnabled()) {
+            return List.of();
+        }
+        QaHistoryRepository.QaSessionRow session = requireOwnedSession(sessionId);
+        if (!session.documentId().equals(documentId)) {
+            throw new ApiException(HttpStatus.BAD_REQUEST, "会话与所选文档不匹配，请新建会话");
+        }
+        List<QaHistoryRepository.QaMessageRow> messages = qaHistoryRepository.listMessages(sessionId);
+        if (messages.isEmpty()) {
+            return List.of();
+        }
+        int maxTurns = Math.max(1, ragProperties.getMaxContextTurns());
+        int fromIndex = Math.max(0, messages.size() - maxTurns);
+        return messages.subList(fromIndex, messages.size()).stream()
+                .map(message -> new ConversationTurn(message.question(), message.answer()))
+                .toList();
     }
 
     public AskResponse recordExchange(String documentId, AskRequest request, AskResponse response) {
@@ -321,6 +345,7 @@ public class QaHistoryService {
                 response.totalMs(),
                 response.candidates(),
                 response.evidences(),
+                response.contextTurnCount(),
                 sessionId,
                 messageId
         );

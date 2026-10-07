@@ -47,6 +47,8 @@ app:
     retrieval-mode: ${APP_RAG_RETRIEVAL_MODE:hybrid}
     rrf-k: ${APP_RAG_RRF_K:60}
     candidate-multiplier: ${APP_RAG_CANDIDATE_MULTIPLIER:3}
+    max-context-turns: ${APP_RAG_MAX_CONTEXT_TURNS:3}
+    multi-turn-enabled: ${APP_RAG_MULTI_TURN_ENABLED:true}
 
 logging:
   level:

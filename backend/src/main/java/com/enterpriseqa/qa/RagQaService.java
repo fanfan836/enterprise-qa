@@ -9,6 +9,8 @@ import com.enterpriseqa.document.repository.ChunkRepository;
 import com.enterpriseqa.document.repository.DocumentRepository;
 import com.enterpriseqa.embedding.OllamaEmbeddingService;
 import com.enterpriseqa.document.service.DocumentPublishService;
+import com.enterpriseqa.qa.conversation.ConversationQueryRewriter;
+import com.enterpriseqa.qa.conversation.ConversationTurn;
 import com.enterpriseqa.qa.dto.AskRequest;
 import com.enterpriseqa.qa.dto.AskResponse;
 import com.enterpriseqa.retrieval.ChunkRetrievalService;
@@ -49,6 +51,7 @@ public class RagQaService {
     private final AppRagProperties ragProperties;
     private final DocumentPublishService documentPublishService;
     private final ChunkRetrievalService chunkRetrievalService;
+    private final ConversationQueryRewriter conversationQueryRewriter;
 
     public RagQaService(
             DocumentRepository documentRepository,
@@ -57,7 +60,8 @@ public class RagQaService {
             OllamaChatService chatService,
             AppRagProperties ragProperties,
             DocumentPublishService documentPublishService,
-            ChunkRetrievalService chunkRetrievalService
+            ChunkRetrievalService chunkRetrievalService,
+            ConversationQueryRewriter conversationQueryRewriter
     ) {
         this.documentRepository = documentRepository;
         this.chunkRepository = chunkRepository;
@@ -66,9 +70,11 @@ public class RagQaService {
         this.ragProperties = ragProperties;
         this.documentPublishService = documentPublishService;
         this.chunkRetrievalService = chunkRetrievalService;
+        this.conversationQueryRewriter = conversationQueryRewriter;
     }
 
-    public AskResponse ask(String documentId, AskRequest request) {
+    public AskResponse ask(String documentId, AskRequest request, List<ConversationTurn> conversationContext) {
+        List<ConversationTurn> context = conversationContext == null ? List.of() : conversationContext;
         long started = System.currentTimeMillis();
         DocumentRecord record = documentPublishService.requireQueryableDocument(documentId);
 
@@ -86,10 +92,12 @@ public class RagQaService {
                 ? ragProperties.getTopK()
                 : Math.max(1, Math.min(request.topK(), 10));
 
+        String retrievalQuery = conversationQueryRewriter.rewriteForRetrieval(question, context);
         long retrievalStart = System.currentTimeMillis();
-        var retrieval = chunkRetrievalService.retrieveInDocument(documentId, question, topK);
+        var retrieval = chunkRetrievalService.retrieveInDocument(documentId, retrievalQuery, topK);
         List<ChunkRepository.VectorSearchHit> usable = retrieval.hits();
         long retrievalMs = System.currentTimeMillis() - retrievalStart;
+        int contextTurnCount = ragProperties.isMultiTurnEnabled() ? context.size() : 0;
 
         List<AskResponse.Evidence> candidates = toEvidences(usable);
 
@@ -111,11 +119,13 @@ public class RagQaService {
                     System.currentTimeMillis() - started,
                     List.of(),
                     List.of(),
+                    contextTurnCount,
                     null,
                     null
             );
         }
 
+        String historyBlock = buildHistoryBlock(context);
         StringBuilder evidenceBlock = new StringBuilder();
         for (AskResponse.Evidence evidence : candidates) {
             evidenceBlock.append('[')
@@ -130,7 +140,7 @@ public class RagQaService {
         }
 
         String userPrompt = """
-                【问题】
+                %s【当前问题】
                 %s
 
                 【证据】（编号与正文如下，请完整阅读后再答）
@@ -138,12 +148,13 @@ public class RagQaService {
 
                 作答要求：
                 - 仅依据上述证据；引用时使用与证据一致的 [编号]。
+                - 若存在对话历史，可结合上下文理解追问，但制度事实仍须来自证据。
                 - 涉及材料、审批主体、时限或适用条件时：分点列出，并写清适用对象/条件；并列项须列全。
                 - 报销手续相关问题：按证据中“办理报销/核销”语句的完整材料清单回答。
                 - 只标注支撑结论的编号；不要讨论未使用的证据。
                 - 简明作答，不要开场白、规则复述或总结表。
                 - 证据不足时只回答：依据不足，未找到足够制度依据。
-                """.formatted(question, evidenceBlock.toString().strip());
+                """.formatted(historyBlock, question, evidenceBlock.toString().strip());
 
         long generationStart = System.currentTimeMillis();
         String answer = sanitizeAnswer(chatService.chat(SYSTEM_PROMPT, userPrompt));
@@ -171,9 +182,33 @@ public class RagQaService {
                 System.currentTimeMillis() - started,
                 candidates,
                 cited,
+                contextTurnCount,
                 null,
                 null
         );
+    }
+
+    private String buildHistoryBlock(List<ConversationTurn> context) {
+        if (context.isEmpty()) {
+            return "";
+        }
+        StringBuilder block = new StringBuilder("【对话历史】\n");
+        for (ConversationTurn turn : context) {
+            block.append("用户：").append(turn.question()).append('\n');
+            block.append("助手：").append(truncateAnswer(turn.answer())).append("\n\n");
+        }
+        return block.toString();
+    }
+
+    private String truncateAnswer(String answer) {
+        if (answer == null) {
+            return "";
+        }
+        String text = answer.strip();
+        if (text.length() <= 600) {
+            return text;
+        }
+        return text.substring(0, 599) + "…";
     }
 
     private List<AskResponse.Evidence> toEvidences(List<ChunkRepository.VectorSearchHit> hits) {

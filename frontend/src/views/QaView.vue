@@ -240,7 +240,7 @@ onMounted(() => {
       :closable="false"
       show-icon
       class="banner"
-      title="当前为单轮问答（非流式）：每次提问独立检索与生成，续写会话仅归档问题与回答，不携带上下文。切换文档将开始新会话。"
+      title="多轮问答（非流式）：同一会话内追问会带入最近 3 轮上下文并改写检索 query；切换文档将开始新会话。"
     />
 
     <div class="qa-layout">
@@ -481,6 +481,9 @@ onMounted(() => {
             <el-descriptions-item label="生成耗时">{{ result.generationMs }} ms</el-descriptions-item>
             <el-descriptions-item label="检索候选数">{{ result.candidateCount }}</el-descriptions-item>
             <el-descriptions-item label="回答引用数">{{ result.citedCount }}</el-descriptions-item>
+            <el-descriptions-item v-if="result.contextTurnCount > 0" label="多轮上下文" :span="2">
+              已带入最近 {{ result.contextTurnCount }} 轮对话
+            </el-descriptions-item>
           </el-descriptions>
 
           <div class="answer-box">{{ result.answer }}</div>

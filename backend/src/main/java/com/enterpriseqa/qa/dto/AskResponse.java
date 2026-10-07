@@ -21,6 +21,8 @@ public record AskResponse(
         List<Evidence> candidates,
         /** 回答中实际引用到的证据；依据不足时为空 */
         List<Evidence> evidences,
+        /** 本次带入的多轮上下文轮数（0 表示单轮） */
+        int contextTurnCount,
         /** 持久化会话标识；未落库时为 null */
         String sessionId,
         String messageId

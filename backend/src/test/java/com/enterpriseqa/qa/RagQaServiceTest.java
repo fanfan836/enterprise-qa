@@ -13,6 +13,8 @@ import com.enterpriseqa.embedding.OllamaEmbeddingService;
 import com.enterpriseqa.document.service.DocumentPublishService;
 import com.enterpriseqa.qa.dto.AskRequest;
 import com.enterpriseqa.config.AppStorageProperties;
+import com.enterpriseqa.qa.conversation.ConversationQueryRewriter;
+import com.enterpriseqa.qa.conversation.ConversationTurn;
 import com.enterpriseqa.retrieval.ChunkRetrievalService;
 import com.enterpriseqa.retrieval.RetrievalMode;
 import org.junit.jupiter.api.BeforeEach;
@@ -74,9 +76,15 @@ class RagQaServiceTest {
                         .orElseThrow(() -> new com.enterpriseqa.common.ApiException(
                                 org.springframework.http.HttpStatus.NOT_FOUND, "文档不存在")));
 
+        ConversationQueryRewriter queryRewriter = mock(ConversationQueryRewriter.class);
+        org.mockito.Mockito.when(queryRewriter.rewriteForRetrieval(
+                org.mockito.ArgumentMatchers.anyString(),
+                org.mockito.ArgumentMatchers.anyList()
+        )).thenAnswer(invocation -> invocation.getArgument(0));
+
         ragQaService = new RagQaService(
                 documentRepository, chunkRepository, embeddingService, chatService, ragProperties,
-                documentPublishService, chunkRetrievalService
+                documentPublishService, chunkRetrievalService, queryRewriter
         );
     }
 
@@ -89,7 +97,7 @@ class RagQaServiceTest {
         when(chatService.chat(anyString(), anyString()))
                 .thenReturn("应在出差返回后 10 个工作日内办理报销手续。[1]");
 
-        var response = ragQaService.ask(record.getId(), new AskRequest("出差回来几天内报销？", 3, null));
+        var response = ragQaService.ask(record.getId(), new AskRequest("出差回来几天内报销？", 3, null), List.of());
 
         assertThat(response.grounded()).isTrue();
         assertThat(response.answer()).contains("10");
@@ -111,7 +119,7 @@ class RagQaServiceTest {
         when(chatService.chat(anyString(), anyString()))
                 .thenReturn("依据不足，未找到足够制度依据");
 
-        var response = ragQaService.ask(record.getId(), new AskRequest("年终奖怎么算？", 3, null));
+        var response = ragQaService.ask(record.getId(), new AskRequest("年终奖怎么算？", 3, null), List.of());
 
         assertThat(response.grounded()).isFalse();
         assertThat(response.candidates()).hasSize(1);
@@ -130,7 +138,7 @@ class RagQaServiceTest {
                 "需提交考勤审批结果、出差审批单及有效差旅费发票。[1]\n证据[3]不适用于本问题。"
         );
 
-        var response = ragQaService.ask(record.getId(), new AskRequest("报销提交什么？", 3, null));
+        var response = ragQaService.ask(record.getId(), new AskRequest("报销提交什么？", 3, null), List.of());
 
         assertThat(response.evidences()).hasSize(1);
         assertThat(response.evidences().get(0).citation()).isEqualTo(1);
@@ -142,9 +150,28 @@ class RagQaServiceTest {
         record.setIndexStatus(DocumentIndexStatus.NOT_INDEXED);
         documentRepository.save(record);
 
-        assertThatThrownBy(() -> ragQaService.ask(record.getId(), new AskRequest("问题", 3, null)))
+        assertThatThrownBy(() -> ragQaService.ask(record.getId(), new AskRequest("问题", 3, null), List.of()))
                 .isInstanceOf(ApiException.class)
                 .hasMessageContaining("尚未建立有效索引");
+    }
+
+    @Test
+    void shouldIncludeContextTurnCountForFollowUpQuestion() {
+        DocumentRecord record = indexedDocument();
+        documentRepository.save(record);
+        seedChunk(record.getId(), "出差人员凭考勤审批结果、出差审批单及有效差旅费发票办理核销");
+
+        when(chatService.chat(anyString(), anyString()))
+                .thenReturn("需提交考勤审批结果、出差审批单及有效差旅费发票。[1]");
+
+        var response = ragQaService.ask(
+                record.getId(),
+                new AskRequest("那需要提交什么材料？", 3, "session-1"),
+                List.of(new ConversationTurn("出差回来几天内报销？", "10 个工作日内办理报销手续。[1]"))
+        );
+
+        assertThat(response.contextTurnCount()).isEqualTo(1);
+        assertThat(response.grounded()).isTrue();
     }
 
     private DocumentRecord indexedDocument() {

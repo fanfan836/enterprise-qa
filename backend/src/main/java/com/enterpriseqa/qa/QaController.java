@@ -27,7 +27,8 @@ public class QaController {
             @PathVariable String id,
             @Valid @RequestBody AskRequest request
     ) {
-        AskResponse response = ragQaService.ask(id, request);
+        var context = qaHistoryService.loadConversationContext(request.sessionId(), id);
+        AskResponse response = ragQaService.ask(id, request, context);
         return qaHistoryService.recordExchange(id, request, response);
     }
 }

@@ -15,6 +15,10 @@ public class AppRagProperties {
     private int rrfK = 60;
     /** 混合检索时每路召回候选倍数（相对 topK） */
     private int candidateMultiplier = 3;
+    /** 多轮对话：带入上下文的最近轮数 */
+    private int maxContextTurns = 3;
+    /** 是否启用多轮（追问改写检索 query + 生成时带历史） */
+    private boolean multiTurnEnabled = true;
 
     public int getTopK() {
         return topK;
@@ -54,5 +58,21 @@ public class AppRagProperties {
 
     public void setCandidateMultiplier(int candidateMultiplier) {
         this.candidateMultiplier = candidateMultiplier;
+    }
+
+    public int getMaxContextTurns() {
+        return maxContextTurns;
+    }
+
+    public void setMaxContextTurns(int maxContextTurns) {
+        this.maxContextTurns = maxContextTurns;
+    }
+
+    public boolean isMultiTurnEnabled() {
+        return multiTurnEnabled;
+    }
+
+    public void setMultiTurnEnabled(boolean multiTurnEnabled) {
+        this.multiTurnEnabled = multiTurnEnabled;
     }
 }

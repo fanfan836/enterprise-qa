@@ -28,6 +28,7 @@ export interface AskResult {
   totalMs: number
   candidates: AskEvidence[]
   evidences: AskEvidence[]
+  contextTurnCount: number
   sessionId: string | null
   messageId: string | null
 }
