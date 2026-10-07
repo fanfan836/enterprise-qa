@@ -10,6 +10,7 @@ import java.util.List;
 
 public record DocumentDetailResponse(
         String id,
+        String knowledgeBaseId,
         String originalFilename,
         String storageFilename,
         String fileHash,
@@ -33,6 +34,7 @@ public record DocumentDetailResponse(
     public static DocumentDetailResponse from(DocumentRecord record) {
         return new DocumentDetailResponse(
                 record.getId(),
+                record.getKnowledgeBaseId(),
                 record.getOriginalFilename(),
                 record.getStorageFilename(),
                 record.getFileHash(),

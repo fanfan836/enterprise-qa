@@ -18,6 +18,7 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RequestPart;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.multipart.MultipartFile;
@@ -37,8 +38,11 @@ public class DocumentController {
     }
 
     @PostMapping(value = "/upload", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
-    public DocumentDetailResponse upload(@RequestPart("file") MultipartFile file) {
-        return documentService.upload(file);
+    public DocumentDetailResponse upload(
+            @RequestPart("file") MultipartFile file,
+            @RequestParam(value = "knowledgeBaseId", required = false) String knowledgeBaseId
+    ) {
+        return documentService.upload(file, knowledgeBaseId);
     }
 
     @GetMapping

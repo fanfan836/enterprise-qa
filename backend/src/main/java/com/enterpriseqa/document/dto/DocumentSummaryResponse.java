@@ -8,6 +8,7 @@ import java.time.Instant;
 
 public record DocumentSummaryResponse(
         String id,
+        String knowledgeBaseId,
         String originalFilename,
         String fileHash,
         long fileSizeBytes,
@@ -23,6 +24,7 @@ public record DocumentSummaryResponse(
     public static DocumentSummaryResponse from(DocumentRecord record) {
         return new DocumentSummaryResponse(
                 record.getId(),
+                record.getKnowledgeBaseId(),
                 record.getOriginalFilename(),
                 record.getFileHash(),
                 record.getFileSizeBytes(),

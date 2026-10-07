@@ -17,6 +17,7 @@ export interface DocumentPage {
 
 export interface DocumentSummary {
   id: string
+  knowledgeBaseId: string | null
   originalFilename: string
   fileHash: string
   fileSizeBytes: number
@@ -94,7 +95,7 @@ export function validatePdfFile(file: File): string | null {
   return null
 }
 
-export async function uploadDocument(file: File): Promise<DocumentDetail> {
+export async function uploadDocument(file: File, knowledgeBaseId?: string): Promise<DocumentDetail> {
   const validationError = validatePdfFile(file)
   if (validationError) {
     throw new Error(validationError)
@@ -102,8 +103,9 @@ export async function uploadDocument(file: File): Promise<DocumentDetail> {
 
   const formData = new FormData()
   formData.append('file', file)
+  const query = knowledgeBaseId ? `?knowledgeBaseId=${encodeURIComponent(knowledgeBaseId)}` : ''
 
-  const response = await apiFetch('/api/documents/upload', {
+  const response = await apiFetch(`/api/documents/upload${query}`, {
     method: 'POST',
     body: formData,
   })

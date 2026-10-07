@@ -8,6 +8,7 @@ import com.enterpriseqa.document.model.DocumentRecord;
 import com.enterpriseqa.document.repository.ChunkRepository;
 import com.enterpriseqa.document.repository.DocumentRepository;
 import com.enterpriseqa.embedding.OllamaEmbeddingService;
+import com.enterpriseqa.knowledge.KnowledgeBaseAccessService;
 import com.enterpriseqa.qa.dto.AskRequest;
 import com.enterpriseqa.qa.dto.AskResponse;
 import org.springframework.http.HttpStatus;
@@ -45,25 +46,27 @@ public class RagQaService {
     private final OllamaEmbeddingService embeddingService;
     private final OllamaChatService chatService;
     private final AppRagProperties ragProperties;
+    private final KnowledgeBaseAccessService knowledgeBaseAccessService;
 
     public RagQaService(
             DocumentRepository documentRepository,
             ChunkRepository chunkRepository,
             OllamaEmbeddingService embeddingService,
             OllamaChatService chatService,
-            AppRagProperties ragProperties
+            AppRagProperties ragProperties,
+            KnowledgeBaseAccessService knowledgeBaseAccessService
     ) {
         this.documentRepository = documentRepository;
         this.chunkRepository = chunkRepository;
         this.embeddingService = embeddingService;
         this.chatService = chatService;
         this.ragProperties = ragProperties;
+        this.knowledgeBaseAccessService = knowledgeBaseAccessService;
     }
 
     public AskResponse ask(String documentId, AskRequest request) {
         long started = System.currentTimeMillis();
-        DocumentRecord record = documentRepository.findById(documentId)
-                .orElseThrow(() -> new ApiException(HttpStatus.NOT_FOUND, "文档不存在"));
+        DocumentRecord record = knowledgeBaseAccessService.requireAccessibleDocument(documentId);
 
         if (record.getIndexStatus() != DocumentIndexStatus.INDEXED
                 || chunkRepository.countActiveByDocumentId(documentId) == 0) {

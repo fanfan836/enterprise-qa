@@ -10,6 +10,7 @@ import com.enterpriseqa.document.model.TextChunk;
 import com.enterpriseqa.document.repository.InMemoryChunkRepository;
 import com.enterpriseqa.document.repository.JsonDocumentRepository;
 import com.enterpriseqa.embedding.OllamaEmbeddingService;
+import com.enterpriseqa.knowledge.KnowledgeBaseAccessService;
 import com.enterpriseqa.qa.dto.AskRequest;
 import com.enterpriseqa.config.AppStorageProperties;
 import org.junit.jupiter.api.BeforeEach;
@@ -36,6 +37,7 @@ class RagQaServiceTest {
     private InMemoryChunkRepository chunkRepository;
     private OllamaEmbeddingService embeddingService;
     private OllamaChatService chatService;
+    private KnowledgeBaseAccessService knowledgeBaseAccessService;
     private RagQaService ragQaService;
 
     @BeforeEach
@@ -47,6 +49,7 @@ class RagQaServiceTest {
         chunkRepository = new InMemoryChunkRepository();
         embeddingService = mock(OllamaEmbeddingService.class);
         chatService = mock(OllamaChatService.class);
+        knowledgeBaseAccessService = mock(KnowledgeBaseAccessService.class);
 
         AppRagProperties ragProperties = new AppRagProperties();
         ragProperties.setTopK(3);
@@ -61,8 +64,14 @@ class RagQaServiceTest {
             return inputs.stream().map(t -> v.clone()).toList();
         });
 
+        org.mockito.Mockito.when(knowledgeBaseAccessService.requireAccessibleDocument(org.mockito.ArgumentMatchers.anyString()))
+                .thenAnswer(invocation -> documentRepository.findById(invocation.getArgument(0))
+                        .orElseThrow(() -> new com.enterpriseqa.common.ApiException(
+                                org.springframework.http.HttpStatus.NOT_FOUND, "文档不存在")));
+
         ragQaService = new RagQaService(
-                documentRepository, chunkRepository, embeddingService, chatService, ragProperties
+                documentRepository, chunkRepository, embeddingService, chatService, ragProperties,
+                knowledgeBaseAccessService
         );
     }
 

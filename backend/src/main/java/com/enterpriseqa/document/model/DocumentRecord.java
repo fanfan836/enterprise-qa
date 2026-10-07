@@ -7,6 +7,7 @@ import java.util.List;
 public class DocumentRecord {
 
     private String id;
+    private String knowledgeBaseId;
     private String originalFilename;
     private String storageFilename;
     private String fileHash;
@@ -33,6 +34,14 @@ public class DocumentRecord {
 
     public void setId(String id) {
         this.id = id;
+    }
+
+    public String getKnowledgeBaseId() {
+        return knowledgeBaseId;
+    }
+
+    public void setKnowledgeBaseId(String knowledgeBaseId) {
+        this.knowledgeBaseId = knowledgeBaseId;
     }
 
     public String getOriginalFilename() {

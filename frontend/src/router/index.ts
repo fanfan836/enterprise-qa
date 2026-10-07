@@ -3,6 +3,7 @@ import HomeView from '../views/HomeView.vue'
 import DocumentUploadView from '../views/DocumentUploadView.vue'
 import QaView from '../views/QaView.vue'
 import LoginView from '../views/LoginView.vue'
+import KnowledgeBaseView from '../views/KnowledgeBaseView.vue'
 import { useAuthStore } from '../stores/auth'
 
 const router = createRouter({
@@ -10,6 +11,12 @@ const router = createRouter({
   routes: [
     { path: '/login', name: 'login', component: LoginView, meta: { public: true } },
     { path: '/', name: 'home', component: HomeView },
+    {
+      path: '/knowledge-bases',
+      name: 'knowledge-bases',
+      component: KnowledgeBaseView,
+      meta: { roles: ['ADMIN'] },
+    },
     {
       path: '/documents',
       name: 'documents',

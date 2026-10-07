@@ -12,6 +12,7 @@ import com.enterpriseqa.document.model.TextChunk;
 import com.enterpriseqa.document.repository.ChunkRepository;
 import com.enterpriseqa.document.repository.DocumentRepository;
 import com.enterpriseqa.embedding.OllamaEmbeddingService;
+import com.enterpriseqa.knowledge.KnowledgeBaseAccessService;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 
@@ -30,17 +31,20 @@ public class DocumentIndexService {
     private final ChunkRepository chunkRepository;
     private final TextChunkerService textChunkerService;
     private final OllamaEmbeddingService ollamaEmbeddingService;
+    private final KnowledgeBaseAccessService knowledgeBaseAccessService;
 
     public DocumentIndexService(
             DocumentRepository documentRepository,
             ChunkRepository chunkRepository,
             TextChunkerService textChunkerService,
-            OllamaEmbeddingService ollamaEmbeddingService
+            OllamaEmbeddingService ollamaEmbeddingService,
+            KnowledgeBaseAccessService knowledgeBaseAccessService
     ) {
         this.documentRepository = documentRepository;
         this.chunkRepository = chunkRepository;
         this.textChunkerService = textChunkerService;
         this.ollamaEmbeddingService = ollamaEmbeddingService;
+        this.knowledgeBaseAccessService = knowledgeBaseAccessService;
     }
 
     public DocumentIndexResponse indexDocument(String documentId) {
@@ -158,7 +162,10 @@ public class DocumentIndexService {
         int topK = request.topK() == null ? 5 : Math.max(1, Math.min(request.topK(), 20));
 
         float[] queryVector = ollamaEmbeddingService.embedAll(List.of(query)).get(0);
-        List<ChunkRepository.VectorSearchHit> hits = chunkRepository.searchSimilar(queryVector, topK);
+        var allowedDocIds = knowledgeBaseAccessService.accessibleDocumentIds();
+        List<ChunkRepository.VectorSearchHit> hits = chunkRepository.searchSimilar(queryVector, topK).stream()
+                .filter(hit -> allowedDocIds.contains(hit.documentId()))
+                .toList();
         return new VectorSearchResponse(
                 query,
                 ollamaEmbeddingService.embeddingModel(),

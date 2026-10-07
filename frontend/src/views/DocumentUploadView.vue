@@ -21,8 +21,11 @@ import {
   type DocumentSummary,
   type VectorSearchHit,
 } from '../api/documents'
+import { listKnowledgeBases, type KnowledgeBaseSummary } from '../api/knowledgeBases'
 
 const documents = ref<DocumentSummary[]>([])
+const knowledgeBases = ref<KnowledgeBaseSummary[]>([])
+const selectedKnowledgeBaseId = ref('')
 const selectedId = ref<string>('')
 const selectedDocument = ref<DocumentDetail | null>(null)
 const currentPage = ref(1)
@@ -54,6 +57,18 @@ async function refreshList() {
     ElMessage.error(error instanceof Error ? error.message : '加载文档列表失败')
   } finally {
     loadingList.value = false
+  }
+}
+
+async function refreshKnowledgeBases() {
+  try {
+    knowledgeBases.value = await listKnowledgeBases()
+    const enabled = knowledgeBases.value.filter((kb) => kb.status === 'ENABLED')
+    if (!selectedKnowledgeBaseId.value && enabled.length > 0) {
+      selectedKnowledgeBaseId.value = enabled[0].id
+    }
+  } catch (error) {
+    ElMessage.error(error instanceof Error ? error.message : '加载知识库失败')
   }
 }
 
@@ -96,7 +111,13 @@ const beforeUpload: UploadProps['beforeUpload'] = (rawFile: UploadRawFile) => {
 const customUpload: UploadProps['httpRequest'] = async (options) => {
   uploading.value = true
   try {
-    const detail = await uploadDocument(options.file as File)
+    if (!selectedKnowledgeBaseId.value) {
+      ElMessage.warning('请先选择目标知识库')
+      options.onError?.({ name: 'UploadError', message: '未选择知识库', status: 400, method: 'post', url: '/api/documents/upload' } as never)
+      uploading.value = false
+      return
+    }
+    const detail = await uploadDocument(options.file as File, selectedKnowledgeBaseId.value)
     ElMessage.success('上传完成')
     await refreshList()
     selectedId.value = detail.id
@@ -190,6 +211,7 @@ async function saveIndexRange() {
 }
 
 onMounted(() => {
+  void refreshKnowledgeBases()
   void refreshList()
 })
 </script>
@@ -203,6 +225,23 @@ onMounted(() => {
           <el-tag type="info">文字型 PDF · 最大 20MB</el-tag>
         </div>
       </template>
+
+      <el-form-item label="目标知识库" style="margin-bottom: 16px">
+        <el-select
+          v-model="selectedKnowledgeBaseId"
+          placeholder="请选择知识库"
+          style="width: 100%"
+          :disabled="uploading || knowledgeBases.length === 0"
+        >
+          <el-option
+            v-for="kb in knowledgeBases.filter((k) => k.status === 'ENABLED')"
+            :key="kb.id"
+            :label="kb.name"
+            :value="kb.id"
+          />
+        </el-select>
+        <p v-if="knowledgeBases.length === 0" class="upload-hint">请先在「知识库管理」中创建并启用知识库。</p>
+      </el-form-item>
 
       <el-upload
         drag

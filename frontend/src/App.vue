@@ -12,6 +12,9 @@ const pageSubtitle = computed(() => {
   if (route.path === '/login') {
     return '登录 · 管理员 / 员工'
   }
+  if (route.path === '/knowledge-bases') {
+    return '知识库管理 · 启停与员工授权（管理员）'
+  }
   if (route.path === '/documents') {
     return '文档上传 · 按页解析 · 索引（管理员）'
   }
@@ -44,6 +47,14 @@ async function handleLogout() {
       <div class="right">
         <nav v-if="auth.isAuthenticated.value" class="nav">
           <router-link to="/" class="nav-link" active-class="active">首页</router-link>
+          <router-link
+            v-if="auth.isAdmin.value"
+            to="/knowledge-bases"
+            class="nav-link"
+            active-class="active"
+          >
+            知识库
+          </router-link>
           <router-link
             v-if="auth.isAdmin.value"
             to="/documents"

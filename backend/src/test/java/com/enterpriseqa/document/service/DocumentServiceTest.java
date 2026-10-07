@@ -8,15 +8,24 @@ import com.enterpriseqa.document.dto.IndexRangeRequest;
 import com.enterpriseqa.document.model.DocumentParseStatus;
 import com.enterpriseqa.document.repository.JsonDocumentRepository;
 import com.enterpriseqa.document.support.PdfTestSupport;
+import com.enterpriseqa.knowledge.KnowledgeBaseAccessService;
+import com.enterpriseqa.knowledge.KnowledgeBaseService;
+import com.enterpriseqa.knowledge.KnowledgeBaseStatus;
+import com.enterpriseqa.knowledge.dto.KnowledgeBaseResponse;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 import org.springframework.mock.web.MockMultipartFile;
 
 import java.nio.file.Path;
+import java.time.Instant;
 import java.util.List;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.anyString;
+import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.when;
 
 class DocumentServiceTest {
 
@@ -33,13 +42,29 @@ class DocumentServiceTest {
         repository.init();
         AppIndexProperties indexProperties = new AppIndexProperties();
         InMemoryChunkRepository chunkRepository = new InMemoryChunkRepository();
+        KnowledgeBaseAccessService accessService = mock(KnowledgeBaseAccessService.class);
+        when(accessService.filterAccessibleDocuments(any())).thenAnswer(invocation -> invocation.getArgument(0));
+        when(accessService.requireAccessibleDocument(anyString())).thenAnswer(invocation ->
+                repository.findById(invocation.getArgument(0))
+                        .orElseThrow(() -> new com.enterpriseqa.common.ApiException(
+                                org.springframework.http.HttpStatus.NOT_FOUND, "文档不存在")));
+
+        KnowledgeBaseService knowledgeBaseService = mock(KnowledgeBaseService.class);
+        when(knowledgeBaseService.defaultKnowledgeBaseIdForUpload()).thenReturn("kb-test");
+        when(knowledgeBaseService.getById(anyString())).thenReturn(new KnowledgeBaseResponse(
+                "kb-test", "测试库", "", KnowledgeBaseStatus.ENABLED, Instant.now(), Instant.now(), 0
+        ));
+
         DocumentIndexService indexService = new DocumentIndexService(
                 repository,
                 chunkRepository,
                 new TextChunkerService(indexProperties),
-                org.mockito.Mockito.mock(com.enterpriseqa.embedding.OllamaEmbeddingService.class)
+                org.mockito.Mockito.mock(com.enterpriseqa.embedding.OllamaEmbeddingService.class),
+                accessService
         );
-        documentService = new DocumentService(repository, new PdfParseService(), indexService, properties);
+        documentService = new DocumentService(
+                repository, new PdfParseService(), indexService, properties, accessService, knowledgeBaseService
+        );
     }
 
     @Test
@@ -55,7 +80,7 @@ class DocumentServiceTest {
                 content
         );
 
-        DocumentDetailResponse response = documentService.upload(file);
+        DocumentDetailResponse response = documentService.upload(file, "kb-test");
 
         assertThat(response.parseStatus()).isEqualTo(DocumentParseStatus.PARSED);
         assertThat(response.totalPages()).isEqualTo(2);
@@ -78,7 +103,7 @@ class DocumentServiceTest {
                 PdfTestSupport.readAllBytes(pdf)
         );
 
-        DocumentDetailResponse uploaded = documentService.upload(file);
+        DocumentDetailResponse uploaded = documentService.upload(file, "kb-test");
         DocumentDetailResponse updated = documentService.updateIndexRange(
                 uploaded.id(),
                 new IndexRangeRequest(2, 3)

@@ -10,6 +10,8 @@ import com.enterpriseqa.document.model.DocumentParseStatus;
 import com.enterpriseqa.document.model.DocumentRecord;
 import com.enterpriseqa.document.repository.DocumentRepository;
 import com.enterpriseqa.common.ApiException;
+import com.enterpriseqa.knowledge.KnowledgeBaseAccessService;
+import com.enterpriseqa.knowledge.KnowledgeBaseService;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.web.multipart.MultipartFile;
@@ -38,20 +40,26 @@ public class DocumentService {
     private final PdfParseService pdfParseService;
     private final DocumentIndexService documentIndexService;
     private final AppStorageProperties storageProperties;
+    private final KnowledgeBaseAccessService knowledgeBaseAccessService;
+    private final KnowledgeBaseService knowledgeBaseService;
 
     public DocumentService(
             DocumentRepository documentRepository,
             PdfParseService pdfParseService,
             DocumentIndexService documentIndexService,
-            AppStorageProperties storageProperties
+            AppStorageProperties storageProperties,
+            KnowledgeBaseAccessService knowledgeBaseAccessService,
+            KnowledgeBaseService knowledgeBaseService
     ) {
         this.documentRepository = documentRepository;
         this.pdfParseService = pdfParseService;
         this.documentIndexService = documentIndexService;
         this.storageProperties = storageProperties;
+        this.knowledgeBaseAccessService = knowledgeBaseAccessService;
+        this.knowledgeBaseService = knowledgeBaseService;
     }
 
-    public DocumentDetailResponse upload(MultipartFile file) {
+    public DocumentDetailResponse upload(MultipartFile file, String knowledgeBaseId) {
         validateUpload(file);
 
         String originalFilename = sanitizeOriginalFilename(file.getOriginalFilename());
@@ -81,8 +89,14 @@ public class DocumentService {
 
         PdfParseService.ParseOutcome outcome = pdfParseService.parse(storedFile);
 
+        String kbId = (knowledgeBaseId == null || knowledgeBaseId.isBlank())
+                ? knowledgeBaseService.defaultKnowledgeBaseIdForUpload()
+                : knowledgeBaseId.strip();
+        knowledgeBaseService.getById(kbId);
+
         DocumentRecord record = new DocumentRecord();
         record.setId(documentId);
+        record.setKnowledgeBaseId(kbId);
         record.setOriginalFilename(originalFilename);
         record.setStorageFilename(storageFilename);
         record.setFileHash(fileHash);
@@ -104,20 +118,17 @@ public class DocumentService {
     }
 
     public List<DocumentSummaryResponse> listDocuments() {
-        return documentRepository.findAll().stream()
+        return knowledgeBaseAccessService.filterAccessibleDocuments(documentRepository.findAll()).stream()
                 .map(DocumentSummaryResponse::from)
                 .toList();
     }
 
     public DocumentDetailResponse getDocument(String id) {
-        DocumentRecord record = documentRepository.findById(id)
-                .orElseThrow(() -> new ApiException(HttpStatus.NOT_FOUND, "文档不存在"));
-        return DocumentDetailResponse.from(record);
+        return DocumentDetailResponse.from(knowledgeBaseAccessService.requireAccessibleDocument(id));
     }
 
     public PageTextResponse getPageText(String id, int pageNumber) {
-        DocumentRecord record = documentRepository.findById(id)
-                .orElseThrow(() -> new ApiException(HttpStatus.NOT_FOUND, "文档不存在"));
+        DocumentRecord record = knowledgeBaseAccessService.requireAccessibleDocument(id);
 
         if (pageNumber < 1 || pageNumber > record.getTotalPages()) {
             throw new ApiException(HttpStatus.BAD_REQUEST, "页码超出范围（1-" + record.getTotalPages() + "）");

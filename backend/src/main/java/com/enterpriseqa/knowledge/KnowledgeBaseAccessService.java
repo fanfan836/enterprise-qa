@@ -1,0 +1,103 @@
+package com.enterpriseqa.knowledge;
+
+import com.enterpriseqa.common.ApiException;
+import com.enterpriseqa.document.model.DocumentRecord;
+import com.enterpriseqa.document.repository.DocumentRepository;
+import org.springframework.http.HttpStatus;
+import org.springframework.security.core.Authentication;
+import org.springframework.security.core.GrantedAuthority;
+import org.springframework.security.core.context.SecurityContextHolder;
+import org.springframework.stereotype.Service;
+
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+
+@Service
+public class KnowledgeBaseAccessService {
+
+    private final KnowledgeBaseRepository knowledgeBaseRepository;
+    private final DocumentRepository documentRepository;
+
+    public KnowledgeBaseAccessService(
+            KnowledgeBaseRepository knowledgeBaseRepository,
+            DocumentRepository documentRepository
+    ) {
+        this.knowledgeBaseRepository = knowledgeBaseRepository;
+        this.documentRepository = documentRepository;
+    }
+
+    public boolean isAdmin() {
+        Authentication auth = SecurityContextHolder.getContext().getAuthentication();
+        return auth != null && auth.getAuthorities().stream()
+                .map(GrantedAuthority::getAuthority)
+                .anyMatch("ROLE_ADMIN"::equals);
+    }
+
+    public String currentUsername() {
+        Authentication auth = SecurityContextHolder.getContext().getAuthentication();
+        if (auth == null || !auth.isAuthenticated()) {
+            throw new ApiException(HttpStatus.UNAUTHORIZED, "未登录");
+        }
+        return auth.getName();
+    }
+
+    public boolean canAccessKnowledgeBase(String knowledgeBaseId) {
+        if (isAdmin()) {
+            return knowledgeBaseRepository.findById(knowledgeBaseId).isPresent();
+        }
+        String username = currentUsername();
+        return knowledgeBaseRepository.findById(knowledgeBaseId)
+                .filter(kb -> kb.status() == KnowledgeBaseStatus.ENABLED)
+                .filter(kb -> knowledgeBaseRepository.hasGrant(knowledgeBaseId, username))
+                .isPresent();
+    }
+
+    public boolean canAccessDocument(DocumentRecord record) {
+        if (record == null || record.getKnowledgeBaseId() == null || record.getKnowledgeBaseId().isBlank()) {
+            return isAdmin();
+        }
+        if (isAdmin()) {
+            return true;
+        }
+        return canAccessKnowledgeBase(record.getKnowledgeBaseId());
+    }
+
+    public DocumentRecord requireAccessibleDocument(String documentId) {
+        DocumentRecord record = documentRepository.findById(documentId)
+                .orElseThrow(() -> new ApiException(HttpStatus.NOT_FOUND, "文档不存在"));
+        if (!canAccessDocument(record)) {
+            throw new ApiException(HttpStatus.FORBIDDEN, "无权访问该资料");
+        }
+        return record;
+    }
+
+    public List<DocumentRecord> filterAccessibleDocuments(List<DocumentRecord> records) {
+        if (isAdmin()) {
+            return records;
+        }
+        return records.stream().filter(this::canAccessDocument).toList();
+    }
+
+    public Set<String> accessibleDocumentIds() {
+        if (isAdmin()) {
+            return documentRepository.findAll().stream()
+                    .map(DocumentRecord::getId)
+                    .collect(java.util.stream.Collectors.toSet());
+        }
+        Set<String> grantedKbIds = new HashSet<>(knowledgeBaseRepository.listGrantedKnowledgeBaseIds(currentUsername()));
+        return documentRepository.findAll().stream()
+                .filter(doc -> doc.getKnowledgeBaseId() != null && grantedKbIds.contains(doc.getKnowledgeBaseId()))
+                .filter(doc -> knowledgeBaseRepository.findById(doc.getKnowledgeBaseId())
+                        .map(kb -> kb.status() == KnowledgeBaseStatus.ENABLED)
+                        .orElse(false))
+                .map(DocumentRecord::getId)
+                .collect(java.util.stream.Collectors.toSet());
+    }
+
+    public void requireAdmin() {
+        if (!isAdmin()) {
+            throw new ApiException(HttpStatus.FORBIDDEN, "仅管理员可执行此操作");
+        }
+    }
+}

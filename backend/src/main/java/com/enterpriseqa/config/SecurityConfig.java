@@ -38,6 +38,8 @@ public class SecurityConfig {
                         .requestMatchers("/api/health", "/actuator/health", "/actuator/info").permitAll()
                         .requestMatchers(HttpMethod.POST, "/api/auth/login").permitAll()
                         .requestMatchers("/api/auth/me", "/api/auth/logout").authenticated()
+                        .requestMatchers(HttpMethod.GET, "/api/knowledge-bases/accessible").hasAnyRole("ADMIN", "EMPLOYEE")
+                        .requestMatchers("/api/knowledge-bases/**").hasRole("ADMIN")
                         // 管理员：资料上传、索引、片段与检索调试
                         .requestMatchers(HttpMethod.POST, "/api/documents/upload").hasRole("ADMIN")
                         .requestMatchers(HttpMethod.PUT, "/api/documents/*/index-range").hasRole("ADMIN")
