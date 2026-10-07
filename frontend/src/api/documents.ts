@@ -1,3 +1,5 @@
+import { apiFetch, parseApiError } from './http'
+
 export type DocumentParseStatus =
   | 'PARSED'
   | 'ENCRYPTED'
@@ -80,26 +82,7 @@ export interface VectorSearchResult {
   hits: VectorSearchHit[]
 }
 
-export interface ApiErrorBody {
-  status: number
-  error: string
-  message: string
-}
-
 const MAX_FILE_SIZE_BYTES = 20 * 1024 * 1024
-
-async function parseError(response: Response): Promise<never> {
-  let message = `请求失败（HTTP ${response.status}）`
-  try {
-    const body = (await response.json()) as ApiErrorBody
-    if (body.message) {
-      message = body.message
-    }
-  } catch {
-    // ignore
-  }
-  throw new Error(message)
-}
 
 export function validatePdfFile(file: File): string | null {
   if (!file.name.toLowerCase().endsWith('.pdf')) {
@@ -120,30 +103,30 @@ export async function uploadDocument(file: File): Promise<DocumentDetail> {
   const formData = new FormData()
   formData.append('file', file)
 
-  const response = await fetch('/api/documents/upload', {
+  const response = await apiFetch('/api/documents/upload', {
     method: 'POST',
     body: formData,
   })
 
   if (!response.ok) {
-    await parseError(response)
+    await parseApiError(response)
   }
 
   return (await response.json()) as DocumentDetail
 }
 
 export async function listDocuments(): Promise<DocumentSummary[]> {
-  const response = await fetch('/api/documents')
+  const response = await apiFetch('/api/documents')
   if (!response.ok) {
-    await parseError(response)
+    await parseApiError(response)
   }
   return (await response.json()) as DocumentSummary[]
 }
 
 export async function getDocument(id: string): Promise<DocumentDetail> {
-  const response = await fetch(`/api/documents/${id}`)
+  const response = await apiFetch(`/api/documents/${id}`)
   if (!response.ok) {
-    await parseError(response)
+    await parseApiError(response)
   }
   return (await response.json()) as DocumentDetail
 }
@@ -153,41 +136,41 @@ export async function updateIndexRange(
   startPage: number,
   endPage: number,
 ): Promise<DocumentDetail> {
-  const response = await fetch(`/api/documents/${id}/index-range`, {
+  const response = await apiFetch(`/api/documents/${id}/index-range`, {
     method: 'PUT',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ startPage, endPage }),
   })
   if (!response.ok) {
-    await parseError(response)
+    await parseApiError(response)
   }
   return (await response.json()) as DocumentDetail
 }
 
 export async function indexDocument(id: string): Promise<DocumentIndexResult> {
-  const response = await fetch(`/api/documents/${id}/index`, { method: 'POST' })
+  const response = await apiFetch(`/api/documents/${id}/index`, { method: 'POST' })
   if (!response.ok) {
-    await parseError(response)
+    await parseApiError(response)
   }
   return (await response.json()) as DocumentIndexResult
 }
 
 export async function listChunks(id: string): Promise<ChunkSummary[]> {
-  const response = await fetch(`/api/documents/${id}/chunks`)
+  const response = await apiFetch(`/api/documents/${id}/chunks`)
   if (!response.ok) {
-    await parseError(response)
+    await parseApiError(response)
   }
   return (await response.json()) as ChunkSummary[]
 }
 
 export async function searchDocuments(query: string, topK = 5): Promise<VectorSearchResult> {
-  const response = await fetch('/api/documents/search', {
+  const response = await apiFetch('/api/documents/search', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ query, topK }),
   })
   if (!response.ok) {
-    await parseError(response)
+    await parseApiError(response)
   }
   return (await response.json()) as VectorSearchResult
 }
@@ -238,13 +221,13 @@ export interface VectorSearchResult {
 }
 
 export async function searchVectors(query: string, topK = 5): Promise<VectorSearchResult> {
-  const response = await fetch('/api/documents/search', {
+  const response = await apiFetch('/api/documents/search', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ query, topK }),
   })
   if (!response.ok) {
-    await parseError(response)
+    await parseApiError(response)
   }
   return (await response.json()) as VectorSearchResult
 }

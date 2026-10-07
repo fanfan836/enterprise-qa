@@ -2,15 +2,52 @@ import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 import DocumentUploadView from '../views/DocumentUploadView.vue'
 import QaView from '../views/QaView.vue'
+import LoginView from '../views/LoginView.vue'
+import { useAuthStore } from '../stores/auth'
 
 const router = createRouter({
   history: createWebHistory(),
   routes: [
+    { path: '/login', name: 'login', component: LoginView, meta: { public: true } },
     { path: '/', name: 'home', component: HomeView },
-    { path: '/documents', name: 'documents', component: DocumentUploadView },
-    { path: '/qa', name: 'qa', component: QaView },
+    {
+      path: '/documents',
+      name: 'documents',
+      component: DocumentUploadView,
+      meta: { roles: ['ADMIN'] },
+    },
+    {
+      path: '/qa',
+      name: 'qa',
+      component: QaView,
+      meta: { roles: ['ADMIN', 'EMPLOYEE'] },
+    },
   ],
 })
 
-export default router
+router.beforeEach(async (to) => {
+  const auth = useAuthStore()
+  if (!auth.loaded.value) {
+    await auth.refresh()
+  }
 
+  if (to.meta.public) {
+    if (auth.isAuthenticated.value && to.name === 'login') {
+      return auth.isAdmin.value ? '/documents' : '/qa'
+    }
+    return true
+  }
+
+  if (!auth.isAuthenticated.value) {
+    return { name: 'login', query: { redirect: to.fullPath } }
+  }
+
+  const roles = to.meta.roles as string[] | undefined
+  if (roles && auth.role.value && !roles.includes(auth.role.value)) {
+    return auth.isAdmin.value ? '/documents' : '/qa'
+  }
+
+  return true
+})
+
+export default router

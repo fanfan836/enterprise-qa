@@ -1,18 +1,37 @@
 <script setup lang="ts">
-import { computed } from 'vue'
-import { useRoute } from 'vue-router'
+import { computed, onMounted } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
+import { ElMessage } from 'element-plus'
+import { useAuthStore } from './stores/auth'
 
 const route = useRoute()
+const router = useRouter()
+const auth = useAuthStore()
 
 const pageSubtitle = computed(() => {
+  if (route.path === '/login') {
+    return '登录 · 管理员 / 员工'
+  }
   if (route.path === '/documents') {
-    return '文档上传 · 按页解析 · 索引（T04/T05）'
+    return '文档上传 · 按页解析 · 索引（管理员）'
   }
   if (route.path === '/qa') {
-    return '单轮 RAG 问答 · 本地模型 · 证据追溯（T06）'
+    return '单轮 RAG 问答 · 本地模型 · 证据追溯'
   }
   return '本地知识库问答系统 · 开发中'
 })
+
+onMounted(() => {
+  if (!auth.loaded.value) {
+    void auth.refresh()
+  }
+})
+
+async function handleLogout() {
+  await auth.logout()
+  ElMessage.success('已退出登录')
+  await router.push('/login')
+}
 </script>
 
 <template>
@@ -22,11 +41,28 @@ const pageSubtitle = computed(() => {
         <h1>企业制度智能问答系统</h1>
         <p class="subtitle">{{ pageSubtitle }}</p>
       </div>
-      <nav class="nav">
-        <router-link to="/" class="nav-link" active-class="active">首页</router-link>
-        <router-link to="/documents" class="nav-link" active-class="active">文档上传</router-link>
-        <router-link to="/qa" class="nav-link" active-class="active">智能问答</router-link>
-      </nav>
+      <div class="right">
+        <nav v-if="auth.isAuthenticated.value" class="nav">
+          <router-link to="/" class="nav-link" active-class="active">首页</router-link>
+          <router-link
+            v-if="auth.isAdmin.value"
+            to="/documents"
+            class="nav-link"
+            active-class="active"
+          >
+            文档上传
+          </router-link>
+          <router-link to="/qa" class="nav-link" active-class="active">智能问答</router-link>
+        </nav>
+        <div v-if="auth.user.value" class="user-box">
+          <span class="user-text">
+            {{ auth.user.value.displayName }}
+            <el-tag size="small" type="info">{{ auth.user.value.role }}</el-tag>
+          </span>
+          <el-button size="small" @click="handleLogout">退出</el-button>
+        </div>
+        <router-link v-else-if="route.path !== '/login'" to="/login" class="nav-link">登录</router-link>
+      </div>
     </header>
 
     <main class="main">
@@ -63,10 +99,16 @@ const pageSubtitle = computed(() => {
   font-size: 14px;
 }
 
+.right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
 .nav {
   display: flex;
   gap: 8px;
-  flex-shrink: 0;
 }
 
 .nav-link {
@@ -76,12 +118,27 @@ const pageSubtitle = computed(() => {
   background: #fff;
   border: 1px solid #e5e7eb;
   font-size: 14px;
+  text-decoration: none;
 }
 
 .nav-link.active {
   color: #fff;
   background: #409eff;
   border-color: #409eff;
+}
+
+.user-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.user-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #374151;
+  font-size: 13px;
 }
 
 .main {

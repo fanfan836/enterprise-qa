@@ -17,6 +17,7 @@ import java.nio.file.Path;
 import java.util.List;
 
 import static org.hamcrest.Matchers.containsString;
+import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.user;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.multipart;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.put;
@@ -50,7 +51,7 @@ class DocumentControllerTest {
                 PdfTestSupport.readAllBytes(pdf)
         );
 
-        mockMvc.perform(multipart("/api/documents/upload").file(file))
+        mockMvc.perform(multipart("/api/documents/upload").file(file).with(user("admin").roles("ADMIN")))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.parseStatus").value("PARSED"))
                 .andExpect(jsonPath("$.totalPages").value(2))
@@ -67,7 +68,7 @@ class DocumentControllerTest {
                 "not-a-pdf".getBytes()
         );
 
-        mockMvc.perform(multipart("/api/documents/upload").file(file))
+        mockMvc.perform(multipart("/api/documents/upload").file(file).with(user("admin").roles("ADMIN")))
                 .andExpect(status().isBadRequest())
                 .andExpect(jsonPath("$.message").value(containsString("PDF")));
     }
@@ -83,7 +84,8 @@ class DocumentControllerTest {
                 PdfTestSupport.readAllBytes(pdf)
         );
 
-        MvcResult uploadResult = mockMvc.perform(multipart("/api/documents/upload").file(file))
+        MvcResult uploadResult = mockMvc.perform(
+                        multipart("/api/documents/upload").file(file).with(user("admin").roles("ADMIN")))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.id").exists())
                 .andReturn();
@@ -94,6 +96,7 @@ class DocumentControllerTest {
         );
 
         mockMvc.perform(put("/api/documents/" + id + "/index-range")
+                        .with(user("admin").roles("ADMIN"))
                         .contentType(MediaType.APPLICATION_JSON)
                         .content("{\"startPage\":2,\"endPage\":2}"))
                 .andExpect(status().isOk())
