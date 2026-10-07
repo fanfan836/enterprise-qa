@@ -1,6 +1,7 @@
 package com.enterpriseqa.knowledge;
 
 import com.enterpriseqa.common.ApiException;
+import com.enterpriseqa.document.model.DocumentPublishStatus;
 import com.enterpriseqa.document.model.DocumentRecord;
 import com.enterpriseqa.document.repository.DocumentRepository;
 import org.springframework.http.HttpStatus;
@@ -60,6 +61,9 @@ public class KnowledgeBaseAccessService {
         if (isAdmin()) {
             return true;
         }
+        if (record.getPublishStatus() != DocumentPublishStatus.PUBLISHED) {
+            return false;
+        }
         return canAccessKnowledgeBase(record.getKnowledgeBaseId());
     }
 
@@ -91,6 +95,7 @@ public class KnowledgeBaseAccessService {
                 .filter(doc -> knowledgeBaseRepository.findById(doc.getKnowledgeBaseId())
                         .map(kb -> kb.status() == KnowledgeBaseStatus.ENABLED)
                         .orElse(false))
+                .filter(doc -> doc.getPublishStatus() == DocumentPublishStatus.PUBLISHED)
                 .map(DocumentRecord::getId)
                 .collect(java.util.stream.Collectors.toSet());
     }

@@ -3,6 +3,7 @@ package com.enterpriseqa.document.dto;
 import com.enterpriseqa.document.model.DocumentIndexStatus;
 import com.enterpriseqa.document.model.DocumentPage;
 import com.enterpriseqa.document.model.DocumentParseStatus;
+import com.enterpriseqa.document.model.DocumentPublishStatus;
 import com.enterpriseqa.document.model.DocumentRecord;
 
 import java.time.Instant;
@@ -28,6 +29,9 @@ public record DocumentDetailResponse(
         String embeddingModel,
         Integer embeddingDimensions,
         Instant indexedAt,
+        DocumentPublishStatus publishStatus,
+        Instant publishedAt,
+        Instant unpublishedAt,
         Instant uploadedAt,
         Instant parsedAt
 ) {
@@ -52,6 +56,9 @@ public record DocumentDetailResponse(
                 record.getEmbeddingModel(),
                 record.getEmbeddingDimensions(),
                 record.getIndexedAt(),
+                record.getPublishStatus(),
+                record.getPublishedAt(),
+                record.getUnpublishedAt(),
                 record.getUploadedAt(),
                 record.getParsedAt()
         );

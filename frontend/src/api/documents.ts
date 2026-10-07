@@ -9,6 +9,8 @@ export type DocumentParseStatus =
 
 export type DocumentIndexStatus = 'NOT_INDEXED' | 'INDEXING' | 'INDEXED' | 'INDEX_FAILED'
 
+export type DocumentPublishStatus = 'DRAFT' | 'PUBLISHED' | 'UNPUBLISHED'
+
 export interface DocumentPage {
   pageNumber: number
   text: string
@@ -27,8 +29,10 @@ export interface DocumentSummary {
   indexStartPage: number | null
   indexEndPage: number | null
   indexStatus: DocumentIndexStatus
+  publishStatus: DocumentPublishStatus
   chunkCount: number
   uploadedAt: string
+  publishedAt: string | null
 }
 
 export interface DocumentDetail extends DocumentSummary {
@@ -149,6 +153,22 @@ export async function updateIndexRange(
   return (await response.json()) as DocumentDetail
 }
 
+export async function publishDocument(id: string): Promise<DocumentDetail> {
+  const response = await apiFetch(`/api/documents/${id}/publish`, { method: 'POST' })
+  if (!response.ok) {
+    await parseApiError(response)
+  }
+  return (await response.json()) as DocumentDetail
+}
+
+export async function unpublishDocument(id: string): Promise<DocumentDetail> {
+  const response = await apiFetch(`/api/documents/${id}/unpublish`, { method: 'POST' })
+  if (!response.ok) {
+    await parseApiError(response)
+  }
+  return (await response.json()) as DocumentDetail
+}
+
 export async function indexDocument(id: string): Promise<DocumentIndexResult> {
   const response = await apiFetch(`/api/documents/${id}/index`, { method: 'POST' })
   if (!response.ok) {
@@ -246,6 +266,30 @@ export function indexStatusLabel(status: DocumentIndexStatus): string {
       return '失败'
     default:
       return status
+  }
+}
+
+export function publishStatusLabel(status: DocumentPublishStatus): string {
+  switch (status) {
+    case 'PUBLISHED':
+      return '已发布'
+    case 'UNPUBLISHED':
+      return '已下架'
+    default:
+      return '草稿'
+  }
+}
+
+export function publishStatusType(
+  status: DocumentPublishStatus,
+): 'success' | 'warning' | 'danger' | 'info' {
+  switch (status) {
+    case 'PUBLISHED':
+      return 'success'
+    case 'UNPUBLISHED':
+      return 'danger'
+    default:
+      return 'warning'
   }
 }
 

@@ -13,7 +13,12 @@ const errorMessage = ref('')
 const loadingList = ref(false)
 
 const indexedDocuments = computed(() =>
-  documents.value.filter((doc) => doc.indexStatus === 'INDEXED' && doc.chunkCount > 0),
+  documents.value.filter(
+    (doc) =>
+      doc.indexStatus === 'INDEXED' &&
+      doc.chunkCount > 0 &&
+      doc.publishStatus === 'PUBLISHED',
+  ),
 )
 
 const selectedDocument = computed(

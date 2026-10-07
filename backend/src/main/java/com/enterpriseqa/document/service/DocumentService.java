@@ -10,6 +10,7 @@ import com.enterpriseqa.document.model.DocumentParseStatus;
 import com.enterpriseqa.document.model.DocumentRecord;
 import com.enterpriseqa.document.repository.DocumentRepository;
 import com.enterpriseqa.common.ApiException;
+import com.enterpriseqa.document.model.DocumentPublishStatus;
 import com.enterpriseqa.knowledge.KnowledgeBaseAccessService;
 import com.enterpriseqa.knowledge.KnowledgeBaseService;
 import org.springframework.http.HttpStatus;
@@ -42,6 +43,7 @@ public class DocumentService {
     private final AppStorageProperties storageProperties;
     private final KnowledgeBaseAccessService knowledgeBaseAccessService;
     private final KnowledgeBaseService knowledgeBaseService;
+    private final DocumentPublishService documentPublishService;
 
     public DocumentService(
             DocumentRepository documentRepository,
@@ -49,7 +51,8 @@ public class DocumentService {
             DocumentIndexService documentIndexService,
             AppStorageProperties storageProperties,
             KnowledgeBaseAccessService knowledgeBaseAccessService,
-            KnowledgeBaseService knowledgeBaseService
+            KnowledgeBaseService knowledgeBaseService,
+            DocumentPublishService documentPublishService
     ) {
         this.documentRepository = documentRepository;
         this.pdfParseService = pdfParseService;
@@ -57,6 +60,7 @@ public class DocumentService {
         this.storageProperties = storageProperties;
         this.knowledgeBaseAccessService = knowledgeBaseAccessService;
         this.knowledgeBaseService = knowledgeBaseService;
+        this.documentPublishService = documentPublishService;
     }
 
     public DocumentDetailResponse upload(MultipartFile file, String knowledgeBaseId) {
@@ -107,6 +111,7 @@ public class DocumentService {
         record.setPages(outcome.pages());
         record.setUploadedAt(Instant.now());
         record.setParsedAt(Instant.now());
+        record.setPublishStatus(DocumentPublishStatus.DRAFT);
 
         if (outcome.status() == DocumentParseStatus.PARSED && outcome.totalPages() > 0) {
             record.setIndexStartPage(1);
@@ -160,6 +165,7 @@ public class DocumentService {
         }
 
         documentIndexService.resetIndexStateIfRangeChanged(record, start, end);
+        documentPublishService.markDraftAfterContentChange(record);
         record.setIndexStartPage(start);
         record.setIndexEndPage(end);
         documentRepository.save(record);

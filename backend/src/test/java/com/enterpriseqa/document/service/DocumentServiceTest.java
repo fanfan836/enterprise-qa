@@ -8,6 +8,7 @@ import com.enterpriseqa.document.dto.IndexRangeRequest;
 import com.enterpriseqa.document.model.DocumentParseStatus;
 import com.enterpriseqa.document.repository.JsonDocumentRepository;
 import com.enterpriseqa.document.support.PdfTestSupport;
+import com.enterpriseqa.document.service.DocumentPublishService;
 import com.enterpriseqa.knowledge.KnowledgeBaseAccessService;
 import com.enterpriseqa.knowledge.KnowledgeBaseService;
 import com.enterpriseqa.knowledge.KnowledgeBaseStatus;
@@ -55,15 +56,20 @@ class DocumentServiceTest {
                 "kb-test", "测试库", "", KnowledgeBaseStatus.ENABLED, Instant.now(), Instant.now(), 0
         ));
 
+        DocumentPublishService publishService = mock(DocumentPublishService.class);
+        org.mockito.Mockito.doNothing().when(publishService).markDraftAfterContentChange(org.mockito.ArgumentMatchers.any());
+
         DocumentIndexService indexService = new DocumentIndexService(
                 repository,
                 chunkRepository,
                 new TextChunkerService(indexProperties),
                 org.mockito.Mockito.mock(com.enterpriseqa.embedding.OllamaEmbeddingService.class),
-                accessService
+                accessService,
+                publishService
         );
         documentService = new DocumentService(
-                repository, new PdfParseService(), indexService, properties, accessService, knowledgeBaseService
+                repository, new PdfParseService(), indexService, properties,
+                accessService, knowledgeBaseService, publishService
         );
     }
 

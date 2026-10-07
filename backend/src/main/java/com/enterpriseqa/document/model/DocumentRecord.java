@@ -25,6 +25,9 @@ public class DocumentRecord {
     private String embeddingModel;
     private Integer embeddingDimensions;
     private Instant indexedAt;
+    private DocumentPublishStatus publishStatus = DocumentPublishStatus.DRAFT;
+    private Instant publishedAt;
+    private Instant unpublishedAt;
     private Instant uploadedAt;
     private Instant parsedAt;
 
@@ -194,5 +197,29 @@ public class DocumentRecord {
 
     public void setIndexedAt(Instant indexedAt) {
         this.indexedAt = indexedAt;
+    }
+
+    public DocumentPublishStatus getPublishStatus() {
+        return publishStatus == null ? DocumentPublishStatus.DRAFT : publishStatus;
+    }
+
+    public void setPublishStatus(DocumentPublishStatus publishStatus) {
+        this.publishStatus = publishStatus;
+    }
+
+    public Instant getPublishedAt() {
+        return publishedAt;
+    }
+
+    public void setPublishedAt(Instant publishedAt) {
+        this.publishedAt = publishedAt;
+    }
+
+    public Instant getUnpublishedAt() {
+        return unpublishedAt;
+    }
+
+    public void setUnpublishedAt(Instant unpublishedAt) {
+        this.unpublishedAt = unpublishedAt;
     }
 }

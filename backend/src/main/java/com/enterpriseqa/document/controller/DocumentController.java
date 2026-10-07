@@ -9,6 +9,7 @@ import com.enterpriseqa.document.dto.PageTextResponse;
 import com.enterpriseqa.document.dto.VectorSearchRequest;
 import com.enterpriseqa.document.dto.VectorSearchResponse;
 import com.enterpriseqa.document.service.DocumentIndexService;
+import com.enterpriseqa.document.service.DocumentPublishService;
 import com.enterpriseqa.document.service.DocumentService;
 import jakarta.validation.Valid;
 import org.springframework.http.MediaType;
@@ -31,10 +32,16 @@ public class DocumentController {
 
     private final DocumentService documentService;
     private final DocumentIndexService documentIndexService;
+    private final DocumentPublishService documentPublishService;
 
-    public DocumentController(DocumentService documentService, DocumentIndexService documentIndexService) {
+    public DocumentController(
+            DocumentService documentService,
+            DocumentIndexService documentIndexService,
+            DocumentPublishService documentPublishService
+    ) {
         this.documentService = documentService;
         this.documentIndexService = documentIndexService;
+        this.documentPublishService = documentPublishService;
     }
 
     @PostMapping(value = "/upload", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
@@ -84,5 +91,15 @@ public class DocumentController {
     @PostMapping("/search")
     public VectorSearchResponse search(@Valid @RequestBody VectorSearchRequest request) {
         return documentIndexService.search(request);
+    }
+
+    @PostMapping("/{id}/publish")
+    public DocumentDetailResponse publish(@PathVariable String id) {
+        return documentPublishService.publish(id);
+    }
+
+    @PostMapping("/{id}/unpublish")
+    public DocumentDetailResponse unpublish(@PathVariable String id) {
+        return documentPublishService.unpublish(id);
     }
 }

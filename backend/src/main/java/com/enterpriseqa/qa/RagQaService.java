@@ -8,7 +8,7 @@ import com.enterpriseqa.document.model.DocumentRecord;
 import com.enterpriseqa.document.repository.ChunkRepository;
 import com.enterpriseqa.document.repository.DocumentRepository;
 import com.enterpriseqa.embedding.OllamaEmbeddingService;
-import com.enterpriseqa.knowledge.KnowledgeBaseAccessService;
+import com.enterpriseqa.document.service.DocumentPublishService;
 import com.enterpriseqa.qa.dto.AskRequest;
 import com.enterpriseqa.qa.dto.AskResponse;
 import org.springframework.http.HttpStatus;
@@ -46,7 +46,7 @@ public class RagQaService {
     private final OllamaEmbeddingService embeddingService;
     private final OllamaChatService chatService;
     private final AppRagProperties ragProperties;
-    private final KnowledgeBaseAccessService knowledgeBaseAccessService;
+    private final DocumentPublishService documentPublishService;
 
     public RagQaService(
             DocumentRepository documentRepository,
@@ -54,19 +54,19 @@ public class RagQaService {
             OllamaEmbeddingService embeddingService,
             OllamaChatService chatService,
             AppRagProperties ragProperties,
-            KnowledgeBaseAccessService knowledgeBaseAccessService
+            DocumentPublishService documentPublishService
     ) {
         this.documentRepository = documentRepository;
         this.chunkRepository = chunkRepository;
         this.embeddingService = embeddingService;
         this.chatService = chatService;
         this.ragProperties = ragProperties;
-        this.knowledgeBaseAccessService = knowledgeBaseAccessService;
+        this.documentPublishService = documentPublishService;
     }
 
     public AskResponse ask(String documentId, AskRequest request) {
         long started = System.currentTimeMillis();
-        DocumentRecord record = knowledgeBaseAccessService.requireAccessibleDocument(documentId);
+        DocumentRecord record = documentPublishService.requireQueryableDocument(documentId);
 
         if (record.getIndexStatus() != DocumentIndexStatus.INDEXED
                 || chunkRepository.countActiveByDocumentId(documentId) == 0) {

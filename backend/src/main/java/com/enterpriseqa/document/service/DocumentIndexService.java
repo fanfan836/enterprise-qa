@@ -32,19 +32,22 @@ public class DocumentIndexService {
     private final TextChunkerService textChunkerService;
     private final OllamaEmbeddingService ollamaEmbeddingService;
     private final KnowledgeBaseAccessService knowledgeBaseAccessService;
+    private final DocumentPublishService documentPublishService;
 
     public DocumentIndexService(
             DocumentRepository documentRepository,
             ChunkRepository chunkRepository,
             TextChunkerService textChunkerService,
             OllamaEmbeddingService ollamaEmbeddingService,
-            KnowledgeBaseAccessService knowledgeBaseAccessService
+            KnowledgeBaseAccessService knowledgeBaseAccessService,
+            DocumentPublishService documentPublishService
     ) {
         this.documentRepository = documentRepository;
         this.chunkRepository = chunkRepository;
         this.textChunkerService = textChunkerService;
         this.ollamaEmbeddingService = ollamaEmbeddingService;
         this.knowledgeBaseAccessService = knowledgeBaseAccessService;
+        this.documentPublishService = documentPublishService;
     }
 
     public DocumentIndexResponse indexDocument(String documentId) {
@@ -165,6 +168,9 @@ public class DocumentIndexService {
         var allowedDocIds = knowledgeBaseAccessService.accessibleDocumentIds();
         List<ChunkRepository.VectorSearchHit> hits = chunkRepository.searchSimilar(queryVector, topK).stream()
                 .filter(hit -> allowedDocIds.contains(hit.documentId()))
+                .filter(hit -> documentRepository.findById(hit.documentId())
+                        .map(documentPublishService::isQueryable)
+                        .orElse(false))
                 .toList();
         return new VectorSearchResponse(
                 query,
@@ -198,6 +204,7 @@ public class DocumentIndexService {
         record.setEmbeddingModel(null);
         record.setEmbeddingDimensions(null);
         record.setIndexedAt(null);
+        documentPublishService.markDraftAfterContentChange(record);
         chunkRepository.deleteByDocumentId(record.getId());
     }
 

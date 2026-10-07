@@ -2,6 +2,7 @@ package com.enterpriseqa.document.dto;
 
 import com.enterpriseqa.document.model.DocumentIndexStatus;
 import com.enterpriseqa.document.model.DocumentParseStatus;
+import com.enterpriseqa.document.model.DocumentPublishStatus;
 import com.enterpriseqa.document.model.DocumentRecord;
 
 import java.time.Instant;
@@ -18,8 +19,10 @@ public record DocumentSummaryResponse(
         Integer indexStartPage,
         Integer indexEndPage,
         DocumentIndexStatus indexStatus,
+        DocumentPublishStatus publishStatus,
         int chunkCount,
-        Instant uploadedAt
+        Instant uploadedAt,
+        Instant publishedAt
 ) {
     public static DocumentSummaryResponse from(DocumentRecord record) {
         return new DocumentSummaryResponse(
@@ -34,8 +37,10 @@ public record DocumentSummaryResponse(
                 record.getIndexStartPage(),
                 record.getIndexEndPage(),
                 record.getIndexStatus(),
+                record.getPublishStatus(),
                 record.getChunkCount(),
-                record.getUploadedAt()
+                record.getUploadedAt(),
+                record.getPublishedAt()
         );
     }
 }

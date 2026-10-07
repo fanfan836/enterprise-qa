@@ -44,6 +44,8 @@ public class SecurityConfig {
                         .requestMatchers(HttpMethod.POST, "/api/documents/upload").hasRole("ADMIN")
                         .requestMatchers(HttpMethod.PUT, "/api/documents/*/index-range").hasRole("ADMIN")
                         .requestMatchers(HttpMethod.POST, "/api/documents/*/index").hasRole("ADMIN")
+                        .requestMatchers(HttpMethod.POST, "/api/documents/*/publish").hasRole("ADMIN")
+                        .requestMatchers(HttpMethod.POST, "/api/documents/*/unpublish").hasRole("ADMIN")
                         .requestMatchers(HttpMethod.GET, "/api/documents/*/chunks").hasRole("ADMIN")
                         .requestMatchers(HttpMethod.POST, "/api/documents/search").hasRole("ADMIN")
                         .requestMatchers(HttpMethod.GET, "/api/documents/*/pages/*").hasAnyRole("ADMIN", "EMPLOYEE")

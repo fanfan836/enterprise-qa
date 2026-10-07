@@ -12,7 +12,11 @@ import {
   listDocuments,
   parseStatusLabel,
   parseStatusType,
+  publishDocument,
+  publishStatusLabel,
+  publishStatusType,
   searchVectors,
+  unpublishDocument,
   updateIndexRange,
   uploadDocument,
   validatePdfFile,
@@ -36,6 +40,7 @@ const loadingDetail = ref(false)
 const uploading = ref(false)
 const savingRange = ref(false)
 const indexing = ref(false)
+const publishing = ref(false)
 const chunks = ref<ChunkSummary[]>([])
 const loadingChunks = ref(false)
 const searchQuery = ref('')
@@ -169,6 +174,34 @@ async function runIndex() {
   }
 }
 
+async function runPublish() {
+  if (!selectedDocument.value) return
+  publishing.value = true
+  try {
+    selectedDocument.value = await publishDocument(selectedDocument.value.id)
+    ElMessage.success('已确认发布，员工可在问答中使用')
+    await refreshList()
+  } catch (error) {
+    ElMessage.error(error instanceof Error ? error.message : '发布失败')
+  } finally {
+    publishing.value = false
+  }
+}
+
+async function runUnpublish() {
+  if (!selectedDocument.value) return
+  publishing.value = true
+  try {
+    selectedDocument.value = await unpublishDocument(selectedDocument.value.id)
+    ElMessage.success('已下架，不再参与问答与检索')
+    await refreshList()
+  } catch (error) {
+    ElMessage.error(error instanceof Error ? error.message : '下架失败')
+  } finally {
+    publishing.value = false
+  }
+}
+
 async function runSearch() {
   if (!searchQuery.value.trim()) {
     ElMessage.warning('请输入检索问题')
@@ -288,6 +321,13 @@ onMounted(() => {
                 </el-tag>
               </template>
             </el-table-column>
+            <el-table-column label="发布" width="90">
+              <template #default="{ row }">
+                <el-tag :type="publishStatusType(row.publishStatus)" size="small">
+                  {{ publishStatusLabel(row.publishStatus) }}
+                </el-tag>
+              </template>
+            </el-table-column>
           </el-table>
         </el-card>
       </el-col>
@@ -385,9 +425,41 @@ onMounted(() => {
                   <el-descriptions-item label="索引说明" :span="2">
                     {{ selectedDocument.indexMessage || '尚未建立索引' }}
                   </el-descriptions-item>
+                  <el-descriptions-item label="发布状态">
+                    <el-tag :type="publishStatusType(selectedDocument.publishStatus)" size="small">
+                      {{ publishStatusLabel(selectedDocument.publishStatus) }}
+                    </el-tag>
+                  </el-descriptions-item>
+                  <el-descriptions-item label="发布时间">
+                    {{ selectedDocument.publishedAt || '—' }}
+                  </el-descriptions-item>
                 </el-descriptions>
+                <div class="range-inputs" style="margin-top: 12px">
+                  <el-button
+                    type="primary"
+                    :loading="publishing"
+                    :disabled="
+                      publishing ||
+                      selectedDocument.indexStatus !== 'INDEXED' ||
+                      selectedDocument.chunkCount <= 0 ||
+                      selectedDocument.publishStatus === 'PUBLISHED'
+                    "
+                    @click="runPublish"
+                  >
+                    确认发布
+                  </el-button>
+                  <el-button
+                    type="warning"
+                    plain
+                    :loading="publishing"
+                    :disabled="publishing || selectedDocument.publishStatus !== 'PUBLISHED'"
+                    @click="runUnpublish"
+                  >
+                    下架
+                  </el-button>
+                </div>
                 <p class="hint">
-                  片段与向量写入 PostgreSQL + pgvector；文档元数据仍为本地 JSON。相同范围与分块配置不会重复生效。失败可重试。
+                  草稿不参与问答；索引成功后须确认发布。修改页码范围会回到草稿并需重新索引与发布。
                 </p>
               </div>
 

@@ -10,6 +10,7 @@ import com.enterpriseqa.document.model.DocumentRecord;
 import com.enterpriseqa.document.repository.InMemoryChunkRepository;
 import com.enterpriseqa.document.repository.JsonDocumentRepository;
 import com.enterpriseqa.embedding.OllamaEmbeddingService;
+import com.enterpriseqa.document.service.DocumentPublishService;
 import com.enterpriseqa.knowledge.KnowledgeBaseAccessService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -66,12 +67,17 @@ class DocumentIndexServiceTest {
                         .map(DocumentRecord::getId)
                         .collect(java.util.stream.Collectors.toSet()));
 
+        DocumentPublishService publishService = mock(DocumentPublishService.class);
+        org.mockito.Mockito.when(publishService.isQueryable(org.mockito.ArgumentMatchers.any())).thenReturn(true);
+        org.mockito.Mockito.doNothing().when(publishService).markDraftAfterContentChange(org.mockito.ArgumentMatchers.any());
+
         documentIndexService = new DocumentIndexService(
                 documentRepository,
                 chunkRepository,
                 textChunkerService,
                 ollamaEmbeddingService,
-                accessService
+                accessService,
+                publishService
         );
     }
 
