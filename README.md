@@ -1,2 +1,120 @@
-# enterprise-qa
-企业问答系统
+# 企业制度智能问答系统
+
+基于本地大模型知识库的企业智能问答系统（毕业设计）。  
+当前阶段：**骨架 + PDF 解析（T04）+ 向量入库（T05）+ 单轮 RAG 问答（T06）**。多轮对话与登录鉴权待后续开发。
+
+## 技术栈
+
+| 层 | 技术 |
+| --- | --- |
+| 前端 | Vue 3 + Vite + TypeScript + Element Plus |
+| 后端 | Spring Boot 3.4.5（Java 17） |
+| 数据库 | PostgreSQL 16 + pgvector（开发用 Compose） |
+| 本地模型 | Ollama（后续接入；计划使用 Spring AI 1.0.x） |
+
+## 缺项提示
+
+- **Docker Desktop 已可用**：开发库通过 `deploy/docker-compose.dev.yml` 启动（PostgreSQL 16 + pgvector）。
+- **全局 Maven 不必安装**：使用 `backend/mvnw`（Maven Wrapper）。
+- **嵌入模型**：Ollama `qwen3-embedding:0.6b`，本机实测维数 **1024**（见 `OLLAMA_EMBEDDING_DIMENSIONS`）。
+
+## 快速启动
+
+### 1. 后端（127.0.0.1:8080）
+
+```bash
+cd backend
+./mvnw spring-boot:run
+```
+
+健康检查：<http://127.0.0.1:8080/api/health>
+
+### 2. 前端（127.0.0.1:5173）
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+页面：<http://127.0.0.1:5173>  
+文档上传：<http://127.0.0.1:5173/documents>  
+智能问答：<http://127.0.0.1:5173/qa>  
+Vite 将 `/api` 代理到后端。
+
+### 3. 数据库（Docker Desktop 已可用）
+
+```bash
+# 若尚无 .env：cp .env.example .env（已有则勿覆盖）
+docker compose -f deploy/docker-compose.dev.yml --env-file .env up -d
+```
+
+数据库仅绑定 `127.0.0.1:5432`，使用持久化卷 `enterprise-qa-pgdata`。
+
+后端启动前需注入数据源密码等环境变量（Spring Boot **不会**自动读根目录 `.env`）：
+
+```bash
+cd backend
+set -a; source ../.env; set +a
+./mvnw spring-boot:run
+```
+
+## 配置说明（环境变量）
+
+Spring Boot **不会**自动加载仓库根目录的 `.env`。  
+请通过 `export` / IDE 环境变量 / `source .env` 注入，或依赖 `application.yml` 中的 `${ENV:default}`。
+
+详见：`docs /开发环境与启动说明.md`
+
+## 目录结构
+
+```
+backend/          Spring Boot 后端 + Maven Wrapper
+frontend/         Vue 3 前端
+deploy/           开发用 Docker Compose（PostgreSQL + pgvector）
+data/             本地运行数据（PDF 原文件 + JSON 元数据，已 gitignore）
+docs /            毕业设计文档与启动说明
+.env.example      环境变量示例（勿提交真实 .env）
+```
+
+## 存储方案（T04 / T05）
+
+| 数据 | 存储 | 说明 |
+| --- | --- | --- |
+| 文档元数据与按页正文 | 本地 JSON | `data/files/`、`data/metadata/`（`DocumentRepository`） |
+| 分块与向量 | PostgreSQL + pgvector | `document_chunks`（`ChunkRepository` / `PgVectorChunkRepository`） |
+
+文档与片段通过稳定 `document_id` 关联；本轮不做全面存储迁移。
+
+启动数据库：
+
+```bash
+docker compose -f deploy/docker-compose.dev.yml --env-file .env up -d
+```
+
+启动后端前注入环境变量（Spring Boot **不会**自动读根目录 `.env`）：
+
+```bash
+set -a; source ../.env; set +a   # 在 backend 目录时
+./mvnw spring-boot:run
+```
+
+## 文档 / 索引 API
+
+| 方法 | 路径 | 说明 |
+| --- | --- | --- |
+| POST | `/api/documents/upload` | 上传 PDF |
+| GET | `/api/documents` | 文档列表 |
+| GET | `/api/documents/{id}` | 文档详情 |
+| PUT | `/api/documents/{id}/index-range` | 保存入库页码范围 |
+| POST | `/api/documents/{id}/index` | 建立索引（分块 + 嵌入 + pgvector） |
+| GET | `/api/documents/{id}/chunks` | 有效片段列表 |
+| POST | `/api/documents/search` | 向量检索（不生成回答） |
+| POST | `/api/documents/{id}/ask` | 单轮 RAG 问答（检索 + qwen3:4b 生成） |
+
+## 构建
+
+```bash
+cd backend && ./mvnw -DskipTests package
+cd frontend && npm run build
+```

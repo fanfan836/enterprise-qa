@@ -1,0 +1,36 @@
+package com.enterpriseqa.qa.dto;
+
+import java.util.List;
+
+public record AskResponse(
+        String documentId,
+        String question,
+        String answer,
+        boolean grounded,
+        String status,
+        String chatModel,
+        String embeddingModel,
+        Integer indexStartPage,
+        Integer indexEndPage,
+        int candidateCount,
+        int citedCount,
+        long retrievalMs,
+        long generationMs,
+        long totalMs,
+        /** 送入模型的检索候选（诊断用，不等于回答依据） */
+        List<Evidence> candidates,
+        /** 回答中实际引用到的证据；依据不足时为空 */
+        List<Evidence> evidences
+) {
+    public record Evidence(
+            int citation,
+            String chunkId,
+            int chunkIndex,
+            int pageNumber,
+            String originalFilename,
+            String title,
+            String text,
+            double distance
+    ) {
+    }
+}

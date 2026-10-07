@@ -1,0 +1,58 @@
+package com.enterpriseqa.document.repository;
+
+import com.enterpriseqa.document.model.TextChunk;
+
+import java.util.List;
+import java.util.Optional;
+
+/**
+ * 文本分块与向量存储接口。
+ * 生产实现为 PostgreSQL + pgvector；单元测试可使用内存/JSON 实现。
+ */
+public interface ChunkRepository {
+
+    /**
+     * 写入一批待激活片段（active=false）。旧有效片段保持不变。
+     */
+    void insertPending(String documentId, String versionKey, List<TextChunk> chunks);
+
+    /**
+     * 新版本全部写入成功后切换：激活新版本，并使旧版本失效。
+     */
+    void activateVersion(String documentId, String versionKey);
+
+    /**
+     * 新版本写入失败时删除该 pending 版本，保留旧有效索引。
+     */
+    void deletePendingVersion(String documentId, String versionKey);
+
+    List<TextChunk> findActiveByDocumentId(String documentId);
+
+    Optional<String> findActiveVersionKey(String documentId);
+
+    int countActiveByDocumentId(String documentId);
+
+    /**
+     * 页码范围变更等场景：删除该文档全部片段（含 pending）。
+     */
+    void deleteByDocumentId(String documentId);
+
+    List<VectorSearchHit> searchSimilar(float[] queryEmbedding, int topK);
+
+    /**
+     * 仅在指定文档的当前有效索引中检索。
+     */
+    List<VectorSearchHit> searchSimilarInDocument(String documentId, float[] queryEmbedding, int topK);
+
+    record VectorSearchHit(
+            String chunkId,
+            String documentId,
+            String originalFilename,
+            int chunkIndex,
+            int pageNumber,
+            String title,
+            String text,
+            double distance
+    ) {
+    }
+}

@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://127.0.0.1:5432/enterprise_qa
+    username: enterprise_qa
+    password: change_me_dev_password
+
+app:
+  storage:
+    base-dir: ./target/test-data
+  index:
+    chunk-size: 100
+    chunk-overlap: 10
+  ollama:
+    base-url: http://127.0.0.1:11434
+    embedding-model: qwen3-embedding:0.6b
+    embedding-dimensions: 1024

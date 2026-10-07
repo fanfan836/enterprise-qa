@@ -1,0 +1,59 @@
+# 环境变量与密钥
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.local
+
+# 后端 / Maven
+backend/target/
+*.class
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+# 保留 Maven Wrapper（含 jar）；勿忽略 backend/mvnw* 与 .mvn/wrapper/
+
+# Cursor 本地配置（勿提交）
+.cursor/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# 上传文件与运行数据（勿提交 PDF、元数据、向量运行产物）
+data/
+backend/data/
+uploads/
+storage/
+*.log
+logs/
+backend/logs/
+
+# 本地模型与缓存（勿提交大文件）
+models/
+*.gguf
+*.bin
+.ollama/
+
+# 测试与覆盖率
+coverage/
+*.lcov
+.nyc_output/
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+*.bak

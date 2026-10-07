@@ -1,0 +1,48 @@
+server:
+  address: 127.0.0.1
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: enterprise-qa-backend
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 21MB
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://127.0.0.1:5432/enterprise_qa}
+    username: ${SPRING_DATASOURCE_USERNAME:enterprise_qa}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+
+app:
+  storage:
+    base-dir: ${APP_STORAGE_BASE_DIR:./data}
+    files-subdir: files
+    metadata-subdir: metadata
+  index:
+    chunk-size: ${APP_INDEX_CHUNK_SIZE:500}
+    chunk-overlap: ${APP_INDEX_CHUNK_OVERLAP:50}
+  ollama:
+    base-url: ${OLLAMA_BASE_URL:http://127.0.0.1:11434}
+    chat-model: ${OLLAMA_CHAT_MODEL:qwen3:4b}
+    embedding-model: ${OLLAMA_EMBEDDING_MODEL:qwen3-embedding:0.6b}
+    # 由本机 Ollama /api/embed 实测得到，勿猜测
+    embedding-dimensions: ${OLLAMA_EMBEDDING_DIMENSIONS:1024}
+  rag:
+    top-k: ${APP_RAG_TOP_K:5}
+    max-distance: ${APP_RAG_MAX_DISTANCE:0.75}
+
+logging:
+  level:
+    root: INFO
+    com.enterpriseqa: INFO
