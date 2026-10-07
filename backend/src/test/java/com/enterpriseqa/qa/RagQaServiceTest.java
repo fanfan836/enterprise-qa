@@ -27,10 +27,13 @@ import java.util.List;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
+import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyList;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
+
+import java.util.function.Consumer;
 
 class RagQaServiceTest {
 
@@ -94,8 +97,7 @@ class RagQaServiceTest {
         documentRepository.save(record);
         seedChunk(record.getId(), "出差人员需在出差返回 10 个工作日内办理报销手续");
 
-        when(chatService.chat(anyString(), anyString()))
-                .thenReturn("应在出差返回后 10 个工作日内办理报销手续。[1]");
+        mockStreamAnswer("应在出差返回后 10 个工作日内办理报销手续。[1]");
 
         var response = ragQaService.ask(record.getId(), new AskRequest("出差回来几天内报销？", 3, null), List.of());
 
@@ -116,8 +118,7 @@ class RagQaServiceTest {
         documentRepository.save(record);
         seedChunk(record.getId(), "与年终奖无关的条款内容");
 
-        when(chatService.chat(anyString(), anyString()))
-                .thenReturn("依据不足，未找到足够制度依据");
+        mockStreamAnswer("依据不足，未找到足够制度依据");
 
         var response = ragQaService.ask(record.getId(), new AskRequest("年终奖怎么算？", 3, null), List.of());
 
@@ -134,9 +135,7 @@ class RagQaServiceTest {
         documentRepository.save(record);
         seedChunk(record.getId(), "出差人员凭考勤审批结果、出差审批单及有效差旅费发票办理核销");
 
-        when(chatService.chat(anyString(), anyString())).thenReturn(
-                "需提交考勤审批结果、出差审批单及有效差旅费发票。[1]\n证据[3]不适用于本问题。"
-        );
+        mockStreamAnswer("需提交考勤审批结果、出差审批单及有效差旅费发票。[1]\n证据[3]不适用于本问题。");
 
         var response = ragQaService.ask(record.getId(), new AskRequest("报销提交什么？", 3, null), List.of());
 
@@ -161,8 +160,7 @@ class RagQaServiceTest {
         documentRepository.save(record);
         seedChunk(record.getId(), "出差人员凭考勤审批结果、出差审批单及有效差旅费发票办理核销");
 
-        when(chatService.chat(anyString(), anyString()))
-                .thenReturn("需提交考勤审批结果、出差审批单及有效差旅费发票。[1]");
+        mockStreamAnswer("需提交考勤审批结果、出差审批单及有效差旅费发票。[1]");
 
         var response = ragQaService.ask(
                 record.getId(),
@@ -191,6 +189,15 @@ class RagQaServiceTest {
         record.setUploadedAt(Instant.now());
         record.setParsedAt(Instant.now());
         return record;
+    }
+
+    private void mockStreamAnswer(String answer) {
+        org.mockito.Mockito.when(chatService.streamChat(anyString(), anyString(), any()))
+                .thenAnswer(invocation -> {
+                    Consumer<String> onDelta = invocation.getArgument(2);
+                    onDelta.accept(answer);
+                    return answer;
+                });
     }
 
     private void seedChunk(String documentId, String text) {

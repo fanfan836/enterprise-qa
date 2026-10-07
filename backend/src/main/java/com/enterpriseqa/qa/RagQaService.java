@@ -16,11 +16,11 @@ import com.enterpriseqa.qa.dto.AskResponse;
 import com.enterpriseqa.retrieval.ChunkRetrievalService;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
-
 import java.util.ArrayList;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Set;
+import java.util.function.Consumer;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
@@ -74,6 +74,25 @@ public class RagQaService {
     }
 
     public AskResponse ask(String documentId, AskRequest request, List<ConversationTurn> conversationContext) {
+        return generate(documentId, request, conversationContext, delta -> {
+        });
+    }
+
+    public AskResponse streamAsk(
+            String documentId,
+            AskRequest request,
+            List<ConversationTurn> conversationContext,
+            Consumer<String> onDelta
+    ) {
+        return generate(documentId, request, conversationContext, onDelta);
+    }
+
+    private AskResponse generate(
+            String documentId,
+            AskRequest request,
+            List<ConversationTurn> conversationContext,
+            Consumer<String> onDelta
+    ) {
         List<ConversationTurn> context = conversationContext == null ? List.of() : conversationContext;
         long started = System.currentTimeMillis();
         DocumentRecord record = documentPublishService.requireQueryableDocument(documentId);
@@ -102,10 +121,12 @@ public class RagQaService {
         List<AskResponse.Evidence> candidates = toEvidences(usable);
 
         if (usable.isEmpty()) {
+            String refusal = "依据不足，未找到足够制度依据。当前知识库索引范围内没有与问题足够相关的条款，请调整索引页码范围或换一种问法。";
+            onDelta.accept(refusal);
             return new AskResponse(
                     documentId,
                     question,
-                    "依据不足，未找到足够制度依据。当前知识库索引范围内没有与问题足够相关的条款，请调整索引页码范围或换一种问法。",
+                    refusal,
                     false,
                     "INSUFFICIENT_EVIDENCE",
                     chatService.chatModel(),
@@ -125,39 +146,13 @@ public class RagQaService {
             );
         }
 
-        String historyBlock = buildHistoryBlock(context);
-        StringBuilder evidenceBlock = new StringBuilder();
-        for (AskResponse.Evidence evidence : candidates) {
-            evidenceBlock.append('[')
-                    .append(evidence.citation())
-                    .append("] 文件：")
-                    .append(evidence.originalFilename())
-                    .append(" | PDF原始页码：第")
-                    .append(evidence.pageNumber())
-                    .append("页\n")
-                    .append(evidence.text())
-                    .append("\n\n");
-        }
-
-        String userPrompt = """
-                %s【当前问题】
-                %s
-
-                【证据】（编号与正文如下，请完整阅读后再答）
-                %s
-
-                作答要求：
-                - 仅依据上述证据；引用时使用与证据一致的 [编号]。
-                - 若存在对话历史，可结合上下文理解追问，但制度事实仍须来自证据。
-                - 涉及材料、审批主体、时限或适用条件时：分点列出，并写清适用对象/条件；并列项须列全。
-                - 报销手续相关问题：按证据中“办理报销/核销”语句的完整材料清单回答。
-                - 只标注支撑结论的编号；不要讨论未使用的证据。
-                - 简明作答，不要开场白、规则复述或总结表。
-                - 证据不足时只回答：依据不足，未找到足够制度依据。
-                """.formatted(historyBlock, question, evidenceBlock.toString().strip());
-
+        String userPrompt = buildUserPrompt(question, context, candidates);
         long generationStart = System.currentTimeMillis();
-        String answer = sanitizeAnswer(chatService.chat(SYSTEM_PROMPT, userPrompt));
+        String rawAnswer = chatService.streamChat(SYSTEM_PROMPT, userPrompt, onDelta);
+        if (rawAnswer.isBlank()) {
+            throw new ApiException(HttpStatus.BAD_GATEWAY, "Ollama 生成接口返回空结果");
+        }
+        String answer = sanitizeAnswer(rawAnswer);
         long generationMs = System.currentTimeMillis() - generationStart;
 
         boolean refusal = looksLikeRefusal(answer);
@@ -186,6 +181,42 @@ public class RagQaService {
                 null,
                 null
         );
+    }
+
+    private String buildUserPrompt(
+            String question,
+            List<ConversationTurn> context,
+            List<AskResponse.Evidence> candidates
+    ) {
+        String historyBlock = buildHistoryBlock(context);
+        StringBuilder evidenceBlock = new StringBuilder();
+        for (AskResponse.Evidence evidence : candidates) {
+            evidenceBlock.append('[')
+                    .append(evidence.citation())
+                    .append("] 文件：")
+                    .append(evidence.originalFilename())
+                    .append(" | PDF原始页码：第")
+                    .append(evidence.pageNumber())
+                    .append("页\n")
+                    .append(evidence.text())
+                    .append("\n\n");
+        }
+        return """
+                %s【当前问题】
+                %s
+
+                【证据】（编号与正文如下，请完整阅读后再答）
+                %s
+
+                作答要求：
+                - 仅依据上述证据；引用时使用与证据一致的 [编号]。
+                - 若存在对话历史，可结合上下文理解追问，但制度事实仍须来自证据。
+                - 涉及材料、审批主体、时限或适用条件时：分点列出，并写清适用对象/条件；并列项须列全。
+                - 报销手续相关问题：按证据中“办理报销/核销”语句的完整材料清单回答。
+                - 只标注支撑结论的编号；不要讨论未使用的证据。
+                - 简明作答，不要开场白、规则复述或总结表。
+                - 证据不足时只回答：依据不足，未找到足够制度依据。
+                """.formatted(historyBlock, question, evidenceBlock.toString().strip());
     }
 
     private String buildHistoryBlock(List<ConversationTurn> context) {

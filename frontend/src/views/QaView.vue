@@ -2,7 +2,7 @@
 import { computed, onMounted, ref, watch } from 'vue'
 import { ElMessage } from 'element-plus'
 import { listDocuments, type DocumentSummary } from '../api/documents'
-import { askDocument, type AskEvidence, type AskResult } from '../api/qa'
+import { askDocumentStream, type AskEvidence, type AskResult } from '../api/qa'
 import { createFeedback, type FeedbackCategory } from '../api/feedback'
 import {
   getQaMessage,
@@ -156,15 +156,41 @@ async function submitQuestion() {
     return
   }
   asking.value = true
-  result.value = null
+  const q = question.value.trim()
+  result.value = {
+    documentId: selectedId.value,
+    question: q,
+    answer: '',
+    grounded: false,
+    status: 'GENERATING',
+    chatModel: '…',
+    embeddingModel: '…',
+    indexStartPage: selectedDocument.value?.indexStartPage ?? null,
+    indexEndPage: selectedDocument.value?.indexEndPage ?? null,
+    candidateCount: 0,
+    citedCount: 0,
+    retrievalMs: 0,
+    generationMs: 0,
+    totalMs: 0,
+    candidates: [],
+    evidences: [],
+    contextTurnCount: 0,
+    sessionId: currentSessionId.value,
+    messageId: null,
+  }
   historyMessage.value = null
   errorMessage.value = ''
   try {
-    result.value = await askDocument(
+    result.value = await askDocumentStream(
       selectedId.value,
-      question.value.trim(),
+      q,
       5,
       currentSessionId.value,
+      (delta) => {
+        if (result.value) {
+          result.value = { ...result.value, answer: result.value.answer + delta }
+        }
+      },
     )
     if (result.value.sessionId) {
       currentSessionId.value = result.value.sessionId
@@ -240,7 +266,7 @@ onMounted(() => {
       :closable="false"
       show-icon
       class="banner"
-      title="多轮问答（非流式）：同一会话内追问会带入最近 3 轮上下文并改写检索 query；切换文档将开始新会话。"
+      title="多轮 + 流式问答：追问带入最近 3 轮上下文；答案逐字输出。切换文档将开始新会话。"
     />
 
     <div class="qa-layout">
@@ -449,15 +475,16 @@ onMounted(() => {
           </template>
         </el-dialog>
 
-        <el-card v-if="result && !asking" shadow="never" class="section-card">
+        <el-card v-if="result" shadow="never" class="section-card">
           <template #header>
             <div class="card-header">
               <span>回答</span>
               <div class="meta-tags">
-                <el-tag :type="result.grounded ? 'success' : 'warning'" size="small">
+                <el-tag v-if="asking" type="primary" size="small">生成中…</el-tag>
+                <el-tag v-else :type="result.grounded ? 'success' : 'warning'" size="small">
                   {{ result.grounded ? '已生成' : '依据不足/拒答' }}
                 </el-tag>
-                <el-tag type="info" size="small">总耗时 {{ result.totalMs }} ms</el-tag>
+                <el-tag v-if="!asking" type="info" size="small">总耗时 {{ result.totalMs }} ms</el-tag>
                 <el-button
                   v-if="result.sessionId && result.messageId"
                   size="small"

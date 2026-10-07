@@ -37,7 +37,7 @@ public class ConversationQueryRewriter {
                 %s
                 最新追问：%s
                 """.formatted(dialog.toString().strip(), question);
-        String rewritten = chatService.chat(REWRITE_SYSTEM, prompt).strip();
+        String rewritten = chatService.chatOnce(REWRITE_SYSTEM, prompt).strip();
         return rewritten.isEmpty() ? question : rewritten;
     }
 
