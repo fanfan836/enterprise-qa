@@ -44,6 +44,9 @@ app:
   rag:
     top-k: ${APP_RAG_TOP_K:5}
     max-distance: ${APP_RAG_MAX_DISTANCE:0.75}
+    retrieval-mode: ${APP_RAG_RETRIEVAL_MODE:hybrid}
+    rrf-k: ${APP_RAG_RRF_K:60}
+    candidate-multiplier: ${APP_RAG_CANDIDATE_MULTIPLIER:3}
 
 logging:
   level:

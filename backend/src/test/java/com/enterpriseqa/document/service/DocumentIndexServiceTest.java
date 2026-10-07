@@ -11,7 +11,10 @@ import com.enterpriseqa.document.repository.InMemoryChunkRepository;
 import com.enterpriseqa.document.repository.JsonDocumentRepository;
 import com.enterpriseqa.embedding.OllamaEmbeddingService;
 import com.enterpriseqa.document.service.DocumentPublishService;
+import com.enterpriseqa.config.AppRagProperties;
 import com.enterpriseqa.knowledge.KnowledgeBaseAccessService;
+import com.enterpriseqa.retrieval.ChunkRetrievalService;
+import com.enterpriseqa.retrieval.RetrievalMode;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
@@ -71,13 +74,19 @@ class DocumentIndexServiceTest {
         org.mockito.Mockito.when(publishService.isQueryable(org.mockito.ArgumentMatchers.any())).thenReturn(true);
         org.mockito.Mockito.doNothing().when(publishService).markDraftAfterContentChange(org.mockito.ArgumentMatchers.any());
 
+        AppRagProperties ragProperties = new AppRagProperties();
+        ragProperties.setRetrievalMode(RetrievalMode.VECTOR);
+        ChunkRetrievalService chunkRetrievalService = new ChunkRetrievalService(
+                chunkRepository, ollamaEmbeddingService, ragProperties);
+
         documentIndexService = new DocumentIndexService(
                 documentRepository,
                 chunkRepository,
                 textChunkerService,
                 ollamaEmbeddingService,
                 accessService,
-                publishService
+                publishService,
+                chunkRetrievalService
         );
     }
 

@@ -13,6 +13,7 @@ import com.enterpriseqa.document.repository.ChunkRepository;
 import com.enterpriseqa.document.repository.DocumentRepository;
 import com.enterpriseqa.embedding.OllamaEmbeddingService;
 import com.enterpriseqa.knowledge.KnowledgeBaseAccessService;
+import com.enterpriseqa.retrieval.ChunkRetrievalService;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 
@@ -33,6 +34,7 @@ public class DocumentIndexService {
     private final OllamaEmbeddingService ollamaEmbeddingService;
     private final KnowledgeBaseAccessService knowledgeBaseAccessService;
     private final DocumentPublishService documentPublishService;
+    private final ChunkRetrievalService chunkRetrievalService;
 
     public DocumentIndexService(
             DocumentRepository documentRepository,
@@ -40,7 +42,8 @@ public class DocumentIndexService {
             TextChunkerService textChunkerService,
             OllamaEmbeddingService ollamaEmbeddingService,
             KnowledgeBaseAccessService knowledgeBaseAccessService,
-            DocumentPublishService documentPublishService
+            DocumentPublishService documentPublishService,
+            ChunkRetrievalService chunkRetrievalService
     ) {
         this.documentRepository = documentRepository;
         this.chunkRepository = chunkRepository;
@@ -48,6 +51,7 @@ public class DocumentIndexService {
         this.ollamaEmbeddingService = ollamaEmbeddingService;
         this.knowledgeBaseAccessService = knowledgeBaseAccessService;
         this.documentPublishService = documentPublishService;
+        this.chunkRetrievalService = chunkRetrievalService;
     }
 
     public DocumentIndexResponse indexDocument(String documentId) {
@@ -164,14 +168,14 @@ public class DocumentIndexService {
         }
         int topK = request.topK() == null ? 5 : Math.max(1, Math.min(request.topK(), 20));
 
-        float[] queryVector = ollamaEmbeddingService.embedAll(List.of(query)).get(0);
         var allowedDocIds = knowledgeBaseAccessService.accessibleDocumentIds();
-        List<ChunkRepository.VectorSearchHit> hits = chunkRepository.searchSimilar(queryVector, topK).stream()
-                .filter(hit -> allowedDocIds.contains(hit.documentId()))
+        var retrieval = chunkRetrievalService.retrieveAcrossDocuments(query, topK, allowedDocIds);
+        List<ChunkRepository.VectorSearchHit> hits = retrieval.hits().stream()
                 .filter(hit -> documentRepository.findById(hit.documentId())
                         .map(documentPublishService::isQueryable)
                         .orElse(false))
                 .toList();
+        float[] queryVector = ollamaEmbeddingService.embedAll(List.of(query)).get(0);
         return new VectorSearchResponse(
                 query,
                 ollamaEmbeddingService.embeddingModel(),

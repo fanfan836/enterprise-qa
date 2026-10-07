@@ -11,6 +11,7 @@ import com.enterpriseqa.embedding.OllamaEmbeddingService;
 import com.enterpriseqa.document.service.DocumentPublishService;
 import com.enterpriseqa.qa.dto.AskRequest;
 import com.enterpriseqa.qa.dto.AskResponse;
+import com.enterpriseqa.retrieval.ChunkRetrievalService;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 
@@ -47,6 +48,7 @@ public class RagQaService {
     private final OllamaChatService chatService;
     private final AppRagProperties ragProperties;
     private final DocumentPublishService documentPublishService;
+    private final ChunkRetrievalService chunkRetrievalService;
 
     public RagQaService(
             DocumentRepository documentRepository,
@@ -54,7 +56,8 @@ public class RagQaService {
             OllamaEmbeddingService embeddingService,
             OllamaChatService chatService,
             AppRagProperties ragProperties,
-            DocumentPublishService documentPublishService
+            DocumentPublishService documentPublishService,
+            ChunkRetrievalService chunkRetrievalService
     ) {
         this.documentRepository = documentRepository;
         this.chunkRepository = chunkRepository;
@@ -62,6 +65,7 @@ public class RagQaService {
         this.chatService = chatService;
         this.ragProperties = ragProperties;
         this.documentPublishService = documentPublishService;
+        this.chunkRetrievalService = chunkRetrievalService;
     }
 
     public AskResponse ask(String documentId, AskRequest request) {
@@ -83,14 +87,9 @@ public class RagQaService {
                 : Math.max(1, Math.min(request.topK(), 10));
 
         long retrievalStart = System.currentTimeMillis();
-        float[] queryVector = embeddingService.embedAll(List.of(question)).get(0);
-        List<ChunkRepository.VectorSearchHit> rawHits =
-                chunkRepository.searchSimilarInDocument(documentId, queryVector, topK);
+        var retrieval = chunkRetrievalService.retrieveInDocument(documentId, question, topK);
+        List<ChunkRepository.VectorSearchHit> usable = retrieval.hits();
         long retrievalMs = System.currentTimeMillis() - retrievalStart;
-
-        List<ChunkRepository.VectorSearchHit> usable = rawHits.stream()
-                .filter(hit -> hit.distance() <= ragProperties.getMaxDistance())
-                .toList();
 
         List<AskResponse.Evidence> candidates = toEvidences(usable);
 

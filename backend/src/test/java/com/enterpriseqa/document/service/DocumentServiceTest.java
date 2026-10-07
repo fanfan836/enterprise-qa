@@ -1,7 +1,10 @@
 package com.enterpriseqa.document.service;
 
 import com.enterpriseqa.config.AppIndexProperties;
+import com.enterpriseqa.config.AppRagProperties;
 import com.enterpriseqa.config.AppStorageProperties;
+import com.enterpriseqa.retrieval.ChunkRetrievalService;
+import com.enterpriseqa.retrieval.RetrievalMode;
 import com.enterpriseqa.document.repository.InMemoryChunkRepository;
 import com.enterpriseqa.document.dto.DocumentDetailResponse;
 import com.enterpriseqa.document.dto.IndexRangeRequest;
@@ -59,13 +62,20 @@ class DocumentServiceTest {
         DocumentPublishService publishService = mock(DocumentPublishService.class);
         org.mockito.Mockito.doNothing().when(publishService).markDraftAfterContentChange(org.mockito.ArgumentMatchers.any());
 
+        var embeddingService = org.mockito.Mockito.mock(com.enterpriseqa.embedding.OllamaEmbeddingService.class);
+        AppRagProperties ragProperties = new AppRagProperties();
+        ragProperties.setRetrievalMode(RetrievalMode.VECTOR);
+        ChunkRetrievalService chunkRetrievalService = new ChunkRetrievalService(
+                chunkRepository, embeddingService, ragProperties);
+
         DocumentIndexService indexService = new DocumentIndexService(
                 repository,
                 chunkRepository,
                 new TextChunkerService(indexProperties),
-                org.mockito.Mockito.mock(com.enterpriseqa.embedding.OllamaEmbeddingService.class),
+                embeddingService,
                 accessService,
-                publishService
+                publishService,
+                chunkRetrievalService
         );
         documentService = new DocumentService(
                 repository, new PdfParseService(), indexService, properties,

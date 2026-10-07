@@ -99,6 +99,20 @@ public class PgVectorChunkRepository implements ChunkRepository {
     }
 
     @Override
+    public List<TextChunk> findAllActive() {
+        return jdbcTemplate.query(
+                """
+                SELECT id, document_id, original_filename, version_key, chunk_index,
+                       page_number, title, content, content_hash, embedding, active
+                FROM document_chunks
+                WHERE active = TRUE
+                ORDER BY document_id, chunk_index
+                """,
+                (rs, rowNum) -> mapChunk(rs)
+        );
+    }
+
+    @Override
     public Optional<String> findActiveVersionKey(String documentId) {
         List<String> keys = jdbcTemplate.query(
                 """

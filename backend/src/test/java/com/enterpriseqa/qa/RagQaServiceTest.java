@@ -13,6 +13,8 @@ import com.enterpriseqa.embedding.OllamaEmbeddingService;
 import com.enterpriseqa.document.service.DocumentPublishService;
 import com.enterpriseqa.qa.dto.AskRequest;
 import com.enterpriseqa.config.AppStorageProperties;
+import com.enterpriseqa.retrieval.ChunkRetrievalService;
+import com.enterpriseqa.retrieval.RetrievalMode;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
@@ -54,6 +56,9 @@ class RagQaServiceTest {
         AppRagProperties ragProperties = new AppRagProperties();
         ragProperties.setTopK(3);
         ragProperties.setMaxDistance(0.9);
+        ragProperties.setRetrievalMode(RetrievalMode.VECTOR);
+        ChunkRetrievalService chunkRetrievalService = new ChunkRetrievalService(
+                chunkRepository, embeddingService, ragProperties);
 
         when(embeddingService.embeddingModel()).thenReturn("test-embed");
         when(chatService.chatModel()).thenReturn("test-chat");
@@ -71,7 +76,7 @@ class RagQaServiceTest {
 
         ragQaService = new RagQaService(
                 documentRepository, chunkRepository, embeddingService, chatService, ragProperties,
-                documentPublishService
+                documentPublishService, chunkRetrievalService
         );
     }
 

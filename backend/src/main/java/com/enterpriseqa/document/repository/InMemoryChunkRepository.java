@@ -73,6 +73,14 @@ public class InMemoryChunkRepository implements ChunkRepository {
     }
 
     @Override
+    public List<TextChunk> findAllActive() {
+        return store.values().stream()
+                .filter(TextChunk::active)
+                .sorted(Comparator.comparing(TextChunk::documentId).thenComparingInt(TextChunk::chunkIndex))
+                .collect(Collectors.toCollection(ArrayList::new));
+    }
+
+    @Override
     public Optional<String> findActiveVersionKey(String documentId) {
         return findActiveByDocumentId(documentId).stream().findFirst().map(TextChunk::versionKey);
     }

@@ -111,8 +111,20 @@ set -a; source ../.env; set +a   # 在 backend 目录时
 | PUT | `/api/documents/{id}/index-range` | 保存入库页码范围 |
 | POST | `/api/documents/{id}/index` | 建立索引（分块 + 嵌入 + pgvector） |
 | GET | `/api/documents/{id}/chunks` | 有效片段列表 |
-| POST | `/api/documents/search` | 向量检索（不生成回答） |
+| POST | `/api/documents/search` | 检索（默认 hybrid：向量 + BM25 + RRF） |
 | POST | `/api/documents/{id}/ask` | 单轮 RAG 问答（检索 + qwen3:4b 生成） |
+
+## 检索配置（阶段 B）
+
+| 环境变量 | 默认 | 说明 |
+| --- | --- | --- |
+| `APP_RAG_RETRIEVAL_MODE` | `hybrid` | `vector` / `bm25` / `hybrid` |
+| `APP_RAG_RRF_K` | `60` | RRF 融合常数 |
+| `APP_RAG_CANDIDATE_MULTIPLIER` | `3` | 混合检索每路召回倍数 |
+| `APP_RAG_TOP_K` | `5` | 最终送入模型的证据条数 |
+| `APP_RAG_MAX_DISTANCE` | `0.75` | 纯向量模式距离上限 |
+
+修改 Java 代码后须重启后端生效。
 
 ## 构建
 

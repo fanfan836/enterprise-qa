@@ -28,6 +28,9 @@ public interface ChunkRepository {
 
     List<TextChunk> findActiveByDocumentId(String documentId);
 
+    /** 全部有效片段（跨文档 BM25 / 诊断检索用） */
+    List<TextChunk> findAllActive();
+
     Optional<String> findActiveVersionKey(String documentId);
 
     int countActiveByDocumentId(String documentId);
