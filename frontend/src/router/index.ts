@@ -13,7 +13,12 @@ const router = createRouter({
   history: createWebHistory(),
   routes: [
     { path: '/login', name: 'login', component: LoginView, meta: { public: true } },
-    { path: '/', name: 'home', component: HomeView },
+    {
+      path: '/',
+      name: 'home',
+      component: HomeView,
+      meta: { roles: ['ADMIN'] },
+    },
     {
       path: '/knowledge-bases',
       name: 'knowledge-bases',

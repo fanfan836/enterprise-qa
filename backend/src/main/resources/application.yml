@@ -41,6 +41,10 @@ app:
     embedding-model: ${OLLAMA_EMBEDDING_MODEL:qwen3-embedding:0.6b}
     # 由本机 Ollama /api/embed 实测得到，勿猜测
     embedding-dimensions: ${OLLAMA_EMBEDDING_DIMENSIONS:1024}
+    chat-num-predict: ${OLLAMA_CHAT_NUM_PREDICT:384}
+    chat-json-num-predict: ${OLLAMA_CHAT_JSON_NUM_PREDICT:192}
+    chat-think-enabled: ${OLLAMA_CHAT_THINK_ENABLED:false}
+    chat-temperature: ${OLLAMA_CHAT_TEMPERATURE:0.2}
   rag:
     top-k: ${APP_RAG_TOP_K:5}
     max-distance: ${APP_RAG_MAX_DISTANCE:0.75}

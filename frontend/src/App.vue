@@ -10,36 +10,70 @@ const auth = useAuthStore()
 
 const isLoginPage = computed(() => route.path === '/login')
 
+const homePath = computed(() => (auth.isAdmin.value ? '/' : '/qa'))
+
+/** 一屏铺满、内部滚动的业务页（不含控制台首页） */
+const isWorkspacePage = computed(() => {
+  if (isLoginPage.value) return false
+  return [
+    '/qa',
+    '/feedback',
+    '/admin/feedback',
+    '/documents',
+    '/knowledge-bases',
+    '/admin/eval',
+  ].includes(route.path)
+})
+
+const showBrandSubtitle = computed(() => isLoginPage.value || route.path === '/')
+
+const roleLabel = computed(() => {
+  const role = auth.user.value?.role
+  if (role === 'ADMIN') return '管理员'
+  if (role === 'EMPLOYEE') return '员工'
+  return ''
+})
+
 const pageSubtitle = computed(() => {
   if (route.path === '/login') return '安全登录 · 企业知识库'
+  if (route.path === '/') return '管理控制台 · 服务状态与快捷入口'
   if (route.path === '/knowledge-bases') return '知识库管理 · 启停与授权'
   if (route.path === '/documents') return '文档入库 · 解析 · 索引 · 发布'
-  if (route.path === '/qa') return '多轮流式问答 · 证据可追溯'
+  if (route.path === '/qa') {
+    return auth.isAdmin.value ? '多轮流式问答 · 证据可追溯' : '制度问答 · 依据可查'
+  }
   if (route.path === '/feedback') return '我的反馈 · 处理进度'
   if (route.path === '/admin/feedback') return '反馈处理 · 管理员回复'
   if (route.path === '/admin/eval') return '封存测试集 · 效果评估'
   return '企业制度智能问答 · 本地知识库'
 })
 
-const navItems = computed(() => {
-  const items = [{ to: '/', label: '首页', icon: '⌂' }]
+type NavItem = { to: string; label: string; icon: string }
+
+const navGroups = computed<NavItem[][]>(() => {
   if (auth.isAdmin.value) {
-    items.push(
-      { to: '/knowledge-bases', label: '知识库', icon: '◫' },
-      { to: '/documents', label: '文档', icon: '▤' },
-    )
+    return [
+      [{ to: '/', label: '控制台', icon: '⌂' }],
+      [
+        { to: '/knowledge-bases', label: '知识库', icon: '◫' },
+        { to: '/documents', label: '文档', icon: '▤' },
+      ],
+      [
+        { to: '/qa', label: '问答', icon: '✦' },
+        { to: '/feedback', label: '反馈', icon: '◎' },
+      ],
+      [
+        { to: '/admin/feedback', label: '处理', icon: '✎' },
+        { to: '/admin/eval', label: '评估', icon: '◈' },
+      ],
+    ]
   }
-  items.push(
-    { to: '/qa', label: '问答', icon: '✦' },
-    { to: '/feedback', label: '反馈', icon: '◎' },
-  )
-  if (auth.isAdmin.value) {
-    items.push(
-      { to: '/admin/feedback', label: '处理', icon: '✎' },
-      { to: '/admin/eval', label: '评估', icon: '◈' },
-    )
-  }
-  return items
+  return [
+    [
+      { to: '/qa', label: '问答', icon: '✦' },
+      { to: '/feedback', label: '我的反馈', icon: '◎' },
+    ],
+  ]
 })
 
 onMounted(() => {
@@ -56,33 +90,43 @@ async function handleLogout() {
 </script>
 
 <template>
-  <div class="app-shell" :class="{ 'app-shell--login': isLoginPage }">
+  <div
+    class="app-shell"
+    :class="{
+      'app-shell--login': isLoginPage,
+      'app-shell--employee': auth.isAuthenticated.value && !auth.isAdmin.value && !isLoginPage,
+      'app-shell--workspace': isWorkspacePage && !isLoginPage,
+    }"
+  >
     <header v-if="!isLoginPage" class="topbar glass-panel">
-      <div class="brand">
+      <router-link :to="homePath" class="brand brand-link">
         <div class="brand-mark">EQ</div>
         <div>
           <h1 class="brand-title">企业制度智能问答</h1>
-          <p class="brand-sub">{{ pageSubtitle }}</p>
+          <p v-if="showBrandSubtitle" class="brand-sub">{{ pageSubtitle }}</p>
         </div>
-      </div>
+      </router-link>
 
       <div class="topbar-actions">
         <nav v-if="auth.isAuthenticated.value" class="nav-pills">
-          <router-link
-            v-for="item in navItems"
-            :key="item.to"
-            :to="item.to"
-            class="nav-pill"
-            active-class="nav-pill--active"
-          >
-            <span class="nav-icon">{{ item.icon }}</span>
-            {{ item.label }}
-          </router-link>
+          <template v-for="(group, groupIndex) in navGroups" :key="groupIndex">
+            <span v-if="groupIndex > 0" class="nav-divider" aria-hidden="true" />
+            <router-link
+              v-for="item in group"
+              :key="item.to"
+              :to="item.to"
+              class="nav-pill"
+              active-class="nav-pill--active"
+            >
+              <span class="nav-icon">{{ item.icon }}</span>
+              {{ item.label }}
+            </router-link>
+          </template>
         </nav>
 
         <div v-if="auth.user.value" class="user-chip">
           <span class="user-name">{{ auth.user.value.displayName }}</span>
-          <el-tag size="small" effect="plain" round>{{ auth.user.value.role }}</el-tag>
+          <el-tag size="small" effect="plain" round>{{ roleLabel }}</el-tag>
           <el-button size="small" round plain @click="handleLogout">退出</el-button>
         </div>
         <router-link v-else-if="route.path !== '/login'" to="/login" class="nav-pill nav-pill--cta">
@@ -91,7 +135,10 @@ async function handleLogout() {
       </div>
     </header>
 
-    <main class="main-content">
+    <main
+      class="main-content"
+      :class="{ 'main-content--workspace': isWorkspacePage && !isLoginPage }"
+    >
       <router-view v-slot="{ Component }">
         <transition name="page-fade" mode="out-in">
           <component :is="Component" />
@@ -103,15 +150,40 @@ async function handleLogout() {
 
 <style scoped>
 .app-shell {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 20px 24px 48px;
+  width: 100%;
   min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.app-shell:not(.app-shell--login) {
+  max-width: none;
+  margin: 0;
+  padding: 16px clamp(14px, 2.2vw, 32px) 32px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--eq-chrome-gap, 32px);
+}
+
+.app-shell--workspace {
+  min-height: 100vh;
+  height: 100vh;
+  max-height: 100vh;
+  padding-top: 14px;
+  padding-bottom: 16px;
+  overflow: hidden;
+}
+
+.app-shell--workspace .topbar {
+  flex-shrink: 0;
 }
 
 .app-shell--login {
   max-width: none;
   padding: 0;
+}
+
+.app-shell--employee .brand-title {
+  font-size: 17px;
 }
 
 .topbar {
@@ -123,7 +195,8 @@ async function handleLogout() {
   justify-content: space-between;
   gap: 20px;
   padding: 14px 20px;
-  margin-bottom: 28px;
+  margin-bottom: 0;
+  flex-shrink: 0;
   border-radius: var(--eq-radius-lg);
 }
 
@@ -132,6 +205,17 @@ async function handleLogout() {
   align-items: center;
   gap: 14px;
   min-width: 0;
+}
+
+.brand-link {
+  text-decoration: none;
+  color: inherit;
+  border-radius: var(--eq-radius-md);
+  transition: opacity var(--eq-transition);
+}
+
+.brand-link:hover {
+  opacity: 0.92;
 }
 
 .brand-mark {
@@ -177,20 +261,30 @@ async function handleLogout() {
 
 .nav-pills {
   display: flex;
+  align-items: center;
   gap: 6px;
   flex-wrap: wrap;
   justify-content: flex-end;
 }
 
+.nav-divider {
+  width: 1px;
+  height: 22px;
+  margin: 0 4px;
+  background: var(--eq-border);
+  flex-shrink: 0;
+}
+
 .nav-pill {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: 6px;
   padding: 8px 14px;
   border-radius: var(--eq-radius-full);
   font-size: 13px;
   font-weight: 500;
   color: var(--eq-text-secondary);
+  text-decoration: none;
   background: transparent;
   border: 1px solid transparent;
   transition: all var(--eq-transition);
@@ -205,6 +299,11 @@ async function handleLogout() {
   color: #fff !important;
   background: linear-gradient(135deg, var(--eq-primary), #6366f1) !important;
   box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+}
+
+.nav-pill--active .nav-icon {
+  color: #ffffff !important;
+  opacity: 1;
 }
 
 .nav-pill--cta {
@@ -232,7 +331,12 @@ async function handleLogout() {
 }
 
 .main-content {
-  min-height: 420px;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
 }
 
 @media (max-width: 900px) {

@@ -26,8 +26,6 @@ import {
   type VectorSearchHit,
 } from '../api/documents'
 import { listKnowledgeBases, type KnowledgeBaseSummary } from '../api/knowledgeBases'
-import PageHeader from '../components/PageHeader.vue'
-
 const documents = ref<DocumentSummary[]>([])
 const knowledgeBases = ref<KnowledgeBaseSummary[]>([])
 const selectedKnowledgeBaseId = ref('')
@@ -251,62 +249,57 @@ onMounted(() => {
 </script>
 
 <template>
-  <div class="page-stack">
-    <PageHeader
-      title="文档入库"
-      subtitle="上传 PDF、解析预览、设定入库页码范围并建立向量索引。"
-    >
-      <template #actions>
-        <el-tag type="info" effect="plain">文字型 PDF · 最大 20MB</el-tag>
-      </template>
-    </PageHeader>
+  <div class="page-stack page-stack--workspace">
+    <div class="documents-layout">
+      <div class="documents-layout__left">
+        <el-card shadow="never" class="glass-panel upload-card-compact upload-top-card">
+          <template #header>
+            <div class="card-header-row">
+              <span>上传 PDF</span>
+              <el-tag size="small" type="info" effect="plain">最大 20MB</el-tag>
+            </div>
+          </template>
 
-    <el-card shadow="never" class="glass-panel section-card">
-      <template #header>
-        <span>上传 PDF 文档</span>
-      </template>
+          <el-form-item label="知识库" class="kb-field kb-field--compact">
+            <el-select
+              v-model="selectedKnowledgeBaseId"
+              placeholder="请选择"
+              size="small"
+              style="width: 100%"
+              :disabled="uploading || knowledgeBases.length === 0"
+            >
+              <el-option
+                v-for="kb in knowledgeBases.filter((k) => k.status === 'ENABLED')"
+                :key="kb.id"
+                :label="kb.name"
+                :value="kb.id"
+              />
+            </el-select>
+          </el-form-item>
 
-      <el-form-item label="目标知识库" style="margin-bottom: 16px">
-        <el-select
-          v-model="selectedKnowledgeBaseId"
-          placeholder="请选择知识库"
-          style="width: 100%"
-          :disabled="uploading || knowledgeBases.length === 0"
+          <el-upload
+            drag
+            accept=".pdf,application/pdf"
+            :show-file-list="false"
+            :before-upload="beforeUpload"
+            :http-request="customUpload"
+            :disabled="uploading"
+          >
+            <div class="upload-inner">
+              <p class="upload-title">拖拽或点击选择 PDF</p>
+            </div>
+          </el-upload>
+        </el-card>
+
+        <el-card
+          shadow="never"
+          class="glass-panel fill-panel fill-panel--table"
+          v-loading="loadingList"
         >
-          <el-option
-            v-for="kb in knowledgeBases.filter((k) => k.status === 'ENABLED')"
-            :key="kb.id"
-            :label="kb.name"
-            :value="kb.id"
-          />
-        </el-select>
-        <p v-if="knowledgeBases.length === 0" class="upload-hint">请先在「知识库管理」中创建并启用知识库。</p>
-      </el-form-item>
-
-      <el-upload
-        drag
-        accept=".pdf,application/pdf"
-        :show-file-list="false"
-        :before-upload="beforeUpload"
-        :http-request="customUpload"
-        :disabled="uploading"
-      >
-        <div class="upload-inner">
-          <p class="upload-title">将 PDF 拖到此处，或点击选择文件</p>
-          <p class="upload-hint">
-            支持文字型 PDF；扫描件、加密文件、无文字页面会给出明确提示。本轮不实现 OCR，表格提取结果需人工核对。
-          </p>
-        </div>
-      </el-upload>
-    </el-card>
-
-    <el-row :gutter="16">
-      <el-col :span="10">
-        <el-card shadow="never" class="glass-panel section-card" v-loading="loadingList">
           <template #header>已上传文档</template>
           <el-empty v-if="documents.length === 0" description="暂无文档" />
+          <div v-else class="doc-table-host">
           <el-table
-            v-else
             :data="documents"
             highlight-current-row
             style="width: 100%"
@@ -336,11 +329,15 @@ onMounted(() => {
               </template>
             </el-table-column>
           </el-table>
+          </div>
         </el-card>
-      </el-col>
+      </div>
 
-      <el-col :span="14">
-        <el-card shadow="never" class="glass-panel section-card" v-loading="loadingDetail">
+      <el-card
+        shadow="never"
+        class="glass-panel fill-panel documents-preview-panel"
+        v-loading="loadingDetail"
+      >
           <template #header>正文预览</template>
 
           <el-empty v-if="!selectedDocument" description="请选择左侧文档查看预览" />
@@ -510,9 +507,8 @@ onMounted(() => {
               </el-card>
             </template>
           </template>
-        </el-card>
-      </el-col>
-    </el-row>
+      </el-card>
+    </div>
   </div>
 </template>
 
@@ -521,15 +517,61 @@ onMounted(() => {
   margin-bottom: 0;
 }
 
+.upload-top-card {
+  flex-shrink: 0;
+}
+
+.upload-top-card :deep(.el-card__header) {
+  padding: 10px 14px;
+}
+
+.upload-top-card :deep(.el-card__body) {
+  overflow: visible;
+  padding: 10px 14px 12px;
+}
+
+.kb-field--compact {
+  margin-bottom: 8px;
+}
+
+.kb-field--compact :deep(.el-form-item__label) {
+  font-size: 12px;
+  padding-bottom: 4px;
+}
+
+.upload-card-compact :deep(.el-upload) {
+  width: 100%;
+}
+
+.upload-card-compact :deep(.el-upload-dragger) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 52px;
+  padding: 10px 12px;
+  box-sizing: border-box;
+}
+
+.kb-field {
+  margin-bottom: 10px;
+}
+
 .upload-inner {
-  padding: 16px 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  pointer-events: none;
 }
 
 .upload-title {
-  margin: 0 0 8px;
-  font-size: 16px;
-  font-weight: 600;
-  color: var(--eq-text);
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--eq-upload-hint, var(--eq-text-muted));
+  line-height: 1.5;
 }
 
 .upload-hint {

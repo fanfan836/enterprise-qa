@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue'
 import { ElMessage } from 'element-plus'
-import PageHeader from '../components/PageHeader.vue'
 import {
   getSealedTestSet,
   runSealedEval,
@@ -47,84 +46,140 @@ onMounted(() => {
 </script>
 
 <template>
-  <div class="page-stack" v-loading="loading">
-    <PageHeader
-      title="封存测试集评估"
-      subtitle="调用真实 Ollama 生成，耗时较长。自动指标可在此查看，人工 0/1/2 分需另录。"
-    />
-
-    <el-card shadow="never" class="glass-panel">
-      <template #header>测试集</template>
-      <template v-if="testSet">
-        <p>版本：{{ testSet.version }} · 文档 ID：{{ testSet.documentId.slice(0, 8) }}… · {{ testSet.caseCount }} 题</p>
-        <el-table :data="testSet.cases" size="small" max-height="280">
-          <el-table-column prop="id" label="ID" width="70" />
-          <el-table-column prop="category" label="类型" width="140" />
-          <el-table-column prop="question" label="问题" />
-        </el-table>
-      </template>
-    </el-card>
-
-    <el-card shadow="never" class="glass-panel">
-      <template #header>运行评估</template>
-      <el-form inline>
-        <el-form-item label="检索模式">
-          <el-select v-model="retrievalMode" style="width: 140px">
-            <el-option label="hybrid" value="hybrid" />
-            <el-option label="vector" value="vector" />
-            <el-option label="bm25" value="bm25" />
-          </el-select>
-        </el-form-item>
-        <el-form-item>
-          <el-button type="primary" :loading="running" @click="runEval">运行 10 题</el-button>
-          <el-button @click="loadTestSet">刷新测试集</el-button>
-        </el-form-item>
-      </el-form>
-    </el-card>
-
-    <el-card v-if="result" shadow="never" class="glass-panel">
-      <template #header>结果摘要</template>
-      <el-descriptions :column="2" border size="small">
-        <el-descriptions-item label="检索模式">{{ result.retrievalMode }}</el-descriptions-item>
-        <el-descriptions-item label="总题数">{{ result.totalCases }}</el-descriptions-item>
-        <el-descriptions-item label="grounded 一致">
-          {{ result.groundedMatchCount }} / {{ result.totalCases }}
-        </el-descriptions-item>
-        <el-descriptions-item label="拒答一致">
-          {{ result.refusalMatchCount }} / {{ result.totalCases }}
-        </el-descriptions-item>
-        <el-descriptions-item label="关键词通过">
-          {{ result.keywordPassCount }} / {{ result.totalCases }}
-        </el-descriptions-item>
-        <el-descriptions-item label="平均总耗时">
-          {{ Math.round(result.avgTotalMs) }} ms
-        </el-descriptions-item>
-      </el-descriptions>
-
-      <el-table :data="result.results" size="small" class="result-table">
-        <el-table-column prop="caseId" label="ID" width="60" />
-        <el-table-column label="指标" width="200">
-          <template #default="{ row }">
-            <el-tag :type="row.groundedMatch ? 'success' : 'danger'" size="small">G</el-tag>
-            <el-tag :type="row.refusalMatch ? 'success' : 'danger'" size="small">R</el-tag>
-            <el-tag :type="row.keywordPass ? 'success' : 'warning'" size="small">K</el-tag>
+  <div class="page-stack page-stack--workspace" v-loading="loading">
+    <div class="eval-layout">
+      <div class="eval-layout__left">
+        <el-card shadow="never" class="glass-panel fill-panel eval-cases-card">
+          <template #header>测试集</template>
+          <template v-if="testSet">
+            <p class="eval-meta">v{{ testSet.version }} · {{ testSet.caseCount }} 题</p>
+            <el-table :data="testSet.cases" size="small" style="width: 100%">
+              <el-table-column prop="id" label="ID" width="70" />
+              <el-table-column prop="category" label="类型" width="140" />
+              <el-table-column prop="question" label="问题" />
+            </el-table>
           </template>
-        </el-table-column>
-        <el-table-column prop="totalMs" label="耗时 ms" width="90" />
-        <el-table-column prop="answerPreview" label="回答摘要" show-overflow-tooltip />
-      </el-table>
-      <p class="hint">G=grounded 一致 · R=拒答一致 · K=关键词通过</p>
-    </el-card>
+        </el-card>
+
+        <div class="eval-toolbar glass-panel">
+          <div class="eval-toolbar__mode">
+            <span class="eval-toolbar__label">检索</span>
+            <el-select v-model="retrievalMode" size="default" style="width: 140px">
+              <el-option label="hybrid" value="hybrid" />
+              <el-option label="vector" value="vector" />
+              <el-option label="bm25" value="bm25" />
+            </el-select>
+          </div>
+          <div class="eval-toolbar__actions">
+            <el-button type="primary" :loading="running" @click="runEval">运行</el-button>
+            <el-button :disabled="running" @click="loadTestSet">刷新</el-button>
+          </div>
+        </div>
+      </div>
+
+      <el-card shadow="never" class="glass-panel fill-panel eval-result-card">
+        <template #header>运行与结果</template>
+        <div class="eval-result-body">
+          <template v-if="result">
+            <el-descriptions :column="2" border size="small">
+              <el-descriptions-item label="模式">{{ result.retrievalMode }}</el-descriptions-item>
+              <el-descriptions-item label="题数">{{ result.totalCases }}</el-descriptions-item>
+              <el-descriptions-item label="G 一致">
+                {{ result.groundedMatchCount }} / {{ result.totalCases }}
+              </el-descriptions-item>
+              <el-descriptions-item label="R 一致">
+                {{ result.refusalMatchCount }} / {{ result.totalCases }}
+              </el-descriptions-item>
+              <el-descriptions-item label="K 通过">
+                {{ result.keywordPassCount }} / {{ result.totalCases }}
+              </el-descriptions-item>
+              <el-descriptions-item label="均耗时">
+                {{ Math.round(result.avgTotalMs) }} ms
+              </el-descriptions-item>
+            </el-descriptions>
+
+            <el-table :data="result.results" size="small" class="result-table">
+              <el-table-column prop="caseId" label="ID" width="60" />
+              <el-table-column label="指标" width="160">
+                <template #default="{ row }">
+                  <el-tag :type="row.groundedMatch ? 'success' : 'danger'" size="small">G</el-tag>
+                  <el-tag :type="row.refusalMatch ? 'success' : 'danger'" size="small">R</el-tag>
+                  <el-tag :type="row.keywordPass ? 'success' : 'warning'" size="small">K</el-tag>
+                </template>
+              </el-table-column>
+              <el-table-column prop="totalMs" label="ms" width="72" />
+              <el-table-column prop="answerPreview" label="摘要" show-overflow-tooltip />
+            </el-table>
+          </template>
+          <el-empty v-else description="运行评估后在此查看结果" />
+        </div>
+      </el-card>
+    </div>
   </div>
 </template>
 
 <style scoped>
-.result-table {
-  margin-top: 16px;
+.eval-layout__left {
+  min-height: 0;
+  height: 100%;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: var(--eq-section-gap, 24px);
 }
-.hint {
-  margin-top: 8px;
-  color: var(--eq-text-muted);
+
+.eval-cases-card {
+  min-height: 0;
+}
+
+.eval-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 12px 16px;
+  border-radius: var(--eq-radius-lg);
+}
+
+.eval-toolbar__mode {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.eval-toolbar__label {
   font-size: 13px;
+  font-weight: 500;
+  color: var(--eq-text-secondary);
+  flex-shrink: 0;
+}
+
+.eval-toolbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.eval-result-card {
+  min-height: 0;
+}
+
+.eval-result-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 100%;
+}
+
+.eval-meta {
+  margin: 0 0 10px;
+  font-size: 13px;
+  color: var(--eq-text-secondary);
+}
+
+.result-table {
+  margin-top: 4px;
 }
 </style>

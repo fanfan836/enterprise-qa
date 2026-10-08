@@ -78,6 +78,42 @@ class QaHistoryAccessTest {
     }
 
     @Test
+    void allAccessibleSessionMessageIsReadable() throws Exception {
+        String allSessionId = UUID.randomUUID().toString();
+        String allMessageId = UUID.randomUUID().toString();
+        jdbcTemplate.update(
+                """
+                        INSERT INTO qa_sessions (id, username, document_id, title)
+                        VALUES (?, 'employee', '__ALL__', '跨库会话')
+                        """,
+                allSessionId
+        );
+        jdbcTemplate.update(
+                """
+                        INSERT INTO qa_messages (
+                            id, session_id, question, answer, grounded, status, document_id,
+                            chat_model, embedding_model, candidates_json, evidences_json
+                        ) VALUES (?, ?, '出差报销', '10个工作日内', TRUE, 'ANSWERED', '__ALL__',
+                                  'm', 'e', '[]'::jsonb, '[]'::jsonb)
+                        """,
+                allMessageId,
+                allSessionId
+        );
+
+        MockHttpSession session = login("employee", "employee123");
+
+        mockMvc.perform(get("/api/qa/sessions/" + allSessionId).session(session))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.messages[0].accessRestricted").value(false))
+                .andExpect(jsonPath("$.messages[0].answerPreview").value("10个工作日内"));
+
+        mockMvc.perform(get("/api/qa/sessions/" + allSessionId + "/messages/" + allMessageId).session(session))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.accessRestricted").value(false))
+                .andExpect(jsonPath("$.answer").value("10个工作日内"));
+    }
+
+    @Test
     void otherUserCannotReadSession() throws Exception {
         MockHttpSession adminSession = login("admin", "admin123");
 

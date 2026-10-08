@@ -25,7 +25,7 @@ async function submit() {
     if (redirect) {
       await router.replace(redirect)
     } else {
-      await router.replace(user.role === 'ADMIN' ? '/documents' : '/qa')
+      await router.replace(user.role === 'ADMIN' ? '/' : '/qa')
     }
   } catch (error) {
     ElMessage.error(error instanceof Error ? error.message : '登录失败')
@@ -48,22 +48,27 @@ function fillDemo(role: 'admin' | 'employee') {
 <template>
   <div class="login-page">
     <div class="login-hero">
-      <div class="hero-badge">Enterprise QA</div>
-      <h2 class="hero-title">制度知识，一问即达</h2>
-      <p class="hero-desc">
-        基于本地大模型的企业制度智能问答。检索有据、引用可追溯、流式作答，让合规咨询像对话一样自然。
-      </p>
-      <ul class="hero-features">
-        <li>混合检索 · 多轮追问</li>
-        <li>证据引用 · 权限隔离</li>
-        <li>本地部署 · 内网可演示</li>
-      </ul>
+      <div class="hero-float">
+        <div class="hero-brand-mark" aria-hidden="true">
+          <img src="/favicon.svg" alt="" class="hero-brand-icon" width="112" height="107" />
+          <span class="hero-brand-shine" />
+        </div>
+        <h2 class="hero-title">天河问答系统</h2>
+        <p class="hero-desc">
+          基于本地大模型的企业制度智能问答。检索有据、引用可追溯、流式作答，让合规咨询像对话一样自然。
+        </p>
+        <ul class="hero-features">
+          <li>混合检索 · 多轮追问</li>
+          <li>证据引用 · 权限隔离</li>
+          <li>本地部署 · 内网可演示</li>
+        </ul>
+      </div>
     </div>
 
     <div class="login-panel glass-panel">
       <div class="panel-head">
         <h3>登录系统</h3>
-        <p>管理员与员工分角色访问</p>
+        <p>管理员进入控制台；员工登录后直接进入制度问答</p>
       </div>
 
       <div class="demo-chips">
@@ -117,21 +122,76 @@ function fillDemo(role: 'admin' | 'employee') {
   max-width: 520px;
 }
 
-.hero-badge {
-  display: inline-block;
-  padding: 6px 14px;
-  border-radius: var(--eq-radius-full);
-  background: rgba(14, 165, 233, 0.12);
-  color: var(--eq-primary-dark);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  margin-bottom: 20px;
+.hero-float {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  animation: hero-float 4.2s ease-in-out infinite;
+}
+
+@keyframes hero-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.hero-brand-mark {
+  position: relative;
+  width: 112px;
+  height: 107px;
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+.hero-brand-icon {
+  display: block;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 10px 28px rgba(134, 59, 255, 0.35));
+}
+
+.hero-brand-shine {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    45deg,
+    transparent 38%,
+    rgba(255, 255, 255, 0.8) 50%,
+    transparent 62%
+  );
+  mask-image: url('/favicon.svg');
+  mask-size: 100% 100%;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  -webkit-mask-image: url('/favicon.svg');
+  -webkit-mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  transform: translate(-125%, -125%);
+  animation: hero-brand-shine 2.6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes hero-brand-shine {
+  0%,
+  55% {
+    transform: translate(-125%, -125%);
+  }
+  75% {
+    transform: translate(125%, 125%);
+  }
+  100% {
+    transform: translate(125%, 125%);
+  }
 }
 
 .hero-title {
-  margin: 0 0 16px;
+  margin: 0;
   font-size: clamp(28px, 4vw, 40px);
   font-weight: 700;
   letter-spacing: -0.03em;
@@ -143,7 +203,7 @@ function fillDemo(role: 'admin' | 'employee') {
 }
 
 .hero-desc {
-  margin: 0 0 24px;
+  margin: 0;
   font-size: 16px;
   line-height: 1.75;
   color: var(--eq-text-secondary);
@@ -234,6 +294,12 @@ function fillDemo(role: 'admin' | 'employee') {
   .login-hero {
     text-align: center;
     max-width: none;
+  }
+
+  .hero-float {
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .hero-features {

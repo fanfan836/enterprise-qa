@@ -7,6 +7,7 @@ import com.enterpriseqa.document.repository.DocumentRepository;
 import com.enterpriseqa.knowledge.HistoricalContentAccess;
 import com.enterpriseqa.knowledge.KnowledgeBaseAccessService;
 import com.enterpriseqa.qa.conversation.ConversationTurn;
+import com.enterpriseqa.qa.QaScope;
 import com.enterpriseqa.qa.dto.AskRequest;
 import com.enterpriseqa.qa.dto.AskResponse;
 import com.enterpriseqa.qa.history.dto.QaMessageDetail;
@@ -48,7 +49,7 @@ public class QaHistoryService {
             return List.of();
         }
         QaHistoryRepository.QaSessionRow session = requireOwnedSession(sessionId);
-        if (!session.documentId().equals(documentId)) {
+        if (!documentScopeMatches(session.documentId(), documentId)) {
             throw new ApiException(HttpStatus.BAD_REQUEST, "会话与所选文档不匹配，请新建会话");
         }
         List<QaHistoryRepository.QaMessageRow> messages = qaHistoryRepository.listMessages(sessionId);
@@ -69,7 +70,7 @@ public class QaHistoryService {
         if (!sessionId.isEmpty()) {
             QaHistoryRepository.QaSessionRow session = qaHistoryRepository.findSessionForUser(sessionId, username)
                     .orElseThrow(() -> new ApiException(HttpStatus.NOT_FOUND, "会话不存在或无权访问"));
-            if (!session.documentId().equals(documentId)) {
+            if (!documentScopeMatches(session.documentId(), documentId)) {
                 throw new ApiException(HttpStatus.BAD_REQUEST, "会话与所选文档不匹配，请新建会话");
             }
         } else {
@@ -95,7 +96,7 @@ public class QaHistoryService {
     public QaSessionDetail getMySession(String sessionId) {
         QaHistoryRepository.QaSessionRow session = requireOwnedSession(sessionId);
         List<QaMessageSummary> messages = qaHistoryRepository.listMessages(sessionId).stream()
-                .map(this::toMessageSummary)
+                .map(message -> toMessageSummary(message, session.documentId()))
                 .toList();
         return new QaSessionDetail(
                 session.id(),
@@ -109,9 +110,9 @@ public class QaHistoryService {
     }
 
     public QaMessageDetail getMyMessage(String sessionId, String messageId) {
-        requireOwnedSession(sessionId);
+        QaHistoryRepository.QaSessionRow session = requireOwnedSession(sessionId);
         QaHistoryRepository.QaMessageRow message = requireMessage(sessionId, messageId);
-        HistoricalContentAccess access = evaluateAccess(message.documentId());
+        HistoricalContentAccess access = evaluateAccess(message.documentId(), session.documentId());
         if (!access.permitted()) {
             return redactedMessageDetail(message, access.reason());
         }
@@ -119,9 +120,9 @@ public class QaHistoryService {
     }
 
     public QaMessageEvidencesResponse getMyMessageEvidences(String sessionId, String messageId) {
-        requireOwnedSession(sessionId);
+        QaHistoryRepository.QaSessionRow session = requireOwnedSession(sessionId);
         QaHistoryRepository.QaMessageRow message = requireMessage(sessionId, messageId);
-        HistoricalContentAccess access = evaluateAccess(message.documentId());
+        HistoricalContentAccess access = evaluateAccess(message.documentId(), session.documentId());
         if (!access.permitted()) {
             return new QaMessageEvidencesResponse(
                     message.id(),
@@ -236,8 +237,11 @@ public class QaHistoryService {
         );
     }
 
-    private QaMessageSummary toMessageSummary(QaHistoryRepository.QaMessageRow message) {
-        HistoricalContentAccess access = evaluateAccess(message.documentId());
+    private QaMessageSummary toMessageSummary(
+            QaHistoryRepository.QaMessageRow message,
+            String sessionDocumentId
+    ) {
+        HistoricalContentAccess access = evaluateAccess(message.documentId(), sessionDocumentId);
         if (!access.permitted()) {
             return new QaMessageSummary(
                     message.id(),
@@ -317,11 +321,22 @@ public class QaHistoryService {
     }
 
     private HistoricalContentAccess evaluateAccess(String documentId) {
+        return evaluateAccess(documentId, null);
+    }
+
+    private HistoricalContentAccess evaluateAccess(String documentId, String sessionDocumentId) {
+        if (QaScope.isAllAccessibleDocuments(documentId)
+                || QaScope.isAllAccessibleDocuments(sessionDocumentId)) {
+            return HistoricalContentAccess.permit();
+        }
         DocumentRecord record = documentRepository.findById(documentId).orElse(null);
         return knowledgeBaseAccessService.evaluateHistoricalContentAccess(record);
     }
 
     private String resolveFilename(String documentId) {
+        if (QaScope.isAllAccessibleDocuments(documentId)) {
+            return "全部可访问资料";
+        }
         return documentRepository.findById(documentId)
                 .map(DocumentRecord::getOriginalFilename)
                 .orElse("—");
@@ -349,6 +364,14 @@ public class QaHistoryService {
                 sessionId,
                 messageId
         );
+    }
+
+    private static boolean documentScopeMatches(String sessionDocumentId, String requestDocumentId) {
+        if (QaScope.isAllAccessibleDocuments(sessionDocumentId)
+                && QaScope.isAllAccessibleDocuments(requestDocumentId)) {
+            return true;
+        }
+        return sessionDocumentId.equals(requestDocumentId);
     }
 
     private static String buildSessionTitle(String question) {

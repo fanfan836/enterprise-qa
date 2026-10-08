@@ -58,6 +58,65 @@ function parseSseBlock(
   }
 }
 
+/** 员工端：在用户可访问的全部已发布资料中检索并问答 */
+export const QA_ALL_DOCUMENTS = '__ALL__'
+
+export async function askKnowledgeBaseStream(
+  question: string,
+  topK: number,
+  sessionId: string | null | undefined,
+  onDelta: (text: string) => void,
+): Promise<AskResult> {
+  const response = await apiFetch('/api/qa/ask/stream', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Accept: 'text/event-stream',
+    },
+    body: JSON.stringify({ question, topK, sessionId: sessionId ?? null }),
+  })
+  if (!response.ok) {
+    await parseApiError(response)
+  }
+  const reader = response.body?.getReader()
+  if (!reader) {
+    throw new Error('浏览器不支持流式响应')
+  }
+
+  let doneResult: AskResult | null = null
+  const decoder = new TextDecoder()
+  let buffer = ''
+  while (true) {
+    const { done, value } = await reader.read()
+    if (done) {
+      break
+    }
+    buffer += decoder.decode(value, { stream: true })
+    let splitAt = buffer.indexOf('\n\n')
+    while (splitAt >= 0) {
+      const block = buffer.slice(0, splitAt)
+      buffer = buffer.slice(splitAt + 2)
+      parseSseBlock(block, onDelta, (result) => {
+        doneResult = result
+      })
+      splitAt = buffer.indexOf('\n\n')
+    }
+  }
+  if (buffer.trim()) {
+    parseSseBlock(
+      buffer,
+      onDelta,
+      (result) => {
+        doneResult = result
+      },
+    )
+  }
+  if (!doneResult) {
+    throw new Error('流式问答未完成')
+  }
+  return doneResult
+}
+
 export async function askDocumentStream(
   documentId: string,
   question: string,

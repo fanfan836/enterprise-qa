@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue'
 import { ElMessage } from 'element-plus'
-import PageHeader from '../components/PageHeader.vue'
 import {
   createKnowledgeBase,
   knowledgeBaseStatusLabel,
@@ -105,27 +104,16 @@ onMounted(() => {
 </script>
 
 <template>
-  <div class="page-stack" v-loading="loading">
-    <PageHeader
-      title="知识库管理"
-      subtitle="创建、启用与授权知识库；员工仅能访问已授权且启用的资料。"
-    >
-      <template #actions>
-        <el-button type="primary" @click="openCreate">新建知识库</el-button>
+  <div class="page-stack page-stack--workspace" v-loading="loading">
+    <el-card shadow="never" class="glass-panel fill-panel">
+      <template #header>
+        <div class="card-header-row">
+          <span>知识库</span>
+          <el-button type="primary" size="small" @click="openCreate">新建</el-button>
+        </div>
       </template>
-    </PageHeader>
 
-    <el-card shadow="never" class="glass-panel">
-
-      <el-alert
-        type="info"
-        :closable="false"
-        show-icon
-        title="员工仅能访问已授权且启用的知识库内资料；停用或撤权后立即生效。"
-        class="hint"
-      />
-
-      <el-table :data="items" stripe style="width: 100%; margin-top: 16px">
+      <el-table :data="items" stripe style="width: 100%">
         <el-table-column prop="name" label="名称" min-width="160" />
         <el-table-column prop="description" label="说明" min-width="200" show-overflow-tooltip />
         <el-table-column label="状态" width="100">

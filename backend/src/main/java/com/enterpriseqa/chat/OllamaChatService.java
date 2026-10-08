@@ -17,6 +17,7 @@ import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 import java.nio.charset.StandardCharsets;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.function.Consumer;
@@ -47,18 +48,20 @@ public class OllamaChatService {
     }
 
     public String chatOnce(String systemPrompt, String userPrompt) {
+        return chatOnce(systemPrompt, userPrompt, false);
+    }
+
+    /** 约束模型只返回 JSON，避免 Qwen3 等在正文里长篇“思考”占满 num_predict。 */
+    public String chatOnceJson(String systemPrompt, String userPrompt) {
+        return chatOnce(systemPrompt, userPrompt, true);
+    }
+
+    private String chatOnce(String systemPrompt, String userPrompt, boolean jsonFormat) {
         try {
             ChatResponse response = restClient.post()
                     .uri("/api/chat")
                     .contentType(MediaType.APPLICATION_JSON)
-                    .body(Map.of(
-                            "model", ollamaProperties.getChatModel(),
-                            "stream", false,
-                            "messages", List.of(
-                                    Map.of("role", "system", "content", systemPrompt),
-                                    Map.of("role", "user", "content", userPrompt)
-                            )
-                    ))
+                    .body(chatPayload(false, systemPrompt, userPrompt, jsonFormat))
                     .retrieve()
                     .body(ChatResponse.class);
 
@@ -82,16 +85,13 @@ public class OllamaChatService {
         return ollamaProperties.getChatModel();
     }
 
+    public boolean isChatThinkEnabled() {
+        return ollamaProperties.isChatThinkEnabled();
+    }
+
     private void streamRaw(String systemPrompt, String userPrompt, Consumer<String> onDelta) {
         try {
-            String body = objectMapper.writeValueAsString(Map.of(
-                    "model", ollamaProperties.getChatModel(),
-                    "stream", true,
-                    "messages", List.of(
-                            Map.of("role", "system", "content", systemPrompt),
-                            Map.of("role", "user", "content", userPrompt)
-                    )
-            ));
+            String body = objectMapper.writeValueAsString(chatPayload(true, systemPrompt, userPrompt, false));
             HttpRequest request = HttpRequest.newBuilder()
                     .uri(URI.create(ollamaProperties.getBaseUrl() + "/api/chat"))
                     .header("Content-Type", MediaType.APPLICATION_JSON_VALUE)
@@ -130,6 +130,41 @@ public class OllamaChatService {
                             + " / " + ollamaProperties.getChatModel() + "）：" + ex.getMessage()
             );
         }
+    }
+
+    private Map<String, Object> chatPayload(
+            boolean stream,
+            String systemPrompt,
+            String userPrompt,
+            boolean jsonFormat
+    ) {
+        Map<String, Object> body = new LinkedHashMap<>();
+        body.put("model", ollamaProperties.getChatModel());
+        body.put("stream", stream);
+        if (!ollamaProperties.isChatThinkEnabled()) {
+            body.put("think", false);
+        }
+        if (jsonFormat) {
+            body.put("format", "json");
+        }
+        body.put(
+                "messages",
+                List.of(
+                        Map.of("role", "system", "content", systemPrompt),
+                        Map.of("role", "user", "content", userPrompt)
+                )
+        );
+        int numPredict = jsonFormat
+                ? ollamaProperties.getChatJsonNumPredict()
+                : ollamaProperties.getChatNumPredict();
+        body.put(
+                "options",
+                Map.of(
+                        "num_predict", numPredict,
+                        "temperature", ollamaProperties.getChatTemperature()
+                )
+        );
+        return body;
     }
 
     private record ChatResponse(Message message) {

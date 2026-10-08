@@ -85,9 +85,12 @@ class RagQaServiceTest {
                 org.mockito.ArgumentMatchers.anyList()
         )).thenAnswer(invocation -> invocation.getArgument(0));
 
+        com.enterpriseqa.knowledge.KnowledgeBaseAccessService kbaseAccess =
+                mock(com.enterpriseqa.knowledge.KnowledgeBaseAccessService.class);
+
         ragQaService = new RagQaService(
                 documentRepository, chunkRepository, embeddingService, chatService, ragProperties,
-                documentPublishService, chunkRetrievalService, queryRewriter
+                documentPublishService, chunkRetrievalService, queryRewriter, kbaseAccess
         );
     }
 
@@ -155,6 +158,99 @@ class RagQaServiceTest {
     }
 
     @Test
+    void shouldReturnStandardRefusalWhenModelKeepsRejecting() {
+        DocumentRecord record = indexedDocument();
+        documentRepository.save(record);
+        seedChunk(record.getId(), "出差人员需在出差返回 10 个工作日内办理报销手续");
+
+        mockChatOnce("依据不足，未找到足够制度依据");
+
+        var response = ragQaService.ask(record.getId(), new AskRequest("出差几天报销", 3, null), List.of());
+
+        assertThat(response.grounded()).isFalse();
+        assertThat(response.answer()).isEqualTo("依据不足，未找到足够制度依据");
+    }
+
+    @Test
+    void shouldRefineWhenFirstDraftIsMetaCommentary() {
+        DocumentRecord record = indexedDocument();
+        documentRepository.save(record);
+        seedChunk(record.getId(), "凭考勤审批结果、出差审批单及有效差旅费发票办理核销");
+
+        org.mockito.Mockito.when(chatService.chatOnceJson(anyString(), anyString()))
+                .thenReturn(
+                        "{\"answer\":\"依据不足，未找到足够制度依据\",\"cite\":0}",
+                        "{\"answer\":\"需提交考勤审批结果、出差审批单及有效差旅费发票\",\"cite\":1}"
+                );
+
+        var response = ragQaService.ask(record.getId(), new AskRequest("需要啥材料？", 3, null), List.of());
+
+        assertThat(response.answer()).contains("考勤审批结果");
+        assertThat(response.answer()).doesNotContain("我应该");
+    }
+
+    @Test
+    void shouldNotConcatenateEvidenceCommentaryAsAnswer() {
+        DocumentRecord record = indexedDocument();
+        documentRepository.save(record);
+        seedChunk(record.getId(), "凭考勤审批结果、出差审批单及有效差旅费发票办理核销");
+
+        mockJsonAnswer("需提交考勤审批结果、出差审批单及有效差旅费发票。[1]");
+
+        var response = ragQaService.ask(record.getId(), new AskRequest("需要啥材料？", 3, null), List.of());
+
+        assertThat(response.answer()).contains("考勤审批结果");
+        assertThat(response.answer()).doesNotContain("其他证据");
+        assertThat(response.answer()).doesNotContain("似乎不直接相关");
+    }
+
+    @Test
+    void shouldStripLeadingDiscourseConnectors() {
+        DocumentRecord record = indexedDocument();
+        documentRepository.save(record);
+        seedChunk(record.getId(), "出差人员需在出差返回 10 个工作日内办理报销手续");
+
+        mockJsonAnswer("所以，报销时限是出差返回后 10 个工作日内。[1]");
+
+        var response = ragQaService.ask(record.getId(), new AskRequest("出差回来几天报销？", 3, null), List.of());
+
+        assertThat(response.answer()).startsWith("报销时限");
+        assertThat(response.answer()).doesNotStartWith("所以");
+    }
+
+    @Test
+    void shouldNotTreatQuotedRefusalInstructionAsAnswer() {
+        DocumentRecord record = indexedDocument();
+        documentRepository.save(record);
+        seedChunk(record.getId(), "出差人员需在出差返回 10 个工作日内办理报销手续");
+
+        mockJsonAnswer("出差报销需在出差返回10个工作日内办理。[1]");
+
+        var response = ragQaService.ask(record.getId(), new AskRequest("出差几天报销", 3, null), List.of());
+
+        assertThat(response.grounded()).isTrue();
+        assertThat(response.answer()).contains("10");
+        assertThat(response.answer()).contains("[1]");
+        assertThat(response.answer()).doesNotContain("依据不足");
+    }
+
+    @Test
+    void shouldStripModelReasoningAndKeepCitedConclusion() {
+        DocumentRecord record = indexedDocument();
+        documentRepository.save(record);
+        seedChunk(record.getId(), "出差人员需在出差返回 10 个工作日内办理报销手续");
+
+        mockJsonAnswer("出差人员需在出差返回 10 个工作日内办理报销手续。[1]");
+
+        var response = ragQaService.ask(record.getId(), new AskRequest("出差回来几天报销？", 3, null), List.of());
+
+        assertThat(response.answer()).doesNotContain("首先");
+        assertThat(response.answer()).contains("10");
+        assertThat(response.answer()).contains("[1]");
+        assertThat(response.grounded()).isTrue();
+    }
+
+    @Test
     void shouldIncludeContextTurnCountForFollowUpQuestion() {
         DocumentRecord record = indexedDocument();
         documentRepository.save(record);
@@ -191,13 +287,32 @@ class RagQaServiceTest {
         return record;
     }
 
+    private void mockChatOnce(String answer) {
+        mockJsonAnswer(answer);
+    }
+
+    private void mockJsonAnswer(String visibleAnswer) {
+        if (visibleAnswer.strip().equals("依据不足，未找到足够制度依据")) {
+            org.mockito.Mockito.when(chatService.chatOnceJson(anyString(), anyString()))
+                    .thenReturn("{\"answer\":\"" + visibleAnswer + "\",\"cite\":0}");
+            return;
+        }
+        int cite = 1;
+        java.util.regex.Matcher m = java.util.regex.Pattern.compile("\\[(\\d+)]").matcher(visibleAnswer);
+        String body = visibleAnswer;
+        if (m.find()) {
+            cite = Integer.parseInt(m.group(1));
+            body = visibleAnswer.substring(0, m.start()).strip();
+            if (body.endsWith("。")) {
+                body = body.substring(0, body.length() - 1).strip();
+            }
+        }
+        String json = "{\"answer\":\"" + body.replace("\"", "\\\"") + "\",\"cite\":" + cite + "}";
+        org.mockito.Mockito.when(chatService.chatOnceJson(anyString(), anyString())).thenReturn(json);
+    }
+
     private void mockStreamAnswer(String answer) {
-        org.mockito.Mockito.when(chatService.streamChat(anyString(), anyString(), any()))
-                .thenAnswer(invocation -> {
-                    Consumer<String> onDelta = invocation.getArgument(2);
-                    onDelta.accept(answer);
-                    return answer;
-                });
+        mockChatOnce(answer);
     }
 
     private void seedChunk(String documentId, String text) {

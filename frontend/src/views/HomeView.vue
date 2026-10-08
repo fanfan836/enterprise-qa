@@ -1,21 +1,18 @@
 <script setup lang="ts">
 import { onMounted, onUnmounted, ref } from 'vue'
-import { fetchBackendHealth, type HealthResponse } from '../api/health'
+import { fetchBackendHealth } from '../api/health'
 
 type ConnectionState = 'checking' | 'connected' | 'disconnected'
 
 const connectionState = ref<ConnectionState>('checking')
-const health = ref<HealthResponse | null>(null)
 const errorMessage = ref('')
-const lastCheckedAt = ref('')
-
 const modules = [
-  { name: '智能问答', desc: '多轮 + 流式 RAG，证据可追溯', link: '/qa', tone: 'sky' },
   { name: '文档入库', desc: '上传 · 解析 · 索引 · 发布', link: '/documents', tone: 'violet' },
   { name: '知识库', desc: '启停与员工授权', link: '/knowledge-bases', tone: 'emerald' },
-  { name: '我的反馈', desc: '提交与查看处理进度', link: '/feedback', tone: 'amber' },
+  { name: '智能问答', desc: '多轮 + 流式 RAG，证据可追溯', link: '/qa', tone: 'sky' },
   { name: '反馈处理', desc: '管理员回复闭环', link: '/admin/feedback', tone: 'rose' },
   { name: '效果评估', desc: '封存测试集批量跑分', link: '/admin/eval', tone: 'indigo' },
+  { name: '员工反馈', desc: '查看员工提交的反馈列表', link: '/feedback', tone: 'amber' },
 ]
 
 let timer: number | undefined
@@ -25,17 +22,13 @@ async function checkHealth() {
   errorMessage.value = ''
   try {
     const data = await fetchBackendHealth()
-    health.value = data
     connectionState.value = data.status === 'UP' ? 'connected' : 'disconnected'
     if (data.status !== 'UP') {
       errorMessage.value = `后端状态为 ${data.status}`
     }
   } catch (error) {
-    health.value = null
     connectionState.value = 'disconnected'
     errorMessage.value = error instanceof Error ? error.message : '无法连接后端'
-  } finally {
-    lastCheckedAt.value = new Date().toLocaleString('zh-CN')
   }
 }
 
@@ -53,11 +46,9 @@ onUnmounted(() => {
   <div class="home">
     <section class="hero glass-panel">
       <div class="hero-text">
-        <p class="eyebrow">Enterprise Knowledge QA</p>
-        <h2>把制度文档变成可对话的知识</h2>
-        <p class="lead">
-          真实 PDF 入库、混合检索、本地大模型生成。每一次回答都有证据支撑，每一次追问都记得上下文。
-        </p>
+        <p class="eyebrow">Admin Console</p>
+        <h2>管理员控制台</h2>
+        <p class="lead">知识库 · 文档 · 问答 · 反馈 · 评估</p>
       </div>
       <div class="status-pill" :class="connectionState">
         <span class="status-dot" />
@@ -73,21 +64,6 @@ onUnmounted(() => {
         >
           刷新
         </el-button>
-      </div>
-    </section>
-
-    <section class="stats-row">
-      <div class="stat-card glass-panel">
-        <span class="stat-label">后端</span>
-        <strong>{{ health?.status || '—' }}</strong>
-      </div>
-      <div class="stat-card glass-panel">
-        <span class="stat-label">服务</span>
-        <strong>{{ health?.service || '—' }}</strong>
-      </div>
-      <div class="stat-card glass-panel">
-        <span class="stat-label">最近检测</span>
-        <strong class="stat-sm">{{ lastCheckedAt || '—' }}</strong>
       </div>
     </section>
 
@@ -116,7 +92,7 @@ onUnmounted(() => {
 .home {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: var(--eq-section-gap, 24px);
 }
 
 .hero {
@@ -180,34 +156,6 @@ onUnmounted(() => {
 
 .status-pill.disconnected .status-dot {
   background: #ef4444;
-}
-
-.stats-row {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-}
-
-.stat-card {
-  padding: 18px 20px;
-  border-radius: var(--eq-radius-md);
-}
-
-.stat-label {
-  display: block;
-  font-size: 12px;
-  color: var(--eq-text-muted);
-  margin-bottom: 6px;
-}
-
-.stat-card strong {
-  font-size: 18px;
-  color: var(--eq-text);
-}
-
-.stat-sm {
-  font-size: 13px !important;
-  font-weight: 500 !important;
 }
 
 .error-banner {
@@ -311,10 +259,6 @@ onUnmounted(() => {
 @media (max-width: 768px) {
   .hero {
     flex-direction: column;
-  }
-
-  .stats-row {
-    grid-template-columns: 1fr;
   }
 }
 </style>
