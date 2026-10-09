@@ -1,0 +1,52 @@
+[
+  {
+    "role": "anonymous",
+    "path": "/api/health",
+    "status": 200
+  },
+  {
+    "role": "anonymous",
+    "path": "/api/documents",
+    "status": 401
+  },
+  {
+    "role": "anonymous",
+    "path": "/api/qa/sessions",
+    "status": 401
+  },
+  {
+    "role": "anonymous",
+    "path": "/api/eval/sealed-test-set",
+    "status": 401
+  },
+  {
+    "role": "employee",
+    "path": "/api/documents",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/api/knowledge-bases",
+    "status": 403
+  },
+  {
+    "role": "employee",
+    "path": "/api/knowledge-bases/accessible",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/api/qa/admin/feedbacks",
+    "status": 403
+  },
+  {
+    "role": "employee",
+    "path": "/api/eval/sealed-test-set",
+    "status": 403
+  },
+  {
+    "role": "employee",
+    "path": "/api/documents/7f0b8389-13ff-4475-b536-905538fc5c41/chunks",
+    "status": 403
+  }
+]

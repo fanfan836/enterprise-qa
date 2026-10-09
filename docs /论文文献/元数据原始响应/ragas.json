@@ -1,0 +1,466 @@
+{
+  "id": "https://openalex.org/W4411630045",
+  "doi": "https://doi.org/10.18653/v1/2024.eacl-demo.16",
+  "title": "RAGAs: Automated Evaluation of Retrieval Augmented Generation",
+  "display_name": "RAGAs: Automated Evaluation of Retrieval Augmented Generation",
+  "publication_year": 2024,
+  "publication_date": "2024-01-01",
+  "ids": {
+    "openalex": "https://openalex.org/W4411630045",
+    "doi": "https://doi.org/10.18653/v1/2024.eacl-demo.16"
+  },
+  "language": "en",
+  "primary_location": {
+    "id": "doi:10.18653/v1/2024.eacl-demo.16",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.18653/v1/2024.eacl-demo.16",
+    "pdf_url": "https://aclanthology.org/2024.eacl-demo.16.pdf",
+    "source": null,
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics: System Demonstrations",
+    "raw_type": "proceedings-article"
+  },
+  "type": "conference-paper",
+  "indexed_in": [
+    "crossref"
+  ],
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://aclanthology.org/2024.eacl-demo.16.pdf",
+    "any_repository_has_fulltext": null
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": "https://openalex.org/A5111047576",
+        "display_name": "Shahul Es",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I79510175",
+          "display_name": "Cardiff University",
+          "ror": "https://ror.org/03kk7td41",
+          "country_code": "GB",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I79510175"
+          ]
+        }
+      ],
+      "countries": [
+        "GB"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Shahul Es",
+      "raw_affiliation_strings": [
+        "CardiffNLP , Cardiff University , United Kingdom ♢ AMPLYFI , United Kingdom"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "CardiffNLP , Cardiff University , United Kingdom ♢ AMPLYFI , United Kingdom",
+          "institution_ids": [
+            "https://openalex.org/I79510175"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5022920014",
+        "display_name": "Jithin James",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I79510175",
+          "display_name": "Cardiff University",
+          "ror": "https://ror.org/03kk7td41",
+          "country_code": "GB",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I79510175"
+          ]
+        }
+      ],
+      "countries": [
+        "GB"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Jithin James",
+      "raw_affiliation_strings": [
+        "CardiffNLP , Cardiff University , United Kingdom ♢ AMPLYFI , United Kingdom"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "CardiffNLP , Cardiff University , United Kingdom ♢ AMPLYFI , United Kingdom",
+          "institution_ids": [
+            "https://openalex.org/I79510175"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5002661723",
+        "display_name": "Luis Espinosa-Anke",
+        "orcid": "https://orcid.org/0000-0001-6830-9176",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-6830-9176"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Luis Espinosa Anke",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "last",
+      "author": {
+        "id": "https://openalex.org/A5052196540",
+        "display_name": "Steven Schockaert",
+        "orcid": "https://orcid.org/0000-0002-9256-2881",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-9256-2881"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I79510175",
+          "display_name": "Cardiff University",
+          "ror": "https://ror.org/03kk7td41",
+          "country_code": "GB",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I79510175"
+          ]
+        }
+      ],
+      "countries": [
+        "GB"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Steven Schockaert",
+      "raw_affiliation_strings": [
+        "CardiffNLP , Cardiff University , United Kingdom ♢ AMPLYFI , United Kingdom"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "CardiffNLP , Cardiff University , United Kingdom ♢ AMPLYFI , United Kingdom",
+          "institution_ids": [
+            "https://openalex.org/I79510175"
+          ]
+        }
+      ]
+    }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 165.5008,
+  "has_fulltext": true,
+  "cited_by_count": 519,
+  "citation_normalized_percentile": {
+    "value": 0.99994615,
+    "is_in_top_1_percent": true,
+    "is_in_top_10_percent": true
+  },
+  "cited_by_percentile_year": {
+    "min": 98,
+    "max": 100
+  },
+  "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "150",
+    "last_page": "158"
+  },
+  "is_retracted": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T10028",
+    "display_name": "Topic Modeling",
+    "score": 0.8442000150680542,
+    "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T10028",
+      "display_name": "Topic Modeling",
+      "score": 0.8442000150680542,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1702",
+        "display_name": "Artificial Intelligence"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10286",
+      "display_name": "Information Retrieval and Search Behavior",
+      "score": 0.10180000215768814,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1710",
+        "display_name": "Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10181",
+      "display_name": "Natural Language Processing Techniques",
+      "score": 0.032999999821186066,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1702",
+        "display_name": "Artificial Intelligence"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/retrieval-augmented-generation",
+      "display_name": "retrieval-augmented generation",
+      "score": 0.9860000014305115
+    },
+    {
+      "id": "https://openalex.org/keywords/rag-evaluation",
+      "display_name": "RAG evaluation",
+      "score": 0.7369999885559082
+    },
+    {
+      "id": "https://openalex.org/keywords/automated-assessment",
+      "display_name": "automated assessment",
+      "score": 0.8700000047683716
+    },
+    {
+      "id": "https://openalex.org/keywords/large-language-models",
+      "display_name": "large language models",
+      "score": 0.781000018119812
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.6843184232711792
+    },
+    {
+      "id": "https://openalex.org/C23123220",
+      "wikidata": "https://www.wikidata.org/wiki/Q816826",
+      "display_name": "Information retrieval",
+      "level": 1,
+      "score": 0.5160281658172607
+    },
+    {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.4604294002056122
+    }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+    {
+      "id": "doi:10.18653/v1/2024.eacl-demo.16",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.18653/v1/2024.eacl-demo.16",
+      "pdf_url": "https://aclanthology.org/2024.eacl-demo.16.pdf",
+      "source": null,
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics: System Demonstrations",
+      "raw_type": "proceedings-article"
+    }
+  ],
+  "best_oa_location": {
+    "id": "doi:10.18653/v1/2024.eacl-demo.16",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.18653/v1/2024.eacl-demo.16",
+    "pdf_url": "https://aclanthology.org/2024.eacl-demo.16.pdf",
+    "source": null,
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics: System Demonstrations",
+    "raw_type": "proceedings-article"
+  },
+  "sustainable_development_goals": [],
+  "sustainable_development_goals_aurora": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+  },
+  "content_urls": {
+    "pdf": "https://content.openalex.org/works/W4411630045.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W4411630045.grobid-xml"
+  },
+  "referenced_works_count": 0,
+  "referenced_works": [],
+  "related_works": [
+    "https://openalex.org/W4391375266",
+    "https://openalex.org/W2899084033",
+    "https://openalex.org/W2748952813",
+    "https://openalex.org/W2390279801",
+    "https://openalex.org/W4391913857",
+    "https://openalex.org/W2358668433",
+    "https://openalex.org/W4396701345",
+    "https://openalex.org/W2376932109",
+    "https://openalex.org/W2001405890",
+    "https://openalex.org/W4396696052"
+  ],
+  "abstract_inverted_index": {
+    "Shahul": [
+      0
+    ],
+    "Es,": [
+      1
+    ],
+    "Jithin": [
+      2
+    ],
+    "James,": [
+      3
+    ],
+    "Luis": [
+      4
+    ],
+    "Espinosa": [
+      5
+    ],
+    "Anke,": [
+      6
+    ],
+    "Steven": [
+      7
+    ],
+    "Schockaert.": [
+      8
+    ],
+    "Proceedings": [
+      9
+    ],
+    "of": [
+      10,
+      14,
+      18
+    ],
+    "the": [
+      11,
+      15,
+      19
+    ],
+    "18th": [
+      12
+    ],
+    "Conference": [
+      13
+    ],
+    "European": [
+      16
+    ],
+    "Chapter": [
+      17
+    ],
+    "Association": [
+      20
+    ],
+    "for": [
+      21
+    ],
+    "Computational": [
+      22
+    ],
+    "Linguistics:": [
+      23
+    ],
+    "System": [
+      24
+    ],
+    "Demonstrations.": [
+      25
+    ],
+    "2024.": [
+      26
+    ]
+  },
+  "counts_by_year": [
+    {
+      "year": 2026,
+      "cited_by_count": 349
+    },
+    {
+      "year": 2025,
+      "cited_by_count": 164
+    },
+    {
+      "year": 2024,
+      "cited_by_count": 6
+    }
+  ],
+  "updated_date": "2026-10-08T09:06:37.294493",
+  "created_date": "2025-10-10T00:00:00"
+}

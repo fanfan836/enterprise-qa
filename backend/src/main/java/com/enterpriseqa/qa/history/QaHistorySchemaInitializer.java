@@ -60,6 +60,8 @@ public class QaHistorySchemaInitializer {
                 CREATE INDEX IF NOT EXISTS idx_qa_messages_session_created
                     ON qa_messages (session_id, created_at ASC)
                 """);
+        // 保留 null，旧记录不能被误判成“没有依赖的来源”。
+        jdbcTemplate.execute("ALTER TABLE qa_messages ADD COLUMN IF NOT EXISTS source_document_ids_json JSONB");
         log.info("qa history schema ready");
     }
 }

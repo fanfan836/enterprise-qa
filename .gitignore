@@ -1,3 +1,6 @@
+# 本地解压的个人资料（勿提交）
+.tmp-user-docs/
+
 # 环境变量与密钥
 .env
 .env.local
@@ -57,3 +60,11 @@ tmp/
 temp/
 *.tmp
 *.bak
+
+# Python 本地缓存
+__pycache__/
+*.py[cod]
+
+# 学校和往届同学提供的原始参考资料仅保留本地
+/docs /论文学校材料/原始附件/
+/docs /论文学校材料/范文解压/

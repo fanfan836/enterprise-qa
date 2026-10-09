@@ -261,10 +261,12 @@ class RagQaServiceTest {
         var response = ragQaService.ask(
                 record.getId(),
                 new AskRequest("那需要提交什么材料？", 3, "session-1"),
-                List.of(new ConversationTurn("出差回来几天内报销？", "10 个工作日内办理报销手续。[1]"))
+                List.of(new ConversationTurn("出差回来几天内报销？", "10 个工作日内办理报销手续。[1]", List.of("prior-source")))
         );
 
         assertThat(response.contextTurnCount()).isEqualTo(1);
+        assertThat(response.sourceDocumentIds()).containsExactly(record.getId(), "prior-source");
+        assertThat(response.candidates().get(0).documentId()).isEqualTo(record.getId());
         assertThat(response.grounded()).isTrue();
     }
 

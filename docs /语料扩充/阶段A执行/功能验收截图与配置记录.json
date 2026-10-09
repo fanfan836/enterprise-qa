@@ -1,0 +1,46 @@
+{
+  "saved_at": "2026-10-09T02:44:03.668071+08:00",
+  "git_head": "2a155037a42349845482c13c6f0950b308e5f88f",
+  "working_tree_modified": true,
+  "code_sha256": {
+    "backend/src/main/java/com/enterpriseqa/qa/QaScope.java": "c60a24b588021b9722487149834b867c27a6d2f10fd3e89a76328d705e0f26e1",
+    "backend/src/main/java/com/enterpriseqa/qa/QaWorkspaceController.java": "50defaae5840e84affb5b35e245f44bafa93df6ffc788fde4bb2465d7ee0695f",
+    "backend/src/main/java/com/enterpriseqa/qa/RagQaService.java": "1d4e89be4c5726e7e2b638d5c58353da17d0c13cc2ca225382700c4273fad06d",
+    "backend/src/main/java/com/enterpriseqa/qa/dto/AskRequest.java": "1d18865dd4eb60980b9a61bdbc913c668205187620f208a398367f004223ab3b",
+    "backend/src/main/java/com/enterpriseqa/qa/history/QaHistoryService.java": "a6dd6947b50d706623f6642c276555cb73937a307c9c7f1ad535e974c61db6c7",
+    "backend/src/main/java/com/enterpriseqa/knowledge/KnowledgeBaseAccessService.java": "4a928bd4306f817ab63be2a75a12af31a2069726a87150821bd17d06b5317064",
+    "backend/src/main/java/com/enterpriseqa/retrieval/ChunkRetrievalService.java": "76802c5ccdf774c5c9c158a69ad823971557efa5222af6f3b68ab855bf655b44",
+    "backend/src/main/java/com/enterpriseqa/document/repository/ChunkRepository.java": "ade91e6d9211dd42ca3a85672c800e53441a1cdc27b51763e5b257bf2be84fad",
+    "backend/src/main/java/com/enterpriseqa/document/repository/PgVectorChunkRepository.java": "e5e8ac4078a2acef1bdcfd9d7764218e8f1b1b741ee7968ce1277602ea8ed9e0",
+    "backend/src/main/java/com/enterpriseqa/common/GlobalExceptionHandler.java": "abc5062f17648f1608df71f0e6801caeda2ed583f904806b2768f0efbef99da1",
+    "backend/src/main/resources/application.yml": "09a0eddbedba08993eb253272b436985758cfcb3aab74373b31ebf6b7dd76d63",
+    "frontend/src/views/QaView.vue": "3936f0859fb0f41643fbcda71c4c921a79a97fedbf888bfffa055f3811aaf4ed",
+    "frontend/src/api/qa.ts": "71e7973c56ce6c46b5229a222746c20b6a75c2bc28e95c4590581e27353996a3"
+  },
+  "corpus_version": "corpus-A1",
+  "config_source": "backend/src/main/resources/application.yml",
+  "actual_index_snapshot": "docs /语料扩充/阶段A执行/运行元数据",
+  "shots": [
+    {
+      "path": "docs /语料扩充/阶段A执行/截图/A01_员工企业范围问答.jpg",
+      "sha256": "8e73dd3ec60801f2dcad2aef9ade9e1b25446f4510da983e6e9f3afd45c7509f",
+      "captured_file_mtime": "2026-10-09T02:42:34.310631+08:00",
+      "original_unmodified": true,
+      "purpose": "功能验收截图，企业范围与旧会话只读，非正式性能实验图"
+    },
+    {
+      "path": "docs /语料扩充/阶段A执行/截图/A02_旧范围会话只读.jpg",
+      "sha256": "fbfc2792e6bef2b4a4efcade0e83e81036b7b2cdac5cb6fe9fc6a50591c7ea27",
+      "captured_file_mtime": "2026-10-09T02:43:17.496219+08:00",
+      "original_unmodified": true,
+      "purpose": "功能验收截图，企业范围与旧会话只读，非正式性能实验图"
+    }
+  ],
+  "ui_checks": {
+    "employee_scope_name_visible": "新大洲制度库",
+    "real_question_answer_and_waiting_end": "passed",
+    "legacy_all_scope_history_input_enabled": false
+  },
+  "permission_changes": "none; existing grants retained",
+  "formal_performance_claims": false
+}

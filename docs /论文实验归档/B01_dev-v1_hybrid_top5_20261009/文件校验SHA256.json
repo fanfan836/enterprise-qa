@@ -1,0 +1,197 @@
+[
+  {
+    "path": "先看这里_截图清单.md",
+    "sha256": "7258f80380f13fd7280ebd1d1d43529eccff0ae367edcbc59e6bd59e40a2c46c",
+    "bytes": 3351
+  },
+  {
+    "path": "原始材料/PDF/23e93a40-ceff-4352-b42c-0af8fa9bd3ea.pdf",
+    "sha256": "8547568277ccdd558767dc5c71e98cd86a9bc191ec07a58a606d794cfd29ac8f",
+    "bytes": 800933
+  },
+  {
+    "path": "原始材料/PDF/5153ba53-8a00-49c7-80cf-fa27bfd385d9.pdf",
+    "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+    "bytes": 501653
+  },
+  {
+    "path": "原始材料/PDF/7f0b8389-13ff-4475-b536-905538fc5c41.pdf",
+    "sha256": "34e358f9a3e562c1267abb4fe83ac9b7ae87bdc05ed0a71db68c8ff70877d3ce",
+    "bytes": 612017
+  },
+  {
+    "path": "原始材料/PDF/9cff82e4-7a78-43df-a6e9-55086c51d083.pdf",
+    "sha256": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+    "bytes": 126179
+  },
+  {
+    "path": "原始材料/UI首轮界面原图.jpg",
+    "sha256": "43614e207fcf9ce1d88511827c5d99e06d71ced8fb7590fff3338d3369d18b08",
+    "bytes": 47941
+  },
+  {
+    "path": "原始材料/基线初审记录.md",
+    "sha256": "306e6551896cfb538fd33513cc48ce939edc02f9fc9de94205b93d3d74c06e1f",
+    "bytes": 4810
+  },
+  {
+    "path": "原始材料/实验结果.json",
+    "sha256": "eb527d09d149b80aaab6199822c4399f8c5db848fca59b1882fa8876669cdcf5",
+    "bytes": 220981
+  },
+  {
+    "path": "原始材料/实验配置.json",
+    "sha256": "4663e9034c4172da123731f0ce928afc0554cd983db10efefc7c9b344b0603a1",
+    "bytes": 3466
+  },
+  {
+    "path": "原始材料/开发集.json",
+    "sha256": "12fb3639511e897bb899ae4648ca9844ad2c70c12beb76809aee0fd524e5c3aa",
+    "bytes": 27006
+  },
+  {
+    "path": "原始材料/当前相关源码快照.zip",
+    "sha256": "327f6c2de570762dc44ec7691cba6b0e0658704e6502cda2e31f9c2e6ba72cc9",
+    "bytes": 216357
+  },
+  {
+    "path": "原始材料/文档元数据/23e93a40-ceff-4352-b42c-0af8fa9bd3ea.json",
+    "sha256": "f3e0e21228b8630f521846fa4fe888f195158668f9f3d0ea2ecd0f91c077306d",
+    "bytes": 130513
+  },
+  {
+    "path": "原始材料/文档元数据/5153ba53-8a00-49c7-80cf-fa27bfd385d9.json",
+    "sha256": "266c481ea908fd82f4037c8c4cf3905279b0420a9846033e7df4d8bf4f39b787",
+    "bytes": 178967
+  },
+  {
+    "path": "原始材料/文档元数据/7f0b8389-13ff-4475-b536-905538fc5c41.json",
+    "sha256": "ea8757c333ebe5cb7906a207b95cb8997628409a0b3da1e0a384cd1da0815ea7",
+    "bytes": 213432
+  },
+  {
+    "path": "原始材料/文档元数据/9cff82e4-7a78-43df-a6e9-55086c51d083.json",
+    "sha256": "f2ff8a5ce109bf21312f3be6402c176bb0a53fb84734b1842b4f0b1b085ac957",
+    "bytes": 18369
+  },
+  {
+    "path": "原始材料/相关代码改动.patch",
+    "sha256": "c9ac8615e6ecfb740c668ec183e81ad3555f2c1f2ba036ff9aad69dfd6af8c0c",
+    "bytes": 66503
+  },
+  {
+    "path": "图注与核对说明.md",
+    "sha256": "38a652603460faf79a54422ce8bc79f4012d1d278abc745acd31615207b8810b",
+    "bytes": 3575
+  },
+  {
+    "path": "展示/00_首轮系统界面存档.html",
+    "sha256": "fc97d03b88e2df33e4177e09607ec38a2bc1931b11c98aea58e31415e7609704",
+    "bytes": 4254
+  },
+  {
+    "path": "展示/01_开发集基线指标汇总.html",
+    "sha256": "0e1989c2ed896619cd011e1ecdec7862bcb0dbc39fdb2fa9194096a365edf2d1",
+    "bytes": 5519
+  },
+  {
+    "path": "展示/02_审计通知的时间单位错误.html",
+    "sha256": "94c0334a1b9cea78a335102c1e93f0b2a4bc44ba00988a6f3b9d4f6671795f5b",
+    "bytes": 5524
+  },
+  {
+    "path": "展示/03_卧铺补助的适用条件串用.html",
+    "sha256": "2a4f300ce512fecf6dd58e0b53c62f12be956ff5fa2e84bbd89912495917c551",
+    "bytes": 6765
+  },
+  {
+    "path": "展示/04_回答与引用条款偏移.html",
+    "sha256": "eb69b88ed5d29f2263b59541e2fa3a147c1d11e0fec1c02c4767056a9e36d1ec",
+    "bytes": 6557
+  },
+  {
+    "path": "展示/05_跨页条款的引用不完整.html",
+    "sha256": "84ae3112b20b17caac27779b5e68218d4fb62cb4d6b4cbd0ae010a8d8f975b10",
+    "bytes": 6767
+  },
+  {
+    "path": "展示/assets/UI首轮界面原图.jpg",
+    "sha256": "43614e207fcf9ce1d88511827c5d99e06d71ced8fb7590fff3338d3369d18b08",
+    "bytes": 47941
+  },
+  {
+    "path": "展示/assets/原文页/PDF_员工制度_070.png",
+    "sha256": "ba1788e4b74bc9e6ea3573a6307173ae126f7dfe6f0ce82df07adfe2fcab6ae7",
+    "bytes": 508214
+  },
+  {
+    "path": "展示/assets/原文页/PDF_员工制度_071.png",
+    "sha256": "84e679f6331213fdcefa45c0c41d88cddd78d2ded4c4e2d859dfe2ed7e8a5353",
+    "bytes": 572094
+  },
+  {
+    "path": "展示/assets/原文页/PDF_审计_004.png",
+    "sha256": "a65f1082b567512101ef7046ed14e5e07a756331405d1e49b5c686de073928fc",
+    "bytes": 581671
+  },
+  {
+    "path": "展示/assets/原文页/PDF_审计_005.png",
+    "sha256": "a38886a2b11a930ceaa3a62322f7f3be9d3e420ffc5d0d5358ea3cfcee4b2fa5",
+    "bytes": 644392
+  },
+  {
+    "path": "展示/assets/原文页/PDF_审计_007.png",
+    "sha256": "36f563a357ea1d1d44492dbdf09de95f69cab7d986d550d26080ff629f161b5a",
+    "bytes": 618020
+  },
+  {
+    "path": "展示/assets/原文页/PDF_差旅_032.png",
+    "sha256": "3053d7bc30f91bf3eb5e032287a28499c9f3d5696e9b6c469afabd2b1eaac2fb",
+    "bytes": 611095
+  },
+  {
+    "path": "展示/index.html",
+    "sha256": "c2a9c2fad9a5b96ecedebd98ae3ca52d2f0a1d5f70d082b7c0151eeef4f50661",
+    "bytes": 5704
+  },
+  {
+    "path": "归档清单.json",
+    "sha256": "914dc24545b598f9a81099141ecf001656d496669367668293b7bf7b24692313",
+    "bytes": 14590
+  },
+  {
+    "path": "截图/B01-00.jpg",
+    "sha256": "8c304e3b74714ea67356c7591399d5e40a6e0efb26b989bd5ce00bad68a5f41e",
+    "bytes": 94824
+  },
+  {
+    "path": "截图/B01-01.jpg",
+    "sha256": "2951bf3ece2f95688271075a2ac8cb610c731abb0185ed3fd54447d230a93417",
+    "bytes": 105806
+  },
+  {
+    "path": "截图/B01-02.jpg",
+    "sha256": "2633666fd6c390943895754bf35cb62bedb846b92cf4a5b66a1a2f871996eabb",
+    "bytes": 117042
+  },
+  {
+    "path": "截图/B01-03.jpg",
+    "sha256": "30456cb6ae7439ed84f3765006e59ebd4b61c4ca6ede55ea738c0c3612d2b858",
+    "bytes": 184474
+  },
+  {
+    "path": "截图/B01-04.jpg",
+    "sha256": "df19060f530b87648d2a93339505cc27752700ca617f92a5bb2c6ccdbb77ce42",
+    "bytes": 170227
+  },
+  {
+    "path": "截图/B01-05.jpg",
+    "sha256": "d41128fe2ba4229001205452e8447a5348ebf2ba5799f6533242a386c39a7e22",
+    "bytes": 179719
+  },
+  {
+    "path": "浏览器截图记录.json",
+    "sha256": "52b2cb60b850fbb602b5eff774be7d03c12bfca60e41cbbf36a7bca5b4e7f841",
+    "bytes": 1245
+  }
+]

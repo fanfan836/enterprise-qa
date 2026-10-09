@@ -3,6 +3,8 @@ package com.enterpriseqa.eval;
 import com.enterpriseqa.eval.dto.EvalBatchRequest;
 import com.enterpriseqa.eval.dto.EvalBatchResponse;
 import com.enterpriseqa.knowledge.KnowledgeBaseAccessService;
+import jakarta.validation.Valid;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
@@ -33,23 +35,25 @@ public class EvalController {
     @GetMapping("/sealed-test-set")
     public Map<String, Object> describeTestSet() {
         accessService.requireAdmin();
-        var loaded = testSetLoader.load();
+        return describe("sealed-v1");
+    }
+
+    @GetMapping("/test-sets/{setId}")
+    public Map<String, Object> describe(@PathVariable String setId) {
+        accessService.requireAdmin();
+        var loaded = testSetLoader.load(setId);
         return Map.of(
                 "version", loaded.version(),
                 "documentId", loaded.documentId(),
                 "caseCount", loaded.cases().size(),
-                "cases", loaded.cases().stream()
-                        .map(c -> Map.of(
-                                "id", c.id(),
-                                "category", c.category(),
-                                "question", c.question()
-                        ))
-                        .toList()
+                "split", loaded.split(),
+                "description", loaded.description(),
+                "cases", loaded.cases()
         );
     }
 
     @PostMapping("/run")
-    public EvalBatchResponse run(@RequestBody(required = false) EvalBatchRequest request) {
+    public EvalBatchResponse run(@Valid @RequestBody(required = false) EvalBatchRequest request) {
         accessService.requireAdmin();
         EvalBatchRequest effective = request == null ? new EvalBatchRequest(null, null) : request;
         return evalBatchService.runSealedSet(effective);

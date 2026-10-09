@@ -1,0 +1,1178 @@
+{
+  "schema_version": "second-batch-source-candidates-v1",
+  "snapshot_at": "2026-10-09T02:33:54.419964+08:00",
+  "search_cutoff_date": "2026-10-09",
+  "description": "第二批官方完整制度正文候选。划分候选在编题前登记；仅下载和核验，不代表入库、冻结测试集或实验结果。",
+  "summary": {
+    "selected_complete_pdfs": 12,
+    "main_candidates": 11,
+    "historical_separate_reserve": 1,
+    "original_physical_pages": 472,
+    "proposed_selected_pages": 145,
+    "main_selected_pages": 140,
+    "same_company_new_document_holdout_candidates": 7,
+    "new_company_holdout_main_documents": 4,
+    "new_company_holdout_main_groups": [
+      "SEC_300778",
+      "SEC_600323"
+    ],
+    "historical_new_company_group": "SEC_600322",
+    "sha256_duplicates_with_first_batch": 0,
+    "exact_cninfo_announcement_matches": 9,
+    "official_pdf_and_board_resolution_crosschecked_without_title_lookup_match": 3,
+    "candidate_pdf_visual_pages_checked": 30,
+    "support_pdf_visual_pages_checked": 4,
+    "runtime_imported_count": 0,
+    "questions_created_count": 0
+  },
+  "split_protocol": {
+    "state": "candidate_not_frozen",
+    "first_batch_development_sources": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07"
+    ],
+    "protected_first_batch_company_holdout": "C08 北京中科三环高技术股份有限公司",
+    "c08_used_for_questions_or_tuning": false,
+    "same_company_document_holdout_rule": "先检测与开发文档的模板/语义及证据条款近重复，按共享证据组划分；检测完成前不得称为独立测试文档。",
+    "new_company_holdout_rule": "新城市、瀚蓝按公司身份整体留出；瀚蓝三份不可一部分开发、一部分测试。公司更名不是新公司。",
+    "historical_cohort_rule": "天房2017版仅作独立历史备选，不自动加入主测试集，不宣称2026现行。",
+    "before_annotation_required": [
+      "定稿具体选页并冻结PDF哈希",
+      "完成公司身份与版本归并",
+      "完成跨文档证据条款近重复分组",
+      "确认每类题型与主题覆盖和最小证据",
+      "冻结划分后再编题；答案及测试结果不得参与调参"
+    ]
+  },
+  "coverage_gap_note": "新增公开人事全文为瀚蓝6页；详细培训流程仅找到天房2017年历史样本。未核验到满足本轮条件的额外通用员工差旅全文，不能宣称差旅主题已充分匹配。7份同公司候选中子公司/内控配套为中优先级，最终可能因模板近重复筛掉，12只是来源候选数。",
+  "method": {
+    "source_domains": [
+      "static.cninfo.com.cn",
+      "www.cninfo.com.cn"
+    ],
+    "official_title_query_route": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+    "route_discovery": "由巨潮公开搜索网页加载的search_new.js实际使用路由确认",
+    "query_fields": [
+      "searchkey",
+      "sdate",
+      "edate",
+      "isfulltext=false",
+      "sortName=pubdate",
+      "sortType=desc",
+      "pageNum",
+      "pageSize",
+      "type"
+    ],
+    "pdf_validation": [
+      "HTTP下载为PDF",
+      "pypdf完整页数及正文抽取",
+      "原PDF SHA256",
+      "指定页渲染与视觉复核",
+      "文件首尾与版本/生效条款检查"
+    ],
+    "limitations": [
+      "SHA相异不能证明语义或模板相异",
+      "指定页抽查不能替代后续全部证据标注质量审查",
+      "仅确认披露的研究版本，未宣称全部现行有效",
+      "PDF内部Title可能过期或错误，正文/封面及官方公告优先"
+    ]
+  },
+  "supporting_disclosures_not_corpus_documents": [
+    {
+      "name": "北大荒_董事会决议_20260828",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225523349.PDF",
+      "local_pdf": "docs /语料扩充/第二批来源原始响应/佐证公告/北大荒_董事会决议_20260828.pdf",
+      "sha256": "a208985215056cfd5669ec65ce5b8e2c2448900fc9e619030fa27659c08d5ee9",
+      "pages": 2,
+      "hit_pages": [
+        1
+      ]
+    },
+    {
+      "name": "惠程科技_董事会决议_20250830",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224628431.PDF",
+      "local_pdf": "docs /语料扩充/第二批来源原始响应/佐证公告/惠程科技_董事会决议_20250830.pdf",
+      "sha256": "168a93081780f4bb633fcc120f07c0c1cbcbc8e888a9b05632aef4d3f398dc7d",
+      "pages": 6,
+      "hit_pages": [
+        1,
+        4
+      ]
+    },
+    {
+      "name": "绿发电力_制度名称调整公告_20260808",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-08/1225464122.PDF",
+      "local_pdf": "docs /语料扩充/第二批来源原始响应/佐证公告/绿发电力_制度名称调整公告_20260808.pdf",
+      "sha256": "a6ef3f60aa1144e32543e0280fdf53179786f98d7717984e51d5d65431165fcf",
+      "pages": 74,
+      "hit_pages": [
+        2,
+        61
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "candidate_id": "S2-01",
+      "company_name_in_source": "黑龙江北大荒农业股份有限公司",
+      "company_short": "北大荒",
+      "security_code": "600598",
+      "company_identity_group": "SEC_600598",
+      "company_aliases": [],
+      "related_first_batch_ids": [
+        "C05"
+      ],
+      "canonical_title_from_body": "财务管理制度",
+      "pdf_internal_title_untrusted": null,
+      "document_version_label": "2026年8月修订",
+      "disclosure_date": "2026-08-28",
+      "date_basis": "巨潮官方披露PDF路径；9份另有巨潮公告标题接口精确adjunctUrl匹配。惠程3份由官方PDF及同日董事会决议交叉核验。",
+      "approval_date": "2026-08-27",
+      "document_signature_date": null,
+      "effective_date": null,
+      "effective_date_basis": "具体生效日未独立核验",
+      "effective_rule": "第八十三条：自发布之日起执行；2023年旧制度同时废止。",
+      "date_note": "2026-08-27董事会通过；披露日2026-08-28；公司内部发布执行日未独立核验，不将披露日自动当作生效日。",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225523352.PDF",
+      "local_pdf": "docs /语料扩充/第二批候选PDF/S2-01_北大荒_财务管理制度_20260828.pdf",
+      "sha256": "55ed564aabd3e978fce61dce0ebb16bdf18aa96b078135b4bdd016075161f38f",
+      "size_bytes": 224399,
+      "original_physical_pages": 19,
+      "pdf_text_pages": 19,
+      "downloaded_complete_pdf": true,
+      "proposed_physical_page_ranges": [
+        [
+          1,
+          19
+        ]
+      ],
+      "proposed_selected_page_count": 19,
+      "printed_page_labels_for_selected_range": "1–19",
+      "page_number_convention": "physical_1_based_in_original_pdf",
+      "topics": [
+        "财务岗位与交接",
+        "现金及资金管理",
+        "存货与固定资产",
+        "成本费用",
+        "预算与财务报告"
+      ],
+      "priority": "high",
+      "candidate_data_split": "same_company_document_holdout_candidate",
+      "candidate_data_split_label": "同公司新文档留出候选",
+      "split_frozen": false,
+      "question_count_created": 0,
+      "answer_annotations_created": 0,
+      "allowed_for_parameter_tuning": false,
+      "runtime_imported": false,
+      "status": "verified_source_candidate_not_imported",
+      "duplicate_screen": {
+        "sha256_duplicate_in_first_batch": false,
+        "sha256_duplicate_in_second_batch": false,
+        "semantic_or_evidence_clause_overlap_check": "pending_before_split_freeze_or_question_annotation"
+      },
+      "visual_qa_physical_pages": [
+        1,
+        19
+      ],
+      "visual_qa_scope": "定点抽查标题/首末正文/选页边界及特殊版式；不是全PDF逐页视觉审阅。",
+      "quality_notes": [
+        "已用2026年新版替代检索中先发现的2023年版。",
+        "可支持费用、预算及资产控制；不是细化差旅补贴标准的专门办法。"
+      ],
+      "supporting_official_disclosures": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225523349.PDF",
+          "physical_pages": [
+            1
+          ],
+          "purpose": "董事会召开及修订财务管理制度通过日期"
+        }
+      ],
+      "announcement_lookup": {
+        "query_url": "https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=%E5%8C%97%E5%A4%A7%E8%8D%92+%E8%B4%A2%E5%8A%A1%E7%AE%A1%E7%90%86%E5%88%B6%E5%BA%A6&sdate=2020-01-01&edate=2026-10-09&isfulltext=false&sortName=pubdate&sortType=desc&pageNum=1&pageSize=50&type=",
+        "query_key": "北大荒 财务管理制度",
+        "raw_path": "docs /语料扩充/第二批来源原始响应/S2-01_巨潮标题查询.json",
+        "sha256": "eb597aa2304b2852b4f6301f1478f833ba0dcaf3eedc8673963a4fae53938053",
+        "matched": true,
+        "returned_total": 2,
+        "exact_matched_announcement": {
+          "secCode": "600598",
+          "secName": "北大荒",
+          "announcementId": "1225523352",
+          "announcementTime": 1787846400000,
+          "adjunctUrl": "finalpage/2026-08-28/1225523352.PDF",
+          "announcementTitle": "北大荒：黑龙江北大荒农业股份有限公司财务管理制度"
+        }
+      },
+      "superseded_prior_candidate_not_counted": {
+        "official_url": "https://static.cninfo.com.cn/finalpage/2023-08-29/1217678190.PDF",
+        "disclosure_date": "2023-08-29",
+        "sha256": "60d5760eaa6085ca50e514ef20e24019a0c3a088e99629291f7f4a151059d181",
+        "pages": 10,
+        "local_pdf": "docs /语料扩充/第二批候选PDF/历史旧版备查/S2-01_北大荒_财务管理制度_20230829.pdf",
+        "candidate_counted": false
+      }
+    },
+    {
+      "candidate_id": "S2-02",
+      "company_name_in_source": "重庆惠程信息科技股份有限公司",
+      "company_short": "惠程科技",
+      "security_code": "002168",
+      "company_identity_group": "SEC_002168",
+      "company_aliases": [],
+      "related_first_batch_ids": [
+        "C07"
+      ],
+      "canonical_title_from_body": "内部审计制度（2025年8月修订）",
+      "pdf_internal_title_untrusted": "内部审计制度（2022年8月）",
+      "document_version_label": "2025年8月修订",
+      "disclosure_date": "2025-08-30",
+      "date_basis": "巨潮官方披露PDF路径；9份另有巨潮公告标题接口精确adjunctUrl匹配。惠程3份由官方PDF及同日董事会决议交叉核验。",
+      "approval_date": "2025-08-28",
+      "document_signature_date": null,
+      "effective_date": "2025-08-28",
+      "effective_date_basis": "正文生效条件与已核验董事会日期合并",
+      "effective_rule": "第四十六条：自董事会审议通过后生效，修改时亦同。",
+      "date_note": "依据董事会决议的通过日期与正文生效条件合并确定；不是由2025-08-30披露日推定。",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224628434.PDF",
+      "local_pdf": "docs /语料扩充/第二批候选PDF/S2-02_惠程科技_内部审计制度_20250830.pdf",
+      "sha256": "26afc424609fbbdfb0e2c87a88e067e451dbab305ffc745b902bef246f30fceb",
+      "size_bytes": 177308,
+      "original_physical_pages": 9,
+      "pdf_text_pages": 9,
+      "downloaded_complete_pdf": true,
+      "proposed_physical_page_ranges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "proposed_selected_page_count": 9,
+      "printed_page_labels_for_selected_range": "1–9",
+      "page_number_convention": "physical_1_based_in_original_pdf",
+      "topics": [
+        "审计职责与独立性",
+        "审计证据与工作底稿",
+        "审计范围",
+        "整改与责任"
+      ],
+      "priority": "high",
+      "candidate_data_split": "same_company_document_holdout_candidate",
+      "candidate_data_split_label": "同公司新文档留出候选",
+      "split_frozen": false,
+      "question_count_created": 0,
+      "answer_annotations_created": 0,
+      "allowed_for_parameter_tuning": false,
+      "runtime_imported": false,
+      "status": "verified_source_candidate_not_imported",
+      "duplicate_screen": {
+        "sha256_duplicate_in_first_batch": false,
+        "sha256_duplicate_in_second_batch": false,
+        "semantic_or_evidence_clause_overlap_check": "pending_before_split_freeze_or_question_annotation"
+      },
+      "visual_qa_physical_pages": [
+        1
+      ],
+      "visual_qa_scope": "定点抽查标题/首末正文/选页边界及特殊版式；不是全PDF逐页视觉审阅。",
+      "quality_notes": [
+        "PDF内部Title仍写2022年8月；封面/正文写2025年8月修订，采用正文版本。",
+        "本轮指定关键词的巨潮标题查询未返回此PDF；官方PDF及同日董事会决议已交叉核验。"
+      ],
+      "supporting_official_disclosures": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224628431.PDF",
+          "physical_pages": [
+            1,
+            4
+          ],
+          "purpose": "2025-08-28会议及议案3.27通过"
+        }
+      ],
+      "announcement_lookup": {
+        "query_url": "https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=%E6%83%A0%E7%A8%8B%E7%A7%91%E6%8A%80+%E5%86%85%E9%83%A8%E5%AE%A1%E8%AE%A1%E5%88%B6%E5%BA%A6&sdate=2025-08-30&edate=2025-08-30&isfulltext=false&sortName=pubdate&sortType=desc&pageNum=1&pageSize=50&type=",
+        "query_key": "惠程科技 内部审计制度",
+        "raw_path": "docs /语料扩充/第二批来源原始响应/S2-02_巨潮标题查询.json",
+        "sha256": "c2a890bbf3a6a53ab02ddc6c1794bf1c72ba45799fe9f59dcc5ba2cc18467114",
+        "matched": false,
+        "returned_total": 0
+      }
+    },
+    {
+      "candidate_id": "S2-03",
+      "company_name_in_source": "重庆惠程信息科技股份有限公司",
+      "company_short": "惠程科技",
+      "security_code": "002168",
+      "company_identity_group": "SEC_002168",
+      "company_aliases": [],
+      "related_first_batch_ids": [
+        "C07"
+      ],
+      "canonical_title_from_body": "印章管理制度（2025年8月修订）",
+      "pdf_internal_title_untrusted": "印章管理制度(2024年4月)",
+      "document_version_label": "2025年8月修订",
+      "disclosure_date": "2025-08-30",
+      "date_basis": "巨潮官方披露PDF路径；9份另有巨潮公告标题接口精确adjunctUrl匹配。惠程3份由官方PDF及同日董事会决议交叉核验。",
+      "approval_date": "2025-08-28",
+      "document_signature_date": null,
+      "effective_date": "2025-08-28",
+      "effective_date_basis": "正文生效条件与已核验董事会日期合并",
+      "effective_rule": "第二十七条：自公司董事会审议通过后实施。",
+      "date_note": "董事会决议议案3.32通过日期与正文生效条件合并确定；物理第5页署名、第6页空白移交单仍在原PDF中保留。",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224628440.PDF",
+      "local_pdf": "docs /语料扩充/第二批候选PDF/S2-03_惠程科技_印章管理制度_20250830.pdf",
+      "sha256": "5bf17f9dfd5a52a41249938dd6895eb1370660a7c8ee5e7f5af85a888674e9ad",
+      "size_bytes": 144867,
+      "original_physical_pages": 6,
+      "pdf_text_pages": 6,
+      "downloaded_complete_pdf": true,
+      "proposed_physical_page_ranges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "proposed_selected_page_count": 4,
+      "printed_page_labels_for_selected_range": "1–4",
+      "page_number_convention": "physical_1_based_in_original_pdf",
+      "topics": [
+        "印章保管",
+        "用印审批",
+        "合同专用章",
+        "借用移交与归还",
+        "财务印鉴"
+      ],
+      "priority": "high",
+      "candidate_data_split": "same_company_document_holdout_candidate",
+      "candidate_data_split_label": "同公司新文档留出候选",
+      "split_frozen": false,
+      "question_count_created": 0,
+      "answer_annotations_created": 0,
+      "allowed_for_parameter_tuning": false,
+      "runtime_imported": false,
+      "status": "verified_source_candidate_not_imported",
+      "duplicate_screen": {
+        "sha256_duplicate_in_first_batch": false,
+        "sha256_duplicate_in_second_batch": false,
+        "semantic_or_evidence_clause_overlap_check": "pending_before_split_freeze_or_question_annotation"
+      },
+      "visual_qa_physical_pages": [
+        4,
+        6
+      ],
+      "visual_qa_scope": "定点抽查标题/首末正文/选页边界及特殊版式；不是全PDF逐页视觉审阅。",
+      "quality_notes": [
+        "PDF内部Title仍写2024年4月；正文写2025年8月修订。",
+        "候选索引不纳入署名页和空白填表页；如后续研究附件表单，应另行批准范围并重新核验。",
+        "本轮指定关键词的巨潮标题查询未返回此PDF；官方PDF及董事会决议已核验。"
+      ],
+      "supporting_official_disclosures": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224628431.PDF",
+          "physical_pages": [
+            1,
+            4
+          ],
+          "purpose": "2025-08-28会议及议案3.32通过"
+        }
+      ],
+      "announcement_lookup": {
+        "query_url": "https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=%E6%83%A0%E7%A8%8B%E7%A7%91%E6%8A%80+%E5%8D%B0%E7%AB%A0%E7%AE%A1%E7%90%86%E5%88%B6%E5%BA%A6&sdate=2025-08-30&edate=2025-08-30&isfulltext=false&sortName=pubdate&sortType=desc&pageNum=1&pageSize=50&type=",
+        "query_key": "惠程科技 印章管理制度",
+        "raw_path": "docs /语料扩充/第二批来源原始响应/S2-03_巨潮标题查询.json",
+        "sha256": "c2a890bbf3a6a53ab02ddc6c1794bf1c72ba45799fe9f59dcc5ba2cc18467114",
+        "matched": false,
+        "returned_total": 0
+      }
+    },
+    {
+      "candidate_id": "S2-04",
+      "company_name_in_source": "重庆惠程信息科技股份有限公司",
+      "company_short": "惠程科技",
+      "security_code": "002168",
+      "company_identity_group": "SEC_002168",
+      "company_aliases": [],
+      "related_first_batch_ids": [
+        "C07"
+      ],
+      "canonical_title_from_body": "内部控制制度（2025年8月）",
+      "pdf_internal_title_untrusted": "内部控制制度（2022年8月）",
+      "document_version_label": "2025年8月",
+      "disclosure_date": "2025-08-30",
+      "date_basis": "巨潮官方披露PDF路径；9份另有巨潮公告标题接口精确adjunctUrl匹配。惠程3份由官方PDF及同日董事会决议交叉核验。",
+      "approval_date": "2025-08-28",
+      "document_signature_date": null,
+      "effective_date": "2025-08-28",
+      "effective_date_basis": "正文生效条件与已核验董事会日期合并",
+      "effective_rule": "第七十七条：自董事会审议通过之日起生效。",
+      "date_note": "董事会决议议案3.26通过日期与正文生效条件合并确定；物理第1页封面、第2页目录不列入拟索引。",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224628433.PDF",
+      "local_pdf": "docs /语料扩充/第二批候选PDF/S2-04_惠程科技_内部控制制度_20250830.pdf",
+      "sha256": "23ea6e76a5a8f4316841472811dceb3ee19faf7979b97d48b1b18862b5ba597c",
+      "size_bytes": 210727,
+      "original_physical_pages": 15,
+      "pdf_text_pages": 15,
+      "downloaded_complete_pdf": true,
+      "proposed_physical_page_ranges": [
+        [
+          3,
+          15
+        ]
+      ],
+      "proposed_selected_page_count": 13,
+      "printed_page_labels_for_selected_range": "1–13",
+      "page_number_convention": "physical_1_based_in_original_pdf",
+      "topics": [
+        "岗位与职责分离",
+        "子公司管理",
+        "经营与采购风险控制",
+        "内部监督"
+      ],
+      "priority": "medium",
+      "candidate_data_split": "same_company_document_holdout_candidate",
+      "candidate_data_split_label": "同公司新文档留出候选",
+      "split_frozen": false,
+      "question_count_created": 0,
+      "answer_annotations_created": 0,
+      "allowed_for_parameter_tuning": false,
+      "runtime_imported": false,
+      "status": "verified_source_candidate_not_imported",
+      "duplicate_screen": {
+        "sha256_duplicate_in_first_batch": false,
+        "sha256_duplicate_in_second_batch": false,
+        "semantic_or_evidence_clause_overlap_check": "pending_before_split_freeze_or_question_annotation"
+      },
+      "visual_qa_physical_pages": [
+        3,
+        15
+      ],
+      "visual_qa_scope": "定点抽查标题/首末正文/选页边界及特殊版式；不是全PDF逐页视觉审阅。",
+      "quality_notes": [
+        "这是完整制度正文，非年度内部控制评价报告。",
+        "PDF内部Title仍写2022年8月；封面写2025年8月。",
+        "包含治理内容，保留理由是其业务内控及子公司配套内容；不将纯董事条款作为主要员工问答目标。",
+        "本轮指定关键词的巨潮标题查询未返回此PDF；官方PDF及董事会决议已核验。"
+      ],
+      "supporting_official_disclosures": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224628431.PDF",
+          "physical_pages": [
+            1,
+            4
+          ],
+          "purpose": "2025-08-28会议及议案3.26通过"
+        }
+      ],
+      "announcement_lookup": {
+        "query_url": "https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=%E6%83%A0%E7%A8%8B%E7%A7%91%E6%8A%80+%E5%86%85%E9%83%A8%E6%8E%A7%E5%88%B6%E5%88%B6%E5%BA%A6&sdate=2025-08-30&edate=2025-08-30&isfulltext=false&sortName=pubdate&sortType=desc&pageNum=1&pageSize=50&type=",
+        "query_key": "惠程科技 内部控制制度",
+        "raw_path": "docs /语料扩充/第二批来源原始响应/S2-04_巨潮标题查询.json",
+        "sha256": "c2a890bbf3a6a53ab02ddc6c1794bf1c72ba45799fe9f59dcc5ba2cc18467114",
+        "matched": false,
+        "returned_total": 0
+      }
+    },
+    {
+      "candidate_id": "S2-05",
+      "company_name_in_source": "天津中绿电投资股份有限公司",
+      "company_short": "天津中绿电",
+      "security_code": "000537",
+      "company_identity_group": "SEC_000537",
+      "company_aliases": [
+        "天津绿发电力集团股份有限公司"
+      ],
+      "related_first_batch_ids": [
+        "C06"
+      ],
+      "canonical_title_from_body": "内部审计管理办法（2025年8月）",
+      "pdf_internal_title_untrusted": null,
+      "document_version_label": "2025年8月28日通过的版本",
+      "disclosure_date": "2025-08-29",
+      "date_basis": "巨潮官方披露PDF路径；9份另有巨潮公告标题接口精确adjunctUrl匹配。惠程3份由官方PDF及同日董事会决议交叉核验。",
+      "approval_date": "2025-08-28",
+      "document_signature_date": null,
+      "effective_date": "2025-08-28",
+      "effective_date_basis": "正文生效条件与已核验董事会日期合并",
+      "effective_rule": "第三十条：自董事会审议通过之日起生效。",
+      "date_note": "第一物理页明示2025-08-28经第十一届董事会第二十次会议通过；2025-08-29仅为披露日期。",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-08-29/1224605012.PDF",
+      "local_pdf": "docs /语料扩充/第二批候选PDF/S2-05_天津中绿电_内部审计管理办法_20250829.pdf",
+      "sha256": "e2dcdf135134b686e31d9a047d092c5684fdcd81521902aac7ab31c9698f321a",
+      "size_bytes": 170955,
+      "original_physical_pages": 8,
+      "pdf_text_pages": 8,
+      "downloaded_complete_pdf": true,
+      "proposed_physical_page_ranges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "proposed_selected_page_count": 8,
+      "printed_page_labels_for_selected_range": "1–8",
+      "page_number_convention": "physical_1_based_in_original_pdf",
+      "topics": [
+        "审计计划与实施",
+        "审计证据",
+        "审计整改",
+        "监督协作与责任"
+      ],
+      "priority": "high",
+      "candidate_data_split": "same_company_document_holdout_candidate",
+      "candidate_data_split_label": "同公司新文档留出候选",
+      "split_frozen": false,
+      "question_count_created": 0,
+      "answer_annotations_created": 0,
+      "allowed_for_parameter_tuning": false,
+      "runtime_imported": false,
+      "status": "verified_source_candidate_not_imported",
+      "duplicate_screen": {
+        "sha256_duplicate_in_first_batch": false,
+        "sha256_duplicate_in_second_batch": false,
+        "semantic_or_evidence_clause_overlap_check": "pending_before_split_freeze_or_question_annotation"
+      },
+      "visual_qa_physical_pages": [
+        1,
+        8
+      ],
+      "visual_qa_scope": "定点抽查标题/首末正文/选页边界及特殊版式；不是全PDF逐页视觉审阅。",
+      "quality_notes": [
+        "2026-08-08官方公告显示公司已更名为天津绿发电力集团股份有限公司，并列明内部审计管理办法名称同步调整；仍为证券代码000537同一企业。",
+        "本候选保留2025完整正文作为冻结研究版本，不能称为已核验的2026现行完整正文。",
+        "上述2026名称调整清单未列差旅制度，不能据此推断差旅办法已修订。"
+      ],
+      "supporting_official_disclosures": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-08/1225464122.PDF",
+          "physical_pages": [
+            1,
+            73,
+            74
+          ],
+          "purpose": "2026年公司名称及本制度名称调整的后续披露"
+        }
+      ],
+      "announcement_lookup": {
+        "query_url": "https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=%E4%B8%AD%E7%BB%BF%E7%94%B5+%E5%86%85%E9%83%A8%E5%AE%A1%E8%AE%A1%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95&sdate=2020-01-01&edate=2026-10-09&isfulltext=false&sortName=pubdate&sortType=desc&pageNum=1&pageSize=50&type=",
+        "query_key": "中绿电 内部审计管理办法",
+        "raw_path": "docs /语料扩充/第二批来源原始响应/S2-05_巨潮标题查询.json",
+        "sha256": "c3d16a0a8cfe289da27cbdff9f4f5140e10636405a4973e83e3506f0d1b9fbfb",
+        "matched": true,
+        "returned_total": 1,
+        "exact_matched_announcement": {
+          "secCode": "000537",
+          "secName": "中绿电",
+          "announcementId": "1224605012",
+          "announcementTime": 1756396800000,
+          "adjunctUrl": "finalpage/2025-08-29/1224605012.PDF",
+          "announcementTitle": "中绿电：天津中绿电投资股份有限公司内部审计管理办法"
+        }
+      }
+    },
+    {
+      "candidate_id": "S2-06",
+      "company_name_in_source": "立中四通轻合金集团股份有限公司",
+      "company_short": "立中集团",
+      "security_code": "300428",
+      "company_identity_group": "SEC_300428",
+      "company_aliases": [],
+      "related_first_batch_ids": [
+        "C01",
+        "C02"
+      ],
+      "canonical_title_from_body": "子公司管理制度（2025年10月）",
+      "pdf_internal_title_untrusted": "附件二",
+      "document_version_label": "2025年10月",
+      "disclosure_date": "2025-10-15",
+      "date_basis": "巨潮官方披露PDF路径；9份另有巨潮公告标题接口精确adjunctUrl匹配。惠程3份由官方PDF及同日董事会决议交叉核验。",
+      "approval_date": null,
+      "document_signature_date": null,
+      "effective_date": null,
+      "effective_date_basis": "具体生效日未独立核验",
+      "effective_rule": "第四十三条：自公司董事会审议通过之日起施行。",
+      "date_note": "正文署2025年10月，官方披露2025-10-15；董事会具体通过日未独立核验，不将披露日填入生效日。",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-15/1224711287.PDF",
+      "local_pdf": "docs /语料扩充/第二批候选PDF/S2-06_立中集团_子公司管理制度_20251015.pdf",
+      "sha256": "accacf47d52882a0d6bae57d31649395a9e7168362c609d84113f2ec4f25b694",
+      "size_bytes": 154911,
+      "original_physical_pages": 9,
+      "pdf_text_pages": 9,
+      "downloaded_complete_pdf": true,
+      "proposed_physical_page_ranges": [
+        [
+          2,
+          9
+        ]
+      ],
+      "proposed_selected_page_count": 8,
+      "printed_page_labels_for_selected_range": "1–8",
+      "page_number_convention": "physical_1_based_in_original_pdf",
+      "topics": [
+        "子公司经营管理",
+        "财务报告与资金控制",
+        "信息报告",
+        "内部审计配合"
+      ],
+      "priority": "medium",
+      "candidate_data_split": "same_company_document_holdout_candidate",
+      "candidate_data_split_label": "同公司新文档留出候选",
+      "split_frozen": false,
+      "question_count_created": 0,
+      "answer_annotations_created": 0,
+      "allowed_for_parameter_tuning": false,
+      "runtime_imported": false,
+      "status": "verified_source_candidate_not_imported",
+      "duplicate_screen": {
+        "sha256_duplicate_in_first_batch": false,
+        "sha256_duplicate_in_second_batch": false,
+        "semantic_or_evidence_clause_overlap_check": "pending_before_split_freeze_or_question_annotation"
+      },
+      "visual_qa_physical_pages": [
+        2,
+        9
+      ],
+      "visual_qa_scope": "定点抽查标题/首末正文/选页边界及特殊版式；不是全PDF逐页视觉审阅。",
+      "quality_notes": [
+        "物理第1页为封面；业务财务/经营配套内容保留，纯治理条款不作为主要目标。",
+        "可能与立中内控中子公司管理段落重合，须先做证据条款近重复分组。"
+      ],
+      "supporting_official_disclosures": [],
+      "announcement_lookup": {
+        "query_url": "https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=%E7%AB%8B%E4%B8%AD+%E5%AD%90%E5%85%AC%E5%8F%B8%E7%AE%A1%E7%90%86%E5%88%B6%E5%BA%A6&sdate=2020-01-01&edate=2026-10-09&isfulltext=false&sortName=pubdate&sortType=desc&pageNum=1&pageSize=50&type=",
+        "query_key": "立中 子公司管理制度",
+        "raw_path": "docs /语料扩充/第二批来源原始响应/S2-06_巨潮标题查询.json",
+        "sha256": "123a7cbb88899959308986d105fbbd7a97b42e5b4e472139e99e70f4ba1d6dae",
+        "matched": true,
+        "returned_total": 2,
+        "exact_matched_announcement": {
+          "secCode": "300428",
+          "secName": "立中集团",
+          "announcementId": "1224711287",
+          "announcementTime": 1760457600000,
+          "adjunctUrl": "finalpage/2025-10-15/1224711287.PDF",
+          "announcementTitle": "立中集团：子公司管理制度"
+        }
+      }
+    },
+    {
+      "candidate_id": "S2-07",
+      "company_name_in_source": "深圳达实智能股份有限公司",
+      "company_short": "达实智能",
+      "security_code": "002421",
+      "company_identity_group": "SEC_002421",
+      "company_aliases": [],
+      "related_first_batch_ids": [
+        "C03"
+      ],
+      "canonical_title_from_body": "内部审计制度（2025年8月）",
+      "pdf_internal_title_untrusted": "深圳市赛格达声股份有限公司审计制度",
+      "document_version_label": "2025年8月",
+      "disclosure_date": "2025-08-15",
+      "date_basis": "巨潮官方披露PDF路径；9份另有巨潮公告标题接口精确adjunctUrl匹配。惠程3份由官方PDF及同日董事会决议交叉核验。",
+      "approval_date": null,
+      "document_signature_date": null,
+      "effective_date": null,
+      "effective_date_basis": "具体生效日未独立核验",
+      "effective_rule": "第六十三条：自公司董事会审议通过之日起生效。",
+      "date_note": "封面署二〇二五年八月，官方披露2025-08-15；董事会具体通过日未独立核验。",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-08-15/1224485605.PDF",
+      "local_pdf": "docs /语料扩充/第二批候选PDF/S2-07_达实智能_内部审计制度_20250815.pdf",
+      "sha256": "2bf06418946128a295e27142ad829209678618b8443b329d832d50cb8d0969b6",
+      "size_bytes": 467394,
+      "original_physical_pages": 16,
+      "pdf_text_pages": 16,
+      "downloaded_complete_pdf": true,
+      "proposed_physical_page_ranges": [
+        [
+          3,
+          16
+        ]
+      ],
+      "proposed_selected_page_count": 14,
+      "printed_page_labels_for_selected_range": null,
+      "page_number_convention": "physical_1_based_in_original_pdf",
+      "topics": [
+        "内部审计职责",
+        "审计实施与证据",
+        "底稿与档案",
+        "异议及整改"
+      ],
+      "priority": "high",
+      "candidate_data_split": "same_company_document_holdout_candidate",
+      "candidate_data_split_label": "同公司新文档留出候选",
+      "split_frozen": false,
+      "question_count_created": 0,
+      "answer_annotations_created": 0,
+      "allowed_for_parameter_tuning": false,
+      "runtime_imported": false,
+      "status": "verified_source_candidate_not_imported",
+      "duplicate_screen": {
+        "sha256_duplicate_in_first_batch": false,
+        "sha256_duplicate_in_second_batch": false,
+        "semantic_or_evidence_clause_overlap_check": "pending_before_split_freeze_or_question_annotation"
+      },
+      "visual_qa_physical_pages": [
+        1,
+        3,
+        16
+      ],
+      "visual_qa_scope": "定点抽查标题/首末正文/选页边界及特殊版式；不是全PDF逐页视觉审阅。",
+      "quality_notes": [
+        "已替换检索中先发现的2023年版本。",
+        "2025版PDF内部Title错误写深圳市赛格达声股份有限公司审计制度；官方公告、封面和正文一致为达实，按正文及公告认定企业。",
+        "封面物理第1页、目录第2页不列入拟索引；抽查未见统一印刷页码，不凭目录编号生成物理页码。"
+      ],
+      "supporting_official_disclosures": [],
+      "announcement_lookup": {
+        "query_url": "https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=%E8%BE%BE%E5%AE%9E%E6%99%BA%E8%83%BD+%E5%86%85%E9%83%A8%E5%AE%A1%E8%AE%A1%E5%88%B6%E5%BA%A6&sdate=2020-01-01&edate=2026-10-09&isfulltext=false&sortName=pubdate&sortType=desc&pageNum=1&pageSize=50&type=",
+        "query_key": "达实智能 内部审计制度",
+        "raw_path": "docs /语料扩充/第二批来源原始响应/S2-07_巨潮标题查询.json",
+        "sha256": "61345837117effb50c87780af4c3030a2e330a2b3f388740068b00f61fffed93",
+        "matched": true,
+        "returned_total": 2,
+        "exact_matched_announcement": {
+          "secCode": "002421",
+          "secName": "达实智能",
+          "announcementId": "1224485605",
+          "announcementTime": 1755187200000,
+          "adjunctUrl": "finalpage/2025-08-15/1224485605.PDF",
+          "announcementTitle": "达实智能：《内部审计制度》（2025年8月）"
+        }
+      },
+      "superseded_prior_candidate_not_counted": {
+        "official_url": "https://static.cninfo.com.cn/finalpage/2023-03-22/1216179764.PDF",
+        "disclosure_date": "2023-03-22",
+        "sha256": "398ea641d9f9ccc2140656e035c695b44b51ae73d5c1fb48fa6dd8707ce0d578",
+        "pages": 16,
+        "local_pdf": "docs /语料扩充/第二批候选PDF/历史旧版备查/S2-07_达实智能_内部审计制度_20230322.pdf",
+        "candidate_counted": false
+      }
+    },
+    {
+      "candidate_id": "S2-08",
+      "company_name_in_source": "深圳市新城市规划建筑设计股份有限公司",
+      "company_short": "新城市",
+      "security_code": "300778",
+      "company_identity_group": "SEC_300778",
+      "company_aliases": [],
+      "related_first_batch_ids": [],
+      "canonical_title_from_body": "财务管理制度（2025年4月）",
+      "pdf_internal_title_untrusted": "财务管理制度(试行)",
+      "document_version_label": "2025年4月",
+      "disclosure_date": "2025-04-23",
+      "date_basis": "巨潮官方披露PDF路径；9份另有巨潮公告标题接口精确adjunctUrl匹配。惠程3份由官方PDF及同日董事会决议交叉核验。",
+      "approval_date": null,
+      "document_signature_date": null,
+      "effective_date": null,
+      "effective_date_basis": "具体生效日未独立核验",
+      "effective_rule": "第九十八条：经董事会审议通过之日起生效，修改时亦同。",
+      "date_note": "封面署2025年4月，官方披露2025-04-23；具体董事会日期未独立核验。",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-04-23/1223220067.PDF",
+      "local_pdf": "docs /语料扩充/第二批候选PDF/S2-08_新城市_财务管理制度_20250423.pdf",
+      "sha256": "7a144c6c6739711f7bd2670a3705201e8d41cb26ed4f5343856a7e317a30ca54",
+      "size_bytes": 496203,
+      "original_physical_pages": 46,
+      "pdf_text_pages": 46,
+      "downloaded_complete_pdf": true,
+      "proposed_physical_page_ranges": [
+        [
+          3,
+          46
+        ]
+      ],
+      "proposed_selected_page_count": 44,
+      "printed_page_labels_for_selected_range": "3–46",
+      "page_number_convention": "physical_1_based_in_original_pdf",
+      "topics": [
+        "财务岗位及交接",
+        "资金支付审批",
+        "预算与成本费用",
+        "票据凭证与报表"
+      ],
+      "priority": "high",
+      "candidate_data_split": "new_company_holdout_candidate",
+      "candidate_data_split_label": "全新公司留出候选",
+      "split_frozen": false,
+      "question_count_created": 0,
+      "answer_annotations_created": 0,
+      "allowed_for_parameter_tuning": false,
+      "runtime_imported": false,
+      "status": "verified_source_candidate_not_imported",
+      "duplicate_screen": {
+        "sha256_duplicate_in_first_batch": false,
+        "sha256_duplicate_in_second_batch": false,
+        "semantic_or_evidence_clause_overlap_check": "pending_before_split_freeze_or_question_annotation"
+      },
+      "visual_qa_physical_pages": [
+        1,
+        3,
+        36,
+        46
+      ],
+      "visual_qa_scope": "定点抽查标题/首末正文/选页边界及特殊版式；不是全PDF逐页视觉审阅。",
+      "quality_notes": [
+        "全新公司留出候选；可与首批达实财务主题形成跨公司对照。",
+        "PDF内部Title写财务管理制度(试行)，正文/封面及公告无试行标识，不据过期内部元数据认定版本。",
+        "包含较多会计技术条款及表格；表格依赖的证据需要后续逐表复核，不能按扁平抽取文本直接编题。"
+      ],
+      "supporting_official_disclosures": [],
+      "announcement_lookup": {
+        "query_url": "https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=%E6%96%B0%E5%9F%8E%E5%B8%82+%E8%B4%A2%E5%8A%A1%E7%AE%A1%E7%90%86%E5%88%B6%E5%BA%A6&sdate=2020-01-01&edate=2026-10-09&isfulltext=false&sortName=pubdate&sortType=desc&pageNum=1&pageSize=50&type=",
+        "query_key": "新城市 财务管理制度",
+        "raw_path": "docs /语料扩充/第二批来源原始响应/S2-08_巨潮标题查询.json",
+        "sha256": "354378380e103bbc089bd2a5c23c1c69b939e64b0d54086ebacd28ee417eb7c9",
+        "matched": true,
+        "returned_total": 2,
+        "exact_matched_announcement": {
+          "secCode": "300778",
+          "secName": "新城市",
+          "announcementId": "1223220067",
+          "announcementTime": 1745337600000,
+          "adjunctUrl": "finalpage/2025-04-23/1223220067.PDF",
+          "announcementTitle": "新城市：财务管理制度（2025年4月）"
+        }
+      }
+    },
+    {
+      "candidate_id": "S2-09",
+      "company_name_in_source": "瀚蓝环境股份有限公司",
+      "company_short": "瀚蓝环境",
+      "security_code": "600323",
+      "company_identity_group": "SEC_600323",
+      "company_aliases": [],
+      "related_first_batch_ids": [],
+      "canonical_title_from_body": "人力资源管理制度（2025年6月修订）",
+      "pdf_internal_title_untrusted": "人力资源管理制度",
+      "document_version_label": "2025年6月修订",
+      "disclosure_date": "2025-06-28",
+      "date_basis": "巨潮官方披露PDF路径；9份另有巨潮公告标题接口精确adjunctUrl匹配。惠程3份由官方PDF及同日董事会决议交叉核验。",
+      "approval_date": null,
+      "document_signature_date": "2025-06-27",
+      "effective_date": null,
+      "effective_date_basis": "具体生效日未独立核验",
+      "effective_rule": "第三十九条：自公司董事会审议通过之日起实施。",
+      "date_note": "制度署名2025-06-27，披露2025-06-28；署名日期不自动作为董事会通过或生效日期。",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-06-28/1224017318.PDF",
+      "local_pdf": "docs /语料扩充/第二批候选PDF/S2-09_瀚蓝环境_人力资源管理制度_20250628.pdf",
+      "sha256": "0d2485e18d0521c633c1dd3517b4feb7ceca5fdf8d3f45fd4f0395f48c53a4a2",
+      "size_bytes": 119305,
+      "original_physical_pages": 6,
+      "pdf_text_pages": 6,
+      "downloaded_complete_pdf": true,
+      "proposed_physical_page_ranges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "proposed_selected_page_count": 6,
+      "printed_page_labels_for_selected_range": "1–6",
+      "page_number_convention": "physical_1_based_in_original_pdf",
+      "topics": [
+        "招聘与劳动合同",
+        "薪酬与休假",
+        "绩效流程",
+        "员工培训与奖惩"
+      ],
+      "priority": "high",
+      "candidate_data_split": "new_company_holdout_candidate",
+      "candidate_data_split_label": "全新公司留出候选",
+      "split_frozen": false,
+      "question_count_created": 0,
+      "answer_annotations_created": 0,
+      "allowed_for_parameter_tuning": false,
+      "runtime_imported": false,
+      "status": "verified_source_candidate_not_imported",
+      "duplicate_screen": {
+        "sha256_duplicate_in_first_batch": false,
+        "sha256_duplicate_in_second_batch": false,
+        "semantic_or_evidence_clause_overlap_check": "pending_before_split_freeze_or_question_annotation"
+      },
+      "visual_qa_physical_pages": [
+        1,
+        4,
+        6
+      ],
+      "visual_qa_scope": "定点抽查标题/首末正文/选页边界及特殊版式；不是全PDF逐页视觉审阅。",
+      "quality_notes": [
+        "适用于公司总部、各事业部及下属控股子公司的全体在册员工，非仅董事规则。",
+        "与该公司采购、财务文件作为同一公司组整体留出。",
+        "休假等部分条款仅引用外部规定，不额外补写制度正文未给出的天数或金额。"
+      ],
+      "supporting_official_disclosures": [],
+      "announcement_lookup": {
+        "query_url": "https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=%E7%80%9A%E8%93%9D%E7%8E%AF%E5%A2%83+%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86%E5%88%B6%E5%BA%A6&sdate=2020-01-01&edate=2026-10-09&isfulltext=false&sortName=pubdate&sortType=desc&pageNum=1&pageSize=50&type=",
+        "query_key": "瀚蓝环境 人力资源管理制度",
+        "raw_path": "docs /语料扩充/第二批来源原始响应/S2-09_巨潮标题查询.json",
+        "sha256": "1dad5e9bf90255e2e1b664487e509f81e16e4fdf4914678a272ff04c1fbab2f1",
+        "matched": true,
+        "returned_total": 2,
+        "exact_matched_announcement": {
+          "secCode": "600323",
+          "secName": "瀚蓝环境",
+          "announcementId": "1224017318",
+          "announcementTime": 1751040000000,
+          "adjunctUrl": "finalpage/2025-06-28/1224017318.PDF",
+          "announcementTitle": "瀚蓝环境：瀚蓝环境股份有限公司人力资源管理制度（2025年6月修订）"
+        }
+      }
+    },
+    {
+      "candidate_id": "S2-10",
+      "company_name_in_source": "瀚蓝环境股份有限公司",
+      "company_short": "瀚蓝环境",
+      "security_code": "600323",
+      "company_identity_group": "SEC_600323",
+      "company_aliases": [],
+      "related_first_batch_ids": [],
+      "canonical_title_from_body": "采购管理制度",
+      "pdf_internal_title_untrusted": null,
+      "document_version_label": "2025年6月署名版本",
+      "disclosure_date": "2025-06-28",
+      "date_basis": "巨潮官方披露PDF路径；9份另有巨潮公告标题接口精确adjunctUrl匹配。惠程3份由官方PDF及同日董事会决议交叉核验。",
+      "approval_date": null,
+      "document_signature_date": "2025-06-27",
+      "effective_date": null,
+      "effective_date_basis": "具体生效日未独立核验",
+      "effective_rule": "第二十七条：自公司董事会审议通过之日起实施。",
+      "date_note": "署名2025-06-27，披露2025-06-28；董事会具体通过日期未独立核验。",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-06-28/1224017321.PDF",
+      "local_pdf": "docs /语料扩充/第二批候选PDF/S2-10_瀚蓝环境_采购管理制度_20250628.pdf",
+      "sha256": "8b10050d501a38551d96aad225b2dc559cc347c40cf3a28c8bf5dc6bee23e9d8",
+      "size_bytes": 78936,
+      "original_physical_pages": 4,
+      "pdf_text_pages": 4,
+      "downloaded_complete_pdf": true,
+      "proposed_physical_page_ranges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "proposed_selected_page_count": 4,
+      "printed_page_labels_for_selected_range": null,
+      "page_number_convention": "physical_1_based_in_original_pdf",
+      "topics": [
+        "采购组织与职责",
+        "采购模式及流程",
+        "供应商管理",
+        "监督与档案"
+      ],
+      "priority": "high",
+      "candidate_data_split": "new_company_holdout_candidate",
+      "candidate_data_split_label": "全新公司留出候选",
+      "split_frozen": false,
+      "question_count_created": 0,
+      "answer_annotations_created": 0,
+      "allowed_for_parameter_tuning": false,
+      "runtime_imported": false,
+      "status": "verified_source_candidate_not_imported",
+      "duplicate_screen": {
+        "sha256_duplicate_in_first_batch": false,
+        "sha256_duplicate_in_second_batch": false,
+        "semantic_or_evidence_clause_overlap_check": "pending_before_split_freeze_or_question_annotation"
+      },
+      "visual_qa_physical_pages": [
+        1,
+        4
+      ],
+      "visual_qa_scope": "定点抽查标题/首末正文/选页边界及特殊版式；不是全PDF逐页视觉审阅。",
+      "quality_notes": [
+        "与首批北大荒采购主题匹配，但公司完全留出。",
+        "与该公司人力资源、财务文件组成一个公司留出组，不将其中任一份用于调参。",
+        "采购类型或金额门槛只能在有原文证据时标注；不得填充外部法规的默认金额。"
+      ],
+      "supporting_official_disclosures": [],
+      "announcement_lookup": {
+        "query_url": "https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=%E7%80%9A%E8%93%9D%E7%8E%AF%E5%A2%83+%E9%87%87%E8%B4%AD%E7%AE%A1%E7%90%86%E5%88%B6%E5%BA%A6&sdate=2020-01-01&edate=2026-10-09&isfulltext=false&sortName=pubdate&sortType=desc&pageNum=1&pageSize=50&type=",
+        "query_key": "瀚蓝环境 采购管理制度",
+        "raw_path": "docs /语料扩充/第二批来源原始响应/S2-10_巨潮标题查询.json",
+        "sha256": "afcc8064fb665483533d5414cd5c38be33c5e5bb3360474b897c194a64d3a120",
+        "matched": true,
+        "returned_total": 1,
+        "exact_matched_announcement": {
+          "secCode": "600323",
+          "secName": "瀚蓝环境",
+          "announcementId": "1224017321",
+          "announcementTime": 1751040000000,
+          "adjunctUrl": "finalpage/2025-06-28/1224017321.PDF",
+          "announcementTitle": "瀚蓝环境：瀚蓝环境股份有限公司采购管理制度"
+        }
+      }
+    },
+    {
+      "candidate_id": "S2-11",
+      "company_name_in_source": "瀚蓝环境股份有限公司",
+      "company_short": "瀚蓝环境",
+      "security_code": "600323",
+      "company_identity_group": "SEC_600323",
+      "company_aliases": [],
+      "related_first_batch_ids": [],
+      "canonical_title_from_body": "财务管理制度（2025年6月修订）",
+      "pdf_internal_title_untrusted": "财务管理制度",
+      "document_version_label": "2025年6月修订",
+      "disclosure_date": "2025-06-28",
+      "date_basis": "巨潮官方披露PDF路径；9份另有巨潮公告标题接口精确adjunctUrl匹配。惠程3份由官方PDF及同日董事会决议交叉核验。",
+      "approval_date": null,
+      "document_signature_date": "2025-06-27",
+      "effective_date": null,
+      "effective_date_basis": "具体生效日未独立核验",
+      "effective_rule": "第六十六条：自董事会审议通过之日起实施。",
+      "date_note": "署名2025-06-27，披露2025-06-28；董事会具体通过日未独立核验。",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-06-28/1224017345.PDF",
+      "local_pdf": "docs /语料扩充/第二批候选PDF/S2-11_瀚蓝环境_财务管理制度_20250628.pdf",
+      "sha256": "7291e70263fd385c3435ef05e776590f93bd27f02e8836048b4a64cfbba492d2",
+      "size_bytes": 159401,
+      "original_physical_pages": 11,
+      "pdf_text_pages": 11,
+      "downloaded_complete_pdf": true,
+      "proposed_physical_page_ranges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "proposed_selected_page_count": 11,
+      "printed_page_labels_for_selected_range": "1–11",
+      "page_number_convention": "physical_1_based_in_original_pdf",
+      "topics": [
+        "财务预算",
+        "资金及费用控制",
+        "应收与存货",
+        "财务分析",
+        "会计档案"
+      ],
+      "priority": "high",
+      "candidate_data_split": "new_company_holdout_candidate",
+      "candidate_data_split_label": "全新公司留出候选",
+      "split_frozen": false,
+      "question_count_created": 0,
+      "answer_annotations_created": 0,
+      "allowed_for_parameter_tuning": false,
+      "runtime_imported": false,
+      "status": "verified_source_candidate_not_imported",
+      "duplicate_screen": {
+        "sha256_duplicate_in_first_batch": false,
+        "sha256_duplicate_in_second_batch": false,
+        "semantic_or_evidence_clause_overlap_check": "pending_before_split_freeze_or_question_annotation"
+      },
+      "visual_qa_physical_pages": [
+        1,
+        11
+      ],
+      "visual_qa_scope": "定点抽查标题/首末正文/选页边界及特殊版式；不是全PDF逐页视觉审阅。",
+      "quality_notes": [
+        "与该公司人事、采购文件整体留出，可支持相同企业多制度覆盖。",
+        "是否与开发财务文件存在模板性近重复尚待检测，不能仅凭不同公司和SHA认定独立证据。"
+      ],
+      "supporting_official_disclosures": [],
+      "announcement_lookup": {
+        "query_url": "https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=%E7%80%9A%E8%93%9D%E7%8E%AF%E5%A2%83+%E8%B4%A2%E5%8A%A1%E7%AE%A1%E7%90%86%E5%88%B6%E5%BA%A6&sdate=2020-01-01&edate=2026-10-09&isfulltext=false&sortName=pubdate&sortType=desc&pageNum=1&pageSize=50&type=",
+        "query_key": "瀚蓝环境 财务管理制度",
+        "raw_path": "docs /语料扩充/第二批来源原始响应/S2-11_巨潮标题查询.json",
+        "sha256": "6af865645be094249e2e58d84533cb846ee2c227af012a7c33e509425753649d",
+        "matched": true,
+        "returned_total": 2,
+        "exact_matched_announcement": {
+          "secCode": "600323",
+          "secName": "瀚蓝环境",
+          "announcementId": "1224017345",
+          "announcementTime": 1751040000000,
+          "adjunctUrl": "finalpage/2025-06-28/1224017345.PDF",
+          "announcementTitle": "瀚蓝环境：瀚蓝环境股份有限公司财务管理制度（2025年6月修订）"
+        }
+      }
+    },
+    {
+      "candidate_id": "S2-12",
+      "company_name_in_source": "天津市房地产发展（集团）股份有限公司",
+      "company_short": "天津房地产",
+      "security_code": "600322",
+      "company_identity_group": "SEC_600322",
+      "company_aliases": [],
+      "related_first_batch_ids": [],
+      "canonical_title_from_body": "内部控制手册（2017版）",
+      "pdf_internal_title_untrusted": "附件7：",
+      "document_version_label": "2017年4月",
+      "disclosure_date": "2017-04-29",
+      "date_basis": "巨潮官方披露PDF路径；9份另有巨潮公告标题接口精确adjunctUrl匹配。惠程3份由官方PDF及同日董事会决议交叉核验。",
+      "approval_date": null,
+      "document_signature_date": null,
+      "effective_date": null,
+      "effective_date_basis": "具体生效日未独立核验",
+      "effective_rule": "本轮未核验到具体实施日；仅按2017年披露的历史正文保存。",
+      "date_note": "封面署2017年4月，披露2017-04-29；现行有效性未知，不当作2026现行制度。",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2017-04-29/1203427526.PDF",
+      "local_pdf": "docs /语料扩充/第二批候选PDF/S2-12_天津房地产_内部控制手册_20170429.pdf",
+      "sha256": "9083d757bd97e77f08794b071da17cebf8922a7bc860f8b747104b1c1efe2a64",
+      "size_bytes": 1225751,
+      "original_physical_pages": 323,
+      "pdf_text_pages": 323,
+      "downloaded_complete_pdf": true,
+      "proposed_physical_page_ranges": [
+        [
+          63,
+          67
+        ]
+      ],
+      "proposed_selected_page_count": 5,
+      "printed_page_labels_for_selected_range": "58–62",
+      "page_number_convention": "physical_1_based_in_original_pdf",
+      "topics": [
+        "员工内部培训",
+        "外部培训审批",
+        "新入职培训",
+        "培训记录与反馈流程"
+      ],
+      "priority": "historical_reserve",
+      "candidate_data_split": "historical_separate_cohort_reserve",
+      "candidate_data_split_label": "历史样本独立备选",
+      "split_frozen": false,
+      "question_count_created": 0,
+      "answer_annotations_created": 0,
+      "allowed_for_parameter_tuning": false,
+      "runtime_imported": false,
+      "status": "verified_source_candidate_not_imported",
+      "duplicate_screen": {
+        "sha256_duplicate_in_first_batch": false,
+        "sha256_duplicate_in_second_batch": false,
+        "semantic_or_evidence_clause_overlap_check": "pending_before_split_freeze_or_question_annotation"
+      },
+      "visual_qa_physical_pages": [
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      "visual_qa_scope": "定点抽查标题/首末正文/选页边界及特殊版式；不是全PDF逐页视觉审阅。",
+      "quality_notes": [
+        "完整PDF323页，本轮仅建议物理63–67页完整5.6员工培训管理业务流程；第68页已开始5.7薪酬，不纳入。",
+        "是一个文档，五个选页不计为五个制度。",
+        "第66–67页含泳道流程图，箭头/部门关系不能由扁平文本推断；图中关系未用于任何编题。",
+        "历史研究样本单独分层，未经另行决定不得混入主测试集。"
+      ],
+      "supporting_official_disclosures": [],
+      "announcement_lookup": {
+        "query_url": "https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=%E5%A4%A9%E6%88%BF%E5%8F%91%E5%B1%95+%E5%86%85%E9%83%A8%E6%8E%A7%E5%88%B6%E6%89%8B%E5%86%8C&sdate=2010-01-01&edate=2026-10-09&isfulltext=false&sortName=pubdate&sortType=desc&pageNum=1&pageSize=50&type=",
+        "query_key": "天房发展 内部控制手册",
+        "raw_path": "docs /语料扩充/第二批来源原始响应/S2-12_巨潮标题查询.json",
+        "sha256": "01f54662f440ed90d16d218a026e98eabcd5ec64cbdc685bbf8738e0bd5100d2",
+        "matched": true,
+        "returned_total": 12,
+        "exact_matched_announcement": {
+          "secCode": "600322",
+          "secName": "天房发展",
+          "announcementId": "1203427526",
+          "announcementTime": 1493395200000,
+          "adjunctUrl": "finalpage/2017-04-29/1203427526.PDF",
+          "announcementTitle": "天房发展：内部控制手册（2017版）"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1422 @@
+diff --git a/backend/src/main/java/com/enterpriseqa/eval/EvalBatchService.java b/backend/src/main/java/com/enterpriseqa/eval/EvalBatchService.java
+index 0cd8221..b8a40ba 100644
+--- a/backend/src/main/java/com/enterpriseqa/eval/EvalBatchService.java
++++ b/backend/src/main/java/com/enterpriseqa/eval/EvalBatchService.java
+@@ -40,91 +40,94 @@ public class EvalBatchService {
+     }
+ 
+     public EvalBatchResponse runSealedSet(EvalBatchRequest request) {
+-        SealedTestSetLoader.LoadedTestSet testSet = testSetLoader.load();
+-        RetrievalMode previousMode = ragProperties.getRetrievalMode();
+-        try {
+-            if (request.retrievalMode() != null) {
+-                ragProperties.setRetrievalMode(request.retrievalMode());
++        SealedTestSetLoader.LoadedTestSet testSet = testSetLoader.load(request.testSetId());
++        RetrievalMode mode = request.retrievalMode() == null ? ragProperties.getRetrievalMode() : request.retrievalMode();
++        int topK = request.topK() == null ? ragProperties.getTopK() : request.topK();
++
++        List<EvalCaseResult> results = new ArrayList<>();
++        long sumRetrieval = 0;
++        long sumGeneration = 0;
++        long sumTotal = 0;
++        int groundedMatch = 0;
++        int refusalMatch = 0;
++        int keywordPass = 0;
++
++        for (SealedTestSetLoader.EvalCase evalCase : testSet.cases()) {
++            AskResponse response = ragQaService.ask(
++                    evalCase.documentId(),
++                    new AskRequest(evalCase.question(), topK, null),
++                    List.of(),
++                    mode
++            );
++            boolean actualRefusal = isRefusal(response);
++            boolean actualGrounded = response.grounded();
++            boolean gMatch = actualGrounded == evalCase.expectGrounded();
++            boolean rMatch = actualRefusal == evalCase.expectRefusal();
++            KeywordCheck kw = checkKeywords(response.answer(), evalCase.keywords(), evalCase.keywordGroups(), evalCase.expectRefusal());
++
++            if (gMatch) {
++                groundedMatch++;
++            }
++            if (rMatch) {
++                refusalMatch++;
+             }
+-            int topK = request.topK() == null ? ragProperties.getTopK() : request.topK();
+-
+-            List<EvalCaseResult> results = new ArrayList<>();
+-            long sumRetrieval = 0;
+-            long sumGeneration = 0;
+-            long sumTotal = 0;
+-            int groundedMatch = 0;
+-            int refusalMatch = 0;
+-            int keywordPass = 0;
+-
+-            for (SealedTestSetLoader.EvalCase evalCase : testSet.cases()) {
+-                AskResponse response = ragQaService.ask(
+-                        testSet.documentId(),
+-                        new AskRequest(evalCase.question(), topK, null),
+-                        List.of()
+-                );
+-                boolean actualRefusal = isRefusal(response);
+-                boolean actualGrounded = response.grounded();
+-                boolean gMatch = actualGrounded == evalCase.expectGrounded();
+-                boolean rMatch = actualRefusal == evalCase.expectRefusal();
+-                KeywordCheck kw = checkKeywords(response.answer(), evalCase.keywords(), evalCase.expectRefusal());
+-
+-                if (gMatch) {
+-                    groundedMatch++;
+-                }
+-                if (rMatch) {
+-                    refusalMatch++;
+-                }
+-                if (kw.pass()) {
+-                    keywordPass++;
+-                }
+-
+-                sumRetrieval += response.retrievalMs();
+-                sumGeneration += response.generationMs();
+-                sumTotal += response.totalMs();
+-
+-                results.add(new EvalCaseResult(
+-                        evalCase.id(),
+-                        evalCase.category(),
+-                        evalCase.question(),
+-                        evalCase.expectGrounded(),
+-                        evalCase.expectRefusal(),
+-                        evalCase.keywords(),
+-                        actualGrounded,
+-                        actualRefusal,
+-                        gMatch,
+-                        rMatch,
+-                        kw.pass(),
+-                        kw.missed(),
+-                        response.candidateCount(),
+-                        response.citedCount(),
+-                        response.retrievalMs(),
+-                        response.generationMs(),
+-                        response.totalMs(),
+-                        response.status(),
+-                        preview(response.answer())
+-                ));
++            if (kw.pass()) {
++                keywordPass++;
+             }
+ 
+-            int n = results.size();
+-            return new EvalBatchResponse(
+-                    testSet.version(),
+-                    testSet.documentId(),
+-                    ragProperties.getRetrievalMode(),
+-                    chatService.chatModel(),
+-                    embeddingService.embeddingModel(),
+-                    Instant.now(),
+-                    n,
+-                    groundedMatch,
+-                    refusalMatch,
+-                    keywordPass,
+-                    n == 0 ? 0 : (double) sumRetrieval / n,
+-                    n == 0 ? 0 : (double) sumGeneration / n,
+-                    n == 0 ? 0 : (double) sumTotal / n,
+-                    results
+-            );
+-        } finally {
+-            ragProperties.setRetrievalMode(previousMode);
++            sumRetrieval += response.retrievalMs();
++            sumGeneration += response.generationMs();
++            sumTotal += response.totalMs();
++
++            results.add(new EvalCaseResult(
++                    evalCase.id(),
++                    evalCase.category(),
++                    evalCase.question(),
++                    evalCase.expectGrounded(),
++                    evalCase.expectRefusal(),
++                    evalCase.keywords(),
++                    actualGrounded,
++                    actualRefusal,
++                    gMatch,
++                    rMatch,
++                    kw.pass(),
++                    kw.missed(),
++                    response.candidateCount(),
++                    response.citedCount(),
++                    response.retrievalMs(),
++                    response.generationMs(),
++                    response.totalMs(),
++                    response.status(),
++                    preview(response.answer()),
++                    evalCase.documentId(), evalCase.standardAnswer(), evalCase.evidencePages(),
++                    pages(response.candidates()), pages(response.evidences()),
++                    pageCoverage(evalCase.documentId(), evalCase.evidencePages(), response.candidates()),
++                    response.answer(), evalCase.sourceExcerpt(), evalCase.reviewNotes(),
++                    response.candidates(), response.evidences()
++            ));
+         }
++
++        int n = results.size();
++        return new EvalBatchResponse(
++                testSet.version(),
++                testSet.documentId(),
++                mode,
++                chatService.chatModel(),
++                embeddingService.embeddingModel(),
++                Instant.now(),
++                n,
++                groundedMatch,
++                refusalMatch,
++                keywordPass,
++                n == 0 ? 0 : (double) sumRetrieval / n,
++                n == 0 ? 0 : (double) sumGeneration / n,
++                n == 0 ? 0 : (double) sumTotal / n,
++                results,
++                topK, testSet.split(),
++                results.stream().map(EvalCaseResult::evidencePageCoverage)
++                        .filter(java.util.Objects::nonNull).mapToDouble(Double::doubleValue)
++                        .average().stream().boxed().findFirst().orElse(null)
++        );
+     }
+ 
+     private static boolean isRefusal(AskResponse response) {
+@@ -133,7 +136,14 @@ public class EvalBatchService {
+                 || response.status().contains("REFUSAL");
+     }
+ 
+-    private static KeywordCheck checkKeywords(String answer, List<String> keywords, boolean expectRefusal) {
++    static KeywordCheck checkKeywords(String answer, List<String> keywords, List<List<String>> groups, boolean expectRefusal) {
++        String normalized = normalize(answer);
++        if (groups != null && !groups.isEmpty()) {
++            List<String> missed = groups.stream()
++                    .filter(group -> group.stream().noneMatch(word -> normalized.contains(normalize(word))))
++                    .map(group -> String.join(" / ", group)).toList();
++            return new KeywordCheck(missed.isEmpty(), missed);
++        }
+         if (keywords == null || keywords.isEmpty()) {
+             return new KeywordCheck(true, List.of());
+         }
+@@ -150,6 +160,21 @@ public class EvalBatchService {
+         return new KeywordCheck(missed.isEmpty(), missed);
+     }
+ 
++    private static String normalize(String text) {
++        return text == null ? "" : text.replaceAll("\\s+", "").replace("％", "%");
++    }
++
++    private static List<Integer> pages(List<AskResponse.Evidence> evidence) {
++        return evidence.stream().map(AskResponse.Evidence::pageNumber).distinct().sorted().toList();
++    }
++
++    static Double pageCoverage(String documentId, List<Integer> goldPages, List<AskResponse.Evidence> candidates) {
++        if (goldPages.isEmpty()) return null;
++        var retrieved = pages(candidates.stream().filter(e -> documentId.equals(e.documentId())).toList());
++        var expected = goldPages.stream().distinct().toList();
++        return (double) expected.stream().filter(retrieved::contains).count() / expected.size();
++    }
++
+     private static String preview(String answer) {
+         if (answer == null) {
+             return "";
+@@ -158,6 +183,6 @@ public class EvalBatchService {
+         return text.length() <= 200 ? text : text.substring(0, 199) + "…";
+     }
+ 
+-    private record KeywordCheck(boolean pass, List<String> missed) {
++    record KeywordCheck(boolean pass, List<String> missed) {
+     }
+ }
+diff --git a/backend/src/main/java/com/enterpriseqa/eval/EvalController.java b/backend/src/main/java/com/enterpriseqa/eval/EvalController.java
+index d455c22..de939f8 100644
+--- a/backend/src/main/java/com/enterpriseqa/eval/EvalController.java
++++ b/backend/src/main/java/com/enterpriseqa/eval/EvalController.java
+@@ -3,6 +3,8 @@ package com.enterpriseqa.eval;
+ import com.enterpriseqa.eval.dto.EvalBatchRequest;
+ import com.enterpriseqa.eval.dto.EvalBatchResponse;
+ import com.enterpriseqa.knowledge.KnowledgeBaseAccessService;
++import jakarta.validation.Valid;
++import org.springframework.web.bind.annotation.PathVariable;
+ import org.springframework.web.bind.annotation.GetMapping;
+ import org.springframework.web.bind.annotation.PostMapping;
+ import org.springframework.web.bind.annotation.RequestBody;
+@@ -33,23 +35,25 @@ public class EvalController {
+     @GetMapping("/sealed-test-set")
+     public Map<String, Object> describeTestSet() {
+         accessService.requireAdmin();
+-        var loaded = testSetLoader.load();
++        return describe("sealed-v1");
++    }
++
++    @GetMapping("/test-sets/{setId}")
++    public Map<String, Object> describe(@PathVariable String setId) {
++        accessService.requireAdmin();
++        var loaded = testSetLoader.load(setId);
+         return Map.of(
+                 "version", loaded.version(),
+                 "documentId", loaded.documentId(),
+                 "caseCount", loaded.cases().size(),
+-                "cases", loaded.cases().stream()
+-                        .map(c -> Map.of(
+-                                "id", c.id(),
+-                                "category", c.category(),
+-                                "question", c.question()
+-                        ))
+-                        .toList()
++                "split", loaded.split(),
++                "description", loaded.description(),
++                "cases", loaded.cases()
+         );
+     }
+ 
+     @PostMapping("/run")
+-    public EvalBatchResponse run(@RequestBody(required = false) EvalBatchRequest request) {
++    public EvalBatchResponse run(@Valid @RequestBody(required = false) EvalBatchRequest request) {
+         accessService.requireAdmin();
+         EvalBatchRequest effective = request == null ? new EvalBatchRequest(null, null) : request;
+         return evalBatchService.runSealedSet(effective);
+diff --git a/backend/src/main/java/com/enterpriseqa/eval/SealedTestSetLoader.java b/backend/src/main/java/com/enterpriseqa/eval/SealedTestSetLoader.java
+index 15e4275..18ce525 100644
+--- a/backend/src/main/java/com/enterpriseqa/eval/SealedTestSetLoader.java
++++ b/backend/src/main/java/com/enterpriseqa/eval/SealedTestSetLoader.java
+@@ -1,8 +1,10 @@
+ package com.enterpriseqa.eval;
+ 
++import com.enterpriseqa.common.ApiException;
+ import com.fasterxml.jackson.databind.JsonNode;
+ import com.fasterxml.jackson.databind.ObjectMapper;
+ import org.springframework.core.io.ClassPathResource;
++import org.springframework.http.HttpStatus;
+ import org.springframework.stereotype.Component;
+ 
+ import java.io.InputStream;
+@@ -11,49 +13,45 @@ import java.util.List;
+ 
+ @Component
+ public class SealedTestSetLoader {
+-
+-    private static final String RESOURCE = "eval/sealed-test-set-v1.json";
+-
+     private final ObjectMapper objectMapper;
+-
+-    public SealedTestSetLoader(ObjectMapper objectMapper) {
+-        this.objectMapper = objectMapper;
+-    }
+-
+-    public LoadedTestSet load() {
+-        try (InputStream in = new ClassPathResource(RESOURCE).getInputStream()) {
++    public SealedTestSetLoader(ObjectMapper objectMapper) { this.objectMapper = objectMapper; }
++    public LoadedTestSet load() { return load("sealed-v1"); }
++
++    public LoadedTestSet load(String setId) {
++        String resource = switch (setId == null ? "sealed-v1" : setId) {
++            case "sealed-v1" -> "eval/sealed-test-set-v1.json";
++            case "dev-v1" -> "eval/development-set-v1.json";
++            default -> throw new ApiException(HttpStatus.BAD_REQUEST, "未知评测集");
++        };
++        try (InputStream in = new ClassPathResource(resource).getInputStream()) {
+             JsonNode root = objectMapper.readTree(in);
+-            String version = root.path("version").asText("unknown");
+             String documentId = root.path("documentId").asText();
+             List<EvalCase> cases = new ArrayList<>();
+             for (JsonNode node : root.path("cases")) {
+-                List<String> keywords = new ArrayList<>();
+-                node.path("keywords").forEach(k -> keywords.add(k.asText()));
+-                cases.add(new EvalCase(
+-                        node.path("id").asText(),
+-                        node.path("category").asText(),
+-                        node.path("question").asText(),
+-                        node.path("expectGrounded").asBoolean(),
+-                        node.path("expectRefusal").asBoolean(),
+-                        keywords
+-                ));
++                List<List<String>> groups = new ArrayList<>();
++                node.path("keywordGroups").forEach(group -> groups.add(strings(group)));
++                List<Integer> pages = new ArrayList<>();
++                node.path("evidencePages").forEach(page -> pages.add(page.asInt()));
++                cases.add(new EvalCase(node.path("id").asText(), node.path("category").asText(),
++                        node.path("question").asText(), node.path("expectGrounded").asBoolean(),
++                        node.path("expectRefusal").asBoolean(), strings(node.path("keywords")),
++                        node.path("documentId").asText(documentId), node.path("originalFilename").asText(),
++                        node.path("standardAnswer").asText(), pages, node.path("sourceExcerpt").asText(),
++                        groups, node.path("reviewNotes").asText()));
+             }
+-            return new LoadedTestSet(version, documentId, cases);
++            return new LoadedTestSet(root.path("version").asText("unknown"), documentId, cases,
++                    root.path("split").asText("legacy"), root.path("description").asText());
+         } catch (Exception ex) {
+-            throw new IllegalStateException("加载封存测试集失败：" + RESOURCE, ex);
++            throw new IllegalStateException("加载评测集失败：" + resource, ex);
+         }
+     }
+-
+-    public record LoadedTestSet(String version, String documentId, List<EvalCase> cases) {
+-    }
+-
+-    public record EvalCase(
+-            String id,
+-            String category,
+-            String question,
+-            boolean expectGrounded,
+-            boolean expectRefusal,
+-            List<String> keywords
+-    ) {
++    private static List<String> strings(JsonNode node) {
++        List<String> result = new ArrayList<>(); node.forEach(value -> result.add(value.asText())); return result;
+     }
++    public record LoadedTestSet(String version, String documentId, List<EvalCase> cases,
++            String split, String description) {}
++    public record EvalCase(String id, String category, String question, boolean expectGrounded,
++            boolean expectRefusal, List<String> keywords, String documentId, String originalFilename,
++            String standardAnswer, List<Integer> evidencePages, String sourceExcerpt,
++            List<List<String>> keywordGroups, String reviewNotes) {}
+ }
+diff --git a/backend/src/main/java/com/enterpriseqa/eval/dto/EvalBatchRequest.java b/backend/src/main/java/com/enterpriseqa/eval/dto/EvalBatchRequest.java
+index c237eb2..a928975 100644
+--- a/backend/src/main/java/com/enterpriseqa/eval/dto/EvalBatchRequest.java
++++ b/backend/src/main/java/com/enterpriseqa/eval/dto/EvalBatchRequest.java
+@@ -1,10 +1,15 @@
+ package com.enterpriseqa.eval.dto;
+ 
+ import com.enterpriseqa.retrieval.RetrievalMode;
++import jakarta.validation.constraints.Min;
++import jakarta.validation.constraints.Max;
+ 
+ public record EvalBatchRequest(
+-        /** 可选：vector / bm25 / hybrid；为空则用当前配置 */
+         RetrievalMode retrievalMode,
+-        Integer topK
++        @Min(1) @Max(10) Integer topK,
++        String testSetId
+ ) {
++    public EvalBatchRequest(RetrievalMode retrievalMode, Integer topK) {
++        this(retrievalMode, topK, null);
++    }
+ }
+diff --git a/backend/src/main/java/com/enterpriseqa/eval/dto/EvalBatchResponse.java b/backend/src/main/java/com/enterpriseqa/eval/dto/EvalBatchResponse.java
+index 4baa1b9..1dd49e7 100644
+--- a/backend/src/main/java/com/enterpriseqa/eval/dto/EvalBatchResponse.java
++++ b/backend/src/main/java/com/enterpriseqa/eval/dto/EvalBatchResponse.java
+@@ -19,6 +19,9 @@ public record EvalBatchResponse(
+         double avgRetrievalMs,
+         double avgGenerationMs,
+         double avgTotalMs,
+-        List<EvalCaseResult> results
++        List<EvalCaseResult> results,
++        int topK,
++        String split,
++        Double avgEvidencePageCoverage
+ ) {
+ }
+diff --git a/backend/src/main/java/com/enterpriseqa/eval/dto/EvalCaseResult.java b/backend/src/main/java/com/enterpriseqa/eval/dto/EvalCaseResult.java
+index 61c0f19..08e83ed 100644
+--- a/backend/src/main/java/com/enterpriseqa/eval/dto/EvalCaseResult.java
++++ b/backend/src/main/java/com/enterpriseqa/eval/dto/EvalCaseResult.java
+@@ -21,6 +21,17 @@ public record EvalCaseResult(
+         long generationMs,
+         long totalMs,
+         String status,
+-        String answerPreview
++        String answerPreview,
++        String documentId,
++        String standardAnswer,
++        List<Integer> evidencePages,
++        List<Integer> retrievedPages,
++        List<Integer> citedPages,
++        Double evidencePageCoverage,
++        String answer,
++        String sourceExcerpt,
++        String reviewNotes,
++        List<com.enterpriseqa.qa.dto.AskResponse.Evidence> candidates,
++        List<com.enterpriseqa.qa.dto.AskResponse.Evidence> evidences
+ ) {
+ }
+diff --git a/backend/src/main/java/com/enterpriseqa/qa/RagQaService.java b/backend/src/main/java/com/enterpriseqa/qa/RagQaService.java
+index 5b7c481..f3b69d0 100644
+--- a/backend/src/main/java/com/enterpriseqa/qa/RagQaService.java
++++ b/backend/src/main/java/com/enterpriseqa/qa/RagQaService.java
+@@ -12,6 +12,7 @@ import com.enterpriseqa.document.service.DocumentPublishService;
+ import com.enterpriseqa.qa.conversation.ConversationQueryRewriter;
+ import com.enterpriseqa.qa.conversation.ConversationTurn;
+ import com.enterpriseqa.qa.dto.AskRequest;
++import com.enterpriseqa.retrieval.RetrievalMode;
+ import com.enterpriseqa.qa.dto.AskResponse;
+ import com.enterpriseqa.knowledge.KnowledgeBaseAccessService;
+ import com.enterpriseqa.retrieval.ChunkRetrievalService;
+@@ -78,8 +79,14 @@ public class RagQaService {
+     }
+ 
+     public AskResponse ask(String documentId, AskRequest request, List<ConversationTurn> conversationContext) {
+-        return generate(documentId, request, conversationContext, delta -> {
+-        });
++        return ask(documentId, request, conversationContext, ragProperties.getRetrievalMode());
++    }
++
++    /** 评估采用请求内检索模式，不修改其他用户正在使用的配置。 */
++    public AskResponse ask(String documentId, AskRequest request, List<ConversationTurn> conversationContext,
++            RetrievalMode mode) {
++        return withSources(generate(documentId, request, conversationContext, delta -> {
++        }, mode), conversationContext);
+     }
+ 
+     public AskResponse streamAsk(
+@@ -88,7 +95,7 @@ public class RagQaService {
+             List<ConversationTurn> conversationContext,
+             Consumer<String> onDelta
+     ) {
+-        return generate(documentId, request, conversationContext, onDelta);
++        return withSources(generate(documentId, request, conversationContext, onDelta, ragProperties.getRetrievalMode()), conversationContext);
+     }
+ 
+     public AskResponse streamAskAcrossAccessible(
+@@ -96,7 +103,20 @@ public class RagQaService {
+             List<ConversationTurn> conversationContext,
+             Consumer<String> onDelta
+     ) {
+-        return generateAcrossAccessible(request, conversationContext, onDelta);
++        return withSources(generateAcrossAccessible(request, conversationContext, onDelta), conversationContext);
++    }
++
++    private AskResponse withSources(AskResponse response, List<ConversationTurn> context) {
++        Set<String> sources = new LinkedHashSet<>();
++        if (!QaScope.isAllAccessibleDocuments(response.documentId())) {
++            sources.add(response.documentId());
++        }
++        response.candidates().stream().map(AskResponse.Evidence::documentId)
++                .filter(java.util.Objects::nonNull).forEach(sources::add);
++        if (context != null) {
++            context.forEach(turn -> sources.addAll(turn.sourceDocumentIds()));
++        }
++        return response.withSourceDocumentIds(List.copyOf(sources));
+     }
+ 
+     private AskResponse generateAcrossAccessible(
+@@ -198,7 +218,8 @@ public class RagQaService {
+             String documentId,
+             AskRequest request,
+             List<ConversationTurn> conversationContext,
+-            Consumer<String> onDelta
++            Consumer<String> onDelta,
++            RetrievalMode mode
+     ) {
+         List<ConversationTurn> context = conversationContext == null ? List.of() : conversationContext;
+         long started = System.currentTimeMillis();
+@@ -220,7 +241,7 @@ public class RagQaService {
+ 
+         String retrievalQuery = conversationQueryRewriter.rewriteForRetrieval(question, context);
+         long retrievalStart = System.currentTimeMillis();
+-        var retrieval = chunkRetrievalService.retrieveInDocument(documentId, retrievalQuery, topK);
++        var retrieval = chunkRetrievalService.retrieveInDocument(documentId, retrievalQuery, topK, mode);
+         List<ChunkRepository.VectorSearchHit> usable = retrieval.hits();
+         long retrievalMs = System.currentTimeMillis() - retrievalStart;
+         int contextTurnCount = ragProperties.isMultiTurnEnabled() ? context.size() : 0;
+@@ -388,7 +409,8 @@ public class RagQaService {
+                     hit.originalFilename(),
+                     hit.title(),
+                     hit.text(),
+-                    hit.distance()
++                    hit.distance(),
++                    hit.documentId()
+             ));
+         }
+         return evidences;
+diff --git a/backend/src/main/java/com/enterpriseqa/qa/conversation/ConversationTurn.java b/backend/src/main/java/com/enterpriseqa/qa/conversation/ConversationTurn.java
+index dff7f6e..e0fb61c 100644
+--- a/backend/src/main/java/com/enterpriseqa/qa/conversation/ConversationTurn.java
++++ b/backend/src/main/java/com/enterpriseqa/qa/conversation/ConversationTurn.java
+@@ -1,4 +1,9 @@
+ package com.enterpriseqa.qa.conversation;
+ 
+-public record ConversationTurn(String question, String answer) {
++import java.util.List;
++
++public record ConversationTurn(String question, String answer, List<String> sourceDocumentIds) {
++    public ConversationTurn(String question, String answer) {
++        this(question, answer, List.of());
++    }
+ }
+diff --git a/backend/src/main/java/com/enterpriseqa/qa/dto/AskResponse.java b/backend/src/main/java/com/enterpriseqa/qa/dto/AskResponse.java
+index b6d8257..e796eb4 100644
+--- a/backend/src/main/java/com/enterpriseqa/qa/dto/AskResponse.java
++++ b/backend/src/main/java/com/enterpriseqa/qa/dto/AskResponse.java
+@@ -25,8 +25,27 @@ public record AskResponse(
+         int contextTurnCount,
+         /** 持久化会话标识；未落库时为 null */
+         String sessionId,
+-        String messageId
++        String messageId,
++        /** 回答及其多轮上下文依赖的文档；null 表示旧记录来源不完整 */
++        List<String> sourceDocumentIds
+ ) {
++    public AskResponse(String documentId, String question, String answer, boolean grounded,
++            String status, String chatModel, String embeddingModel, Integer indexStartPage,
++            Integer indexEndPage, int candidateCount, int citedCount, long retrievalMs,
++            long generationMs, long totalMs, List<Evidence> candidates, List<Evidence> evidences,
++            int contextTurnCount, String sessionId, String messageId) {
++        this(documentId, question, answer, grounded, status, chatModel, embeddingModel,
++                indexStartPage, indexEndPage, candidateCount, citedCount, retrievalMs,
++                generationMs, totalMs, candidates, evidences, contextTurnCount, sessionId, messageId, null);
++    }
++
++    public AskResponse withSourceDocumentIds(List<String> sources) {
++        return new AskResponse(documentId, question, answer, grounded, status, chatModel, embeddingModel,
++                indexStartPage, indexEndPage, candidateCount, citedCount, retrievalMs,
++                generationMs, totalMs, candidates, evidences, contextTurnCount, sessionId, messageId,
++                List.copyOf(sources));
++    }
++
+     public record Evidence(
+             int citation,
+             String chunkId,
+@@ -35,7 +54,12 @@ public record AskResponse(
+             String originalFilename,
+             String title,
+             String text,
+-            double distance
++            double distance,
++            String documentId
+     ) {
++        public Evidence(int citation, String chunkId, int chunkIndex, int pageNumber,
++                String originalFilename, String title, String text, double distance) {
++            this(citation, chunkId, chunkIndex, pageNumber, originalFilename, title, text, distance, null);
++        }
+     }
+ }
+diff --git a/backend/src/main/java/com/enterpriseqa/qa/feedback/QaFeedbackSchemaInitializer.java b/backend/src/main/java/com/enterpriseqa/qa/feedback/QaFeedbackSchemaInitializer.java
+index 6fb4059..5d5ebb9 100644
+--- a/backend/src/main/java/com/enterpriseqa/qa/feedback/QaFeedbackSchemaInitializer.java
++++ b/backend/src/main/java/com/enterpriseqa/qa/feedback/QaFeedbackSchemaInitializer.java
+@@ -5,8 +5,10 @@ import org.slf4j.Logger;
+ import org.slf4j.LoggerFactory;
+ import org.springframework.jdbc.core.JdbcTemplate;
+ import org.springframework.stereotype.Component;
++import org.springframework.context.annotation.DependsOn;
+ 
+ @Component
++@DependsOn("qaHistorySchemaInitializer")
+ public class QaFeedbackSchemaInitializer {
+ 
+     private static final Logger log = LoggerFactory.getLogger(QaFeedbackSchemaInitializer.class);
+diff --git a/backend/src/main/java/com/enterpriseqa/qa/history/QaHistoryRepository.java b/backend/src/main/java/com/enterpriseqa/qa/history/QaHistoryRepository.java
+index 97b0b9c..1252597 100644
+--- a/backend/src/main/java/com/enterpriseqa/qa/history/QaHistoryRepository.java
++++ b/backend/src/main/java/com/enterpriseqa/qa/history/QaHistoryRepository.java
+@@ -88,14 +88,16 @@ public class QaHistoryRepository {
+         try {
+             String candidatesJson = objectMapper.writeValueAsString(response.candidates());
+             String evidencesJson = objectMapper.writeValueAsString(response.evidences());
++            String sourcesJson = response.sourceDocumentIds() == null ? null
++                    : objectMapper.writeValueAsString(response.sourceDocumentIds());
+             jdbcTemplate.update(
+                     """
+                             INSERT INTO qa_messages (
+                                 id, session_id, question, answer, grounded, status, document_id,
+                                 chat_model, embedding_model, index_start_page, index_end_page,
+                                 candidate_count, cited_count, retrieval_ms, generation_ms, total_ms,
+-                                candidates_json, evidences_json
+-                            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?::jsonb, ?::jsonb)
++                                candidates_json, evidences_json, source_document_ids_json
++                            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?::jsonb, ?::jsonb, ?::jsonb)
+                             """,
+                     messageId,
+                     sessionId,
+@@ -114,7 +116,8 @@ public class QaHistoryRepository {
+                     response.generationMs(),
+                     response.totalMs(),
+                     candidatesJson,
+-                    evidencesJson
++                    evidencesJson,
++                    sourcesJson
+             );
+         } catch (Exception ex) {
+             throw new IllegalStateException("保存问答消息失败", ex);
+@@ -127,7 +130,7 @@ public class QaHistoryRepository {
+                         SELECT id, session_id, question, answer, grounded, status, document_id,
+                                chat_model, embedding_model, index_start_page, index_end_page,
+                                candidate_count, cited_count, retrieval_ms, generation_ms, total_ms,
+-                               candidates_json, evidences_json, created_at
++                               candidates_json, evidences_json, created_at, source_document_ids_json
+                         FROM qa_messages
+                         WHERE session_id = ?
+                         ORDER BY created_at ASC
+@@ -143,7 +146,7 @@ public class QaHistoryRepository {
+                         SELECT id, session_id, question, answer, grounded, status, document_id,
+                                chat_model, embedding_model, index_start_page, index_end_page,
+                                candidate_count, cited_count, retrieval_ms, generation_ms, total_ms,
+-                               candidates_json, evidences_json, created_at
++                               candidates_json, evidences_json, created_at, source_document_ids_json
+                         FROM qa_messages
+                         WHERE session_id = ? AND id = ?
+                         """,
+@@ -193,7 +196,8 @@ public class QaHistoryRepository {
+                         rs.getLong("total_ms"),
+                         candidates,
+                         evidences,
+-                        rs.getTimestamp("created_at").toInstant()
++                        rs.getTimestamp("created_at").toInstant(),
++                        readSources(rs.getString("source_document_ids_json"))
+                 );
+             } catch (Exception ex) {
+                 throw new IllegalStateException("读取问答消息失败", ex);
+@@ -201,6 +205,10 @@ public class QaHistoryRepository {
+         };
+     }
+ 
++    private List<String> readSources(String json) throws java.io.IOException {
++        return json == null ? null : objectMapper.readValue(json, new TypeReference<List<String>>() {});
++    }
++
+     public record QaSessionRow(
+             String id,
+             String username,
+@@ -230,7 +238,8 @@ public class QaHistoryRepository {
+             long totalMs,
+             List<AskResponse.Evidence> candidates,
+             List<AskResponse.Evidence> evidences,
+-            Instant createdAt
++            Instant createdAt,
++            List<String> sourceDocumentIds
+     ) {
+     }
+ }
+diff --git a/backend/src/main/java/com/enterpriseqa/qa/history/QaHistorySchemaInitializer.java b/backend/src/main/java/com/enterpriseqa/qa/history/QaHistorySchemaInitializer.java
+index 204a95a..18abdc0 100644
+--- a/backend/src/main/java/com/enterpriseqa/qa/history/QaHistorySchemaInitializer.java
++++ b/backend/src/main/java/com/enterpriseqa/qa/history/QaHistorySchemaInitializer.java
+@@ -60,6 +60,8 @@ public class QaHistorySchemaInitializer {
+                 CREATE INDEX IF NOT EXISTS idx_qa_messages_session_created
+                     ON qa_messages (session_id, created_at ASC)
+                 """);
++        // 保留 null，旧记录不能被误判成“没有依赖的来源”。
++        jdbcTemplate.execute("ALTER TABLE qa_messages ADD COLUMN IF NOT EXISTS source_document_ids_json JSONB");
+         log.info("qa history schema ready");
+     }
+ }
+diff --git a/backend/src/main/java/com/enterpriseqa/qa/history/QaHistoryService.java b/backend/src/main/java/com/enterpriseqa/qa/history/QaHistoryService.java
+index 9f50ce9..2f4a1c7 100644
+--- a/backend/src/main/java/com/enterpriseqa/qa/history/QaHistoryService.java
++++ b/backend/src/main/java/com/enterpriseqa/qa/history/QaHistoryService.java
+@@ -52,14 +52,15 @@ public class QaHistoryService {
+         if (!documentScopeMatches(session.documentId(), documentId)) {
+             throw new ApiException(HttpStatus.BAD_REQUEST, "会话与所选文档不匹配，请新建会话");
+         }
+-        List<QaHistoryRepository.QaMessageRow> messages = qaHistoryRepository.listMessages(sessionId);
++        List<QaHistoryRepository.QaMessageRow> messages = qaHistoryRepository.listMessages(sessionId).stream()
++                .filter(message -> evaluateAccess(message).permitted()).toList();
+         if (messages.isEmpty()) {
+             return List.of();
+         }
+         int maxTurns = Math.max(1, ragProperties.getMaxContextTurns());
+         int fromIndex = Math.max(0, messages.size() - maxTurns);
+         return messages.subList(fromIndex, messages.size()).stream()
+-                .map(message -> new ConversationTurn(message.question(), message.answer()))
++                .map(message -> new ConversationTurn(message.question(), message.answer(), sourceIds(message)))
+                 .toList();
+     }
+ 
+@@ -112,7 +113,7 @@ public class QaHistoryService {
+     public QaMessageDetail getMyMessage(String sessionId, String messageId) {
+         QaHistoryRepository.QaSessionRow session = requireOwnedSession(sessionId);
+         QaHistoryRepository.QaMessageRow message = requireMessage(sessionId, messageId);
+-        HistoricalContentAccess access = evaluateAccess(message.documentId(), session.documentId());
++        HistoricalContentAccess access = evaluateAccess(message);
+         if (!access.permitted()) {
+             return redactedMessageDetail(message, access.reason());
+         }
+@@ -122,7 +123,7 @@ public class QaHistoryService {
+     public QaMessageEvidencesResponse getMyMessageEvidences(String sessionId, String messageId) {
+         QaHistoryRepository.QaSessionRow session = requireOwnedSession(sessionId);
+         QaHistoryRepository.QaMessageRow message = requireMessage(sessionId, messageId);
+-        HistoricalContentAccess access = evaluateAccess(message.documentId(), session.documentId());
++        HistoricalContentAccess access = evaluateAccess(message);
+         if (!access.permitted()) {
+             return new QaMessageEvidencesResponse(
+                     message.id(),
+@@ -151,7 +152,7 @@ public class QaHistoryService {
+     public QaMessageDetail getMessageForAdmin(String sessionId, String messageId) {
+         knowledgeBaseAccessService.requireAdmin();
+         QaHistoryRepository.QaMessageRow message = requireMessage(sessionId, messageId);
+-        HistoricalContentAccess access = evaluateAccess(message.documentId());
++        HistoricalContentAccess access = evaluateAccess(message);
+         if (!access.permitted()) {
+             return redactedMessageDetail(message, access.reason());
+         }
+@@ -161,7 +162,7 @@ public class QaHistoryService {
+     public QaMessageEvidencesResponse getMessageEvidencesForAdmin(String sessionId, String messageId) {
+         knowledgeBaseAccessService.requireAdmin();
+         QaHistoryRepository.QaMessageRow message = requireMessage(sessionId, messageId);
+-        HistoricalContentAccess access = evaluateAccess(message.documentId());
++        HistoricalContentAccess access = evaluateAccess(message);
+         if (!access.permitted()) {
+             return new QaMessageEvidencesResponse(
+                     message.id(),
+@@ -186,7 +187,7 @@ public class QaHistoryService {
+     public QaMessageDetail getMessageSnapshotForFeedback(String sessionId, String messageId) {
+         knowledgeBaseAccessService.requireAdmin();
+         QaHistoryRepository.QaMessageRow message = requireMessage(sessionId, messageId);
+-        HistoricalContentAccess live = evaluateAccess(message.documentId());
++        HistoricalContentAccess live = evaluateAccess(message);
+         if (!live.permitted()) {
+             return fullMessageDetail(
+                     message,
+@@ -200,7 +201,7 @@ public class QaHistoryService {
+     public QaMessageEvidencesResponse getEvidencesSnapshotForFeedback(String sessionId, String messageId) {
+         knowledgeBaseAccessService.requireAdmin();
+         QaHistoryRepository.QaMessageRow message = requireMessage(sessionId, messageId);
+-        HistoricalContentAccess live = evaluateAccess(message.documentId());
++        HistoricalContentAccess live = evaluateAccess(message);
+         String note = live.permitted()
+                 ? null
+                 : "以下为归档来源；当前资料状态：" + live.reason();
+@@ -241,7 +242,7 @@ public class QaHistoryService {
+             QaHistoryRepository.QaMessageRow message,
+             String sessionDocumentId
+     ) {
+-        HistoricalContentAccess access = evaluateAccess(message.documentId(), sessionDocumentId);
++        HistoricalContentAccess access = evaluateAccess(message);
+         if (!access.permitted()) {
+             return new QaMessageSummary(
+                     message.id(),
+@@ -320,17 +321,40 @@ public class QaHistoryService {
+         );
+     }
+ 
+-    private HistoricalContentAccess evaluateAccess(String documentId) {
+-        return evaluateAccess(documentId, null);
++    private List<String> sourceIds(QaHistoryRepository.QaMessageRow message) {
++        if (message.sourceDocumentIds() != null) {
++            return message.sourceDocumentIds();
++        }
++        return QaScope.isAllAccessibleDocuments(message.documentId())
++                ? List.of() : List.of(message.documentId());
+     }
+ 
+-    private HistoricalContentAccess evaluateAccess(String documentId, String sessionDocumentId) {
+-        if (QaScope.isAllAccessibleDocuments(documentId)
+-                || QaScope.isAllAccessibleDocuments(sessionDocumentId)) {
+-            return HistoricalContentAccess.permit();
++    private HistoricalContentAccess evaluateAccess(QaHistoryRepository.QaMessageRow message) {
++        if (message.sourceDocumentIds() == null
++                && QaScope.isAllAccessibleDocuments(message.documentId())) {
++            return HistoricalContentAccess.deny("旧问答缺少完整来源信息，请重新提问");
++        }
++        java.util.Set<String> sources = new java.util.LinkedHashSet<>(sourceIds(message));
++        if (!QaScope.isAllAccessibleDocuments(message.documentId())) sources.add(message.documentId());
++        // 也核对保存的候选与引用，避免不完整的来源列表放行快照。
++        for (AskResponse.Evidence evidence : message.candidates()) {
++            if (evidence.documentId() != null) sources.add(evidence.documentId());
++            else if (QaScope.isAllAccessibleDocuments(message.documentId()))
++                return HistoricalContentAccess.deny("问答来源信息不完整，请重新提问");
++        }
++        for (AskResponse.Evidence evidence : message.evidences()) {
++            if (evidence.documentId() != null) sources.add(evidence.documentId());
++            else if (QaScope.isAllAccessibleDocuments(message.documentId()))
++                return HistoricalContentAccess.deny("问答来源信息不完整，请重新提问");
++        }
++        for (String id : sources) {
++            if (id == null || id.isBlank() || QaScope.isAllAccessibleDocuments(id))
++                return HistoricalContentAccess.deny("问答来源信息不完整，请重新提问");
++            DocumentRecord record = documentRepository.findById(id).orElse(null);
++            HistoricalContentAccess access = knowledgeBaseAccessService.evaluateHistoricalContentAccess(record);
++            if (!access.permitted()) return access;
+         }
+-        DocumentRecord record = documentRepository.findById(documentId).orElse(null);
+-        return knowledgeBaseAccessService.evaluateHistoricalContentAccess(record);
++        return HistoricalContentAccess.permit();
+     }
+ 
+     private String resolveFilename(String documentId) {
+@@ -362,7 +386,8 @@ public class QaHistoryService {
+                 response.evidences(),
+                 response.contextTurnCount(),
+                 sessionId,
+-                messageId
++                messageId,
++                response.sourceDocumentIds()
+         );
+     }
+ 
+diff --git a/backend/src/main/java/com/enterpriseqa/retrieval/ChunkRetrievalService.java b/backend/src/main/java/com/enterpriseqa/retrieval/ChunkRetrievalService.java
+index c0d77cd..dfe0169 100644
+--- a/backend/src/main/java/com/enterpriseqa/retrieval/ChunkRetrievalService.java
++++ b/backend/src/main/java/com/enterpriseqa/retrieval/ChunkRetrievalService.java
+@@ -31,10 +31,14 @@ public class ChunkRetrievalService {
+     }
+ 
+     public RetrievalResult retrieveInDocument(String documentId, String query, int topK) {
++        return retrieveInDocument(documentId, query, topK, ragProperties.getRetrievalMode());
++    }
++
++    public RetrievalResult retrieveInDocument(String documentId, String query, int topK, RetrievalMode mode) {
+         return retrieve(
+                 query,
+                 topK,
+-                ragProperties.getRetrievalMode(),
++                mode,
+                 () -> chunkRepository.searchSimilarInDocument(documentId, embed(query), candidatePool(topK)),
+                 () -> bm25Hits(chunkRepository.findActiveByDocumentId(documentId), query, candidatePool(topK))
+         );
+diff --git a/backend/src/test/java/com/enterpriseqa/qa/RagQaServiceTest.java b/backend/src/test/java/com/enterpriseqa/qa/RagQaServiceTest.java
+index 5af5a1b..e36a5fb 100644
+--- a/backend/src/test/java/com/enterpriseqa/qa/RagQaServiceTest.java
++++ b/backend/src/test/java/com/enterpriseqa/qa/RagQaServiceTest.java
+@@ -261,10 +261,12 @@ class RagQaServiceTest {
+         var response = ragQaService.ask(
+                 record.getId(),
+                 new AskRequest("那需要提交什么材料？", 3, "session-1"),
+-                List.of(new ConversationTurn("出差回来几天内报销？", "10 个工作日内办理报销手续。[1]"))
++                List.of(new ConversationTurn("出差回来几天内报销？", "10 个工作日内办理报销手续。[1]", List.of("prior-source")))
+         );
+ 
+         assertThat(response.contextTurnCount()).isEqualTo(1);
++        assertThat(response.sourceDocumentIds()).containsExactly(record.getId(), "prior-source");
++        assertThat(response.candidates().get(0).documentId()).isEqualTo(record.getId());
+         assertThat(response.grounded()).isTrue();
+     }
+ 
+diff --git a/backend/src/test/java/com/enterpriseqa/qa/history/QaHistoryAccessTest.java b/backend/src/test/java/com/enterpriseqa/qa/history/QaHistoryAccessTest.java
+index ebbcd6b..d328b19 100644
+--- a/backend/src/test/java/com/enterpriseqa/qa/history/QaHistoryAccessTest.java
++++ b/backend/src/test/java/com/enterpriseqa/qa/history/QaHistoryAccessTest.java
+@@ -30,6 +30,9 @@ class QaHistoryAccessTest {
+     @Autowired
+     private JdbcTemplate jdbcTemplate;
+ 
++    @Autowired
++    private QaHistoryRepository historyRepository;
++
+     private String sessionId;
+     private String messageId;
+ 
+@@ -78,7 +81,7 @@ class QaHistoryAccessTest {
+     }
+ 
+     @Test
+-    void allAccessibleSessionMessageIsReadable() throws Exception {
++    void legacyAllAccessibleMessageRequiresNewQuestion() throws Exception {
+         String allSessionId = UUID.randomUUID().toString();
+         String allMessageId = UUID.randomUUID().toString();
+         jdbcTemplate.update(
+@@ -104,13 +107,13 @@ class QaHistoryAccessTest {
+ 
+         mockMvc.perform(get("/api/qa/sessions/" + allSessionId).session(session))
+                 .andExpect(status().isOk())
+-                .andExpect(jsonPath("$.messages[0].accessRestricted").value(false))
+-                .andExpect(jsonPath("$.messages[0].answerPreview").value("10个工作日内"));
++                .andExpect(jsonPath("$.messages[0].accessRestricted").value(true))
++                .andExpect(jsonPath("$.messages[0].answerPreview").value(""));
+ 
+         mockMvc.perform(get("/api/qa/sessions/" + allSessionId + "/messages/" + allMessageId).session(session))
+                 .andExpect(status().isOk())
+-                .andExpect(jsonPath("$.accessRestricted").value(false))
+-                .andExpect(jsonPath("$.answer").value("10个工作日内"));
++                .andExpect(jsonPath("$.accessRestricted").value(true))
++                .andExpect(jsonPath("$.answer").value(""));
+     }
+ 
+     @Test
+@@ -127,6 +130,24 @@ class QaHistoryAccessTest {
+                 .andExpect(status().isUnauthorized());
+     }
+ 
++    @Test
++    void sourceDocumentsAndEvidenceSurviveDatabaseRoundTrip() {
++        var evidence = new com.enterpriseqa.qa.dto.AskResponse.Evidence(
++                1, "c", 0, 68, "制度.pdf", "请假", "书面请假", 0.1, "doc-a");
++        var response = new com.enterpriseqa.qa.dto.AskResponse("__ALL__", "问题", "回答", true,
++                "ANSWERED", "m", "e", null, null, 1, 1, 0, 0, 0,
++                java.util.List.of(evidence), java.util.List.of(evidence), 1, null, null)
++                .withSourceDocumentIds(java.util.List.of("doc-a", "context-doc-b"));
++        String id = UUID.randomUUID().toString();
++        historyRepository.insertMessage(id, sessionId, response);
++        var saved = historyRepository.findMessage(sessionId, id).orElseThrow();
++        org.assertj.core.api.Assertions.assertThat(saved.sourceDocumentIds())
++                .containsExactly("doc-a", "context-doc-b");
++        org.assertj.core.api.Assertions.assertThat(saved.evidences().get(0).documentId()).isEqualTo("doc-a");
++        org.assertj.core.api.Assertions.assertThat(historyRepository.listMessages(sessionId))
++                .anyMatch(row -> id.equals(row.id()) && row.sourceDocumentIds().size() == 2);
++    }
++
+     private MockHttpSession login(String username, String password) throws Exception {
+         MvcResult login = mockMvc.perform(post("/api/auth/login")
+                         .contentType(MediaType.APPLICATION_JSON)
+diff --git a/backend/src/test/resources/application-test.yml b/backend/src/test/resources/application-test.yml
+index 2c8c8c9..baec349 100644
+--- a/backend/src/test/resources/application-test.yml
++++ b/backend/src/test/resources/application-test.yml
+@@ -1,6 +1,6 @@
+ spring:
+   datasource:
+-    url: jdbc:postgresql://127.0.0.1:5432/enterprise_qa
++    url: jdbc:postgresql://127.0.0.1:5432/enterprise_qa_test
+     username: enterprise_qa
+     password: change_me_dev_password
+ 
+diff --git a/frontend/src/api/eval.ts b/frontend/src/api/eval.ts
+index 18bf75a..4319c30 100644
+--- a/frontend/src/api/eval.ts
++++ b/frontend/src/api/eval.ts
+@@ -6,12 +6,20 @@ export interface EvalCaseSummary {
+   id: string
+   category: string
+   question: string
++  documentId: string
++  originalFilename: string
++  standardAnswer: string
++  evidencePages: number[]
++  sourceExcerpt: string
++  reviewNotes: string
+ }
+ 
+ export interface EvalTestSetInfo {
+   version: string
+   documentId: string
+   caseCount: number
++  split: string
++  description: string
+   cases: EvalCaseSummary[]
+ }
+ 
+@@ -30,6 +38,15 @@ export interface EvalCaseResult {
+   totalMs: number
+   status: string
+   answerPreview: string
++  documentId: string
++  standardAnswer: string
++  evidencePages: number[]
++  retrievedPages: number[]
++  citedPages: number[]
++  evidencePageCoverage: number | null
++  answer: string
++  sourceExcerpt: string
++  reviewNotes: string
+ }
+ 
+ export interface EvalBatchResult {
+@@ -44,10 +61,13 @@ export interface EvalBatchResult {
+   avgGenerationMs: number
+   avgTotalMs: number
+   results: EvalCaseResult[]
++  topK: number
++  split: string
++  avgEvidencePageCoverage: number | null
+ }
+ 
+-export async function getSealedTestSet(): Promise<EvalTestSetInfo> {
+-  const response = await apiFetch('/api/eval/sealed-test-set')
++export async function getSealedTestSet(testSetId = "sealed-v1"): Promise<EvalTestSetInfo> {
++  const response = await apiFetch(`/api/eval/test-sets/${encodeURIComponent(testSetId)}`)
+   if (!response.ok) {
+     await parseApiError(response)
+   }
+@@ -57,11 +77,12 @@ export async function getSealedTestSet(): Promise<EvalTestSetInfo> {
+ export async function runSealedEval(
+   retrievalMode: RetrievalMode,
+   topK = 5,
++  testSetId = "sealed-v1",
+ ): Promise<EvalBatchResult> {
+   const response = await apiFetch('/api/eval/run', {
+     method: 'POST',
+     headers: { 'Content-Type': 'application/json' },
+-    body: JSON.stringify({ retrievalMode, topK }),
++    body: JSON.stringify({ retrievalMode, topK, testSetId }),
+   })
+   if (!response.ok) {
+     await parseApiError(response)
+diff --git a/frontend/src/api/qa.ts b/frontend/src/api/qa.ts
+index 7013657..a120338 100644
+--- a/frontend/src/api/qa.ts
++++ b/frontend/src/api/qa.ts
+@@ -44,7 +44,7 @@ function parseSseBlock(
+     if (line.startsWith('event:')) {
+       eventName = line.slice(6).trim()
+     } else if (line.startsWith('data:')) {
+-      dataLines.push(line.slice(5).trim())
++      dataLines.push(line.slice(5).replace(/^ /, ''))
+     }
+   }
+   const data = dataLines.join('\n')
+@@ -53,6 +53,8 @@ function parseSseBlock(
+   }
+   if (eventName === 'delta') {
+     onDelta(data)
++  } else if (eventName === 'error') {
++    throw new Error(data)
+   } else if (eventName === 'done') {
+     onDone(JSON.parse(data) as AskResult)
+   }
+@@ -61,60 +63,91 @@ function parseSseBlock(
+ /** 员工端：在用户可访问的全部已发布资料中检索并问答 */
+ export const QA_ALL_DOCUMENTS = '__ALL__'
+ 
+-export async function askKnowledgeBaseStream(
++const ASK_TIMEOUT_MS = 180_000
++
++async function askStream(
++  url: string,
+   question: string,
+   topK: number,
+   sessionId: string | null | undefined,
+   onDelta: (text: string) => void,
+ ): Promise<AskResult> {
+-  const response = await apiFetch('/api/qa/ask/stream', {
+-    method: 'POST',
+-    headers: {
+-      'Content-Type': 'application/json',
+-      Accept: 'text/event-stream',
+-    },
+-    body: JSON.stringify({ question, topK, sessionId: sessionId ?? null }),
+-  })
+-  if (!response.ok) {
+-    await parseApiError(response)
+-  }
+-  const reader = response.body?.getReader()
+-  if (!reader) {
+-    throw new Error('浏览器不支持流式响应')
+-  }
++  const controller = new AbortController()
++  const timeout = setTimeout(() => controller.abort(), ASK_TIMEOUT_MS)
++  let reader: ReadableStreamDefaultReader<Uint8Array> | undefined
++  try {
++    const response = await apiFetch(url, {
++      method: 'POST',
++      headers: {
++        'Content-Type': 'application/json',
++        Accept: 'text/event-stream',
++      },
++      body: JSON.stringify({ question, topK, sessionId: sessionId ?? null }),
++      signal: controller.signal,
++    })
++    if (!response.ok) {
++      await parseApiError(response)
++    }
++    reader = response.body?.getReader()
++    if (!reader) {
++      throw new Error('浏览器不支持流式响应')
++    }
+ 
+-  let doneResult: AskResult | null = null
+-  const decoder = new TextDecoder()
+-  let buffer = ''
+-  while (true) {
+-    const { done, value } = await reader.read()
+-    if (done) {
+-      break
++    let doneResult: AskResult | null = null
++    const decoder = new TextDecoder()
++    let buffer = ''
++    const consume = () => {
++      // SSE permits both LF and CRLF, including delimiters split across reads.
++      const delimiter = /\r?\n\r?\n/
++      let match = delimiter.exec(buffer)
++      while (match) {
++        const block = buffer.slice(0, match.index)
++        buffer = buffer.slice(match.index + match[0].length)
++        parseSseBlock(block.replace(/\r\n/g, '\n'), onDelta, (result) => {
++          doneResult = result
++        })
++        if (doneResult) return
++        match = delimiter.exec(buffer)
++      }
+     }
+-    buffer += decoder.decode(value, { stream: true })
+-    let splitAt = buffer.indexOf('\n\n')
+-    while (splitAt >= 0) {
+-      const block = buffer.slice(0, splitAt)
+-      buffer = buffer.slice(splitAt + 2)
+-      parseSseBlock(block, onDelta, (result) => {
+-        doneResult = result
+-      })
+-      splitAt = buffer.indexOf('\n\n')
++    while (!doneResult) {
++      const { done, value } = await reader.read()
++      buffer += decoder.decode(value, { stream: !done })
++      consume()
++      if (done) {
++        if (!doneResult && buffer.trim()) {
++          parseSseBlock(buffer.replace(/\r\n/g, '\n'), onDelta, (result) => {
++            doneResult = result
++          })
++        }
++        break
++      }
++    }
++    if (!doneResult) {
++      throw new Error('流式问答中断，请重试')
++    }
++    return doneResult
++  } catch (error) {
++    if (controller.signal.aborted) {
++      throw new Error('问答等待超时，请检查 Ollama 模型服务是否运行后重试')
++    }
++    throw error
++  } finally {
++    clearTimeout(timeout)
++    if (reader) {
++      await reader.cancel().catch(() => {})
++      reader.releaseLock()
+     }
+   }
+-  if (buffer.trim()) {
+-    parseSseBlock(
+-      buffer,
+-      onDelta,
+-      (result) => {
+-        doneResult = result
+-      },
+-    )
+-  }
+-  if (!doneResult) {
+-    throw new Error('流式问答未完成')
+-  }
+-  return doneResult
++}
++
++export async function askKnowledgeBaseStream(
++  question: string,
++  topK: number,
++  sessionId: string | null | undefined,
++  onDelta: (text: string) => void,
++): Promise<AskResult> {
++  return askStream('/api/qa/ask/stream', question, topK, sessionId, onDelta)
+ }
+ 
+ export async function askDocumentStream(
+@@ -124,52 +157,5 @@ export async function askDocumentStream(
+   sessionId: string | null | undefined,
+   onDelta: (text: string) => void,
+ ): Promise<AskResult> {
+-  const response = await apiFetch(`/api/documents/${documentId}/ask/stream`, {
+-    method: 'POST',
+-    headers: {
+-      'Content-Type': 'application/json',
+-      Accept: 'text/event-stream',
+-    },
+-    body: JSON.stringify({ question, topK, sessionId: sessionId ?? null }),
+-  })
+-  if (!response.ok) {
+-    await parseApiError(response)
+-  }
+-  const reader = response.body?.getReader()
+-  if (!reader) {
+-    throw new Error('浏览器不支持流式响应')
+-  }
+-
+-  let doneResult: AskResult | null = null
+-  const decoder = new TextDecoder()
+-  let buffer = ''
+-  while (true) {
+-    const { done, value } = await reader.read()
+-    if (done) {
+-      break
+-    }
+-    buffer += decoder.decode(value, { stream: true })
+-    let splitAt = buffer.indexOf('\n\n')
+-    while (splitAt >= 0) {
+-      const block = buffer.slice(0, splitAt)
+-      buffer = buffer.slice(splitAt + 2)
+-      parseSseBlock(block, onDelta, (result) => {
+-        doneResult = result
+-      })
+-      splitAt = buffer.indexOf('\n\n')
+-    }
+-  }
+-  if (buffer.trim()) {
+-    parseSseBlock(
+-      buffer,
+-      onDelta,
+-      (result) => {
+-        doneResult = result
+-      },
+-    )
+-  }
+-  if (!doneResult) {
+-    throw new Error('流式问答未完成')
+-  }
+-  return doneResult
++  return askStream(`/api/documents/${documentId}/ask/stream`, question, topK, sessionId, onDelta)
+ }
+diff --git a/frontend/src/views/AdminEvalView.vue b/frontend/src/views/AdminEvalView.vue
+index 2e49d2c..29a1c7f 100644
+--- a/frontend/src/views/AdminEvalView.vue
++++ b/frontend/src/views/AdminEvalView.vue
+@@ -13,12 +13,18 @@ const loading = ref(false)
+ const running = ref(false)
+ const testSet = ref<EvalTestSetInfo | null>(null)
+ const result = ref<EvalBatchResult | null>(null)
++const selectedSet = ref('dev-v1')
++const humanReview = ref<Record<string, string>>({})
++
+ const retrievalMode = ref<RetrievalMode>('hybrid')
+ 
+ async function loadTestSet() {
+   loading.value = true
++  testSet.value = null
++  result.value = null
++  humanReview.value = {}
+   try {
+-    testSet.value = await getSealedTestSet()
++    testSet.value = await getSealedTestSet(selectedSet.value)
+   } catch (error) {
+     ElMessage.error(error instanceof Error ? error.message : '加载测试集失败')
+   } finally {
+@@ -29,9 +35,11 @@ async function loadTestSet() {
+ async function runEval() {
+   running.value = true
+   result.value = null
++  humanReview.value = {}
+   try {
+-    ElMessage.info('正在运行封存测试集（约 5–15 分钟，取决于 Ollama）…')
+-    result.value = await runSealedEval(retrievalMode.value, 5)
++    ElMessage.info('评测运行中，完成后请逐题对照标准答案复核。')
++    result.value = await runSealedEval(retrievalMode.value, 5, selectedSet.value)
++    humanReview.value = Object.fromEntries(result.value.results.map(row => [row.caseId, "pending"]))
+     ElMessage.success('评估完成')
+   } catch (error) {
+     ElMessage.error(error instanceof Error ? error.message : '评估失败')
+@@ -40,6 +48,21 @@ async function runEval() {
+   }
+ }
+ 
++function exportResult() {
++  if (!result.value) return
++  const data = { ...result.value, humanReview: humanReview.value }
++  const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }))
++  const link = document.createElement('a')
++  link.href = url
++  link.download = `eval-${result.value.testSetVersion}-${result.value.retrievalMode}-${Date.now()}.json`
++  link.click()
++  window.setTimeout(() => URL.revokeObjectURL(url), 1000)
++}
++
++function pagesLabel(pages: number[]) {
++  return pages.length ? pages.join('、') : '无可回答证据页'
++}
++
+ onMounted(() => {
+   void loadTestSet()
+ })
+@@ -50,10 +73,27 @@ onMounted(() => {
+     <div class="eval-layout">
+       <div class="eval-layout__left">
+         <el-card shadow="never" class="glass-panel fill-panel eval-cases-card">
+-          <template #header>测试集</template>
++          <template #header>
++            <el-select v-model="selectedSet" :disabled="running || loading" @change="loadTestSet" style="width: 100%">
++              <el-option label="开发集 · 20 题" value="dev-v1" />
++              <el-option label="旧集 · 10 题（已使用）" value="sealed-v1" />
++            </el-select>
++          </template>
+           <template v-if="testSet">
+-            <p class="eval-meta">v{{ testSet.version }} · {{ testSet.caseCount }} 题</p>
++            <p class="eval-meta">{{ testSet.version }} · {{ testSet.caseCount }} 题</p>
++            <p class="eval-meta">{{ testSet.description }}</p>
+             <el-table :data="testSet.cases" size="small" style="width: 100%">
++              <el-table-column type="expand">
++                <template #default="{ row }">
++                  <div class="case-detail">
++                    <p>文档：{{ row.originalFilename || row.documentId }}</p>
++                    <p>证据 PDF 页码：{{ pagesLabel(row.evidencePages) }}</p>
++                    <p>标准答案：{{ row.standardAnswer || '旧集未标注' }}</p>
++                    <p v-if="row.sourceExcerpt">原文：{{ row.sourceExcerpt }}</p>
++                    <p v-if="row.reviewNotes">复核要点：{{ row.reviewNotes }}</p>
++                  </div>
++                </template>
++              </el-table-column>
+               <el-table-column prop="id" label="ID" width="70" />
+               <el-table-column prop="category" label="类型" width="140" />
+               <el-table-column prop="question" label="问题" />
+@@ -64,41 +104,59 @@ onMounted(() => {
+         <div class="eval-toolbar glass-panel">
+           <div class="eval-toolbar__mode">
+             <span class="eval-toolbar__label">检索</span>
+-            <el-select v-model="retrievalMode" size="default" style="width: 140px">
++            <el-select v-model="retrievalMode" :disabled="running" size="default" style="width: 140px">
+               <el-option label="hybrid" value="hybrid" />
+               <el-option label="vector" value="vector" />
+               <el-option label="bm25" value="bm25" />
+             </el-select>
+           </div>
+           <div class="eval-toolbar__actions">
+-            <el-button type="primary" :loading="running" @click="runEval">运行</el-button>
+-            <el-button :disabled="running" @click="loadTestSet">刷新</el-button>
++            <el-button type="primary" :loading="running" :disabled="loading || !testSet" @click="runEval">运行</el-button>
++            <el-button :disabled="running || loading" @click="loadTestSet">刷新</el-button>
++            <el-button :disabled="running || !result" @click="exportResult">导出结果</el-button>
+           </div>
+         </div>
+       </div>
+ 
+       <el-card shadow="never" class="glass-panel fill-panel eval-result-card">
+-        <template #header>运行与结果</template>
++        <template #header>运行与人工复核</template>
++        <p class="eval-meta">关键词和状态一致仅作辅助，证据页覆盖不代表条款引用正确。请核对主体、条件、例外及结论后标注。</p>
+         <div class="eval-result-body">
+           <template v-if="result">
+             <el-descriptions :column="2" border size="small">
+               <el-descriptions-item label="模式">{{ result.retrievalMode }}</el-descriptions-item>
+               <el-descriptions-item label="题数">{{ result.totalCases }}</el-descriptions-item>
+-              <el-descriptions-item label="G 一致">
++              <el-descriptions-item label="依据状态一致">
+                 {{ result.groundedMatchCount }} / {{ result.totalCases }}
+               </el-descriptions-item>
+-              <el-descriptions-item label="R 一致">
++              <el-descriptions-item label="拒答状态一致">
+                 {{ result.refusalMatchCount }} / {{ result.totalCases }}
+               </el-descriptions-item>
+-              <el-descriptions-item label="K 通过">
++              <el-descriptions-item label="关键词辅助通过">
+                 {{ result.keywordPassCount }} / {{ result.totalCases }}
+               </el-descriptions-item>
++              <el-descriptions-item label="检索证据页覆盖">
++                {{ result.avgEvidencePageCoverage === null ? '未标注' : `${Math.round(result.avgEvidencePageCoverage * 100)}%` }}
++              </el-descriptions-item>
+               <el-descriptions-item label="均耗时">
+                 {{ Math.round(result.avgTotalMs) }} ms
+               </el-descriptions-item>
+             </el-descriptions>
+ 
+             <el-table :data="result.results" size="small" class="result-table">
++              <el-table-column type="expand">
++                <template #default="{ row }">
++                  <div class="case-detail">
++                    <p>问题：{{ row.question }}</p>
++                    <p>完整回答：{{ row.answer }}</p>
++                    <p>标准答案：{{ row.standardAnswer || '旧集未标注' }}</p>
++                    <p>标准证据页：{{ pagesLabel(row.evidencePages) }}</p>
++                    <p>检索页：{{ row.retrievedPages.join('、') || '无' }}；引用页：{{ row.citedPages.join('、') || '无' }}</p>
++                    <p v-if="row.sourceExcerpt">原文：{{ row.sourceExcerpt }}</p>
++                    <p v-if="row.reviewNotes">复核要点：{{ row.reviewNotes }}</p>
++                  </div>
++                </template>
++              </el-table-column>
+               <el-table-column prop="caseId" label="ID" width="60" />
+               <el-table-column label="指标" width="160">
+                 <template #default="{ row }">
+@@ -107,6 +165,16 @@ onMounted(() => {
+                   <el-tag :type="row.keywordPass ? 'success' : 'warning'" size="small">K</el-tag>
+                 </template>
+               </el-table-column>
++              <el-table-column label="人工复核" width="125">
++                <template #default="{ row }">
++                  <el-select v-model="humanReview[row.caseId]" placeholder="待复核" size="small">
++                    <el-option label="待复核" value="pending" />
++                    <el-option label="正确" value="correct" />
++                    <el-option label="部分正确" value="partial" />
++                    <el-option label="错误" value="incorrect" />
++                  </el-select>
++                </template>
++              </el-table-column>
+               <el-table-column prop="totalMs" label="ms" width="72" />
+               <el-table-column prop="answerPreview" label="摘要" show-overflow-tooltip />
+             </el-table>
+@@ -119,6 +187,12 @@ onMounted(() => {
+ </template>
+ 
+ <style scoped>
++.case-detail {
++  padding: 0 16px;
++  line-height: 1.7;
++  white-space: pre-wrap;
++}
++
+ .eval-layout__left {
+   min-height: 0;
+   height: 100%;

@@ -1,0 +1,299 @@
+{
+  "version": "corpus-preparation-v1",
+  "snapshot_at": "2026-10-09T02:07:51.128811+08:00",
+  "description": "只读盘点及入库前准备；所有 proposed 字段均未执行，不代表 8 份已入库。",
+  "summary": {
+    "runtime_documents": 4,
+    "runtime_pdf_pages": 277,
+    "runtime_indexed_pages": 26,
+    "metadata_chunk_count": 47,
+    "prepared_new_documents": 4,
+    "prepared_new_pages": 44,
+    "corpus_target_documents": 20,
+    "stretch_target_documents": 40,
+    "development_questions_target": 50,
+    "sealed_test_questions_target": 100
+  },
+  "sources": [
+    {
+      "corpus_id": "C01",
+      "company": "立中四通轻合金集团股份有限公司",
+      "canonical_title": "内部控制制度",
+      "uploaded_filename": "立中集团内部控制制度.pdf",
+      "runtime_document_id": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+      "runtime_knowledge_base_id": "e022248f-44cf-4be5-bf4a-6ec6526821e3",
+      "local_pdf": "backend/data/files/5153ba53-8a00-49c7-80cf-fa27bfd385d9.pdf",
+      "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+      "pages": 102,
+      "current_index_range": [
+        68,
+        75
+      ],
+      "proposed_index_range": [
+        68,
+        97
+      ],
+      "metadata_chunk_count": 15,
+      "publish_status_from_metadata": "PUBLISHED",
+      "topics": [
+        "人事",
+        "培训",
+        "工资",
+        "绩效",
+        "采购",
+        "资产"
+      ],
+      "formal_corpus_status": "pending_source_version_and_selected_pages_review",
+      "split_role": "existing_development_source",
+      "official_source_url": null,
+      "source_url_status": "待将官方公告与本地文件哈希校对后补齐",
+      "status": "existing_imported_metadata_snapshot",
+      "metadata_snapshot_sha256": "266c481ea908fd82f4037c8c4cf3905279b0420a9846033e7df4d8bf4f39b787",
+      "note": "本轮未重建索引；当前范围与拟范围分别保存。"
+    },
+    {
+      "corpus_id": "C02",
+      "company": "立中四通轻合金集团股份有限公司",
+      "canonical_title": "内部审计制度",
+      "uploaded_filename": "立中集团内部审计制度.pdf",
+      "runtime_document_id": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+      "runtime_knowledge_base_id": "e022248f-44cf-4be5-bf4a-6ec6526821e3",
+      "local_pdf": "backend/data/files/9cff82e4-7a78-43df-a6e9-55086c51d083.pdf",
+      "sha256": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+      "pages": 9,
+      "current_index_range": [
+        1,
+        9
+      ],
+      "proposed_index_range": [
+        1,
+        9
+      ],
+      "metadata_chunk_count": 16,
+      "publish_status_from_metadata": "PUBLISHED",
+      "topics": [
+        "审计"
+      ],
+      "formal_corpus_status": "pending_source_version_and_selected_pages_review",
+      "split_role": "existing_development_source",
+      "official_source_url": null,
+      "source_url_status": "待将官方公告与本地文件哈希校对后补齐",
+      "status": "existing_imported_metadata_snapshot",
+      "metadata_snapshot_sha256": "f2ff8a5ce109bf21312f3be6402c176bb0a53fb84734b1842b4f0b1b085ac957",
+      "note": "本轮未重建索引；当前范围与拟范围分别保存。"
+    },
+    {
+      "corpus_id": "C03",
+      "company": "深圳达实智能股份有限公司",
+      "canonical_title": "财务管理制度",
+      "uploaded_filename": "达时智能财务管理制度.pdf",
+      "runtime_document_id": "23e93a40-ceff-4352-b42c-0af8fa9bd3ea",
+      "runtime_knowledge_base_id": "e75e9bf5-fe44-41ec-a287-b8705a7fffa6",
+      "local_pdf": "backend/data/files/23e93a40-ceff-4352-b42c-0af8fa9bd3ea.pdf",
+      "sha256": "8547568277ccdd558767dc5c71e98cd86a9bc191ec07a58a606d794cfd29ac8f",
+      "pages": 59,
+      "current_index_range": [
+        14,
+        18
+      ],
+      "proposed_index_range": [
+        14,
+        29
+      ],
+      "metadata_chunk_count": 9,
+      "publish_status_from_metadata": "PUBLISHED",
+      "topics": [
+        "费用",
+        "往来款",
+        "存货",
+        "资产"
+      ],
+      "formal_corpus_status": "pending_source_version_and_selected_pages_review",
+      "split_role": "existing_development_source",
+      "official_source_url": null,
+      "source_url_status": "待将官方公告与本地文件哈希校对后补齐",
+      "status": "existing_imported_metadata_snapshot",
+      "metadata_snapshot_sha256": "f3e0e21228b8630f521846fa4fe888f195158668f9f3d0ea2ecd0f91c077306d",
+      "note": "本轮未重建索引；当前范围与拟范围分别保存。"
+    },
+    {
+      "corpus_id": "C04",
+      "company": "新大洲控股股份有限公司",
+      "canonical_title": "内部控制制度",
+      "uploaded_filename": "新大洲控股股份有限公司内部控制制度.pdf",
+      "runtime_document_id": "7f0b8389-13ff-4475-b536-905538fc5c41",
+      "runtime_knowledge_base_id": "default-kb",
+      "local_pdf": "backend/data/files/7f0b8389-13ff-4475-b536-905538fc5c41.pdf",
+      "sha256": "34e358f9a3e562c1267abb4fe83ac9b7ae87bdc05ed0a71db68c8ff70877d3ce",
+      "pages": 107,
+      "current_index_range": [
+        30,
+        33
+      ],
+      "proposed_index_range": [
+        30,
+        33
+      ],
+      "metadata_chunk_count": 7,
+      "publish_status_from_metadata": "PUBLISHED",
+      "topics": [
+        "差旅"
+      ],
+      "formal_corpus_status": "source_and_version_pending",
+      "split_role": "existing_development_source",
+      "official_source_url": null,
+      "source_url_status": "待将官方公告与本地文件哈希校对后补齐",
+      "status": "existing_imported_metadata_snapshot",
+      "metadata_snapshot_sha256": "ea8757c333ebe5cb7906a207b95cb8997628409a0b3da1e0a384cd1da0815ea7",
+      "note": "本轮未重建索引；当前范围与拟范围分别保存。"
+    },
+    {
+      "corpus_id": "C05",
+      "company": "黑龙江北大荒农业股份有限公司",
+      "canonical_title": "采购管理制度（修订）",
+      "disclosure_date": "2023-08-29",
+      "effective_date": null,
+      "effective_date_note": "自印发日起执行；具体印发日期未独立确认。",
+      "official_source_url": "https://static.cninfo.com.cn/finalpage/2023-08-29/1217678193.PDF",
+      "local_pdf": "docs /语料扩充/首批新增PDF/C05_北大荒_采购管理制度_20230829.pdf",
+      "sha256": "6daefe3a3c8dca20733580704c7e1a725fbfa09e53460611b904baa2b05fa6b6",
+      "pages": 5,
+      "text_pages": 5,
+      "proposed_index_range": [
+        1,
+        5
+      ],
+      "current_index_range": null,
+      "runtime_document_id": null,
+      "runtime_knowledge_base_id": null,
+      "status": "downloaded_not_imported",
+      "split_role": "unassigned_pending_split_freeze",
+      "quality_status": "title_company_hash_pages_verified; clause_and_scope_review_pending",
+      "topics": [
+        "采购"
+      ],
+      "temporal_scope": "已披露研究样本；未查明后续修订，不能据此声称当前仍有效。"
+    },
+    {
+      "corpus_id": "C06",
+      "company": "天津中绿电投资股份有限公司",
+      "canonical_title": "差旅费管理办法",
+      "disclosure_date": "2024-04-30",
+      "effective_date": null,
+      "effective_date_note": "董事会通过日起生效；通过日期未独立确认。第 2、3、7 页含表格，需复核行列关系。",
+      "official_source_url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219916518.PDF",
+      "local_pdf": "docs /语料扩充/首批新增PDF/C06_天津中绿电_差旅费管理办法_20240430.pdf",
+      "sha256": "8ee3b4ac725bef40d1d7ba2655f46cfec63bc126876c543a33b66f80fb43951c",
+      "pages": 7,
+      "text_pages": 7,
+      "proposed_index_range": [
+        1,
+        7
+      ],
+      "current_index_range": null,
+      "runtime_document_id": null,
+      "runtime_knowledge_base_id": null,
+      "status": "downloaded_not_imported",
+      "split_role": "unassigned_pending_split_freeze",
+      "quality_status": "title_company_hash_pages_verified; clause_and_scope_review_pending",
+      "topics": [
+        "差旅",
+        "条件与例外"
+      ],
+      "temporal_scope": "已披露研究样本；未查明后续修订，不能据此声称当前仍有效。"
+    },
+    {
+      "corpus_id": "C07",
+      "company": "重庆惠程信息科技股份有限公司",
+      "canonical_title": "合同管理制度（2024年4月）",
+      "disclosure_date": "2024-04-20",
+      "effective_date": null,
+      "effective_date_note": "文内版本 2024 年 4 月；通过日期未独立确认。",
+      "official_source_url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705844.PDF",
+      "local_pdf": "docs /语料扩充/首批新增PDF/C07_惠程科技_合同管理制度_20240420.pdf",
+      "sha256": "df40e76f6b08d2138f9b159d6dbe77215f9f3bea60e8bb7d3d71cc156ec69ea5",
+      "pages": 20,
+      "text_pages": 20,
+      "proposed_index_range": [
+        1,
+        20
+      ],
+      "current_index_range": null,
+      "runtime_document_id": null,
+      "runtime_knowledge_base_id": null,
+      "status": "downloaded_not_imported",
+      "split_role": "unassigned_pending_split_freeze",
+      "quality_status": "title_company_hash_pages_verified; clause_and_scope_review_pending",
+      "topics": [
+        "合同"
+      ],
+      "temporal_scope": "已披露研究样本；未查明后续修订，不能据此声称当前仍有效。"
+    },
+    {
+      "corpus_id": "C08",
+      "company": "北京中科三环高技术股份有限公司",
+      "canonical_title": "合同管理制度",
+      "disclosure_date": "2025-11-11",
+      "effective_date": "2025-11-10",
+      "effective_date_note": "PDF 首页说明 2025-11-10 董事会通过，附则规定通过日起实施。第 12 页为空白审批表。",
+      "official_source_url": "https://static.cninfo.com.cn/finalpage/2025-11-11/1224795418.PDF",
+      "local_pdf": "docs /语料扩充/首批新增PDF/C08_中科三环_合同管理制度_20251111.pdf",
+      "sha256": "20dc514b19adc18291c5e49b8b38565ecf651ee8efe86a6428fec50beb305b2e",
+      "pages": 12,
+      "text_pages": 12,
+      "proposed_index_range": [
+        1,
+        11
+      ],
+      "current_index_range": null,
+      "runtime_document_id": null,
+      "runtime_knowledge_base_id": null,
+      "status": "downloaded_not_imported",
+      "split_role": "unassigned_pending_split_freeze",
+      "quality_status": "title_company_hash_pages_verified; clause_and_scope_review_pending",
+      "topics": [
+        "合同",
+        "归档与权限"
+      ],
+      "temporal_scope": "已披露研究样本；未查明后续修订，不能据此声称当前仍有效。"
+    }
+  ],
+  "question_type_targets": [
+    {
+      "primary_type": "FACT",
+      "development": 8,
+      "sealed_test": 8
+    },
+    {
+      "primary_type": "PROCEDURE_MULTI_FACT",
+      "development": 10,
+      "sealed_test": 14
+    },
+    {
+      "primary_type": "CONDITION_EXCEPTION",
+      "development": 12,
+      "sealed_test": 24
+    },
+    {
+      "primary_type": "NUMBER_UNIT_THRESHOLD",
+      "development": 6,
+      "sealed_test": 12
+    },
+    {
+      "primary_type": "NEGATION_SUBJECT_BOUNDARY",
+      "development": 5,
+      "sealed_test": 10
+    },
+    {
+      "primary_type": "CROSS_PAGE_MULTI_EVIDENCE",
+      "development": 5,
+      "sealed_test": 16
+    },
+    {
+      "primary_type": "INSUFFICIENT_EVIDENCE",
+      "development": 4,
+      "sealed_test": 16
+    }
+  ],
+  "test_design_note": "按研究目标分层的拟定题集，不代表自然问询分布；拟有 84 可回答题与 16 依据不足题，分别计算指标。"
+}

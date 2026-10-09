@@ -6,12 +6,20 @@ export interface EvalCaseSummary {
   id: string
   category: string
   question: string
+  documentId: string
+  originalFilename: string
+  standardAnswer: string
+  evidencePages: number[]
+  sourceExcerpt: string
+  reviewNotes: string
 }
 
 export interface EvalTestSetInfo {
   version: string
   documentId: string
   caseCount: number
+  split: string
+  description: string
   cases: EvalCaseSummary[]
 }
 
@@ -30,6 +38,15 @@ export interface EvalCaseResult {
   totalMs: number
   status: string
   answerPreview: string
+  documentId: string
+  standardAnswer: string
+  evidencePages: number[]
+  retrievedPages: number[]
+  citedPages: number[]
+  evidencePageCoverage: number | null
+  answer: string
+  sourceExcerpt: string
+  reviewNotes: string
 }
 
 export interface EvalBatchResult {
@@ -44,10 +61,13 @@ export interface EvalBatchResult {
   avgGenerationMs: number
   avgTotalMs: number
   results: EvalCaseResult[]
+  topK: number
+  split: string
+  avgEvidencePageCoverage: number | null
 }
 
-export async function getSealedTestSet(): Promise<EvalTestSetInfo> {
-  const response = await apiFetch('/api/eval/sealed-test-set')
+export async function getSealedTestSet(testSetId = "sealed-v1"): Promise<EvalTestSetInfo> {
+  const response = await apiFetch(`/api/eval/test-sets/${encodeURIComponent(testSetId)}`)
   if (!response.ok) {
     await parseApiError(response)
   }
@@ -57,11 +77,12 @@ export async function getSealedTestSet(): Promise<EvalTestSetInfo> {
 export async function runSealedEval(
   retrievalMode: RetrievalMode,
   topK = 5,
+  testSetId = "sealed-v1",
 ): Promise<EvalBatchResult> {
   const response = await apiFetch('/api/eval/run', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ retrievalMode, topK }),
+    body: JSON.stringify({ retrievalMode, topK, testSetId }),
   })
   if (!response.ok) {
     await parseApiError(response)

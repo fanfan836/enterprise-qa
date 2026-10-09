@@ -61,6 +61,18 @@ set -a; source ../.env; set +a
 ./mvnw spring-boot:run
 ```
 
+### 4. 后端测试（独立数据库）
+
+测试配置使用 `enterprise_qa_test`，文档写入 `target/test-data`，避免测试记录混入开发数据库。首次运行需创建测试库：
+
+```bash
+docker exec enterprise-qa-postgres createdb -U enterprise_qa enterprise_qa_test
+cd backend
+./mvnw test
+```
+
+测试库已存在时跳过创建。若修改了数据库凭据，同步调整 `backend/src/test/resources/application-test.yml`。
+
 ## 配置说明（环境变量）
 
 Spring Boot **不会**自动加载仓库根目录的 `.env`。  

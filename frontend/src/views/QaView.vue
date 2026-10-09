@@ -2,10 +2,12 @@
 import { computed, nextTick, onMounted, ref } from 'vue'
 import { ElMessage } from 'element-plus'
 import { listDocuments, type DocumentSummary } from '../api/documents'
+import { listAccessibleKnowledgeBases, type KnowledgeBaseSummary } from '../api/knowledgeBases'
 import {
   askDocumentStream,
   askKnowledgeBaseStream,
   QA_ALL_DOCUMENTS,
+  QA_KNOWLEDGE_BASE_PREFIX,
   type AskEvidence,
   type AskResult,
 } from '../api/qa'
@@ -25,6 +27,8 @@ import {
 const auth = useAuthStore()
 
 const documents = ref<DocumentSummary[]>([])
+const knowledgeBases = ref<KnowledgeBaseSummary[]>([])
+const selectedKnowledgeBaseId = ref('')
 const selectedId = ref('')
 const question = ref('')
 const asking = ref(false)
@@ -97,6 +101,14 @@ const indexedDocuments = computed(() =>
       doc.publishStatus === 'PUBLISHED',
   ),
 )
+const queryableKnowledgeBases = computed(() => knowledgeBases.value.filter(
+  (kb) => kb.status === 'ENABLED' && indexedDocuments.value.some((doc) => doc.knowledgeBaseId === kb.id),
+))
+const selectedKnowledgeBaseIsQueryable = computed(() => queryableKnowledgeBases.value.some(
+  (kb) => kb.id === selectedKnowledgeBaseId.value,
+))
+const legacyHistorySelected = computed(() => !auth.isAdmin.value && selectedHistorySession.value !== null
+  && !selectedHistorySession.value.documentId.startsWith(QA_KNOWLEDGE_BASE_PREFIX))
 
 function formatTime(iso: string) {
   return new Date(iso).toLocaleString('zh-CN')
@@ -120,7 +132,13 @@ async function refreshList() {
   loadingList.value = true
   errorMessage.value = ''
   try {
-    documents.value = await listDocuments()
+    const [docs, bases] = await Promise.all([listDocuments(), listAccessibleKnowledgeBases()])
+    documents.value = docs
+    knowledgeBases.value = bases
+    if (!queryableKnowledgeBases.value.some((kb) => kb.id === selectedKnowledgeBaseId.value)) {
+      selectedKnowledgeBaseId.value = queryableKnowledgeBases.value.length === 1
+        ? queryableKnowledgeBases.value[0].id : ''
+    }
     if (!selectedId.value && indexedDocuments.value.length > 0) {
       selectedId.value = indexedDocuments.value[0].id
     }
@@ -144,6 +162,10 @@ async function refreshSessions() {
 }
 
 function syncSelectedDocumentFromSession(detail: QaSessionDetail) {
+  if (detail.documentId.startsWith(QA_KNOWLEDGE_BASE_PREFIX)) {
+    selectedKnowledgeBaseId.value = detail.documentId.slice(QA_KNOWLEDGE_BASE_PREFIX.length)
+    return
+  }
   if (detail.documentId === QA_ALL_DOCUMENTS) {
     if (!auth.isAdmin.value) {
       return
@@ -157,6 +179,7 @@ function syncSelectedDocumentFromSession(detail: QaSessionDetail) {
   const exists = indexedDocuments.value.some((doc) => doc.id === detail.documentId)
   if (exists) {
     selectedId.value = detail.documentId
+    selectedKnowledgeBaseId.value = selectedDocument.value?.knowledgeBaseId ?? ''
   } else if (auth.isAdmin.value && indexedDocuments.value.length > 0) {
     selectedId.value = indexedDocuments.value[0].id
   }
@@ -297,7 +320,7 @@ function sessionIdForAsk(): string | null {
   if (!currentSessionId.value) {
     return null
   }
-  if (selectedHistorySession.value?.documentId === QA_ALL_DOCUMENTS) {
+  if (selectedHistorySession.value?.documentId === QA_KNOWLEDGE_BASE_PREFIX + selectedKnowledgeBaseId.value) {
     return currentSessionId.value
   }
   return null
@@ -305,6 +328,10 @@ function sessionIdForAsk(): string | null {
 
 async function submitQuestion() {
   if (asking.value) {
+    return
+  }
+  if (legacyHistorySelected.value) {
+    ElMessage.warning('此历史会话使用旧资料范围，请点击「新问题」后咨询所选企业')
     return
   }
   if (
@@ -316,8 +343,8 @@ async function submitQuestion() {
     ElMessage.warning('请先选择已建立索引的文档')
     return
   }
-  if (!auth.isAdmin.value && indexedDocuments.value.length === 0) {
-    ElMessage.warning('暂无可咨询的制度资料')
+  if (!auth.isAdmin.value && !selectedKnowledgeBaseIsQueryable.value) {
+    ElMessage.warning('请先选择可咨询的企业知识库')
     return
   }
   if (!question.value.trim()) {
@@ -412,7 +439,7 @@ async function submitQuestion() {
   }
 
   try {
-    const final = await askKnowledgeBaseStream(q, 5, sessionIdForAsk(), onDelta)
+    const final = await askKnowledgeBaseStream(q, 5, sessionIdForAsk(), onDelta, selectedKnowledgeBaseId.value)
     const idx = chatMessages.value.findIndex((b) => b.key === assistantKey)
     if (idx >= 0) {
       chatMessages.value[idx] = {
@@ -756,8 +783,19 @@ onMounted(() => {
 
       <!-- 员工：对话式界面 -->
       <div v-else class="qa-main chat-shell glass-panel" v-loading="loadingList">
-        <header v-if="feedbackTarget()" class="chat-toolbar chat-toolbar--minimal">
+        <header class="chat-toolbar chat-toolbar--minimal">
+          <el-select
+            v-model="selectedKnowledgeBaseId"
+            placeholder="选择本次咨询的企业知识库"
+            aria-label="本次咨询的企业知识库"
+            :disabled="asking || queryableKnowledgeBases.length === 0"
+            class="chat-doc-select"
+            @change="onDocumentSelectChange"
+          >
+            <el-option v-for="kb in queryableKnowledgeBases" :key="kb.id" :label="kb.name" :value="kb.id" />
+          </el-select>
           <el-button
+            v-if="feedbackTarget()"
             size="small"
             type="primary"
             class="chat-feedback-btn"
@@ -767,11 +805,14 @@ onMounted(() => {
           </el-button>
         </header>
 
+        <el-alert v-if="legacyHistorySelected" type="info" :closable="false" show-icon
+          :title="`历史范围：${selectedHistorySession?.originalFilename}。此会话仅供查看，请点击「新问题」后咨询所选企业。`" />
+
         <div ref="chatScrollRef" class="chat-messages">
           <div v-if="chatMessages.length === 0" class="chat-welcome">
             <div class="chat-welcome__mark">EQ</div>
             <h3 class="chat-welcome__title">企业制度智能问答</h3>
-            <p class="chat-welcome__sub">基于您可访问的制度资料作答，引用可追溯</p>
+            <p class="chat-welcome__sub">依据所选企业知识库中的制度作答，引用可追溯</p>
             <el-alert
               v-if="indexedDocuments.length === 0 && !loadingList"
               class="chat-welcome__alert"
@@ -814,7 +855,7 @@ onMounted(() => {
               type="textarea"
               :autosize="{ minRows: 1, maxRows: 4 }"
               placeholder="输入您的问题…"
-              :disabled="asking || indexedDocuments.length === 0"
+              :disabled="asking || !selectedKnowledgeBaseIsQueryable || legacyHistorySelected"
               @keydown="onComposerKeydown"
             />
           </div>
@@ -822,7 +863,7 @@ onMounted(() => {
             type="primary"
             class="chat-send"
             :loading="asking"
-            :disabled="asking || indexedDocuments.length === 0 || !question.trim()"
+            :disabled="asking || !selectedKnowledgeBaseIsQueryable || legacyHistorySelected || !question.trim()"
             @click="submitQuestion"
           >
             发送
@@ -1201,7 +1242,7 @@ onMounted(() => {
 }
 
 .chat-toolbar--minimal {
-  justify-content: flex-end;
+  justify-content: space-between;
   align-items: center;
   min-height: 44px;
 }

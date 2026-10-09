@@ -1,0 +1,1026 @@
+{
+  "meta": {
+    "count": 26606,
+    "db_response_time_ms": 128,
+    "page": 1,
+    "per_page": 5,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works where full text has (Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks)",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "operator": "has"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks&per_page=5"
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W3098425262",
+      "doi": null,
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "publication_year": 2020,
+      "cited_by_count": 18,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5063377058",
+            "display_name": "Patrick Lewis",
+            "orcid": "https://orcid.org/0000-0002-2192-9543",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2192-9543"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2252078561",
+              "display_name": "Meta (Israel)",
+              "ror": "https://ror.org/02388em19",
+              "country_code": "IL",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I2252078561",
+                "https://openalex.org/I4210114444"
+              ]
+            }
+          ],
+          "countries": [
+            "IL"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Patrick Lewis",
+          "raw_affiliation_strings": [
+            "Meta (Israel), Tel Aviv, Israel"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-2192-9543",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta (Israel), Tel Aviv, Israel",
+              "institution_ids": [
+                "https://openalex.org/I2252078561"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5091112967",
+            "display_name": "Ethan Perez",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I57206974",
+              "display_name": "New York University",
+              "ror": "https://ror.org/0190ak572",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I57206974"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Ethan Perez",
+          "raw_affiliation_strings": [
+            "New York University, New York, United States"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "New York University, New York, United States",
+              "institution_ids": [
+                "https://openalex.org/I57206974"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5055847471",
+            "display_name": "Aleksandra Piktus",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2252078561",
+              "display_name": "Meta (Israel)",
+              "ror": "https://ror.org/02388em19",
+              "country_code": "IL",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I2252078561",
+                "https://openalex.org/I4210114444"
+              ]
+            }
+          ],
+          "countries": [
+            "IL"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Aleksandra Piktus",
+          "raw_affiliation_strings": [
+            "Meta (Israel), Tel Aviv, Israel"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta (Israel), Tel Aviv, Israel",
+              "institution_ids": [
+                "https://openalex.org/I2252078561"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5093091829",
+            "display_name": "Fabio Petroni",
+            "orcid": "https://orcid.org/0009-0005-5996-9830",
+            "observed_orcids": [
+              "https://orcid.org/0009-0005-5996-9830"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2252078561",
+              "display_name": "Meta (Israel)",
+              "ror": "https://ror.org/02388em19",
+              "country_code": "IL",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I2252078561",
+                "https://openalex.org/I4210114444"
+              ]
+            }
+          ],
+          "countries": [
+            "IL"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Fabio Petroni",
+          "raw_affiliation_strings": [
+            "Meta (Israel), Tel Aviv, Israel"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta (Israel), Tel Aviv, Israel",
+              "institution_ids": [
+                "https://openalex.org/I2252078561"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5032508066",
+            "display_name": "Vladimir Karpukhin",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2252078561",
+              "display_name": "Meta (Israel)",
+              "ror": "https://ror.org/02388em19",
+              "country_code": "IL",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I2252078561",
+                "https://openalex.org/I4210114444"
+              ]
+            }
+          ],
+          "countries": [
+            "IL"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Vladimir Karpukhin",
+          "raw_affiliation_strings": [
+            "Meta (Israel), Tel Aviv, Israel"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta (Israel), Tel Aviv, Israel",
+              "institution_ids": [
+                "https://openalex.org/I2252078561"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5075834790",
+            "display_name": "Naman Goyal",
+            "orcid": "https://orcid.org/0000-0002-7565-4303",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7565-4303"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2252078561",
+              "display_name": "Meta (Israel)",
+              "ror": "https://ror.org/02388em19",
+              "country_code": "IL",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I2252078561",
+                "https://openalex.org/I4210114444"
+              ]
+            }
+          ],
+          "countries": [
+            "IL"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Naman Goyal",
+          "raw_affiliation_strings": [
+            "Meta (Israel), Tel Aviv, Israel"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-7565-4303",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta (Israel), Tel Aviv, Israel",
+              "institution_ids": [
+                "https://openalex.org/I2252078561"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5004147468",
+            "display_name": "Heinrich Küttler",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2252078561",
+              "display_name": "Meta (Israel)",
+              "ror": "https://ror.org/02388em19",
+              "country_code": "IL",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I2252078561",
+                "https://openalex.org/I4210114444"
+              ]
+            }
+          ],
+          "countries": [
+            "IL"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Heinrich Küttler",
+          "raw_affiliation_strings": [
+            "Meta (Israel), Tel Aviv, Israel"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta (Israel), Tel Aviv, Israel",
+              "institution_ids": [
+                "https://openalex.org/I2252078561"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5004412943",
+            "display_name": "Mike Lewis",
+            "orcid": "https://orcid.org/0000-0003-0679-6612",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0679-6612"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2252078561",
+              "display_name": "Meta (Israel)",
+              "ror": "https://ror.org/02388em19",
+              "country_code": "IL",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I2252078561",
+                "https://openalex.org/I4210114444"
+              ]
+            }
+          ],
+          "countries": [
+            "IL"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Mike Lewis",
+          "raw_affiliation_strings": [
+            "Meta (Israel), Tel Aviv, Israel"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-0679-6612",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta (Israel), Tel Aviv, Israel",
+              "institution_ids": [
+                "https://openalex.org/I2252078561"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5066873932",
+            "display_name": "Wen-tau Yih",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2252078561",
+              "display_name": "Meta (Israel)",
+              "ror": "https://ror.org/02388em19",
+              "country_code": "IL",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I2252078561",
+                "https://openalex.org/I4210114444"
+              ]
+            }
+          ],
+          "countries": [
+            "IL"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Wen-tau Yih",
+          "raw_affiliation_strings": [
+            "Meta (Israel), Tel Aviv, Israel"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta (Israel), Tel Aviv, Israel",
+              "institution_ids": [
+                "https://openalex.org/I2252078561"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5079315903",
+            "display_name": "Tim Rocktäschel",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2252078561",
+              "display_name": "Meta (Israel)",
+              "ror": "https://ror.org/02388em19",
+              "country_code": "IL",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I2252078561",
+                "https://openalex.org/I4210114444"
+              ]
+            }
+          ],
+          "countries": [
+            "IL"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Tim Rocktäschel",
+          "raw_affiliation_strings": [
+            "Meta (Israel), Tel Aviv, Israel"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta (Israel), Tel Aviv, Israel",
+              "institution_ids": [
+                "https://openalex.org/I2252078561"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101404695",
+            "display_name": "Sebastian Riedel",
+            "orcid": "https://orcid.org/0000-0002-3655-2486",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3655-2486"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2252078561",
+              "display_name": "Meta (Israel)",
+              "ror": "https://ror.org/02388em19",
+              "country_code": "IL",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I2252078561",
+                "https://openalex.org/I4210114444"
+              ]
+            }
+          ],
+          "countries": [
+            "IL"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Sebastian Riedel",
+          "raw_affiliation_strings": [
+            "Meta (Israel), Tel Aviv, Israel"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-3655-2486",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta (Israel), Tel Aviv, Israel",
+              "institution_ids": [
+                "https://openalex.org/I2252078561"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5016956470",
+            "display_name": "Douwe Kiela",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2252078561",
+              "display_name": "Meta (Israel)",
+              "ror": "https://ror.org/02388em19",
+              "country_code": "IL",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I2252078561",
+                "https://openalex.org/I4210114444"
+              ]
+            }
+          ],
+          "countries": [
+            "IL"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Douwe Kiela",
+          "raw_affiliation_strings": [
+            "Meta (Israel), Tel Aviv, Israel"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta (Israel), Tel Aviv, Israel",
+              "institution_ids": [
+                "https://openalex.org/I2252078561"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4287891177",
+      "doi": "https://doi.org/10.18653/v1/2022.naacl-srw.7",
+      "title": "Retrieval-augmented Generation across Heterogeneous Knowledge",
+      "publication_year": 2022,
+      "cited_by_count": 47,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5114860703",
+            "display_name": "Wenhao Yu",
+            "orcid": "https://orcid.org/0000-0002-9671-8652",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9671-8652"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I107639228",
+              "display_name": "University of Notre Dame",
+              "ror": "https://ror.org/00mkhxb43",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I107639228"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "raw_author_name": "Wenhao Yu",
+          "raw_affiliation_strings": [
+            "University of Notre Dame , USA",
+            ", USA",
+            "University of Notre Dame, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Notre Dame , USA",
+              "institution_ids": [
+                "https://openalex.org/I107639228"
+              ]
+            },
+            {
+              "raw_affiliation_string": ", USA",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "University of Notre Dame, USA",
+              "institution_ids": [
+                "https://openalex.org/I107639228"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4225992558",
+      "doi": "https://doi.org/10.18653/v1/2022.naacl-main.162",
+      "title": "Evidentiality-guided Generation for Knowledge-Intensive NLP Tasks",
+      "publication_year": 2022,
+      "cited_by_count": 31,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5108758733",
+            "display_name": "Akari Asai",
+            "orcid": "https://orcid.org/0009-0001-3244-6598",
+            "observed_orcids": [
+              "https://orcid.org/0009-0001-3244-6598"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I201448701",
+              "display_name": "University of Washington",
+              "ror": "https://ror.org/00cvxb145",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I201448701"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210156221",
+              "display_name": "Allen Institute for Artificial Intelligence",
+              "ror": "https://ror.org/05w520734",
+              "country_code": "US",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4210156221"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Akari Asai",
+          "raw_affiliation_strings": [
+            "University of Washington",
+            "Microsoft Semantic Machines",
+            "University of Washington Allen Institute for AI"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Washington",
+              "institution_ids": [
+                "https://openalex.org/I201448701"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Microsoft Semantic Machines",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "University of Washington Allen Institute for AI",
+              "institution_ids": [
+                "https://openalex.org/I201448701",
+                "https://openalex.org/I4210156221"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5035088083",
+            "display_name": "Matt Gardner",
+            "orcid": "https://orcid.org/0000-0001-8458-1727",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8458-1727"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I201448701",
+              "display_name": "University of Washington",
+              "ror": "https://ror.org/00cvxb145",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I201448701"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210156221",
+              "display_name": "Allen Institute for Artificial Intelligence",
+              "ror": "https://ror.org/05w520734",
+              "country_code": "US",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4210156221"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Matt Gardner",
+          "raw_affiliation_strings": [
+            "Microsoft Semantic Machines",
+            "University of Washington",
+            "University of Washington Allen Institute for AI"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Semantic Machines",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "University of Washington",
+              "institution_ids": [
+                "https://openalex.org/I201448701"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University of Washington Allen Institute for AI",
+              "institution_ids": [
+                "https://openalex.org/I201448701",
+                "https://openalex.org/I4210156221"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5082305994",
+            "display_name": "Hannaneh Hajishirzi",
+            "orcid": "https://orcid.org/0000-0002-1055-6657",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1055-6657"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I201448701",
+              "display_name": "University of Washington",
+              "ror": "https://ror.org/00cvxb145",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I201448701"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210156221",
+              "display_name": "Allen Institute for Artificial Intelligence",
+              "ror": "https://ror.org/05w520734",
+              "country_code": "US",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4210156221"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Hannaneh Hajishirzi",
+          "raw_affiliation_strings": [
+            "University of Washington Allen Institute for AI",
+            "Microsoft Semantic Machines",
+            "University of Washington"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Washington Allen Institute for AI",
+              "institution_ids": [
+                "https://openalex.org/I201448701",
+                "https://openalex.org/I4210156221"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Microsoft Semantic Machines",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "University of Washington",
+              "institution_ids": [
+                "https://openalex.org/I201448701"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7170089727",
+      "doi": "https://doi.org/10.32614/cran.package.ragr",
+      "title": "ragR: Retrieval-Augmented Generation and RAG Evaluation Tools",
+      "publication_year": 2026,
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5029242771",
+            "display_name": "Muhammad Aimal Rehman",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Muhammad Aimal Rehman",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5143410582",
+            "display_name": "Zhili Lu",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Zhili Lu",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5134976587",
+            "display_name": "Chi-Kuang Yeh",
+            "orcid": "https://orcid.org/0000-0001-7057-2096",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7057-2096"
+            ]
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Chi-Kuang Yeh",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4327987248",
+      "doi": "https://doi.org/10.48550/arxiv.2112.08688",
+      "title": "Evidentiality-guided Generation for Knowledge-Intensive NLP Tasks",
+      "publication_year": 2021,
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5108758733",
+            "display_name": "Akari Asai",
+            "orcid": "https://orcid.org/0009-0001-3244-6598",
+            "observed_orcids": [
+              "https://orcid.org/0009-0001-3244-6598"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I201448701",
+              "display_name": "University of Washington",
+              "ror": "https://ror.org/00cvxb145",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I201448701"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210156221",
+              "display_name": "Allen Institute for Artificial Intelligence",
+              "ror": "https://ror.org/05w520734",
+              "country_code": "US",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4210156221"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Asai, Akari",
+          "raw_affiliation_strings": [
+            "University of Washington Microsoft Semantic Machines University of Washington Allen Institute for AI"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Washington Microsoft Semantic Machines University of Washington Allen Institute for AI",
+              "institution_ids": [
+                "https://openalex.org/I1290206253",
+                "https://openalex.org/I201448701",
+                "https://openalex.org/I4210156221"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5035088083",
+            "display_name": "Matt Gardner",
+            "orcid": "https://orcid.org/0000-0001-8458-1727",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8458-1727"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I201448701",
+              "display_name": "University of Washington",
+              "ror": "https://ror.org/00cvxb145",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I201448701"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210156221",
+              "display_name": "Allen Institute for Artificial Intelligence",
+              "ror": "https://ror.org/05w520734",
+              "country_code": "US",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4210156221"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Gardner, Matt",
+          "raw_affiliation_strings": [
+            "University of Washington Microsoft Semantic Machines University of Washington Allen Institute for AI"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Washington Microsoft Semantic Machines University of Washington Allen Institute for AI",
+              "institution_ids": [
+                "https://openalex.org/I1290206253",
+                "https://openalex.org/I201448701",
+                "https://openalex.org/I4210156221"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5082305994",
+            "display_name": "Hannaneh Hajishirzi",
+            "orcid": "https://orcid.org/0000-0002-1055-6657",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1055-6657"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I201448701",
+              "display_name": "University of Washington",
+              "ror": "https://ror.org/00cvxb145",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I201448701"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210156221",
+              "display_name": "Allen Institute for Artificial Intelligence",
+              "ror": "https://ror.org/05w520734",
+              "country_code": "US",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4210156221"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Hajishirzi, Hannaneh",
+          "raw_affiliation_strings": [
+            "University of Washington Microsoft Semantic Machines University of Washington Allen Institute for AI"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Washington Microsoft Semantic Machines University of Washington Allen Institute for AI",
+              "institution_ids": [
+                "https://openalex.org/I1290206253",
+                "https://openalex.org/I201448701",
+                "https://openalex.org/I4210156221"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

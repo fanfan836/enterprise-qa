@@ -45,25 +45,30 @@ public class QaHistoryService {
     }
 
     public List<ConversationTurn> loadConversationContext(String sessionId, String documentId) {
-        if (sessionId == null || sessionId.isBlank() || !ragProperties.isMultiTurnEnabled()) {
+        if (sessionId == null || sessionId.isBlank()) {
             return List.of();
         }
         QaHistoryRepository.QaSessionRow session = requireOwnedSession(sessionId);
         if (!documentScopeMatches(session.documentId(), documentId)) {
             throw new ApiException(HttpStatus.BAD_REQUEST, "会话与所选文档不匹配，请新建会话");
         }
-        List<QaHistoryRepository.QaMessageRow> messages = qaHistoryRepository.listMessages(sessionId);
+        if (!ragProperties.isMultiTurnEnabled()) return List.of();
+        List<QaHistoryRepository.QaMessageRow> messages = qaHistoryRepository.listMessages(sessionId).stream()
+                .filter(message -> evaluateAccess(message).permitted()).toList();
         if (messages.isEmpty()) {
             return List.of();
         }
         int maxTurns = Math.max(1, ragProperties.getMaxContextTurns());
         int fromIndex = Math.max(0, messages.size() - maxTurns);
         return messages.subList(fromIndex, messages.size()).stream()
-                .map(message -> new ConversationTurn(message.question(), message.answer()))
+                .map(message -> new ConversationTurn(message.question(), message.answer(), sourceIds(message)))
                 .toList();
     }
 
     public AskResponse recordExchange(String documentId, AskRequest request, AskResponse response) {
+        if (!documentId.equals(response.documentId())) {
+            throw new ApiException(HttpStatus.CONFLICT, "问答资料范围不一致，请重新提问");
+        }
         String username = knowledgeBaseAccessService.currentUsername();
         String sessionId = request.sessionId() == null ? "" : request.sessionId().strip();
 
@@ -112,7 +117,7 @@ public class QaHistoryService {
     public QaMessageDetail getMyMessage(String sessionId, String messageId) {
         QaHistoryRepository.QaSessionRow session = requireOwnedSession(sessionId);
         QaHistoryRepository.QaMessageRow message = requireMessage(sessionId, messageId);
-        HistoricalContentAccess access = evaluateAccess(message.documentId(), session.documentId());
+        HistoricalContentAccess access = evaluateAccess(message);
         if (!access.permitted()) {
             return redactedMessageDetail(message, access.reason());
         }
@@ -122,7 +127,7 @@ public class QaHistoryService {
     public QaMessageEvidencesResponse getMyMessageEvidences(String sessionId, String messageId) {
         QaHistoryRepository.QaSessionRow session = requireOwnedSession(sessionId);
         QaHistoryRepository.QaMessageRow message = requireMessage(sessionId, messageId);
-        HistoricalContentAccess access = evaluateAccess(message.documentId(), session.documentId());
+        HistoricalContentAccess access = evaluateAccess(message);
         if (!access.permitted()) {
             return new QaMessageEvidencesResponse(
                     message.id(),
@@ -151,7 +156,7 @@ public class QaHistoryService {
     public QaMessageDetail getMessageForAdmin(String sessionId, String messageId) {
         knowledgeBaseAccessService.requireAdmin();
         QaHistoryRepository.QaMessageRow message = requireMessage(sessionId, messageId);
-        HistoricalContentAccess access = evaluateAccess(message.documentId());
+        HistoricalContentAccess access = evaluateAccess(message);
         if (!access.permitted()) {
             return redactedMessageDetail(message, access.reason());
         }
@@ -161,7 +166,7 @@ public class QaHistoryService {
     public QaMessageEvidencesResponse getMessageEvidencesForAdmin(String sessionId, String messageId) {
         knowledgeBaseAccessService.requireAdmin();
         QaHistoryRepository.QaMessageRow message = requireMessage(sessionId, messageId);
-        HistoricalContentAccess access = evaluateAccess(message.documentId());
+        HistoricalContentAccess access = evaluateAccess(message);
         if (!access.permitted()) {
             return new QaMessageEvidencesResponse(
                     message.id(),
@@ -186,7 +191,7 @@ public class QaHistoryService {
     public QaMessageDetail getMessageSnapshotForFeedback(String sessionId, String messageId) {
         knowledgeBaseAccessService.requireAdmin();
         QaHistoryRepository.QaMessageRow message = requireMessage(sessionId, messageId);
-        HistoricalContentAccess live = evaluateAccess(message.documentId());
+        HistoricalContentAccess live = evaluateAccess(message);
         if (!live.permitted()) {
             return fullMessageDetail(
                     message,
@@ -200,7 +205,7 @@ public class QaHistoryService {
     public QaMessageEvidencesResponse getEvidencesSnapshotForFeedback(String sessionId, String messageId) {
         knowledgeBaseAccessService.requireAdmin();
         QaHistoryRepository.QaMessageRow message = requireMessage(sessionId, messageId);
-        HistoricalContentAccess live = evaluateAccess(message.documentId());
+        HistoricalContentAccess live = evaluateAccess(message);
         String note = live.permitted()
                 ? null
                 : "以下为归档来源；当前资料状态：" + live.reason();
@@ -241,7 +246,7 @@ public class QaHistoryService {
             QaHistoryRepository.QaMessageRow message,
             String sessionDocumentId
     ) {
-        HistoricalContentAccess access = evaluateAccess(message.documentId(), sessionDocumentId);
+        HistoricalContentAccess access = evaluateAccess(message);
         if (!access.permitted()) {
             return new QaMessageSummary(
                     message.id(),
@@ -320,20 +325,54 @@ public class QaHistoryService {
         );
     }
 
-    private HistoricalContentAccess evaluateAccess(String documentId) {
-        return evaluateAccess(documentId, null);
+    private List<String> sourceIds(QaHistoryRepository.QaMessageRow message) {
+        if (message.sourceDocumentIds() != null) {
+            return message.sourceDocumentIds();
+        }
+        return QaScope.isMultiDocumentScope(message.documentId())
+                ? List.of() : List.of(message.documentId());
     }
 
-    private HistoricalContentAccess evaluateAccess(String documentId, String sessionDocumentId) {
-        if (QaScope.isAllAccessibleDocuments(documentId)
-                || QaScope.isAllAccessibleDocuments(sessionDocumentId)) {
-            return HistoricalContentAccess.permit();
+    private HistoricalContentAccess evaluateAccess(QaHistoryRepository.QaMessageRow message) {
+        if (message.sourceDocumentIds() == null
+                && QaScope.isMultiDocumentScope(message.documentId())) {
+            return HistoricalContentAccess.deny("旧问答缺少完整来源信息，请重新提问");
         }
-        DocumentRecord record = documentRepository.findById(documentId).orElse(null);
-        return knowledgeBaseAccessService.evaluateHistoricalContentAccess(record);
+        String kbId = QaScope.isKnowledgeBaseScope(message.documentId())
+                ? QaScope.knowledgeBaseId(message.documentId()) : null;
+        if (kbId != null) {
+            HistoricalContentAccess kbAccess = knowledgeBaseAccessService.evaluateHistoricalKnowledgeBaseAccess(kbId);
+            if (!kbAccess.permitted()) return kbAccess;
+        }
+        java.util.Set<String> sources = new java.util.LinkedHashSet<>(sourceIds(message));
+        if (!QaScope.isMultiDocumentScope(message.documentId())) sources.add(message.documentId());
+        // 也核对保存的候选与引用，避免不完整的来源列表放行快照。
+        for (AskResponse.Evidence evidence : message.candidates()) {
+            if (evidence.documentId() != null) sources.add(evidence.documentId());
+            else if (QaScope.isMultiDocumentScope(message.documentId()))
+                return HistoricalContentAccess.deny("问答来源信息不完整，请重新提问");
+        }
+        for (AskResponse.Evidence evidence : message.evidences()) {
+            if (evidence.documentId() != null) sources.add(evidence.documentId());
+            else if (QaScope.isMultiDocumentScope(message.documentId()))
+                return HistoricalContentAccess.deny("问答来源信息不完整，请重新提问");
+        }
+        for (String id : sources) {
+            if (id == null || id.isBlank() || QaScope.isMultiDocumentScope(id))
+                return HistoricalContentAccess.deny("问答来源信息不完整，请重新提问");
+            DocumentRecord record = documentRepository.findById(id).orElse(null);
+            if (kbId != null && record != null && !kbId.equals(record.getKnowledgeBaseId()))
+                return HistoricalContentAccess.deny("问答来源与企业知识库不匹配，请重新提问");
+            HistoricalContentAccess access = knowledgeBaseAccessService.evaluateHistoricalContentAccess(record);
+            if (!access.permitted()) return access;
+        }
+        return HistoricalContentAccess.permit();
     }
 
     private String resolveFilename(String documentId) {
+        if (QaScope.isKnowledgeBaseScope(documentId)) {
+            return knowledgeBaseAccessService.knowledgeBaseDisplayName(QaScope.knowledgeBaseId(documentId));
+        }
         if (QaScope.isAllAccessibleDocuments(documentId)) {
             return "全部可访问资料";
         }
@@ -362,7 +401,8 @@ public class QaHistoryService {
                 response.evidences(),
                 response.contextTurnCount(),
                 sessionId,
-                messageId
+                messageId,
+                response.sourceDocumentIds()
         );
     }
 

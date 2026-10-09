@@ -1,0 +1,1564 @@
+{
+  "id": "https://openalex.org/W3153833878",
+  "doi": "https://doi.org/10.48550/arxiv.2104.08663",
+  "title": "BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models",
+  "display_name": "BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models",
+  "publication_year": 2021,
+  "publication_date": "2021-04-17",
+  "ids": {
+    "openalex": "https://openalex.org/W3153833878",
+    "doi": "https://doi.org/10.48550/arxiv.2104.08663",
+    "mag": "3153833878"
+  },
+  "language": "en",
+  "primary_location": {
+    "id": "pmh:oai:arXiv.org:2104.08663",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/2104.08663",
+    "pdf_url": "https://arxiv.org/pdf/2104.08663",
+    "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv (Cornell University)",
+      "issn_l": "2331-8422",
+      "issn": [
+        "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I205783295",
+      "host_organization_name": "Cornell University",
+      "host_organization_lineage": [
+        "https://openalex.org/I205783295"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+  },
+  "type": "preprint",
+  "indexed_in": [
+    "arxiv",
+    "datacite"
+  ],
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://arxiv.org/pdf/2104.08663",
+    "any_repository_has_fulltext": true
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": "https://openalex.org/A5052977545",
+        "display_name": "Nandan Thakur",
+        "orcid": "https://orcid.org/0000-0001-6107-2460",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-6107-2460"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I31512782",
+          "display_name": "Technische Universität Darmstadt",
+          "ror": "https://ror.org/05n911h24",
+          "country_code": "DE",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I31512782"
+          ]
+        }
+      ],
+      "countries": [
+        "DE"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Thakur, Nandan",
+      "raw_affiliation_strings": [
+        "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www "
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www ",
+          "institution_ids": [
+            "https://openalex.org/I31512782"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5110592354",
+        "display_name": "Nils Reimers",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I31512782",
+          "display_name": "Technische Universität Darmstadt",
+          "ror": "https://ror.org/05n911h24",
+          "country_code": "DE",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I31512782"
+          ]
+        }
+      ],
+      "countries": [
+        "DE"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Reimers, Nils",
+      "raw_affiliation_strings": [
+        "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www ",
+        "Technical University of Darmstadt, Darmstadt, Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www ",
+          "institution_ids": [
+            "https://openalex.org/I31512782"
+          ]
+        },
+        {
+          "raw_affiliation_string": "Technical University of Darmstadt, Darmstadt, Germany",
+          "institution_ids": [
+            "https://openalex.org/I31512782"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5014688346",
+        "display_name": "Andreas Rücklé",
+        "orcid": "https://orcid.org/0000-0002-4962-0556",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-4962-0556"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I31512782",
+          "display_name": "Technische Universität Darmstadt",
+          "ror": "https://ror.org/05n911h24",
+          "country_code": "DE",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I31512782"
+          ]
+        }
+      ],
+      "countries": [
+        "DE"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Rücklé, Andreas",
+      "raw_affiliation_strings": [
+        "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www ",
+        "Technical University of Darmstadt, Darmstadt, Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www ",
+          "institution_ids": [
+            "https://openalex.org/I31512782"
+          ]
+        },
+        {
+          "raw_affiliation_string": "Technical University of Darmstadt, Darmstadt, Germany",
+          "institution_ids": [
+            "https://openalex.org/I31512782"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5089636982",
+        "display_name": "Abhishek Srivastava",
+        "orcid": "https://orcid.org/0000-0002-2418-6677",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-2418-6677"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I31512782",
+          "display_name": "Technische Universität Darmstadt",
+          "ror": "https://ror.org/05n911h24",
+          "country_code": "DE",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I31512782"
+          ]
+        }
+      ],
+      "countries": [
+        "DE"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Srivastava, Abhishek",
+      "raw_affiliation_strings": [
+        "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www "
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www ",
+          "institution_ids": [
+            "https://openalex.org/I31512782"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "last",
+      "author": {
+        "id": "https://openalex.org/A5027450194",
+        "display_name": "Iryna Gurevych",
+        "orcid": "https://orcid.org/0000-0003-2187-7621",
+        "observed_orcids": [
+          "https://orcid.org/0000-0003-2187-7621"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I31512782",
+          "display_name": "Technische Universität Darmstadt",
+          "ror": "https://ror.org/05n911h24",
+          "country_code": "DE",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I31512782"
+          ]
+        }
+      ],
+      "countries": [
+        "DE"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Gurevych, Iryna",
+      "raw_affiliation_strings": [
+        "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www ",
+        "Technical University of Darmstadt, Darmstadt, Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www ",
+          "institution_ids": [
+            "https://openalex.org/I31512782"
+          ]
+        },
+        {
+          "raw_affiliation_string": "Technical University of Darmstadt, Darmstadt, Germany",
+          "institution_ids": [
+            "https://openalex.org/I31512782"
+          ]
+        }
+      ]
+    }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [
+    "https://openalex.org/I31512782"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": null,
+  "has_fulltext": true,
+  "cited_by_count": 28,
+  "citation_normalized_percentile": null,
+  "cited_by_percentile_year": null,
+  "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+  },
+  "is_retracted": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T10286",
+    "display_name": "Information Retrieval and Search Behavior",
+    "score": 0.9965999722480774,
+    "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T10286",
+      "display_name": "Information Retrieval and Search Behavior",
+      "score": 0.9965999722480774,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1710",
+        "display_name": "Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10028",
+      "display_name": "Topic Modeling",
+      "score": 0.0027000000700354576,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1702",
+        "display_name": "Artificial Intelligence"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10203",
+      "display_name": "Recommender Systems and Techniques",
+      "score": 0.0,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1710",
+        "display_name": "Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/zero-shot-evaluation",
+      "display_name": "zero-shot evaluation",
+      "score": 0.7910000085830688
+    },
+    {
+      "id": "https://openalex.org/keywords/information-retrieval-models",
+      "display_name": "information retrieval models",
+      "score": 0.8500000238418579
+    },
+    {
+      "id": "https://openalex.org/keywords/llm-based-agents",
+      "display_name": "LLM agents",
+      "score": 0.7440000176429749
+    },
+    {
+      "id": "https://openalex.org/keywords/model-context-protocol",
+      "display_name": "Model Context Protocol",
+      "score": 0.7250000238418579
+    },
+    {
+      "id": "https://openalex.org/keywords/cross-references",
+      "display_name": "cross-references",
+      "score": 0.7429999709129333
+    },
+    {
+      "id": "https://openalex.org/keywords/search-costs",
+      "display_name": "search costs",
+      "score": 0.9309999942779541
+    },
+    {
+      "id": "https://openalex.org/keywords/reproducible-benchmark",
+      "display_name": "reproducible benchmark",
+      "score": 0.39899998903274536
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.7925344705581665
+    },
+    {
+      "id": "https://openalex.org/C153083717",
+      "wikidata": "https://www.wikidata.org/wiki/Q6535263",
+      "display_name": "Leverage (statistics)",
+      "level": 2,
+      "score": 0.7421854734420776
+    },
+    {
+      "id": "https://openalex.org/C185798385",
+      "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+      "display_name": "Benchmark (surveying)",
+      "level": 2,
+      "score": 0.7127121686935425
+    },
+    {
+      "id": "https://openalex.org/C86251818",
+      "wikidata": "https://www.wikidata.org/wiki/Q816754",
+      "display_name": "Benchmarking",
+      "level": 2,
+      "score": 0.621372401714325
+    },
+    {
+      "id": "https://openalex.org/C12725497",
+      "wikidata": "https://www.wikidata.org/wiki/Q810247",
+      "display_name": "Baseline (sea)",
+      "level": 2,
+      "score": 0.6173078417778015
+    },
+    {
+      "id": "https://openalex.org/C23123220",
+      "wikidata": "https://www.wikidata.org/wiki/Q816826",
+      "display_name": "Information retrieval",
+      "level": 1,
+      "score": 0.49228063225746155
+    },
+    {
+      "id": "https://openalex.org/C177148314",
+      "wikidata": "https://www.wikidata.org/wiki/Q170084",
+      "display_name": "Generalization",
+      "level": 2,
+      "score": 0.48929259181022644
+    },
+    {
+      "id": "https://openalex.org/C119857082",
+      "wikidata": "https://www.wikidata.org/wiki/Q2539",
+      "display_name": "Machine learning",
+      "level": 1,
+      "score": 0.4820002615451813
+    },
+    {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.47486257553100586
+    },
+    {
+      "id": "https://openalex.org/C124101348",
+      "wikidata": "https://www.wikidata.org/wiki/Q172491",
+      "display_name": "Data mining",
+      "level": 1,
+      "score": 0.3638675808906555
+    },
+    {
+      "id": "https://openalex.org/C127313418",
+      "wikidata": "https://www.wikidata.org/wiki/Q1069",
+      "display_name": "Geology",
+      "level": 0,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C33923547",
+      "wikidata": "https://www.wikidata.org/wiki/Q395",
+      "display_name": "Mathematics",
+      "level": 0,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C162853370",
+      "wikidata": "https://www.wikidata.org/wiki/Q39809",
+      "display_name": "Marketing",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C144133560",
+      "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+      "display_name": "Business",
+      "level": 0,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C13280743",
+      "wikidata": "https://www.wikidata.org/wiki/Q131089",
+      "display_name": "Geodesy",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C134306372",
+      "wikidata": "https://www.wikidata.org/wiki/Q7754",
+      "display_name": "Mathematical analysis",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C111368507",
+      "wikidata": "https://www.wikidata.org/wiki/Q43518",
+      "display_name": "Oceanography",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C205649164",
+      "wikidata": "https://www.wikidata.org/wiki/Q1071",
+      "display_name": "Geography",
+      "level": 0,
+      "score": 0.0
+    }
+  ],
+  "mesh": [],
+  "locations_count": 6,
+  "locations": [
+    {
+      "id": "pmh:oai:arXiv.org:2104.08663",
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/abs/2104.08663",
+      "pdf_url": "https://arxiv.org/pdf/2104.08663",
+      "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv (Cornell University)",
+        "issn_l": "2331-8422",
+        "issn": [
+          "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I205783295",
+        "host_organization_name": "Cornell University",
+        "host_organization_lineage": [
+          "https://openalex.org/I205783295"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+    },
+    {
+      "id": "mag:3153833878",
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/pdf/2104.08663.pdf",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv (Cornell University)",
+        "issn_l": "2331-8422",
+        "issn": [
+          "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I205783295",
+        "host_organization_name": "Cornell University",
+        "host_organization_lineage": [
+          "https://openalex.org/I205783295"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "arXiv (Cornell University)",
+      "raw_type": null
+    },
+    {
+      "id": "doi:10.48550/arxiv.2104.08663",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.48550/arxiv.2104.08663",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv (Cornell University)",
+        "issn_l": "2331-8422",
+        "issn": [
+          "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I205783295",
+        "host_organization_name": "Cornell University",
+        "host_organization_lineage": [
+          "https://openalex.org/I205783295"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": null,
+      "raw_source_name": null,
+      "raw_type": "Preprint"
+    },
+    {
+      "id": "mag:3213402928",
+      "is_oa": true,
+      "landing_page_url": "https://arxiv.org/pdf/2104.08663",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv (Cornell University)",
+        "issn_l": "2331-8422",
+        "issn": [
+          "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I205783295",
+        "host_organization_name": "Cornell University",
+        "host_organization_lineage": [
+          "https://openalex.org/I205783295"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": null,
+      "raw_source_name": "arXiv (Cornell University)",
+      "raw_type": null
+    },
+    {
+      "id": "doi:10.5281/zenodo.21881797",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.5281/zenodo.21881797",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4306400562",
+        "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I67311998",
+        "host_organization_name": "European Organization for Nuclear Research",
+        "host_organization_lineage": [
+          "https://openalex.org/I67311998"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": null,
+      "is_accepted": false,
+      "is_published": null,
+      "raw_source_name": null,
+      "raw_type": "Report"
+    },
+    {
+      "id": "doi:10.5281/zenodo.21881798",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.5281/zenodo.21881798",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4306400562",
+        "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I67311998",
+        "host_organization_name": "European Organization for Nuclear Research",
+        "host_organization_lineage": [
+          "https://openalex.org/I67311998"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": null,
+      "is_accepted": false,
+      "is_published": null,
+      "raw_source_name": null,
+      "raw_type": "Report"
+    }
+  ],
+  "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2104.08663",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/2104.08663",
+    "pdf_url": "https://arxiv.org/pdf/2104.08663",
+    "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv (Cornell University)",
+      "issn_l": "2331-8422",
+      "issn": [
+        "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I205783295",
+      "host_organization_name": "Cornell University",
+      "host_organization_lineage": [
+        "https://openalex.org/I205783295"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+  },
+  "sustainable_development_goals": [],
+  "sustainable_development_goals_aurora": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 65,
+  "referenced_works": [
+    "https://openalex.org/W1801866228",
+    "https://openalex.org/W1854214752",
+    "https://openalex.org/W1981208470",
+    "https://openalex.org/W2042204882",
+    "https://openalex.org/W2058907739",
+    "https://openalex.org/W2065240770",
+    "https://openalex.org/W2094790959",
+    "https://openalex.org/W2126907894",
+    "https://openalex.org/W2131676173",
+    "https://openalex.org/W2132022337",
+    "https://openalex.org/W2138621811",
+    "https://openalex.org/W2167355161",
+    "https://openalex.org/W2239327973",
+    "https://openalex.org/W2252136820",
+    "https://openalex.org/W2256784804",
+    "https://openalex.org/W2307814545",
+    "https://openalex.org/W2411735541",
+    "https://openalex.org/W2469819362",
+    "https://openalex.org/W2470818894",
+    "https://openalex.org/W2578313953",
+    "https://openalex.org/W2593864460",
+    "https://openalex.org/W2612431505",
+    "https://openalex.org/W2740321901",
+    "https://openalex.org/W2740492458",
+    "https://openalex.org/W2758824081",
+    "https://openalex.org/W2789566302",
+    "https://openalex.org/W2792588455",
+    "https://openalex.org/W2798482016",
+    "https://openalex.org/W2798658104",
+    "https://openalex.org/W2889787757",
+    "https://openalex.org/W2901894078",
+    "https://openalex.org/W2908932727",
+    "https://openalex.org/W2909544278",
+    "https://openalex.org/W2912924812",
+    "https://openalex.org/W2937036051",
+    "https://openalex.org/W2950729111",
+    "https://openalex.org/W2951534261",
+    "https://openalex.org/W2962985038",
+    "https://openalex.org/W2963341956",
+    "https://openalex.org/W2970641574",
+    "https://openalex.org/W2978017171",
+    "https://openalex.org/W3015883388",
+    "https://openalex.org/W3016913119",
+    "https://openalex.org/W3021397474",
+    "https://openalex.org/W3022373106",
+    "https://openalex.org/W3023035014",
+    "https://openalex.org/W3034912391",
+    "https://openalex.org/W3038033387",
+    "https://openalex.org/W3082274269",
+    "https://openalex.org/W3083182073",
+    "https://openalex.org/W3085914694",
+    "https://openalex.org/W3088652013",
+    "https://openalex.org/W3092683697",
+    "https://openalex.org/W3098824823",
+    "https://openalex.org/W3101045333",
+    "https://openalex.org/W3105698638",
+    "https://openalex.org/W3107298362",
+    "https://openalex.org/W3115055510",
+    "https://openalex.org/W3128581554",
+    "https://openalex.org/W3153015371",
+    "https://openalex.org/W3156836409",
+    "https://openalex.org/W3157758108",
+    "https://openalex.org/W3169937871",
+    "https://openalex.org/W4297808394",
+    "https://openalex.org/W4394033518"
+  ],
+  "related_works": [
+    "https://openalex.org/W3213402928",
+    "https://openalex.org/W3153624757",
+    "https://openalex.org/W3193697390",
+    "https://openalex.org/W2963818726",
+    "https://openalex.org/W2939912336",
+    "https://openalex.org/W2594183968",
+    "https://openalex.org/W3093502935",
+    "https://openalex.org/W3092826620",
+    "https://openalex.org/W2974111094",
+    "https://openalex.org/W3193720999",
+    "https://openalex.org/W2902301995",
+    "https://openalex.org/W2312327326",
+    "https://openalex.org/W2961301154",
+    "https://openalex.org/W98287544",
+    "https://openalex.org/W3042865207",
+    "https://openalex.org/W37798520",
+    "https://openalex.org/W3080683114",
+    "https://openalex.org/W3107867005",
+    "https://openalex.org/W2950460601",
+    "https://openalex.org/W3123979188"
+  ],
+  "abstract_inverted_index": {
+    "A": [
+      0,
+      42
+    ],
+    "neutral,": [
+      1
+    ],
+    "reproducible": [
+      2
+    ],
+    "evaluation": [
+      3
+    ],
+    "of": [
+      4,
+      10,
+      96,
+      218
+    ],
+    "what": [
+      5
+    ],
+    "hyperlinks": [
+      6
+    ],
+    "between": [
+      7
+    ],
+    "the": [
+      8,
+      77,
+      110,
+      115,
+      138,
+      153,
+      173,
+      212,
+      233,
+      265,
+      270
+    ],
+    "pages": [
+      9,
+      34,
+      57
+    ],
+    "an": [
+      11,
+      23,
+      73,
+      97
+    ],
+    "organizational": [
+      12
+    ],
+    "wiki": [
+      13
+    ],
+    "contribute": [
+      14
+    ],
+    "to": [
+      15,
+      35
+    ],
+    "a": [
+      16,
+      122,
+      147,
+      196,
+      199
+    ],
+    "tool-using": [
+      17
+    ],
+    "LLM": [
+      18
+    ],
+    "agent,": [
+      19
+    ],
+    "measured": [
+      20
+    ],
+    "on": [
+      21
+    ],
+    "mcp-data-platform,": [
+      22
+    ],
+    "open-source": [
+      24
+    ],
+    "MCP": [
+      25
+    ],
+    "(Model": [
+      26
+    ],
+    "Context": [
+      27
+    ],
+    "Protocol)": [
+      28
+    ],
+    "server": [
+      29
+    ],
+    "that": [
+      30,
+      202
+    ],
+    "exposes": [
+      31
+    ],
+    "stored": [
+      32
+    ],
+    "knowledge": [
+      33
+    ],
+    "agents": [
+      36
+    ],
+    "through": [
+      37,
+      141
+    ],
+    "search": [
+      38,
+      85,
+      229
+    ],
+    "and": [
+      39,
+      55,
+      81,
+      89,
+      150,
+      224,
+      259
+    ],
+    "fetch": [
+      40,
+      87
+    ],
+    "tools.": [
+      41
+    ],
+    "pre-registered": [
+      43,
+      117
+    ],
+    "two-arm": [
+      44
+    ],
+    "contrast": [
+      45
+    ],
+    "plants": [
+      46
+    ],
+    "one": [
+      47
+    ],
+    "deterministic": [
+      48
+    ],
+    "generated": [
+      49
+    ],
+    "corpus": [
+      50
+    ],
+    "twice": [
+      51
+    ],
+    "at": [
+      52,
+      179,
+      239
+    ],
+    "50,": [
+      53
+    ],
+    "500,": [
+      54
+    ],
+    "5000": [
+      56
+    ],
+    "—": [
+      58,
+      80
+    ],
+    "once": [
+      59,
+      67
+    ],
+    "with": [
+      60,
+      68,
+      204,
+      255,
+      269
+    ],
+    "its": [
+      61
+    ],
+    "cross-references": [
+      62
+    ],
+    "as": [
+      63,
+      72,
+      121
+    ],
+    "real,": [
+      64
+    ],
+    "followable": [
+      65
+    ],
+    "links,": [
+      66
+    ],
+    "each": [
+      69
+    ],
+    "link": [
+      70,
+      226
+    ],
+    "rewritten": [
+      71
+    ],
+    "ordinary": [
+      74
+    ],
+    "sentence": [
+      75
+    ],
+    "carrying": [
+      76
+    ],
+    "same": [
+      78
+    ],
+    "meaning": [
+      79
+    ],
+    "measures": [
+      82
+    ],
+    "grounded": [
+      83,
+      177,
+      208
+    ],
+    "coverage,": [
+      84
+    ],
+    "cost,": [
+      86
+    ],
+    "provenance,": [
+      88
+    ],
+    "elicited": [
+      90
+    ],
+    "completeness": [
+      91
+    ],
+    "claims": [
+      92
+    ],
+    "across": [
+      93,
+      109,
+      215
+    ],
+    "99": [
+      94
+    ],
+    "episodes": [
+      95
+    ],
+    "Anthropic": [
+      98
+    ],
+    "Claude": [
+      99
+    ],
+    "agent": [
+      100,
+      145
+    ],
+    "writing": [
+      101
+    ],
+    "operational": [
+      102
+    ],
+    "documents": [
+      103
+    ],
+    "whose": [
+      104
+    ],
+    "required": [
+      105
+    ],
+    "facts": [
+      106,
+      124
+    ],
+    "are": [
+      107
+    ],
+    "spread": [
+      108
+    ],
+    "corpus.": [
+      111
+    ],
+    "The": [
+      112
+    ],
+    "headline": [
+      113
+    ],
+    "is": [
+      114,
+      185,
+      230,
+      243
+    ],
+    "study's": [
+      116
+    ],
+    "instrument": [
+      118
+    ],
+    "kill,": [
+      119
+    ],
+    "presented": [
+      120
+    ],
+    "finding:": [
+      123
+    ],
+    "certified": [
+      125
+    ],
+    "unreachable": [
+      126
+    ],
+    "by": [
+      127,
+      137,
+      160,
+      252
+    ],
+    "two": [
+      128,
+      216
+    ],
+    "independent": [
+      129
+    ],
+    "instruments": [
+      130
+    ],
+    "for": [
+      131,
+      211
+    ],
+    "every": [
+      132,
+      182,
+      193
+    ],
+    "task-derived": [
+      133
+    ],
+    "phrasing": [
+      134
+    ],
+    "were": [
+      135
+    ],
+    "recovered": [
+      136
+    ],
+    "link-stripped": [
+      139
+    ],
+    "arm": [
+      140,
+      214,
+      235
+    ],
+    "read-derived": [
+      142,
+      165
+    ],
+    "queries": [
+      143
+    ],
+    "(the": [
+      144
+    ],
+    "reads": [
+      146,
+      191
+    ],
+    "prose": [
+      148,
+      169
+    ],
+    "mention": [
+      149
+    ],
+    "re-searches": [
+      151
+    ],
+    "in": [
+      152,
+      181
+    ],
+    "named": [
+      154
+    ],
+    "institution's": [
+      155
+    ],
+    "own": [
+      156
+    ],
+    "vocabulary),": [
+      157
+    ],
+    "so": [
+      158
+    ],
+    "\"unreachable": [
+      159
+    ],
+    "search\"": [
+      161
+    ],
+    "must": [
+      162
+    ],
+    "hold": [
+      163
+    ],
+    "against": [
+      164,
+      195
+    ],
+    "queries,": [
+      166
+    ],
+    "which": [
+      167
+    ],
+    "meaning-preserving": [
+      168
+    ],
+    "cannot": [
+      170
+    ],
+    "provide.": [
+      171
+    ],
+    "What": [
+      172
+    ],
+    "archives": [
+      174,
+      264
+    ],
+    "affirmatively": [
+      175
+    ],
+    "show:": [
+      176
+    ],
+    "coverage": [
+      178
+    ],
+    "ceiling": [
+      180
+    ],
+    "cell": [
+      183
+    ],
+    "(discovery": [
+      184
+    ],
+    "not": [
+      186
+    ],
+    "enumeration;": [
+      187
+    ],
+    "roughly": [
+      188,
+      220
+    ],
+    "eleven": [
+      189
+    ],
+    "page": [
+      190
+    ],
+    "ground": [
+      192
+    ],
+    "fact": [
+      194,
+      209
+    ],
+    "5000-page": [
+      197
+    ],
+    "store),": [
+      198
+    ],
+    "cost": [
+      200
+    ],
+    "separation": [
+      201
+    ],
+    "grows": [
+      203
+    ],
+    "scale": [
+      205
+    ],
+    "(searches": [
+      206
+    ],
+    "per": [
+      207
+    ],
+    "flat": [
+      210
+    ],
+    "linked": [
+      213
+    ],
+    "orders": [
+      217
+    ],
+    "magnitude,": [
+      219
+    ],
+    "doubling": [
+      221
+    ],
+    "without": [
+      222
+    ],
+    "links),": [
+      223
+    ],
+    "full-depth": [
+      225
+    ],
+    "traversal": [
+      227
+    ],
+    "when": [
+      228
+    ],
+    "unavailable,": [
+      231
+    ],
+    "where": [
+      232
+    ],
+    "stripped": [
+      234
+    ],
+    "has": [
+      236
+    ],
+    "no": [
+      237,
+      256,
+      260
+    ],
+    "route": [
+      238
+    ],
+    "all.": [
+      240
+    ],
+    "Every": [
+      241
+    ],
+    "statistic": [
+      242
+    ],
+    "recomputed": [
+      244
+    ],
+    "from": [
+      245
+    ],
+    "raw": [
+      246
+    ],
+    "run": [
+      247
+    ],
+    "data": [
+      248
+    ],
+    "committed": [
+      249
+    ],
+    "under": [
+      250
+    ],
+    "bench/results/": [
+      251
+    ],
+    "bench/reports/graph-completion/graph_tables.py,": [
+      253
+    ],
+    "offline,": [
+      254
+    ],
+    "network": [
+      257
+    ],
+    "access": [
+      258
+    ],
+    "API": [
+      261
+    ],
+    "key.": [
+      262
+    ],
+    "This": [
+      263
+    ],
+    "report": [
+      266
+    ],
+    "(docs/reference/benchmark-report-graph-completion.md)": [
+      267
+    ],
+    "together": [
+      268
+    ],
+    "run-data": [
+      271
+    ],
+    "snapshot": [
+      272
+    ],
+    "it": [
+      273
+    ],
+    "recomputes": [
+      274
+    ],
+    "from.": [
+      275
+    ]
+  },
+  "counts_by_year": [
+    {
+      "year": 2026,
+      "cited_by_count": 3
+    },
+    {
+      "year": 2025,
+      "cited_by_count": 4
+    },
+    {
+      "year": 2024,
+      "cited_by_count": 7
+    },
+    {
+      "year": 2023,
+      "cited_by_count": 10
+    },
+    {
+      "year": 2022,
+      "cited_by_count": 4
+    }
+  ],
+  "updated_date": "2026-10-08T09:06:37.294493",
+  "created_date": "2022-07-25T00:00:00"
+}

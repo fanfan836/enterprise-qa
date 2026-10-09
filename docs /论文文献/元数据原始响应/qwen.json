@@ -1,0 +1,2110 @@
+{
+  "id": "https://openalex.org/W4414939355",
+  "doi": "https://doi.org/10.48550/arxiv.2505.09388",
+  "title": "Qwen3 Technical Report",
+  "display_name": "Qwen3 Technical Report",
+  "publication_year": 2025,
+  "publication_date": "2025-05-14",
+  "ids": {
+    "openalex": "https://openalex.org/W4414939355",
+    "doi": "https://doi.org/10.48550/arxiv.2505.09388"
+  },
+  "language": "en",
+  "primary_location": {
+    "id": "pmh:oai:arXiv.org:2505.09388",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/2505.09388",
+    "pdf_url": "https://arxiv.org/pdf/2505.09388",
+    "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv (Cornell University)",
+      "issn_l": "2331-8422",
+      "issn": [
+        "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I205783295",
+      "host_organization_name": "Cornell University",
+      "host_organization_lineage": [
+        "https://openalex.org/I205783295"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+  },
+  "type": "preprint",
+  "indexed_in": [
+    "arxiv",
+    "datacite"
+  ],
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://arxiv.org/pdf/2505.09388",
+    "any_repository_has_fulltext": true
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": null,
+        "display_name": "Yang, An",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Yang, An",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5091493188",
+        "display_name": "A. Li",
+        "orcid": "https://orcid.org/0000-0001-5012-6013",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-5012-6013"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Li, Anfeng",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5028040391",
+        "display_name": "Baosong Yang",
+        "orcid": "https://orcid.org/0000-0001-5002-2409",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-5002-2409"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Yang, Baosong",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5101849102",
+        "display_name": "Beichen Zhang",
+        "orcid": "https://orcid.org/0009-0008-3746-0074",
+        "observed_orcids": [
+          "https://orcid.org/0009-0008-3746-0074",
+          "https://orcid.org/0000-0002-1226-1203"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Zhang, Beichen",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5080628250",
+        "display_name": "Binyuan Hui",
+        "orcid": "https://orcid.org/0000-0002-2160-7595",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-2160-7595"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Hui, Binyuan",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": null,
+        "display_name": "Zheng, Bo",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Zheng, Bo",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5080178313",
+        "display_name": "B. X. Yu",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Yu, Bowen",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5112325299",
+        "display_name": "Chang Gao",
+        "orcid": "https://orcid.org/0000-0003-4328-2581",
+        "observed_orcids": [
+          "https://orcid.org/0000-0003-4328-2581"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Gao, Chang",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5110696747",
+        "display_name": "C. Huang",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Huang, Chengen",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5015300653",
+        "display_name": "Chenxu Lv",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Lv, Chenxu",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5016924921",
+        "display_name": "Chujie Zheng",
+        "orcid": "https://orcid.org/0000-0002-7364-972X",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-7364-972X"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Zheng, Chujie",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5062188134",
+        "display_name": "Dayiheng Liu",
+        "orcid": "https://orcid.org/0000-0002-8755-8941",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-8755-8941"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Liu, Dayiheng",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5100403505",
+        "display_name": "Fan Zhou",
+        "orcid": "https://orcid.org/0000-0002-8038-8150",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-8038-8150",
+          "https://orcid.org/0009-0004-5915-8790",
+          "https://orcid.org/0009-0008-2487-2176",
+          "https://orcid.org/0009-0001-1805-2437",
+          "https://orcid.org/0000-0002-3447-0284"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Zhou, Fan",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5101488344",
+        "display_name": "Fei Huang",
+        "orcid": "https://orcid.org/0000-0002-3709-5053",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-3709-5053"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Huang, Fei",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5052412837",
+        "display_name": "H Feng",
+        "orcid": "https://orcid.org/0000-0002-6877-3195",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-6877-3195"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Hu, Feng",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": null,
+        "display_name": "Ge, Hao",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Ge, Hao",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5107950823",
+        "display_name": "Haoran Wei",
+        "orcid": "https://orcid.org/0009-0003-4894-326X",
+        "observed_orcids": [
+          "https://orcid.org/0009-0003-4894-326X"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Wei, Haoran",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5041942277",
+        "display_name": "Lin Huan",
+        "orcid": "https://orcid.org/0000-0002-5791-4482",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-5791-4482"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Lin, Huan",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5101306060",
+        "display_name": "Jialong Tang",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Tang, Jialong",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5101503975",
+        "display_name": "Jian Yang",
+        "orcid": "https://orcid.org/0000-0002-1963-712X",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-1963-712X"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Yang, Jian",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5082583725",
+        "display_name": "Jianhong Tu",
+        "orcid": "https://orcid.org/0009-0001-1554-1614",
+        "observed_orcids": [
+          "https://orcid.org/0009-0001-1554-1614"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Tu, Jianhong",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5100326965",
+        "display_name": "Jianwei Zhang",
+        "orcid": "https://orcid.org/0000-0002-3219-0801",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-3219-0801"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Zhang, Jianwei",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5107900064",
+        "display_name": "Jianxin Yang",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Yang, Jianxin",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5008284896",
+        "display_name": "Jiaxi Yang",
+        "orcid": "https://orcid.org/0000-0002-4497-9615",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-4497-9615"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Yang, Jiaxi",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5107979503",
+        "display_name": "Jing Zhou",
+        "orcid": "https://orcid.org/0000-0001-8384-0192",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-8384-0192",
+          "https://orcid.org/0009-0004-3095-1154",
+          "https://orcid.org/0000-0002-7127-1428"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Zhou, Jing",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5057864403",
+        "display_name": "Jingren Zhou",
+        "orcid": "https://orcid.org/0000-0002-4220-2634",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-4220-2634"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Zhou, Jingren",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5100612233",
+        "display_name": "Junyang Lin",
+        "orcid": "https://orcid.org/0000-0001-9863-1887",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-9863-1887",
+          "https://orcid.org/0000-0001-9931-383X"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Lin, Junyang",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5014400759",
+        "display_name": "Kai Dang",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Dang, Kai",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5013954858",
+        "display_name": "Keqin Bao",
+        "orcid": "https://orcid.org/0009-0001-5910-0204",
+        "observed_orcids": [
+          "https://orcid.org/0009-0001-5910-0204"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Bao, Keqin",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5075867408",
+        "display_name": "Kexin Yang",
+        "orcid": "https://orcid.org/0000-0003-4345-8188",
+        "observed_orcids": [
+          "https://orcid.org/0000-0003-4345-8188"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Yang, Kexin",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5102521102",
+        "display_name": "Le Yu",
+        "orcid": "https://orcid.org/0009-0007-5979-5986",
+        "observed_orcids": [
+          "https://orcid.org/0009-0007-5979-5986"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Yu, Le",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": null,
+        "display_name": "Deng, Lianghao",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Deng, Lianghao",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5100331895",
+        "display_name": "Mei Li",
+        "orcid": "https://orcid.org/0000-0001-8634-2252",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-8634-2252"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Li, Mei",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5004278931",
+        "display_name": "Mingfeng Xue",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Xue, Mingfeng",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5100622001",
+        "display_name": "Mingze Li",
+        "orcid": "https://orcid.org/0009-0002-1623-9959",
+        "observed_orcids": [
+          "https://orcid.org/0009-0002-1623-9959"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Li, Mingze",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5112320629",
+        "display_name": "Pei Zhang",
+        "orcid": "https://orcid.org/0009-0002-9734-4311",
+        "observed_orcids": [
+          "https://orcid.org/0009-0002-9734-4311"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Zhang, Pei",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5100396049",
+        "display_name": "Peng Wang",
+        "orcid": "https://orcid.org/0000-0002-5931-8852",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-5931-8852"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Wang, Peng",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5101937362",
+        "display_name": "Qin Zhu",
+        "orcid": "https://orcid.org/0000-0001-6143-0221",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-6143-0221"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Zhu, Qin",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5004626105",
+        "display_name": "Rui Men",
+        "orcid": "https://orcid.org/0000-0002-4429-3461",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-4429-3461"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Men, Rui",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5087464603",
+        "display_name": "Ruize Gao",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Gao, Ruize",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5101707300",
+        "display_name": "Shixuan Liu",
+        "orcid": "https://orcid.org/0000-0003-4780-3890",
+        "observed_orcids": [
+          "https://orcid.org/0000-0003-4780-3890",
+          "https://orcid.org/0000-0002-7884-0435"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Liu, Shixuan",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5008824608",
+        "display_name": "Shuang Luo",
+        "orcid": "https://orcid.org/0000-0003-3832-0475",
+        "observed_orcids": [
+          "https://orcid.org/0000-0003-3832-0475",
+          "https://orcid.org/0000-0002-9605-004X"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Luo, Shuang",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5016521877",
+        "display_name": "Tianhao Li",
+        "orcid": "https://orcid.org/0009-0002-9101-3490",
+        "observed_orcids": [
+          "https://orcid.org/0009-0002-9101-3490"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Li, Tianhao",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5102952551",
+        "display_name": "Tianyi Tang",
+        "orcid": "https://orcid.org/0000-0002-6169-9383",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-6169-9383"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Tang, Tianyi",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5004964825",
+        "display_name": "Wenbiao Yin",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Yin, Wenbiao",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5054086732",
+        "display_name": "Xingzhang Ren",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Ren, Xingzhang",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5016518215",
+        "display_name": "Xinyu Wang",
+        "orcid": "https://orcid.org/0000-0001-9470-425X",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-9470-425X"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Wang, Xinyu",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5113282767",
+        "display_name": "Xinyu Zhang",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Zhang, Xinyu",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5049239373",
+        "display_name": "Xuancheng Ren",
+        "orcid": "https://orcid.org/0000-0002-6994-2114",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-6994-2114",
+          "https://orcid.org/0009-0009-6239-1266"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Ren, Xuancheng",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5052544950",
+        "display_name": "Fan Yang",
+        "orcid": "https://orcid.org/0000-0002-8490-4183",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-8490-4183"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Fan, Yang",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5088476571",
+        "display_name": "Su Yang",
+        "orcid": "https://orcid.org/0000-0001-8120-6016",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-8120-6016"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Su, Yang",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5013763116",
+        "display_name": "Yichang Zhang",
+        "orcid": "https://orcid.org/0000-0001-5388-6376",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-5388-6376"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Zhang, Yichang",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5008134938",
+        "display_name": "Yinger Zhang",
+        "orcid": "https://orcid.org/0000-0001-6453-7462",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-6453-7462"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Zhang, Yinger",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": null,
+        "display_name": "Wan, Yu",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Wan, Yu",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5001634411",
+        "display_name": "Yuqiong Liu",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Liu, Yuqiong",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5055261249",
+        "display_name": "Zekun Wang",
+        "orcid": "https://orcid.org/0000-0003-2789-553X",
+        "observed_orcids": [
+          "https://orcid.org/0000-0003-2789-553X"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Wang, Zekun",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5111209926",
+        "display_name": "Zeyu Cui",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Cui, Zeyu",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5032572801",
+        "display_name": "Zhenru Zhang",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Zhang, Zhenru",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5101531952",
+        "display_name": "Zhipeng Zhou",
+        "orcid": "https://orcid.org/0000-0003-0775-8220",
+        "observed_orcids": [
+          "https://orcid.org/0000-0003-0775-8220"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Zhou, Zhipeng",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "last",
+      "author": {
+        "id": "https://openalex.org/A5083808534",
+        "display_name": "Zihan Qiu",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Qiu, Zihan",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 0,
+  "institutions_distinct_count": 0,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": null,
+  "has_fulltext": true,
+  "cited_by_count": 111,
+  "citation_normalized_percentile": null,
+  "cited_by_percentile_year": null,
+  "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+  },
+  "is_retracted": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T10028",
+    "display_name": "Topic Modeling",
+    "score": 0.8842999935150146,
+    "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T10028",
+      "display_name": "Topic Modeling",
+      "score": 0.8842999935150146,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1702",
+        "display_name": "Artificial Intelligence"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10181",
+      "display_name": "Natural Language Processing Techniques",
+      "score": 0.09759999811649323,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1702",
+        "display_name": "Artificial Intelligence"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11714",
+      "display_name": "Multimodal Machine Learning Applications",
+      "score": 0.007499999832361937,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1707",
+        "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/qwen3",
+      "display_name": "Qwen3",
+      "score": 0.9990000128746033
+    },
+    {
+      "id": "https://openalex.org/keywords/large-language-models",
+      "display_name": "large language models",
+      "score": 0.9860000014305115
+    },
+    {
+      "id": "https://openalex.org/keywords/mixture-of-experts",
+      "display_name": "mixture of experts",
+      "score": 0.843999981880188
+    },
+    {
+      "id": "https://openalex.org/keywords/thinking-mode",
+      "display_name": "thinking mode",
+      "score": 0.6370000243186951
+    },
+    {
+      "id": "https://openalex.org/keywords/dynamic-mode-switching",
+      "display_name": "dynamic mode switching",
+      "score": 0.8600000143051147
+    },
+    {
+      "id": "https://openalex.org/keywords/multilingual-support",
+      "display_name": "multilingual support",
+      "score": 0.8510000109672546
+    },
+    {
+      "id": "https://openalex.org/keywords/code-generation",
+      "display_name": "code generation",
+      "score": 0.7760000228881836
+    },
+    {
+      "id": "https://openalex.org/keywords/mathematical-reasoning",
+      "display_name": "mathematical reasoning",
+      "score": 0.9990000128746033
+    },
+    {
+      "id": "https://openalex.org/keywords/inference-efficiency",
+      "display_name": "inference efficiency",
+      "score": 0.5350000262260437
+    },
+    {
+      "id": "https://openalex.org/keywords/knowledge-distillation",
+      "display_name": "knowledge distillation",
+      "score": 0.6119999885559082
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.7936000227928162
+    },
+    {
+      "id": "https://openalex.org/C26517878",
+      "wikidata": "https://www.wikidata.org/wiki/Q228039",
+      "display_name": "Key (lock)",
+      "level": 2,
+      "score": 0.6881999969482422
+    },
+    {
+      "id": "https://openalex.org/C2780451532",
+      "wikidata": "https://www.wikidata.org/wiki/Q759676",
+      "display_name": "Task (project management)",
+      "level": 2,
+      "score": 0.5300999879837036
+    },
+    {
+      "id": "https://openalex.org/C48677424",
+      "wikidata": "https://www.wikidata.org/wiki/Q6888088",
+      "display_name": "Mode (computer interface)",
+      "level": 2,
+      "score": 0.5242000222206116
+    },
+    {
+      "id": "https://openalex.org/C115903868",
+      "wikidata": "https://www.wikidata.org/wiki/Q80993",
+      "display_name": "Software engineering",
+      "level": 1,
+      "score": 0.42399999499320984
+    },
+    {
+      "id": "https://openalex.org/C82876162",
+      "wikidata": "https://www.wikidata.org/wiki/Q17096504",
+      "display_name": "Latency (audio)",
+      "level": 2,
+      "score": 0.39430001378059387
+    },
+    {
+      "id": "https://openalex.org/C137293760",
+      "wikidata": "https://www.wikidata.org/wiki/Q3621696",
+      "display_name": "Language model",
+      "level": 2,
+      "score": 0.38960000872612
+    },
+    {
+      "id": "https://openalex.org/C2776760102",
+      "wikidata": "https://www.wikidata.org/wiki/Q5139990",
+      "display_name": "Code (set theory)",
+      "level": 3,
+      "score": 0.35989999771118164
+    },
+    {
+      "id": "https://openalex.org/C182449105",
+      "wikidata": "https://www.wikidata.org/wiki/Q3099732",
+      "display_name": "Technical report",
+      "level": 2,
+      "score": 0.35120001435279846
+    },
+    {
+      "id": "https://openalex.org/C2522767166",
+      "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+      "display_name": "Data science",
+      "level": 1,
+      "score": 0.3443000018596649
+    },
+    {
+      "id": "https://openalex.org/C64364511",
+      "wikidata": "https://www.wikidata.org/wiki/Q1132530",
+      "display_name": "Technical communication",
+      "level": 2,
+      "score": 0.3102000057697296
+    },
+    {
+      "id": "https://openalex.org/C66024118",
+      "wikidata": "https://www.wikidata.org/wiki/Q1122506",
+      "display_name": "Computational model",
+      "level": 2,
+      "score": 0.2994999885559082
+    },
+    {
+      "id": "https://openalex.org/C174348530",
+      "wikidata": "https://www.wikidata.org/wiki/Q188635",
+      "display_name": "Bridging (networking)",
+      "level": 2,
+      "score": 0.28610000014305115
+    },
+    {
+      "id": "https://openalex.org/C143724316",
+      "wikidata": "https://www.wikidata.org/wiki/Q312468",
+      "display_name": "Series (stratigraphy)",
+      "level": 2,
+      "score": 0.2833999991416931
+    },
+    {
+      "id": "https://openalex.org/C120936955",
+      "wikidata": "https://www.wikidata.org/wiki/Q2155640",
+      "display_name": "Empirical research",
+      "level": 2,
+      "score": 0.2777000069618225
+    },
+    {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.262800008058548
+    },
+    {
+      "id": "https://openalex.org/C58546491",
+      "wikidata": "https://www.wikidata.org/wiki/Q1150207",
+      "display_name": "Competitive advantage",
+      "level": 2,
+      "score": 0.25940001010894775
+    },
+    {
+      "id": "https://openalex.org/C188087704",
+      "wikidata": "https://www.wikidata.org/wiki/Q369577",
+      "display_name": "Standardization",
+      "level": 2,
+      "score": 0.2554999887943268
+    },
+    {
+      "id": "https://openalex.org/C42475967",
+      "wikidata": "https://www.wikidata.org/wiki/Q194292",
+      "display_name": "Operations research",
+      "level": 1,
+      "score": 0.2515000104904175
+    },
+    {
+      "id": "https://openalex.org/C115051666",
+      "wikidata": "https://www.wikidata.org/wiki/Q6522493",
+      "display_name": "Ranging",
+      "level": 2,
+      "score": 0.250900000333786
+    }
+  ],
+  "mesh": [],
+  "locations_count": 2,
+  "locations": [
+    {
+      "id": "pmh:oai:arXiv.org:2505.09388",
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/abs/2505.09388",
+      "pdf_url": "https://arxiv.org/pdf/2505.09388",
+      "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv (Cornell University)",
+        "issn_l": "2331-8422",
+        "issn": [
+          "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I205783295",
+        "host_organization_name": "Cornell University",
+        "host_organization_lineage": [
+          "https://openalex.org/I205783295"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2505.09388",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.48550/arxiv.2505.09388",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv (Cornell University)",
+        "issn_l": "2331-8422",
+        "issn": [
+          "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I205783295",
+        "host_organization_name": "Cornell University",
+        "host_organization_lineage": [
+          "https://openalex.org/I205783295"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": null,
+      "raw_source_name": null,
+      "raw_type": "Preprint"
+    }
+  ],
+  "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2505.09388",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/2505.09388",
+    "pdf_url": "https://arxiv.org/pdf/2505.09388",
+    "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv (Cornell University)",
+      "issn_l": "2331-8422",
+      "issn": [
+        "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I205783295",
+      "host_organization_name": "Cornell University",
+      "host_organization_lineage": [
+        "https://openalex.org/I205783295"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+  },
+  "sustainable_development_goals": [],
+  "sustainable_development_goals_aurora": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+  },
+  "content_urls": {
+    "pdf": "https://content.openalex.org/works/W4414939355.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W4414939355.grobid-xml"
+  },
+  "referenced_works_count": 0,
+  "referenced_works": [],
+  "related_works": [],
+  "abstract_inverted_index": {
+    "In": [
+      0
+    ],
+    "this": [
+      1
+    ],
+    "work,": [
+      2
+    ],
+    "we": [
+      3,
+      143
+    ],
+    "present": [
+      4
+    ],
+    "Qwen3,": [
+      5
+    ],
+    "the": [
+      6,
+      10,
+      58,
+      80,
+      137,
+      140,
+      146
+    ],
+    "latest": [
+      7
+    ],
+    "version": [
+      8
+    ],
+    "of": [
+      9,
+      18,
+      36,
+      60
+    ],
+    "Qwen": [
+      11
+    ],
+    "model": [
+      12
+    ],
+    "family.": [
+      13
+    ],
+    "Qwen3": [
+      14,
+      32,
+      56,
+      110,
+      164,
+      194,
+      224
+    ],
+    "comprises": [
+      15
+    ],
+    "a": [
+      16,
+      75,
+      112
+    ],
+    "series": [
+      17,
+      33
+    ],
+    "large": [
+      19
+    ],
+    "language": [
+      20
+    ],
+    "models": [
+      21,
+      35,
+      89,
+      95,
+      185,
+      225
+    ],
+    "(LLMs)": [
+      22
+    ],
+    "designed": [
+      23
+    ],
+    "to": [
+      24,
+      49,
+      82,
+      118,
+      150,
+      190,
+      200
+    ],
+    "advance": [
+      25
+    ],
+    "performance,": [
+      26
+    ],
+    "efficiency,": [
+      27
+    ],
+    "and": [
+      28,
+      39,
+      67,
+      92,
+      128,
+      186,
+      203,
+      212,
+      218,
+      221
+    ],
+    "multilingual": [
+      29,
+      196
+    ],
+    "capabilities.": [
+      30,
+      214
+    ],
+    "The": [
+      31
+    ],
+    "includes": [
+      34
+    ],
+    "both": [
+      37
+    ],
+    "dense": [
+      38
+    ],
+    "Mixture-of-Expert": [
+      40
+    ],
+    "(MoE)": [
+      41
+    ],
+    "architectures,": [
+      42
+    ],
+    "with": [
+      43
+    ],
+    "parameter": [
+      44
+    ],
+    "scales": [
+      45
+    ],
+    "ranging": [
+      46
+    ],
+    "from": [
+      47,
+      139,
+      198
+    ],
+    "0.6": [
+      48
+    ],
+    "235": [
+      50
+    ],
+    "billion.": [
+      51
+    ],
+    "A": [
+      52
+    ],
+    "key": [
+      53
+    ],
+    "innovation": [
+      54
+    ],
+    "in": [
+      55,
+      173
+    ],
+    "is": [
+      57
+    ],
+    "integration": [
+      59
+    ],
+    "thinking": [
+      61,
+      113
+    ],
+    "mode": [
+      62,
+      69,
+      100
+    ],
+    "(for": [
+      63,
+      70
+    ],
+    "complex,": [
+      64
+    ],
+    "multi-step": [
+      65
+    ],
+    "reasoning)": [
+      66
+    ],
+    "non-thinking": [
+      68
+    ],
+    "rapid,": [
+      71
+    ],
+    "context-driven": [
+      72
+    ],
+    "responses)": [
+      73
+    ],
+    "into": [
+      74
+    ],
+    "unified": [
+      76
+    ],
+    "framework.": [
+      77
+    ],
+    "This": [
+      78
+    ],
+    "eliminates": [
+      79
+    ],
+    "need": [
+      81
+    ],
+    "switch": [
+      83
+    ],
+    "between": [
+      84
+    ],
+    "different": [
+      85
+    ],
+    "models--such": [
+      86
+    ],
+    "as": [
+      87
+    ],
+    "chat-optimized": [
+      88
+    ],
+    "(e.g.,": [
+      90,
+      96
+    ],
+    "GPT-4o)": [
+      91
+    ],
+    "dedicated": [
+      93
+    ],
+    "reasoning": [
+      94
+    ],
+    "QwQ-32B)--and": [
+      97
+    ],
+    "enables": [
+      98
+    ],
+    "dynamic": [
+      99
+    ],
+    "switching": [
+      101
+    ],
+    "based": [
+      102,
+      130
+    ],
+    "on": [
+      103,
+      131
+    ],
+    "user": [
+      104
+    ],
+    "queries": [
+      105
+    ],
+    "or": [
+      106
+    ],
+    "chat": [
+      107
+    ],
+    "templates.": [
+      108
+    ],
+    "Meanwhile,": [
+      109
+    ],
+    "introduces": [
+      111
+    ],
+    "budget": [
+      114
+    ],
+    "mechanism,": [
+      115
+    ],
+    "allowing": [
+      116
+    ],
+    "users": [
+      117
+    ],
+    "allocate": [
+      119
+    ],
+    "computational": [
+      120,
+      147
+    ],
+    "resources": [
+      121,
+      148
+    ],
+    "adaptively": [
+      122
+    ],
+    "during": [
+      123
+    ],
+    "inference,": [
+      124
+    ],
+    "thereby": [
+      125
+    ],
+    "balancing": [
+      126
+    ],
+    "latency": [
+      127
+    ],
+    "performance": [
+      129
+    ],
+    "task": [
+      132
+    ],
+    "complexity.": [
+      133
+    ],
+    "Moreover,": [
+      134
+    ],
+    "by": [
+      135
+    ],
+    "leveraging": [
+      136
+    ],
+    "knowledge": [
+      138
+    ],
+    "flagship": [
+      141
+    ],
+    "models,": [
+      142,
+      153
+    ],
+    "significantly": [
+      144
+    ],
+    "reduce": [
+      145
+    ],
+    "required": [
+      149
+    ],
+    "build": [
+      151
+    ],
+    "smaller-scale": [
+      152
+    ],
+    "while": [
+      154
+    ],
+    "ensuring": [
+      155
+    ],
+    "their": [
+      156
+    ],
+    "highly": [
+      157
+    ],
+    "competitive": [
+      158,
+      181
+    ],
+    "performance.": [
+      159
+    ],
+    "Empirical": [
+      160
+    ],
+    "evaluations": [
+      161
+    ],
+    "demonstrate": [
+      162
+    ],
+    "that": [
+      163
+    ],
+    "achieves": [
+      165
+    ],
+    "state-of-the-art": [
+      166
+    ],
+    "results": [
+      167
+    ],
+    "across": [
+      168
+    ],
+    "diverse": [
+      169
+    ],
+    "benchmarks,": [
+      170
+    ],
+    "including": [
+      171
+    ],
+    "tasks": [
+      172
+    ],
+    "code": [
+      174
+    ],
+    "generation,": [
+      175
+    ],
+    "mathematical": [
+      176
+    ],
+    "reasoning,": [
+      177
+    ],
+    "agent": [
+      178
+    ],
+    "tasks,": [
+      179
+    ],
+    "etc.,": [
+      180
+    ],
+    "against": [
+      182
+    ],
+    "larger": [
+      183
+    ],
+    "MoE": [
+      184
+    ],
+    "proprietary": [
+      187
+    ],
+    "models.": [
+      188
+    ],
+    "Compared": [
+      189
+    ],
+    "its": [
+      191
+    ],
+    "predecessor": [
+      192
+    ],
+    "Qwen2.5,": [
+      193
+    ],
+    "expands": [
+      195
+    ],
+    "support": [
+      197
+    ],
+    "29": [
+      199
+    ],
+    "119": [
+      201
+    ],
+    "languages": [
+      202
+    ],
+    "dialects,": [
+      204
+    ],
+    "enhancing": [
+      205
+    ],
+    "global": [
+      206
+    ],
+    "accessibility": [
+      207
+    ],
+    "through": [
+      208
+    ],
+    "improved": [
+      209
+    ],
+    "cross-lingual": [
+      210
+    ],
+    "understanding": [
+      211
+    ],
+    "generation": [
+      213
+    ],
+    "To": [
+      215
+    ],
+    "facilitate": [
+      216
+    ],
+    "reproducibility": [
+      217
+    ],
+    "community-driven": [
+      219
+    ],
+    "research": [
+      220
+    ],
+    "development,": [
+      222
+    ],
+    "all": [
+      223
+    ],
+    "are": [
+      226
+    ],
+    "publicly": [
+      227
+    ],
+    "accessible": [
+      228
+    ],
+    "under": [
+      229
+    ],
+    "Apache": [
+      230
+    ],
+    "2.0.": [
+      231
+    ]
+  },
+  "counts_by_year": [
+    {
+      "year": 2026,
+      "cited_by_count": 94
+    },
+    {
+      "year": 2025,
+      "cited_by_count": 17
+    }
+  ],
+  "updated_date": "2026-09-29T14:09:16.559479",
+  "created_date": "2025-10-10T00:00:00"
+}

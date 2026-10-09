@@ -106,6 +106,32 @@ public class KnowledgeBaseAccessService {
         }
     }
 
+    public KnowledgeBaseRecord requireQueryableKnowledgeBase(String id) {
+        KnowledgeBaseRecord record = knowledgeBaseRepository.findById(id)
+                .orElseThrow(() -> new ApiException(HttpStatus.NOT_FOUND, "知识库不存在"));
+        if (!canAccessKnowledgeBase(id)) {
+            throw new ApiException(HttpStatus.FORBIDDEN, "无权访问该知识库");
+        }
+        if (record.status() != KnowledgeBaseStatus.ENABLED) {
+            throw new ApiException(HttpStatus.BAD_REQUEST, "知识库已停用");
+        }
+        return record;
+    }
+
+    public HistoricalContentAccess evaluateHistoricalKnowledgeBaseAccess(String id) {
+        var record = knowledgeBaseRepository.findById(id);
+        if (record.isEmpty()) return HistoricalContentAccess.deny("关联知识库不存在");
+        if (record.get().status() != KnowledgeBaseStatus.ENABLED)
+            return HistoricalContentAccess.deny("知识库已停用");
+        if (!isAdmin() && !knowledgeBaseRepository.hasGrant(id, currentUsername()))
+            return HistoricalContentAccess.deny("当前无权查看该知识库");
+        return HistoricalContentAccess.permit();
+    }
+
+    public String knowledgeBaseDisplayName(String id) {
+        return knowledgeBaseRepository.findById(id).map(KnowledgeBaseRecord::name).orElse("—");
+    }
+
     /**
      * 历史问答内容展示时的权限复核：知识库存在/启用、授权、文档已发布。
      */

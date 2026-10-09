@@ -1,0 +1,34 @@
+[
+  {
+    "name": "北大荒_董事会决议_20260828",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225523349.PDF",
+    "local_pdf": "docs /语料扩充/第二批来源原始响应/佐证公告/北大荒_董事会决议_20260828.pdf",
+    "sha256": "a208985215056cfd5669ec65ce5b8e2c2448900fc9e619030fa27659c08d5ee9",
+    "pages": 2,
+    "hit_pages": [
+      1
+    ]
+  },
+  {
+    "name": "惠程科技_董事会决议_20250830",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224628431.PDF",
+    "local_pdf": "docs /语料扩充/第二批来源原始响应/佐证公告/惠程科技_董事会决议_20250830.pdf",
+    "sha256": "168a93081780f4bb633fcc120f07c0c1cbcbc8e888a9b05632aef4d3f398dc7d",
+    "pages": 6,
+    "hit_pages": [
+      1,
+      4
+    ]
+  },
+  {
+    "name": "绿发电力_制度名称调整公告_20260808",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-08/1225464122.PDF",
+    "local_pdf": "docs /语料扩充/第二批来源原始响应/佐证公告/绿发电力_制度名称调整公告_20260808.pdf",
+    "sha256": "a6ef3f60aa1144e32543e0280fdf53179786f98d7717984e51d5d65431165fcf",
+    "pages": 74,
+    "hit_pages": [
+      2,
+      61
+    ]
+  }
+]

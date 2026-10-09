@@ -1,0 +1,160 @@
+{
+  "version": "corpus-A1",
+  "created_at": "2026-10-09T02:27:43.731520+08:00",
+  "sources": [
+    {
+      "corpus_id": "C01",
+      "company": "立中四通轻合金集团股份有限公司",
+      "local_pdf": "backend/data/files/5153ba53-8a00-49c7-80cf-fa27bfd385d9.pdf",
+      "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+      "pages": 102,
+      "selected_range": [
+        68,
+        97
+      ],
+      "existing_document_id": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+      "existing_knowledge_base_id": "e022248f-44cf-4be5-bf4a-6ec6526821e3",
+      "knowledge_base_name": null,
+      "knowledge_base_description": "立中四通轻合金集团股份有限公司；公开披露研究样本，日期按来源登记；开发与演示材料，仅依据本库制度作答。",
+      "upload_filename": "立中四通轻合金集团股份有限公司_内部控制制度.pdf",
+      "publish": true,
+      "split_role": "development_source",
+      "range_note": "按质量审计选页。"
+    },
+    {
+      "corpus_id": "C02",
+      "company": "立中四通轻合金集团股份有限公司",
+      "local_pdf": "backend/data/files/9cff82e4-7a78-43df-a6e9-55086c51d083.pdf",
+      "sha256": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+      "pages": 9,
+      "selected_range": [
+        2,
+        9
+      ],
+      "existing_document_id": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+      "existing_knowledge_base_id": "e022248f-44cf-4be5-bf4a-6ec6526821e3",
+      "knowledge_base_name": null,
+      "knowledge_base_description": "立中四通轻合金集团股份有限公司；公开披露研究样本，日期按来源登记；开发与演示材料，仅依据本库制度作答。",
+      "upload_filename": "立中四通轻合金集团股份有限公司_内部审计制度.pdf",
+      "publish": true,
+      "split_role": "development_source",
+      "range_note": "排除纯封面。"
+    },
+    {
+      "corpus_id": "C03",
+      "company": "深圳达实智能股份有限公司",
+      "local_pdf": "backend/data/files/23e93a40-ceff-4352-b42c-0af8fa9bd3ea.pdf",
+      "sha256": "8547568277ccdd558767dc5c71e98cd86a9bc191ec07a58a606d794cfd29ac8f",
+      "pages": 59,
+      "selected_range": [
+        14,
+        29
+      ],
+      "existing_document_id": "23e93a40-ceff-4352-b42c-0af8fa9bd3ea",
+      "existing_knowledge_base_id": "e75e9bf5-fe44-41ec-a287-b8705a7fffa6",
+      "knowledge_base_name": null,
+      "knowledge_base_description": "深圳达实智能股份有限公司；公开披露研究样本，日期按来源登记；开发与演示材料，仅依据本库制度作答。",
+      "upload_filename": "深圳达实智能股份有限公司_财务管理制度.pdf",
+      "publish": true,
+      "split_role": "development_source",
+      "range_note": "按质量审计选页。"
+    },
+    {
+      "corpus_id": "C04",
+      "company": "新大洲控股股份有限公司",
+      "local_pdf": "backend/data/files/7f0b8389-13ff-4475-b536-905538fc5c41.pdf",
+      "sha256": "34e358f9a3e562c1267abb4fe83ac9b7ae87bdc05ed0a71db68c8ff70877d3ce",
+      "pages": 107,
+      "selected_range": [
+        30,
+        33
+      ],
+      "existing_document_id": "7f0b8389-13ff-4475-b536-905538fc5c41",
+      "existing_knowledge_base_id": "default-kb",
+      "knowledge_base_name": null,
+      "knowledge_base_description": "新大洲控股股份有限公司；公开披露研究样本，日期按来源登记；开发与演示材料，仅依据本库制度作答。",
+      "upload_filename": "新大洲控股股份有限公司_内部控制制度.pdf",
+      "publish": true,
+      "split_role": "legacy_regression_only",
+      "range_note": "保持历史回归范围，来源版本待补，不声称现行制度。"
+    },
+    {
+      "corpus_id": "C05",
+      "company": "黑龙江北大荒农业股份有限公司",
+      "local_pdf": "docs /语料扩充/首批新增PDF/C05_北大荒_采购管理制度_20230829.pdf",
+      "sha256": "6daefe3a3c8dca20733580704c7e1a725fbfa09e53460611b904baa2b05fa6b6",
+      "pages": 5,
+      "selected_range": [
+        1,
+        5
+      ],
+      "existing_document_id": null,
+      "existing_knowledge_base_id": null,
+      "knowledge_base_name": "北大荒制度库",
+      "knowledge_base_description": "黑龙江北大荒农业股份有限公司；公开披露研究样本，日期按来源登记；开发与演示材料，仅依据本库制度作答。",
+      "upload_filename": "黑龙江北大荒农业股份有限公司_采购管理制度（修订）.pdf",
+      "publish": true,
+      "split_role": "development_source",
+      "range_note": "按质量审计选页。"
+    },
+    {
+      "corpus_id": "C06",
+      "company": "天津中绿电投资股份有限公司",
+      "local_pdf": "docs /语料扩充/首批新增PDF/C06_天津中绿电_差旅费管理办法_20240430.pdf",
+      "sha256": "8ee3b4ac725bef40d1d7ba2655f46cfec63bc126876c543a33b66f80fb43951c",
+      "pages": 7,
+      "selected_range": [
+        4,
+        6
+      ],
+      "existing_document_id": null,
+      "existing_knowledge_base_id": null,
+      "knowledge_base_name": "天津中绿电制度库（2024披露样本）",
+      "knowledge_base_description": "天津中绿电投资股份有限公司；公开披露研究样本，日期按来源登记；开发与演示材料，仅依据本库制度作答。",
+      "upload_filename": "天津中绿电投资股份有限公司_差旅费管理办法.pdf",
+      "publish": true,
+      "split_role": "development_source",
+      "range_note": "表格结构化前仅选文字页4–6，从第十三条起；不能回答范围外交通、住宿及旺季标准。"
+    },
+    {
+      "corpus_id": "C07",
+      "company": "重庆惠程信息科技股份有限公司",
+      "local_pdf": "docs /语料扩充/首批新增PDF/C07_惠程科技_合同管理制度_20240420.pdf",
+      "sha256": "df40e76f6b08d2138f9b159d6dbe77215f9f3bea60e8bb7d3d71cc156ec69ea5",
+      "pages": 20,
+      "selected_range": [
+        1,
+        20
+      ],
+      "existing_document_id": null,
+      "existing_knowledge_base_id": null,
+      "knowledge_base_name": "惠程科技制度库（2024披露样本）",
+      "knowledge_base_description": "重庆惠程信息科技股份有限公司；公开披露研究样本，日期按来源登记；开发与演示材料，仅依据本库制度作答。",
+      "upload_filename": "重庆惠程信息科技股份有限公司_合同管理制度（2024年4月）.pdf",
+      "publish": true,
+      "split_role": "development_source",
+      "range_note": "按质量审计选页。"
+    },
+    {
+      "corpus_id": "C08",
+      "company": "北京中科三环高技术股份有限公司",
+      "local_pdf": "docs /语料扩充/首批新增PDF/C08_中科三环_合同管理制度_20251111.pdf",
+      "sha256": "20dc514b19adc18291c5e49b8b38565ecf651ee8efe86a6428fec50beb305b2e",
+      "pages": 12,
+      "selected_range": [
+        1,
+        11
+      ],
+      "existing_document_id": null,
+      "existing_knowledge_base_id": null,
+      "knowledge_base_name": "中科三环制度库（留出候选）",
+      "knowledge_base_description": "北京中科三环高技术股份有限公司；公开披露研究样本，日期按来源登记；独立测试留出候选，未发布，未用于开发调参。",
+      "upload_filename": "北京中科三环高技术股份有限公司_合同管理制度.pdf",
+      "publish": false,
+      "split_role": "held_out_company_candidate",
+      "range_note": "按质量审计选页。"
+    }
+  ],
+  "grants_policy": "preserve_existing_no_new_grants",
+  "selected_pdf_pages": 97
+}

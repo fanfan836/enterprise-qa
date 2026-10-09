@@ -1,0 +1,935 @@
+{
+  "id": "https://openalex.org/W4391418506",
+  "doi": "https://doi.org/10.48550/arxiv.2401.15884",
+  "title": "Corrective Retrieval Augmented Generation",
+  "display_name": "Corrective Retrieval Augmented Generation",
+  "publication_year": 2024,
+  "publication_date": "2024-01-29",
+  "ids": {
+    "openalex": "https://openalex.org/W4391418506",
+    "doi": "https://doi.org/10.48550/arxiv.2401.15884"
+  },
+  "language": "en",
+  "primary_location": {
+    "id": "pmh:oai:arXiv.org:2401.15884",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/2401.15884",
+    "pdf_url": "https://arxiv.org/pdf/2401.15884",
+    "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv (Cornell University)",
+      "issn_l": "2331-8422",
+      "issn": [
+        "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I205783295",
+      "host_organization_name": "Cornell University",
+      "host_organization_lineage": [
+        "https://openalex.org/I205783295"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+    },
+    "license": "public-domain",
+    "license_id": "https://openalex.org/licenses/public-domain",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+  },
+  "type": "preprint",
+  "indexed_in": [
+    "arxiv",
+    "datacite"
+  ],
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://arxiv.org/pdf/2401.15884",
+    "any_repository_has_fulltext": true
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": "https://openalex.org/A5111122150",
+        "display_name": "Shi-Qi Yan",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I126520041",
+          "display_name": "University of Science and Technology of China",
+          "ror": "https://ror.org/04c4dkn09",
+          "country_code": "CN",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I126520041",
+            "https://openalex.org/I19820366"
+          ]
+        }
+      ],
+      "countries": [
+        "CN"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Yan, Shi-Qi",
+      "raw_affiliation_strings": [
+        "National Engineering Research Center of Speech and Language Information Processing , University of Science and Technology of China , Hefei , China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "National Engineering Research Center of Speech and Language Information Processing , University of Science and Technology of China , Hefei , China",
+          "institution_ids": [
+            "https://openalex.org/I126520041"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5005572782",
+        "display_name": "Jia-Chen Gu",
+        "orcid": "https://orcid.org/0000-0002-8801-1438",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-8801-1438"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I161318765",
+          "display_name": "University of California, Los Angeles",
+          "ror": "https://ror.org/046rm7j60",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I161318765"
+          ]
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Gu, Jia-Chen",
+      "raw_affiliation_strings": [
+        "Department of Computer Science , University of California , Los Angeles"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Department of Computer Science , University of California , Los Angeles",
+          "institution_ids": [
+            "https://openalex.org/I161318765"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5100808578",
+        "display_name": "Yun Zhu",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I4210090411",
+          "display_name": "Google DeepMind (United Kingdom)",
+          "ror": "https://ror.org/00971b260",
+          "country_code": "GB",
+          "type": "company",
+          "lineage": [
+            "https://openalex.org/I4210090411",
+            "https://openalex.org/I4210128969"
+          ]
+        }
+      ],
+      "countries": [
+        "GB"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Zhu, Yun",
+      "raw_affiliation_strings": [
+        "Google DeepMind"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Google DeepMind",
+          "institution_ids": [
+            "https://openalex.org/I4210090411"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "last",
+      "author": {
+        "id": "https://openalex.org/A5059767940",
+        "display_name": "Zhen-Hua Ling",
+        "orcid": "https://orcid.org/0000-0001-7853-5273",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-7853-5273"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I126520041",
+          "display_name": "University of Science and Technology of China",
+          "ror": "https://ror.org/04c4dkn09",
+          "country_code": "CN",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I126520041",
+            "https://openalex.org/I19820366"
+          ]
+        }
+      ],
+      "countries": [
+        "CN"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Ling, Zhen-Hua",
+      "raw_affiliation_strings": [
+        "National Engineering Research Center of Speech and Language Information Processing , University of Science and Technology of China , Hefei , China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "National Engineering Research Center of Speech and Language Information Processing , University of Science and Technology of China , Hefei , China",
+          "institution_ids": [
+            "https://openalex.org/I126520041"
+          ]
+        }
+      ]
+    }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 3,
+  "institutions_distinct_count": 3,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": null,
+  "has_fulltext": true,
+  "cited_by_count": 31,
+  "citation_normalized_percentile": null,
+  "cited_by_percentile_year": null,
+  "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+  },
+  "is_retracted": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T10028",
+    "display_name": "Topic Modeling",
+    "score": 0.9550999999046326,
+    "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T10028",
+      "display_name": "Topic Modeling",
+      "score": 0.9550999999046326,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1702",
+        "display_name": "Artificial Intelligence"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10286",
+      "display_name": "Information Retrieval and Search Behavior",
+      "score": 0.03440000116825104,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1710",
+        "display_name": "Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11714",
+      "display_name": "Multimodal Machine Learning Applications",
+      "score": 0.003700000001117587,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1707",
+        "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/retrieval-augmented-generation",
+      "display_name": "retrieval-augmented generation",
+      "score": 0.9509999752044678
+    },
+    {
+      "id": "https://openalex.org/keywords/hallucination-correction",
+      "display_name": "hallucination correction",
+      "score": 0.7129999995231628
+    },
+    {
+      "id": "https://openalex.org/keywords/large-language-models",
+      "display_name": "large language models",
+      "score": 0.902999997138977
+    },
+    {
+      "id": "https://openalex.org/keywords/document-relevance",
+      "display_name": "document relevance",
+      "score": 0.4959999918937683
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.5135114789009094
+    },
+    {
+      "id": "https://openalex.org/C23123220",
+      "wikidata": "https://www.wikidata.org/wiki/Q816826",
+      "display_name": "Information retrieval",
+      "level": 1,
+      "score": 0.4744844436645508
+    }
+  ],
+  "mesh": [],
+  "locations_count": 2,
+  "locations": [
+    {
+      "id": "pmh:oai:arXiv.org:2401.15884",
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/abs/2401.15884",
+      "pdf_url": "https://arxiv.org/pdf/2401.15884",
+      "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv (Cornell University)",
+        "issn_l": "2331-8422",
+        "issn": [
+          "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I205783295",
+        "host_organization_name": "Cornell University",
+        "host_organization_lineage": [
+          "https://openalex.org/I205783295"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": "public-domain",
+      "license_id": "https://openalex.org/licenses/public-domain",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2401.15884",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.48550/arxiv.2401.15884",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv (Cornell University)",
+        "issn_l": "2331-8422",
+        "issn": [
+          "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I205783295",
+        "host_organization_name": "Cornell University",
+        "host_organization_lineage": [
+          "https://openalex.org/I205783295"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": null,
+      "raw_source_name": null,
+      "raw_type": "Preprint"
+    }
+  ],
+  "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2401.15884",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/2401.15884",
+    "pdf_url": "https://arxiv.org/pdf/2401.15884",
+    "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv (Cornell University)",
+      "issn_l": "2331-8422",
+      "issn": [
+        "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I205783295",
+      "host_organization_name": "Cornell University",
+      "host_organization_lineage": [
+        "https://openalex.org/I205783295"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+    },
+    "license": "public-domain",
+    "license_id": "https://openalex.org/licenses/public-domain",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+  },
+  "sustainable_development_goals": [],
+  "sustainable_development_goals_aurora": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+    "pdf": true,
+    "grobid_xml": true
+  },
+  "content_urls": {
+    "pdf": "https://content.openalex.org/works/W4391418506.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W4391418506.grobid-xml"
+  },
+  "referenced_works_count": 0,
+  "referenced_works": [],
+  "related_works": [
+    "https://openalex.org/W2748952813",
+    "https://openalex.org/W2390279801",
+    "https://openalex.org/W2358668433",
+    "https://openalex.org/W2376932109",
+    "https://openalex.org/W2001405890",
+    "https://openalex.org/W2382290278",
+    "https://openalex.org/W2350741829",
+    "https://openalex.org/W2530322880",
+    "https://openalex.org/W1596801655",
+    "https://openalex.org/W2359140296"
+  ],
+  "abstract_inverted_index": {
+    "Large": [
+      0
+    ],
+    "language": [
+      1
+    ],
+    "models": [
+      2
+    ],
+    "(LLMs)": [
+      3
+    ],
+    "inevitably": [
+      4
+    ],
+    "exhibit": [
+      5
+    ],
+    "hallucinations": [
+      6
+    ],
+    "since": [
+      7
+    ],
+    "the": [
+      8,
+      18,
+      37,
+      46,
+      58,
+      66,
+      79,
+      124,
+      177
+    ],
+    "accuracy": [
+      9
+    ],
+    "of": [
+      10,
+      39,
+      68,
+      82,
+      179
+    ],
+    "generated": [
+      11
+    ],
+    "texts": [
+      12
+    ],
+    "cannot": [
+      13
+    ],
+    "be": [
+      14,
+      100,
+      154
+    ],
+    "secured": [
+      15
+    ],
+    "solely": [
+      16
+    ],
+    "by": [
+      17
+    ],
+    "parametric": [
+      19
+    ],
+    "knowledge": [
+      20,
+      96
+    ],
+    "they": [
+      21
+    ],
+    "encapsulate.": [
+      22
+    ],
+    "Although": [
+      23
+    ],
+    "retrieval-augmented": [
+      24
+    ],
+    "generation": [
+      25,
+      169
+    ],
+    "(RAG)": [
+      26
+    ],
+    "is": [
+      27,
+      75,
+      131,
+      150
+    ],
+    "a": [
+      28,
+      71,
+      86,
+      89,
+      128
+    ],
+    "practicable": [
+      29
+    ],
+    "complement": [
+      30
+    ],
+    "to": [
+      31,
+      64,
+      77,
+      136
+    ],
+    "LLMs,": [
+      32
+    ],
+    "it": [
+      33
+    ],
+    "relies": [
+      34
+    ],
+    "heavily": [
+      35
+    ],
+    "on": [
+      36,
+      93,
+      139,
+      162
+    ],
+    "relevance": [
+      38
+    ],
+    "retrieved": [
+      40,
+      83,
+      134
+    ],
+    "documents,": [
+      41,
+      113
+    ],
+    "raising": [
+      42
+    ],
+    "concerns": [
+      43
+    ],
+    "about": [
+      44
+    ],
+    "how": [
+      45
+    ],
+    "model": [
+      47
+    ],
+    "behaves": [
+      48
+    ],
+    "if": [
+      49
+    ],
+    "retrieval": [
+      50,
+      73,
+      97,
+      103,
+      125
+    ],
+    "goes": [
+      51
+    ],
+    "wrong.": [
+      52
+    ],
+    "To": [
+      53
+    ],
+    "this": [
+      54
+    ],
+    "end,": [
+      55
+    ],
+    "we": [
+      56
+    ],
+    "propose": [
+      57
+    ],
+    "Corrective": [
+      59
+    ],
+    "Retrieval": [
+      60
+    ],
+    "Augmented": [
+      61
+    ],
+    "Generation": [
+      62
+    ],
+    "(CRAG)": [
+      63
+    ],
+    "improve": [
+      65,
+      176
+    ],
+    "robustness": [
+      67
+    ],
+    "generation.": [
+      69
+    ],
+    "Specifically,": [
+      70
+    ],
+    "lightweight": [
+      72
+    ],
+    "evaluator": [
+      74
+    ],
+    "designed": [
+      76,
+      132
+    ],
+    "assess": [
+      78
+    ],
+    "overall": [
+      80
+    ],
+    "quality": [
+      81
+    ],
+    "documents": [
+      84,
+      135
+    ],
+    "for": [
+      85,
+      122,
+      133
+    ],
+    "query,": [
+      87
+    ],
+    "returning": [
+      88
+    ],
+    "confidence": [
+      90
+    ],
+    "degree": [
+      91
+    ],
+    "based": [
+      92
+    ],
+    "which": [
+      94
+    ],
+    "different": [
+      95
+    ],
+    "actions": [
+      98
+    ],
+    "can": [
+      99,
+      109,
+      153,
+      174
+    ],
+    "triggered.": [
+      101
+    ],
+    "Since": [
+      102
+    ],
+    "from": [
+      104
+    ],
+    "static": [
+      105
+    ],
+    "and": [
+      106,
+      142,
+      152,
+      167
+    ],
+    "limited": [
+      107
+    ],
+    "corpora": [
+      108
+    ],
+    "only": [
+      110
+    ],
+    "return": [
+      111
+    ],
+    "sub-optimal": [
+      112
+    ],
+    "large-scale": [
+      114
+    ],
+    "web": [
+      115
+    ],
+    "searches": [
+      116
+    ],
+    "are": [
+      117
+    ],
+    "utilized": [
+      118
+    ],
+    "as": [
+      119
+    ],
+    "an": [
+      120
+    ],
+    "extension": [
+      121
+    ],
+    "augmenting": [
+      123
+    ],
+    "results.": [
+      126
+    ],
+    "Besides,": [
+      127
+    ],
+    "decompose-then-recompose": [
+      129
+    ],
+    "algorithm": [
+      130
+    ],
+    "selectively": [
+      137
+    ],
+    "focus": [
+      138
+    ],
+    "key": [
+      140
+    ],
+    "information": [
+      141,
+      146
+    ],
+    "filter": [
+      143
+    ],
+    "out": [
+      144
+    ],
+    "irrelevant": [
+      145
+    ],
+    "in": [
+      147
+    ],
+    "them.": [
+      148
+    ],
+    "CRAG": [
+      149,
+      173
+    ],
+    "plug-and-play": [
+      151
+    ],
+    "seamlessly": [
+      155
+    ],
+    "coupled": [
+      156
+    ],
+    "with": [
+      157
+    ],
+    "various": [
+      158
+    ],
+    "RAG-based": [
+      159,
+      180
+    ],
+    "approaches.": [
+      160,
+      181
+    ],
+    "Experiments": [
+      161
+    ],
+    "four": [
+      163
+    ],
+    "datasets": [
+      164
+    ],
+    "covering": [
+      165
+    ],
+    "short-": [
+      166
+    ],
+    "long-form": [
+      168
+    ],
+    "tasks": [
+      170
+    ],
+    "show": [
+      171
+    ],
+    "that": [
+      172
+    ],
+    "significantly": [
+      175
+    ],
+    "performance": [
+      178
+    ]
+  },
+  "counts_by_year": [
+    {
+      "year": 2026,
+      "cited_by_count": 9
+    },
+    {
+      "year": 2025,
+      "cited_by_count": 14
+    },
+    {
+      "year": 2024,
+      "cited_by_count": 8
+    }
+  ],
+  "updated_date": "2026-10-07T09:51:55.459714",
+  "created_date": "2025-10-10T00:00:00"
+}

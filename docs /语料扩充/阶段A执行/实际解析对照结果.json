@@ -1,0 +1,114 @@
+{
+  "description": "Actual imported PDFBox pages compared with preserved original PDFs; whitespace normalization is not table-semantic verification.",
+  "sources": [
+    {
+      "corpus_id": "C01",
+      "original_pages": 102,
+      "runtime_pages": 102,
+      "text_difference_pages_ignoring_whitespace": [],
+      "sha256_matches": true,
+      "selected_range": [
+        68,
+        97
+      ],
+      "chunk_count": 49,
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "corpus_id": "C02",
+      "original_pages": 9,
+      "runtime_pages": 9,
+      "text_difference_pages_ignoring_whitespace": [],
+      "sha256_matches": true,
+      "selected_range": [
+        2,
+        9
+      ],
+      "chunk_count": 15,
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "corpus_id": "C03",
+      "original_pages": 59,
+      "runtime_pages": 59,
+      "text_difference_pages_ignoring_whitespace": [],
+      "sha256_matches": true,
+      "selected_range": [
+        14,
+        29
+      ],
+      "chunk_count": 30,
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "corpus_id": "C04",
+      "original_pages": 107,
+      "runtime_pages": 107,
+      "text_difference_pages_ignoring_whitespace": [],
+      "sha256_matches": true,
+      "selected_range": [
+        30,
+        33
+      ],
+      "chunk_count": 7,
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "corpus_id": "C05",
+      "original_pages": 5,
+      "runtime_pages": 5,
+      "text_difference_pages_ignoring_whitespace": [],
+      "sha256_matches": true,
+      "selected_range": [
+        1,
+        5
+      ],
+      "chunk_count": 10,
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "corpus_id": "C06",
+      "original_pages": 7,
+      "runtime_pages": 7,
+      "text_difference_pages_ignoring_whitespace": [],
+      "sha256_matches": true,
+      "selected_range": [
+        4,
+        6
+      ],
+      "chunk_count": 6,
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "corpus_id": "C07",
+      "original_pages": 20,
+      "runtime_pages": 20,
+      "text_difference_pages_ignoring_whitespace": [],
+      "sha256_matches": true,
+      "selected_range": [
+        1,
+        20
+      ],
+      "chunk_count": 38,
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "corpus_id": "C08",
+      "original_pages": 12,
+      "runtime_pages": 12,
+      "text_difference_pages_ignoring_whitespace": [],
+      "sha256_matches": true,
+      "selected_range": [
+        1,
+        11
+      ],
+      "chunk_count": 21,
+      "publish_status": "DRAFT"
+    }
+  ],
+  "total_original_pdf_pages": 321,
+  "total_indexed_range_pages": 97,
+  "total_active_chunks_from_api": 176,
+  "published_documents": 7,
+  "published_range_pages": 86
+}

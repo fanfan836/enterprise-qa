@@ -1,0 +1,61 @@
+{
+  "schema_version": "gold-annotation-draft-v1",
+  "description": "人工标注工作模板，尚非现有批量评测 API 的直接输入；复核后转换成接口题集。null 和空列表表示待填，不表示否或无事实。",
+  "case": {
+    "id": null,
+    "dataset_version": null,
+    "split": null,
+    "review_status": "draft",
+    "primary_type": null,
+    "tags": [],
+    "source_group": null,
+    "organization_id": null,
+    "document_refs": [
+      {
+        "corpus_id": null,
+        "sha256": null,
+        "document_version": null,
+        "pdf_page_ranges": [],
+        "source_scope_version": null
+      }
+    ],
+    "clause_cluster_id": null,
+    "question": null,
+    "expected_answerable": null,
+    "refusal_reason_if_unanswerable": null,
+    "standard_answer": null,
+    "required_facts": [
+      {
+        "fact_id": null,
+        "statement": null,
+        "subject": null,
+        "numbers_and_units": [],
+        "conditions": [],
+        "exceptions": [],
+        "evidence_ids": []
+      }
+    ],
+    "forbidden_additions_or_confusions": [],
+    "evidence": [
+      {
+        "evidence_id": null,
+        "corpus_id": null,
+        "pdf_page_number_1_based": null,
+        "clause_number": null,
+        "exact_excerpt": null,
+        "excerpt_sha256": null,
+        "source_span_or_visual_note": null,
+        "table_row_and_column_if_needed": null
+      }
+    ],
+    "annotation": {
+      "annotator": null,
+      "reviewer": null,
+      "annotated_at": null,
+      "reviewed_at": null,
+      "disagreements": [],
+      "resolution": null
+    },
+    "auxiliary_keywords": []
+  }
+}

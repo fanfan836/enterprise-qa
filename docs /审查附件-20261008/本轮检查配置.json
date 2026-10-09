@@ -1,0 +1,38 @@
+{
+  "auditDate": "2026-10-08",
+  "timezone": "Asia/Shanghai",
+  "generationModel": "qwen3:4b",
+  "embeddingModel": "qwen3-embedding:0.6b",
+  "embeddingDimensions": 1024,
+  "topK": 5,
+  "chunkSize": 500,
+  "chunkOverlap": 50,
+  "documentId": "7f0b8389-13ff-4475-b536-905538fc5c41",
+  "documentIndexPages": [
+    30,
+    33
+  ],
+  "documentCount": 1,
+  "activeChunks": 7,
+  "hardware": {
+    "architecture": "arm64",
+    "memoryGiB": 16
+  },
+  "runOrder": [
+    "vector",
+    "bm25",
+    "hybrid"
+  ],
+  "repetitionsPerMode": 1,
+  "backendTests": {
+    "total": 48,
+    "failed": 0,
+    "skipped": 0
+  },
+  "frontendStreamTests": {
+    "total": 8,
+    "failed": 0
+  },
+  "scopeNote": "Small-sample audit; not a final quality benchmark, concurrency or production deployment certification.",
+  "testSetSha256": "19d10e6287b790a4b85f3c0f45941b59d1f48d9574cd8970f42aefe197c2bf0b"
+}

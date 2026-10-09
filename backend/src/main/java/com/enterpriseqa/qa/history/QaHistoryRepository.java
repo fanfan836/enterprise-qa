@@ -88,14 +88,16 @@ public class QaHistoryRepository {
         try {
             String candidatesJson = objectMapper.writeValueAsString(response.candidates());
             String evidencesJson = objectMapper.writeValueAsString(response.evidences());
+            String sourcesJson = response.sourceDocumentIds() == null ? null
+                    : objectMapper.writeValueAsString(response.sourceDocumentIds());
             jdbcTemplate.update(
                     """
                             INSERT INTO qa_messages (
                                 id, session_id, question, answer, grounded, status, document_id,
                                 chat_model, embedding_model, index_start_page, index_end_page,
                                 candidate_count, cited_count, retrieval_ms, generation_ms, total_ms,
-                                candidates_json, evidences_json
-                            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?::jsonb, ?::jsonb)
+                                candidates_json, evidences_json, source_document_ids_json
+                            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?::jsonb, ?::jsonb, ?::jsonb)
                             """,
                     messageId,
                     sessionId,
@@ -114,7 +116,8 @@ public class QaHistoryRepository {
                     response.generationMs(),
                     response.totalMs(),
                     candidatesJson,
-                    evidencesJson
+                    evidencesJson,
+                    sourcesJson
             );
         } catch (Exception ex) {
             throw new IllegalStateException("保存问答消息失败", ex);
@@ -127,7 +130,7 @@ public class QaHistoryRepository {
                         SELECT id, session_id, question, answer, grounded, status, document_id,
                                chat_model, embedding_model, index_start_page, index_end_page,
                                candidate_count, cited_count, retrieval_ms, generation_ms, total_ms,
-                               candidates_json, evidences_json, created_at
+                               candidates_json, evidences_json, created_at, source_document_ids_json
                         FROM qa_messages
                         WHERE session_id = ?
                         ORDER BY created_at ASC
@@ -143,7 +146,7 @@ public class QaHistoryRepository {
                         SELECT id, session_id, question, answer, grounded, status, document_id,
                                chat_model, embedding_model, index_start_page, index_end_page,
                                candidate_count, cited_count, retrieval_ms, generation_ms, total_ms,
-                               candidates_json, evidences_json, created_at
+                               candidates_json, evidences_json, created_at, source_document_ids_json
                         FROM qa_messages
                         WHERE session_id = ? AND id = ?
                         """,
@@ -193,12 +196,17 @@ public class QaHistoryRepository {
                         rs.getLong("total_ms"),
                         candidates,
                         evidences,
-                        rs.getTimestamp("created_at").toInstant()
+                        rs.getTimestamp("created_at").toInstant(),
+                        readSources(rs.getString("source_document_ids_json"))
                 );
             } catch (Exception ex) {
                 throw new IllegalStateException("读取问答消息失败", ex);
             }
         };
+    }
+
+    private List<String> readSources(String json) throws java.io.IOException {
+        return json == null ? null : objectMapper.readValue(json, new TypeReference<List<String>>() {});
     }
 
     public record QaSessionRow(
@@ -230,7 +238,8 @@ public class QaHistoryRepository {
             long totalMs,
             List<AskResponse.Evidence> candidates,
             List<AskResponse.Evidence> evidences,
-            Instant createdAt
+            Instant createdAt,
+            List<String> sourceDocumentIds
     ) {
     }
 }

@@ -1,6 +1,7 @@
 import { apiFetch, parseApiError } from './http'
 
 export interface AskEvidence {
+  documentId?: string
   citation: number
   chunkId: string
   chunkIndex: number
@@ -44,7 +45,7 @@ function parseSseBlock(
     if (line.startsWith('event:')) {
       eventName = line.slice(6).trim()
     } else if (line.startsWith('data:')) {
-      dataLines.push(line.slice(5).trim())
+      dataLines.push(line.slice(5).replace(/^ /, ''))
     }
   }
   const data = dataLines.join('\n')
@@ -53,68 +54,104 @@ function parseSseBlock(
   }
   if (eventName === 'delta') {
     onDelta(data)
+  } else if (eventName === 'error') {
+    throw new Error(data)
   } else if (eventName === 'done') {
     onDone(JSON.parse(data) as AskResult)
   }
 }
 
-/** 员工端：在用户可访问的全部已发布资料中检索并问答 */
+/** 旧会话标识保留用于历史展示。新工作区问答绑定所选知识库。 */
 export const QA_ALL_DOCUMENTS = '__ALL__'
+export const QA_KNOWLEDGE_BASE_PREFIX = '__KB__:'
+
+const ASK_TIMEOUT_MS = 180_000
+
+async function askStream(
+  url: string,
+  question: string,
+  topK: number,
+  sessionId: string | null | undefined,
+  onDelta: (text: string) => void,
+  knowledgeBaseId?: string,
+): Promise<AskResult> {
+  const controller = new AbortController()
+  const timeout = setTimeout(() => controller.abort(), ASK_TIMEOUT_MS)
+  let reader: ReadableStreamDefaultReader<Uint8Array> | undefined
+  try {
+    const response = await apiFetch(url, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'text/event-stream',
+      },
+      body: JSON.stringify({ question, topK, sessionId: sessionId ?? null, knowledgeBaseId }),
+      signal: controller.signal,
+    })
+    if (!response.ok) {
+      await parseApiError(response)
+    }
+    reader = response.body?.getReader()
+    if (!reader) {
+      throw new Error('浏览器不支持流式响应')
+    }
+
+    let doneResult: AskResult | null = null
+    const decoder = new TextDecoder()
+    let buffer = ''
+    const consume = () => {
+      // SSE permits both LF and CRLF, including delimiters split across reads.
+      const delimiter = /\r?\n\r?\n/
+      let match = delimiter.exec(buffer)
+      while (match) {
+        const block = buffer.slice(0, match.index)
+        buffer = buffer.slice(match.index + match[0].length)
+        parseSseBlock(block.replace(/\r\n/g, '\n'), onDelta, (result) => {
+          doneResult = result
+        })
+        if (doneResult) return
+        match = delimiter.exec(buffer)
+      }
+    }
+    while (!doneResult) {
+      const { done, value } = await reader.read()
+      buffer += decoder.decode(value, { stream: !done })
+      consume()
+      if (done) {
+        if (!doneResult && buffer.trim()) {
+          parseSseBlock(buffer.replace(/\r\n/g, '\n'), onDelta, (result) => {
+            doneResult = result
+          })
+        }
+        break
+      }
+    }
+    if (!doneResult) {
+      throw new Error('流式问答中断，请重试')
+    }
+    return doneResult
+  } catch (error) {
+    if (controller.signal.aborted) {
+      throw new Error('问答等待超时，请检查 Ollama 模型服务是否运行后重试')
+    }
+    throw error
+  } finally {
+    clearTimeout(timeout)
+    if (reader) {
+      await reader.cancel().catch(() => {})
+      reader.releaseLock()
+    }
+  }
+}
 
 export async function askKnowledgeBaseStream(
   question: string,
   topK: number,
   sessionId: string | null | undefined,
   onDelta: (text: string) => void,
+  knowledgeBaseId?: string,
 ): Promise<AskResult> {
-  const response = await apiFetch('/api/qa/ask/stream', {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      Accept: 'text/event-stream',
-    },
-    body: JSON.stringify({ question, topK, sessionId: sessionId ?? null }),
-  })
-  if (!response.ok) {
-    await parseApiError(response)
-  }
-  const reader = response.body?.getReader()
-  if (!reader) {
-    throw new Error('浏览器不支持流式响应')
-  }
-
-  let doneResult: AskResult | null = null
-  const decoder = new TextDecoder()
-  let buffer = ''
-  while (true) {
-    const { done, value } = await reader.read()
-    if (done) {
-      break
-    }
-    buffer += decoder.decode(value, { stream: true })
-    let splitAt = buffer.indexOf('\n\n')
-    while (splitAt >= 0) {
-      const block = buffer.slice(0, splitAt)
-      buffer = buffer.slice(splitAt + 2)
-      parseSseBlock(block, onDelta, (result) => {
-        doneResult = result
-      })
-      splitAt = buffer.indexOf('\n\n')
-    }
-  }
-  if (buffer.trim()) {
-    parseSseBlock(
-      buffer,
-      onDelta,
-      (result) => {
-        doneResult = result
-      },
-    )
-  }
-  if (!doneResult) {
-    throw new Error('流式问答未完成')
-  }
-  return doneResult
+  return askStream('/api/qa/ask/stream', question, topK, sessionId, onDelta, knowledgeBaseId)
 }
 
 export async function askDocumentStream(
@@ -124,52 +161,5 @@ export async function askDocumentStream(
   sessionId: string | null | undefined,
   onDelta: (text: string) => void,
 ): Promise<AskResult> {
-  const response = await apiFetch(`/api/documents/${documentId}/ask/stream`, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      Accept: 'text/event-stream',
-    },
-    body: JSON.stringify({ question, topK, sessionId: sessionId ?? null }),
-  })
-  if (!response.ok) {
-    await parseApiError(response)
-  }
-  const reader = response.body?.getReader()
-  if (!reader) {
-    throw new Error('浏览器不支持流式响应')
-  }
-
-  let doneResult: AskResult | null = null
-  const decoder = new TextDecoder()
-  let buffer = ''
-  while (true) {
-    const { done, value } = await reader.read()
-    if (done) {
-      break
-    }
-    buffer += decoder.decode(value, { stream: true })
-    let splitAt = buffer.indexOf('\n\n')
-    while (splitAt >= 0) {
-      const block = buffer.slice(0, splitAt)
-      buffer = buffer.slice(splitAt + 2)
-      parseSseBlock(block, onDelta, (result) => {
-        doneResult = result
-      })
-      splitAt = buffer.indexOf('\n\n')
-    }
-  }
-  if (buffer.trim()) {
-    parseSseBlock(
-      buffer,
-      onDelta,
-      (result) => {
-        doneResult = result
-      },
-    )
-  }
-  if (!doneResult) {
-    throw new Error('流式问答未完成')
-  }
-  return doneResult
+  return askStream(`/api/documents/${documentId}/ask/stream`, question, topK, sessionId, onDelta)
 }

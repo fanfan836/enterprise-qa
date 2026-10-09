@@ -31,27 +31,36 @@ public class ChunkRetrievalService {
     }
 
     public RetrievalResult retrieveInDocument(String documentId, String query, int topK) {
+        return retrieveInDocument(documentId, query, topK, ragProperties.getRetrievalMode());
+    }
+
+    public RetrievalResult retrieveInDocument(String documentId, String query, int topK, RetrievalMode mode) {
+        if (documentId == null || documentId.isBlank()) {
+            return new RetrievalResult(mode, List.of());
+        }
         return retrieve(
                 query,
                 topK,
-                ragProperties.getRetrievalMode(),
+                mode,
                 () -> chunkRepository.searchSimilarInDocument(documentId, embed(query), candidatePool(topK)),
                 () -> bm25Hits(chunkRepository.findActiveByDocumentId(documentId), query, candidatePool(topK))
         );
     }
 
     public RetrievalResult retrieveAcrossDocuments(String query, int topK, Set<String> allowedDocumentIds) {
+        Set<String> scope = allowedDocumentIds == null ? Set.of() : allowedDocumentIds.stream()
+                .filter(id -> id != null && !id.isBlank())
+                .collect(Collectors.toUnmodifiableSet());
+        if (scope.isEmpty()) {
+            return new RetrievalResult(ragProperties.getRetrievalMode(), List.of());
+        }
         return retrieve(
                 query,
                 topK,
                 ragProperties.getRetrievalMode(),
-                () -> chunkRepository.searchSimilar(embed(query), candidatePool(topK)).stream()
-                        .filter(hit -> allowedDocumentIds.contains(hit.documentId()))
-                        .toList(),
+                () -> chunkRepository.searchSimilarInDocuments(scope, embed(query), candidatePool(topK)),
                 () -> bm25Hits(
-                        chunkRepository.findAllActive().stream()
-                                .filter(chunk -> allowedDocumentIds.contains(chunk.documentId()))
-                                .toList(),
+                        chunkRepository.findActiveByDocumentIds(scope),
                         query,
                         candidatePool(topK)
                 )

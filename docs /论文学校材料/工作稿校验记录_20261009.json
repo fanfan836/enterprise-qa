@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-10-09T01:33:45.887997+08:00",
+  "stage": "工作稿，非最终提交版",
+  "rendered_pages": 30,
+  "visual_review": "第 3 次渲染全部 30 页已按原始尺寸检查；最终渲染仅第 28 页文献年份变更，已重新检查，其余 29 页像素一致。",
+  "toc_entries_verified": 63,
+  "tables": 10,
+  "native_editable_equations": 5,
+  "references": 19,
+  "english_references": 17,
+  "chinese_references": 2,
+  "first_citation_order": "1–19，连续且与参考文献对应",
+  "body_chinese_characters": 14270,
+  "citation_count_records_verified": 15,
+  "download_count_status": "未公开/未核验",
+  "formal_experiment_results": "待测，未填入推测数据",
+  "render_font_config": "任务临时映射 SimSun/SimHei 至本机 Songti SC/Heiti SC；原 DOCX 字体名未变。",
+  "visual_findings": "未发现缺字、公式错误符号、表格越界、文字裁切或目录页码错位。图位保留文字说明，待真实系统与实验图。",
+  "files": [
+    {
+      "path": "docs /企业制度智能问答系统_论文工作稿_20261009.docx",
+      "sha256": "b286e6c042cb0110be15ec3b7dadae528769d5f8c3c08eaa57dfd78ffc133469"
+    },
+    {
+      "path": "docs /论文工作稿_20261009.md",
+      "sha256": "ce7c7e7616d43d2049d482bed9c10b96ea8e6e9f4616661b36bfe4b6356b2a4e"
+    },
+    {
+      "path": "docs /论文文献/文献检索与引用位置_20261009.md",
+      "sha256": "ac51c0b9bb0eed09a9befda6b8ff2ee7020df03ccdabed5cbd21b2d5002200d3"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+
+> frontend@0.0.0 build
+> vue-tsc -b && vite build
+
+vite v8.3.3 building client environment for production...
+transforming...
+✓ 1633 modules transformed.
+[lightningcss minify] 'deep' is not recognized as a valid pseudo-class. Did you mean '::deep' (pseudo-element) or is this a typo?
+1656 |  }
+1657 |  
+1658 |  .fill-panel :deep(.el-card__header) {
+     |                    ^
+1659 |    flex-shrink: 0;
+1660 |    padding: 12px 16px;
+[lightningcss minify] 'deep' is not recognized as a valid pseudo-class. Did you mean '::deep' (pseudo-element) or is this a typo?
+1661 |  }
+1662 |  
+1663 |  .fill-panel :deep(.el-card__body) {
+     |                    ^
+1664 |    flex: 1;
+1665 |    min-height: 0;
+[lightningcss minify] 'deep' is not recognized as a valid pseudo-class. Did you mean '::deep' (pseudo-element) or is this a typo?
+1690 |  }
+1691 |  
+1692 |  .fill-panel--table :deep(.el-card__body) {
+     |                           ^
+1693 |    display: flex;
+1694 |    flex-direction: column;
+[lightningcss minify] 'deep' is not recognized as a valid pseudo-class. Did you mean '::deep' (pseudo-element) or is this a typo?
+1700 |  }
+1701 |  
+1702 |  .doc-table-host :deep(.el-table) {
+     |                        ^
+1703 |    height: 100%;
+1704 |  }
+[lightningcss minify] 'deep' is not recognized as a valid pseudo-class. Did you mean '::deep' (pseudo-element) or is this a typo?
+1743 |  }
+1744 |  
+1745 |  .split-workspace__panel :deep(.el-card__header) {
+     |                                ^
+1746 |    flex-shrink: 0;
+1747 |    padding: 12px 16px;
+[lightningcss minify] 'deep' is not recognized as a valid pseudo-class. Did you mean '::deep' (pseudo-element) or is this a typo?
+1748 |  }
+1749 |  
+1750 |  .split-workspace__panel :deep(.el-card__body) {
+     |                                ^
+1751 |    flex: 1;
+1752 |    min-height: 0;
+[lightningcss minify] 'deep' is not recognized as a valid pseudo-class. Did you mean '::deep' (pseudo-element) or is this a typo?
+1755 |  }
+1756 |  
+1757 |  .split-workspace__panel--detail :deep(.el-card__body) {
+     |                                        ^
+1758 |    overflow: hidden;
+1759 |    display: flex;
+rendering chunks...
+computing gzip size...
+dist/index.html                     0.48 kB │ gzip:   0.34 kB
+dist/assets/index-Bd1Gf8uw.css    394.76 kB │ gzip:  54.50 kB
+dist/assets/index-CrAlW0le.js   1,072.03 kB │ gzip: 342.99 kB
+
+✓ built in 490ms
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.

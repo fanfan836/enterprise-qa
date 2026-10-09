@@ -1,0 +1,85 @@
+{
+  "dataset": "dev-v1",
+  "split": "development",
+  "startedAt": "2026-10-09T00:01:22.863675+08:00",
+  "mode": "hybrid",
+  "topK": 5,
+  "gitHead": "2a155037a42349845482c13c6f0950b308e5f88f",
+  "workingTreeModified": true,
+  "documents": [
+    {
+      "id": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+      "originalFilename": "立中集团内部控制制度.pdf",
+      "fileHash": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+      "indexStartPage": 68,
+      "indexEndPage": 75,
+      "indexVersionKey": "629eff5322edf2bf400322eb9ae04a30800e00e1de812b4830d9139a1734eccb",
+      "chunkCount": 15,
+      "embeddingModel": "qwen3-embedding:0.6b",
+      "embeddingDimensions": 1024,
+      "publishStatus": "PUBLISHED"
+    },
+    {
+      "id": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+      "originalFilename": "立中集团内部审计制度.pdf",
+      "fileHash": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+      "indexStartPage": 1,
+      "indexEndPage": 9,
+      "indexVersionKey": "8b7f78bbb854eee627f1fe14641f80ff89943c6273d13c9ca68bc9d6cc8fe5f9",
+      "chunkCount": 16,
+      "embeddingModel": "qwen3-embedding:0.6b",
+      "embeddingDimensions": 1024,
+      "publishStatus": "PUBLISHED"
+    },
+    {
+      "id": "23e93a40-ceff-4352-b42c-0af8fa9bd3ea",
+      "originalFilename": "达时智能财务管理制度.pdf",
+      "fileHash": "8547568277ccdd558767dc5c71e98cd86a9bc191ec07a58a606d794cfd29ac8f",
+      "indexStartPage": 14,
+      "indexEndPage": 18,
+      "indexVersionKey": "8aaa48f4329dc81299a6cd16e439b5dc6ebb46efd6ad71e003caa238d144c16f",
+      "chunkCount": 9,
+      "embeddingModel": "qwen3-embedding:0.6b",
+      "embeddingDimensions": 1024,
+      "publishStatus": "PUBLISHED"
+    },
+    {
+      "id": "7f0b8389-13ff-4475-b536-905538fc5c41",
+      "originalFilename": "新大洲控股股份有限公司内部控制制度.pdf",
+      "fileHash": "34e358f9a3e562c1267abb4fe83ac9b7ae87bdc05ed0a71db68c8ff70877d3ce",
+      "indexStartPage": 30,
+      "indexEndPage": 33,
+      "indexVersionKey": "adbbf34c52f5350ffda435166b9ec369ae9f89079a8428d713eddb7651e0ad62",
+      "chunkCount": 7,
+      "embeddingModel": "qwen3-embedding:0.6b",
+      "embeddingDimensions": 1024,
+      "publishStatus": "PUBLISHED"
+    }
+  ],
+  "ragEnvironmentOverrides": {
+    "OLLAMA_CHAT_MODEL": "qwen3:4b",
+    "OLLAMA_CHAT_NUM_PREDICT": "384",
+    "OLLAMA_CHAT_THINK_ENABLED": "false",
+    "OLLAMA_EMBEDDING_MODEL": "qwen3-embedding:0.6b",
+    "OLLAMA_EMBEDDING_DIMENSIONS": "1024",
+    "APP_INDEX_CHUNK_SIZE": "500",
+    "APP_INDEX_CHUNK_OVERLAP": "50"
+  },
+  "sourceCodeSha256": {
+    "backend/src/main/java/com/enterpriseqa/qa/RagQaService.java": "5c0b32536a8733c9bff050ff03a61be17fc1fd995f780602cd45c3615a7d08a9",
+    "backend/src/main/java/com/enterpriseqa/retrieval/ChunkRetrievalService.java": "e7bcb937ad40b0139d4c96d49dd2e6e58185c276141c706d2b00c1026ffd673b",
+    "backend/src/main/resources/eval/development-set-v1.json": "12fb3639511e897bb899ae4648ca9844ad2c70c12beb76809aee0fd524e5c3aa"
+  },
+  "notes": "首次单轮开发集基线；不据此声称算法优势或最终准确率。原始结果另存JSON，人工标注尚未完成。",
+  "effectiveSettings": {
+    "chatModel": "qwen3:4b",
+    "embeddingModel": "qwen3-embedding:0.6b",
+    "embeddingDimensions": 1024,
+    "maxDistance": 0.75,
+    "rrfK": 60,
+    "candidateMultiplier": 3,
+    "chunkSize": 500,
+    "chunkOverlap": 50,
+    "contextTurns": 0
+  }
+}

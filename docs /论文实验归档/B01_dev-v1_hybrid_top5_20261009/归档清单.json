@@ -1,0 +1,347 @@
+{
+  "archiveId": "B01_dev-v1_hybrid_top5_20261009",
+  "createdAt": "2026-10-09T00:33:50.428843+08:00",
+  "timezone": "Asia/Shanghai",
+  "runCompletedAt": "2026-10-08T16:05:37.078689Z",
+  "runRole": "同配置API重复H2；不是H1首轮UI运行",
+  "resultSha256": "eb527d09d149b80aaab6199822c4399f8c5db848fca59b1882fa8876669cdcf5",
+  "datasetSha256": "12fb3639511e897bb899ae4648ca9844ad2c70c12beb76809aee0fd524e5c3aa",
+  "figures": [
+    {
+      "id": "B01-00",
+      "title": "首轮系统界面存档",
+      "html": "展示/00_首轮系统界面存档.html",
+      "screenshot": "截图/B01-00.jpg",
+      "kind": "annotated_original_ui",
+      "caseIds": [],
+      "experimentRun": "H1",
+      "caption": "图X-X 评估模块界面及操作区域。原始截图对应首轮UI运行H1；外层编号为归档时添加的说明。",
+      "completedAt": null,
+      "annotationAuthor": "Codex初审",
+      "humanConfirmed": false,
+      "pixelWidth": 770,
+      "pixelHeight": 1201,
+      "sha256": "8c304e3b74714ea67356c7591399d5e40a6e0efb26b989bd5ce00bad68a5f41e",
+      "bytes": 94824,
+      "capturedAt": "2026-10-08T16:37:20.292Z",
+      "capturedFrom": "http://127.0.0.1:60492/00_%E9%A6%96%E8%BD%AE%E7%B3%BB%E7%BB%9F%E7%95%8C%E9%9D%A2%E5%AD%98%E6%A1%A3.html",
+      "visualCheckedByAssistant": true
+    },
+    {
+      "id": "B01-01",
+      "title": "开发集基线指标汇总",
+      "html": "展示/01_开发集基线指标汇总.html",
+      "screenshot": "截图/B01-01.jpg",
+      "kind": "derived_result_view",
+      "caseIds": [],
+      "experimentRun": "H2",
+      "caption": "图X-X H2开发集基线评估汇总。采用hybrid检索、topK=5；图示为实测JSON生成的存档视图，辅助指标不等于答案正确率。",
+      "completedAt": "2026-10-08T16:05:37.078689Z",
+      "annotationAuthor": "Codex初审",
+      "humanConfirmed": false,
+      "pixelWidth": 770,
+      "pixelHeight": 1236,
+      "sha256": "2951bf3ece2f95688271075a2ac8cb610c731abb0185ed3fd54447d230a93417",
+      "bytes": 105806,
+      "capturedAt": "2026-10-08T16:37:20.592Z",
+      "capturedFrom": "http://127.0.0.1:60492/01_%E5%BC%80%E5%8F%91%E9%9B%86%E5%9F%BA%E7%BA%BF%E6%8C%87%E6%A0%87%E6%B1%87%E6%80%BB.html",
+      "visualCheckedByAssistant": true
+    },
+    {
+      "id": "B01-02",
+      "title": "审计通知的时间单位错误",
+      "html": "展示/02_审计通知的时间单位错误.html",
+      "screenshot": "截图/B01-02.jpg",
+      "kind": "derived_result_view",
+      "caseIds": [
+        "D08"
+      ],
+      "experimentRun": "H2",
+      "caption": "图X-X H2开发集D08的实测回答、标准答案及依据对照。标注显示审计通知的时间单位错误；原始回答保持不变，结论尚待人工复核。",
+      "completedAt": "2026-10-08T16:05:37.078689Z",
+      "annotationAuthor": "Codex初审",
+      "humanConfirmed": false,
+      "pixelWidth": 770,
+      "pixelHeight": 1150,
+      "sha256": "2633666fd6c390943895754bf35cb62bedb846b92cf4a5b66a1a2f871996eabb",
+      "bytes": 117042,
+      "capturedAt": "2026-10-08T16:37:21.008Z",
+      "capturedFrom": "http://127.0.0.1:60492/02_%E5%AE%A1%E8%AE%A1%E9%80%9A%E7%9F%A5%E7%9A%84%E6%97%B6%E9%97%B4%E5%8D%95%E4%BD%8D%E9%94%99%E8%AF%AF.html",
+      "visualCheckedByAssistant": true
+    },
+    {
+      "id": "B01-03",
+      "title": "卧铺补助的适用条件串用",
+      "html": "展示/03_卧铺补助的适用条件串用.html",
+      "screenshot": "截图/B01-03.jpg",
+      "kind": "derived_result_view",
+      "caseIds": [
+        "D19"
+      ],
+      "experimentRun": "H2",
+      "caption": "图X-X H2开发集D19的实测回答、标准答案及依据对照。标注显示卧铺补助的适用条件串用；原始回答保持不变，结论尚待人工复核。",
+      "completedAt": "2026-10-08T16:05:37.078689Z",
+      "annotationAuthor": "Codex初审",
+      "humanConfirmed": false,
+      "pixelWidth": 770,
+      "pixelHeight": 1738,
+      "sha256": "30456cb6ae7439ed84f3765006e59ebd4b61c4ca6ede55ea738c0c3612d2b858",
+      "bytes": 184474,
+      "capturedAt": "2026-10-08T16:37:21.312Z",
+      "capturedFrom": "http://127.0.0.1:60492/03_%E5%8D%A7%E9%93%BA%E8%A1%A5%E5%8A%A9%E7%9A%84%E9%80%82%E7%94%A8%E6%9D%A1%E4%BB%B6%E4%B8%B2%E7%94%A8.html",
+      "visualCheckedByAssistant": true
+    },
+    {
+      "id": "B01-04",
+      "title": "回答与引用条款偏移",
+      "html": "展示/04_回答与引用条款偏移.html",
+      "screenshot": "截图/B01-04.jpg",
+      "kind": "derived_result_view",
+      "caseIds": [
+        "D11"
+      ],
+      "experimentRun": "H2",
+      "caption": "图X-X H2开发集D11的实测回答、标准答案及依据对照。标注显示回答与引用条款偏移；原始回答保持不变，结论尚待人工复核。",
+      "completedAt": "2026-10-08T16:05:37.078689Z",
+      "annotationAuthor": "Codex初审",
+      "humanConfirmed": false,
+      "pixelWidth": 770,
+      "pixelHeight": 1678,
+      "sha256": "df19060f530b87648d2a93339505cc27752700ca617f92a5bb2c6ccdbb77ce42",
+      "bytes": 170227,
+      "capturedAt": "2026-10-08T16:37:21.614Z",
+      "capturedFrom": "http://127.0.0.1:60492/04_%E5%9B%9E%E7%AD%94%E4%B8%8E%E5%BC%95%E7%94%A8%E6%9D%A1%E6%AC%BE%E5%81%8F%E7%A7%BB.html",
+      "visualCheckedByAssistant": true
+    },
+    {
+      "id": "B01-05",
+      "title": "跨页条款的引用不完整",
+      "html": "展示/05_跨页条款的引用不完整.html",
+      "screenshot": "截图/B01-05.jpg",
+      "kind": "derived_result_view",
+      "caseIds": [
+        "D03"
+      ],
+      "experimentRun": "H2",
+      "caption": "图X-X H2开发集D03的实测回答、标准答案及依据对照。标注显示跨页条款的引用不完整；原始回答保持不变，结论尚待人工复核。",
+      "completedAt": "2026-10-08T16:05:37.078689Z",
+      "annotationAuthor": "Codex初审",
+      "humanConfirmed": false,
+      "pixelWidth": 770,
+      "pixelHeight": 1702,
+      "sha256": "d41128fe2ba4229001205452e8447a5348ebf2ba5799f6533242a386c39a7e22",
+      "bytes": 179719,
+      "capturedAt": "2026-10-08T16:37:21.918Z",
+      "capturedFrom": "http://127.0.0.1:60492/05_%E8%B7%A8%E9%A1%B5%E6%9D%A1%E6%AC%BE%E7%9A%84%E5%BC%95%E7%94%A8%E4%B8%8D%E5%AE%8C%E6%95%B4.html",
+      "visualCheckedByAssistant": true
+    }
+  ],
+  "sourcePages": [
+    {
+      "id": "PDF-审计-004",
+      "path": "展示/assets/原文页/PDF_审计_004.png",
+      "kind": "original_pdf_page_render",
+      "documentId": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+      "sourcePdf": "原始材料/PDF/9cff82e4-7a78-43df-a6e9-55086c51d083.pdf",
+      "sourcePdfSha256": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+      "pdfPageNumber": 4,
+      "caseIds": [
+        "D11"
+      ],
+      "renderedAt": "2026-10-09T00:33:51.007998+08:00",
+      "sha256": "a65f1082b567512101ef7046ed14e5e07a756331405d1e49b5c686de073928fc",
+      "bytes": 581671,
+      "printedPageLabel": "3",
+      "originalFilename": "立中集团内部审计制度.pdf",
+      "visualCheckedByAssistant": true,
+      "pixelWidth": 1698,
+      "pixelHeight": 2400
+    },
+    {
+      "id": "PDF-审计-005",
+      "path": "展示/assets/原文页/PDF_审计_005.png",
+      "kind": "original_pdf_page_render",
+      "documentId": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+      "sourcePdf": "原始材料/PDF/9cff82e4-7a78-43df-a6e9-55086c51d083.pdf",
+      "sourcePdfSha256": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+      "pdfPageNumber": 5,
+      "caseIds": [
+        "D08"
+      ],
+      "renderedAt": "2026-10-09T00:33:51.535347+08:00",
+      "sha256": "a38886a2b11a930ceaa3a62322f7f3be9d3e420ffc5d0d5358ea3cfcee4b2fa5",
+      "bytes": 644392,
+      "printedPageLabel": "4",
+      "originalFilename": "立中集团内部审计制度.pdf",
+      "visualCheckedByAssistant": true,
+      "pixelWidth": 1698,
+      "pixelHeight": 2400
+    },
+    {
+      "id": "PDF-审计-007",
+      "path": "展示/assets/原文页/PDF_审计_007.png",
+      "kind": "original_pdf_page_render",
+      "documentId": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+      "sourcePdf": "原始材料/PDF/9cff82e4-7a78-43df-a6e9-55086c51d083.pdf",
+      "sourcePdfSha256": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+      "pdfPageNumber": 7,
+      "caseIds": [
+        "D11"
+      ],
+      "renderedAt": "2026-10-09T00:33:52.039285+08:00",
+      "sha256": "36f563a357ea1d1d44492dbdf09de95f69cab7d986d550d26080ff629f161b5a",
+      "bytes": 618020,
+      "printedPageLabel": "6",
+      "originalFilename": "立中集团内部审计制度.pdf",
+      "visualCheckedByAssistant": true,
+      "pixelWidth": 1698,
+      "pixelHeight": 2400
+    },
+    {
+      "id": "PDF-员工制度-070",
+      "path": "展示/assets/原文页/PDF_员工制度_070.png",
+      "kind": "original_pdf_page_render",
+      "documentId": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+      "sourcePdf": "原始材料/PDF/5153ba53-8a00-49c7-80cf-fa27bfd385d9.pdf",
+      "sourcePdfSha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+      "pdfPageNumber": 70,
+      "caseIds": [
+        "D03"
+      ],
+      "renderedAt": "2026-10-09T00:33:52.487761+08:00",
+      "sha256": "ba1788e4b74bc9e6ea3573a6307173ae126f7dfe6f0ce82df07adfe2fcab6ae7",
+      "bytes": 508214,
+      "printedPageLabel": "67",
+      "originalFilename": "立中集团内部控制制度.pdf",
+      "visualCheckedByAssistant": true,
+      "pixelWidth": 1698,
+      "pixelHeight": 2400
+    },
+    {
+      "id": "PDF-员工制度-071",
+      "path": "展示/assets/原文页/PDF_员工制度_071.png",
+      "kind": "original_pdf_page_render",
+      "documentId": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+      "sourcePdf": "原始材料/PDF/5153ba53-8a00-49c7-80cf-fa27bfd385d9.pdf",
+      "sourcePdfSha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+      "pdfPageNumber": 71,
+      "caseIds": [
+        "D03"
+      ],
+      "renderedAt": "2026-10-09T00:33:52.969183+08:00",
+      "sha256": "84e679f6331213fdcefa45c0c41d88cddd78d2ded4c4e2d859dfe2ed7e8a5353",
+      "bytes": 572094,
+      "printedPageLabel": "68",
+      "originalFilename": "立中集团内部控制制度.pdf",
+      "visualCheckedByAssistant": true,
+      "pixelWidth": 1698,
+      "pixelHeight": 2400
+    },
+    {
+      "id": "PDF-差旅-032",
+      "path": "展示/assets/原文页/PDF_差旅_032.png",
+      "kind": "original_pdf_page_render",
+      "documentId": "7f0b8389-13ff-4475-b536-905538fc5c41",
+      "sourcePdf": "原始材料/PDF/7f0b8389-13ff-4475-b536-905538fc5c41.pdf",
+      "sourcePdfSha256": "34e358f9a3e562c1267abb4fe83ac9b7ae87bdc05ed0a71db68c8ff70877d3ce",
+      "pdfPageNumber": 32,
+      "caseIds": [
+        "D19"
+      ],
+      "renderedAt": "2026-10-09T00:33:53.468920+08:00",
+      "sha256": "3053d7bc30f91bf3eb5e032287a28499c9f3d5696e9b6c469afabd2b1eaac2fb",
+      "bytes": 611095,
+      "printedPageLabel": "32",
+      "originalFilename": "新大洲控股股份有限公司内部控制制度.pdf",
+      "visualCheckedByAssistant": true,
+      "pixelWidth": 1699,
+      "pixelHeight": 2400
+    }
+  ],
+  "originalFiles": [
+    {
+      "path": "原始材料/PDF/23e93a40-ceff-4352-b42c-0af8fa9bd3ea.pdf",
+      "sha256": "8547568277ccdd558767dc5c71e98cd86a9bc191ec07a58a606d794cfd29ac8f",
+      "bytes": 800933
+    },
+    {
+      "path": "原始材料/PDF/5153ba53-8a00-49c7-80cf-fa27bfd385d9.pdf",
+      "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+      "bytes": 501653
+    },
+    {
+      "path": "原始材料/PDF/7f0b8389-13ff-4475-b536-905538fc5c41.pdf",
+      "sha256": "34e358f9a3e562c1267abb4fe83ac9b7ae87bdc05ed0a71db68c8ff70877d3ce",
+      "bytes": 612017
+    },
+    {
+      "path": "原始材料/PDF/9cff82e4-7a78-43df-a6e9-55086c51d083.pdf",
+      "sha256": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+      "bytes": 126179
+    },
+    {
+      "path": "原始材料/UI首轮界面原图.jpg",
+      "sha256": "43614e207fcf9ce1d88511827c5d99e06d71ced8fb7590fff3338d3369d18b08",
+      "bytes": 47941
+    },
+    {
+      "path": "原始材料/实验结果.json",
+      "sha256": "eb527d09d149b80aaab6199822c4399f8c5db848fca59b1882fa8876669cdcf5",
+      "bytes": 220981
+    },
+    {
+      "path": "原始材料/实验配置.json",
+      "sha256": "4663e9034c4172da123731f0ce928afc0554cd983db10efefc7c9b344b0603a1",
+      "bytes": 3466
+    },
+    {
+      "path": "原始材料/开发集.json",
+      "sha256": "12fb3639511e897bb899ae4648ca9844ad2c70c12beb76809aee0fd524e5c3aa",
+      "bytes": 27006
+    },
+    {
+      "path": "原始材料/当前相关源码快照.zip",
+      "sha256": "327f6c2de570762dc44ec7691cba6b0e0658704e6502cda2e31f9c2e6ba72cc9",
+      "bytes": 216357
+    },
+    {
+      "path": "原始材料/文档元数据/23e93a40-ceff-4352-b42c-0af8fa9bd3ea.json",
+      "sha256": "f3e0e21228b8630f521846fa4fe888f195158668f9f3d0ea2ecd0f91c077306d",
+      "bytes": 130513
+    },
+    {
+      "path": "原始材料/文档元数据/5153ba53-8a00-49c7-80cf-fa27bfd385d9.json",
+      "sha256": "266c481ea908fd82f4037c8c4cf3905279b0420a9846033e7df4d8bf4f39b787",
+      "bytes": 178967
+    },
+    {
+      "path": "原始材料/文档元数据/7f0b8389-13ff-4475-b536-905538fc5c41.json",
+      "sha256": "ea8757c333ebe5cb7906a207b95cb8997628409a0b3da1e0a384cd1da0815ea7",
+      "bytes": 213432
+    },
+    {
+      "path": "原始材料/文档元数据/9cff82e4-7a78-43df-a6e9-55086c51d083.json",
+      "sha256": "f2ff8a5ce109bf21312f3be6402c176bb0a53fb84734b1842b4f0b1b085ac957",
+      "bytes": 18369
+    },
+    {
+      "path": "原始材料/相关代码改动.patch",
+      "sha256": "c9ac8615e6ecfb740c668ec183e81ad3555f2c1f2ba036ff9aad69dfd6af8c0c",
+      "bytes": 66503
+    },
+    {
+      "path": "原始材料/基线初审记录.md",
+      "sha256": "306e6551896cfb538fd33513cc48ce939edc02f9fc9de94205b93d3d74c06e1f",
+      "bytes": 4810
+    }
+  ],
+  "finalizedAt": "2026-10-09T00:39:20.471515+08:00",
+  "captureMethod": "Codex浏览器全页截图，JPEG；原文PNG为Poppler对冻结PDF整页渲染",
+  "limitations": [
+    "H1仅保留界面原图和既有初审记录，没有完整JSON；H2有完整实测JSON。",
+    "配置快照startedAt沿用基线准备记录；本归档不将它当作H2起始时间。",
+    "开发集和人工待确认标注不能作为独立最终测试集准确率。",
+    "源码快照保存归档当时相关源码及未提交改动；配置中3个关键文件的哈希已核验。",
+    "不以H1/H2耗时差异声称算法改进。"
+  ]
+}

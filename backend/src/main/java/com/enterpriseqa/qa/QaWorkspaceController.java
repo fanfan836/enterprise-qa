@@ -33,7 +33,9 @@ public class QaWorkspaceController {
 
     @PostMapping(value = "/ask/stream", produces = MediaType.TEXT_EVENT_STREAM_VALUE)
     public SseEmitter askStream(@Valid @RequestBody AskRequest request) {
-        String scopeId = QaScope.ALL_ACCESSIBLE_DOCUMENTS;
+        String scopeId = ragQaService.resolveWorkspaceScope(request.knowledgeBaseId());
+        AskRequest scopedRequest = new AskRequest(request.question(), request.topK(), request.sessionId(),
+                QaScope.knowledgeBaseId(scopeId));
         SseEmitter emitter = new SseEmitter(STREAM_TIMEOUT_MS);
         var context = qaHistoryService.loadConversationContext(request.sessionId(), scopeId);
         SecurityContext securityContext = SecurityContextHolder.createEmptyContext();
@@ -42,14 +44,14 @@ public class QaWorkspaceController {
             SecurityContext previous = SecurityContextHolder.getContext();
             SecurityContextHolder.setContext(securityContext);
             try {
-                AskResponse response = ragQaService.streamAskAcrossAccessible(request, context, delta -> {
+                AskResponse response = ragQaService.streamAskAcrossAccessible(scopedRequest, context, delta -> {
                     try {
                         emitter.send(SseEmitter.event().name("delta").data(delta));
                     } catch (IOException ex) {
                         throw new RuntimeException(ex);
                     }
                 });
-                AskResponse saved = qaHistoryService.recordExchange(scopeId, request, response);
+                AskResponse saved = qaHistoryService.recordExchange(scopeId, scopedRequest, response);
                 emitter.send(SseEmitter.event().name("done").data(saved));
                 emitter.complete();
             } catch (Exception ex) {

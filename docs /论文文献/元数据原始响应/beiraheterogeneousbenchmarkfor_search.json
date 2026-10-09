@@ -1,0 +1,631 @@
+{
+  "meta": {
+    "count": 1424,
+    "db_response_time_ms": 63,
+    "page": 1,
+    "per_page": 5,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works where full text has (BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models)",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models",
+            "operator": "has"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models&per_page=5"
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4405304776",
+      "doi": "https://doi.org/10.48550/arxiv.2412.08329",
+      "title": "BEIR-NL: Zero-shot Information Retrieval Benchmark for the Dutch Language",
+      "publication_year": 2024,
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5004688187",
+            "display_name": "Nikolay Banar",
+            "orcid": "https://orcid.org/0000-0001-9517-5791",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9517-5791"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I149213910",
+              "display_name": "University of Antwerp",
+              "ror": "https://ror.org/008x57b05",
+              "country_code": "BE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I149213910"
+              ]
+            }
+          ],
+          "countries": [
+            "BE"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Banar, Nikolay",
+          "raw_affiliation_strings": [
+            "CLiPS , University of Antwerp , Belgium"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "CLiPS , University of Antwerp , Belgium",
+              "institution_ids": [
+                "https://openalex.org/I149213910"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5046964566",
+            "display_name": "Ehsan Lotfi",
+            "orcid": "https://orcid.org/0000-0001-6427-0825",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6427-0825"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I149213910",
+              "display_name": "University of Antwerp",
+              "ror": "https://ror.org/008x57b05",
+              "country_code": "BE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I149213910"
+              ]
+            }
+          ],
+          "countries": [
+            "BE"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Lotfi, Ehsan",
+          "raw_affiliation_strings": [
+            "CLiPS , University of Antwerp , Belgium"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "CLiPS , University of Antwerp , Belgium",
+              "institution_ids": [
+                "https://openalex.org/I149213910"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5083411784",
+            "display_name": "Walter M. P. Daelemans",
+            "orcid": "https://orcid.org/0000-0002-9832-7890",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9832-7890"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I149213910",
+              "display_name": "University of Antwerp",
+              "ror": "https://ror.org/008x57b05",
+              "country_code": "BE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I149213910"
+              ]
+            }
+          ],
+          "countries": [
+            "BE"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Daelemans, Walter",
+          "raw_affiliation_strings": [
+            "CLiPS , University of Antwerp , Belgium"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "CLiPS , University of Antwerp , Belgium",
+              "institution_ids": [
+                "https://openalex.org/I149213910"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4379087931",
+      "doi": "https://doi.org/10.48550/arxiv.2305.19840",
+      "title": "BEIR-PL: Zero Shot Information Retrieval Benchmark for the Polish Language",
+      "publication_year": 2023,
+      "cited_by_count": 3,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5087836944",
+            "display_name": "Konrad Wojtasik",
+            "orcid": "https://orcid.org/0000-0002-5715-5201",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5715-5201"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I11923345",
+              "display_name": "Wrocław University of Science and Technology",
+              "ror": "https://ror.org/008fyn775",
+              "country_code": "PL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I11923345"
+              ]
+            }
+          ],
+          "countries": [
+            "PL"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Wojtasik, Konrad",
+          "raw_affiliation_strings": [
+            "Wrocław University of Science and Technology"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Wrocław University of Science and Technology",
+              "institution_ids": [
+                "https://openalex.org/I11923345"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5012114016",
+            "display_name": "V. I. Shishkin",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I11923345",
+              "display_name": "Wrocław University of Science and Technology",
+              "ror": "https://ror.org/008fyn775",
+              "country_code": "PL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I11923345"
+              ]
+            }
+          ],
+          "countries": [
+            "PL"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Shishkin, Vadim",
+          "raw_affiliation_strings": [
+            "Wrocław University of Science and Technology"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Wrocław University of Science and Technology",
+              "institution_ids": [
+                "https://openalex.org/I11923345"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5092070289",
+            "display_name": "Kacper Wołowiec",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Wołowiec, Kacper",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5073435985",
+            "display_name": "Arkadiusz Janz",
+            "orcid": "https://orcid.org/0000-0002-9203-5520",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9203-5520"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I11923345",
+              "display_name": "Wrocław University of Science and Technology",
+              "ror": "https://ror.org/008fyn775",
+              "country_code": "PL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I11923345"
+              ]
+            }
+          ],
+          "countries": [
+            "PL"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Janz, Arkadiusz",
+          "raw_affiliation_strings": [
+            "Wrocław University of Science and Technology"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Wrocław University of Science and Technology",
+              "institution_ids": [
+                "https://openalex.org/I11923345"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5000527265",
+            "display_name": "Maciej Piasecki",
+            "orcid": "https://orcid.org/0000-0003-1503-0993",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1503-0993"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I11923345",
+              "display_name": "Wrocław University of Science and Technology",
+              "ror": "https://ror.org/008fyn775",
+              "country_code": "PL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I11923345"
+              ]
+            }
+          ],
+          "countries": [
+            "PL"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Piasecki, Maciej",
+          "raw_affiliation_strings": [
+            "Wrocław University of Science and Technology"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Wrocław University of Science and Technology",
+              "institution_ids": [
+                "https://openalex.org/I11923345"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3153833878",
+      "doi": "https://doi.org/10.48550/arxiv.2104.08663",
+      "title": "BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models",
+      "publication_year": 2021,
+      "cited_by_count": 28,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5052977545",
+            "display_name": "Nandan Thakur",
+            "orcid": "https://orcid.org/0000-0001-6107-2460",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6107-2460"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I31512782",
+              "display_name": "Technische Universität Darmstadt",
+              "ror": "https://ror.org/05n911h24",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I31512782"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Thakur, Nandan",
+          "raw_affiliation_strings": [
+            "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www "
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www ",
+              "institution_ids": [
+                "https://openalex.org/I31512782"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5110592354",
+            "display_name": "Nils Reimers",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I31512782",
+              "display_name": "Technische Universität Darmstadt",
+              "ror": "https://ror.org/05n911h24",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I31512782"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Reimers, Nils",
+          "raw_affiliation_strings": [
+            "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www ",
+            "Technical University of Darmstadt, Darmstadt, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www ",
+              "institution_ids": [
+                "https://openalex.org/I31512782"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Technical University of Darmstadt, Darmstadt, Germany",
+              "institution_ids": [
+                "https://openalex.org/I31512782"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5014688346",
+            "display_name": "Andreas Rücklé",
+            "orcid": "https://orcid.org/0000-0002-4962-0556",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4962-0556"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I31512782",
+              "display_name": "Technische Universität Darmstadt",
+              "ror": "https://ror.org/05n911h24",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I31512782"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Rücklé, Andreas",
+          "raw_affiliation_strings": [
+            "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www ",
+            "Technical University of Darmstadt, Darmstadt, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www ",
+              "institution_ids": [
+                "https://openalex.org/I31512782"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Technical University of Darmstadt, Darmstadt, Germany",
+              "institution_ids": [
+                "https://openalex.org/I31512782"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5089636982",
+            "display_name": "Abhishek Srivastava",
+            "orcid": "https://orcid.org/0000-0002-2418-6677",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2418-6677"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I31512782",
+              "display_name": "Technische Universität Darmstadt",
+              "ror": "https://ror.org/05n911h24",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I31512782"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Srivastava, Abhishek",
+          "raw_affiliation_strings": [
+            "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www "
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www ",
+              "institution_ids": [
+                "https://openalex.org/I31512782"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5027450194",
+            "display_name": "Iryna Gurevych",
+            "orcid": "https://orcid.org/0000-0003-2187-7621",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2187-7621"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I31512782",
+              "display_name": "Technische Universität Darmstadt",
+              "ror": "https://ror.org/05n911h24",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I31512782"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Gurevych, Iryna",
+          "raw_affiliation_strings": [
+            "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www ",
+            "Technical University of Darmstadt, Darmstadt, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Ubiquitous Knowledge Processing Lab (UKP-TUDA) Department of Computer Science , Technische Universität Darmstadt www ",
+              "institution_ids": [
+                "https://openalex.org/I31512782"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Technical University of Darmstadt, Darmstadt, Germany",
+              "institution_ids": [
+                "https://openalex.org/I31512782"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7164335053",
+      "doi": "https://doi.org/10.5281/zenodo.20639299",
+      "title": "Zero-Shot Cross-Lingual Retrieval: SWIM-IR Versus Synthetic Multilingual FAQ Training on Non-English BEIR Benchmarks",
+      "publication_year": 2026,
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5138421000",
+            "display_name": "SOVEREIGN Research Kernel",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "raw_author_name": "SOVEREIGN Research Kernel",
+          "raw_affiliation_strings": [
+            "Autonomous AI Research System"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Autonomous AI Research System",
+              "institution_ids": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7164513489",
+      "doi": "https://doi.org/10.5281/zenodo.20671406",
+      "title": "Multimodal Representation Learning Impact on Zero-Shot Retrieval Effectiveness",
+      "publication_year": 2026,
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5138421000",
+            "display_name": "SOVEREIGN Research Kernel",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "raw_author_name": "SOVEREIGN Research Kernel",
+          "raw_affiliation_strings": [
+            "Autonomous AI Research System"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Autonomous AI Research System",
+              "institution_ids": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

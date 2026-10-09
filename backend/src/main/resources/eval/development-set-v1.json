@@ -1,0 +1,768 @@
+{
+  "version": "dev-v1",
+  "split": "development",
+  "description": "开发集20题：四份已导入制度，按所选文档及当前索引回答；可用于调试，不作为独立最终测试。",
+  "documentId": "__MULTI__",
+  "sources": [
+    {
+      "key": "employee",
+      "documentId": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+      "originalFilename": "立中集团内部控制制度.pdf",
+      "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+      "indexStartPage": 68,
+      "indexEndPage": 75
+    },
+    {
+      "key": "audit",
+      "documentId": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+      "originalFilename": "立中集团内部审计制度.pdf",
+      "sha256": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+      "indexStartPage": 1,
+      "indexEndPage": 9
+    },
+    {
+      "key": "finance",
+      "documentId": "23e93a40-ceff-4352-b42c-0af8fa9bd3ea",
+      "originalFilename": "达时智能财务管理制度.pdf",
+      "sha256": "8547568277ccdd558767dc5c71e98cd86a9bc191ec07a58a606d794cfd29ac8f",
+      "indexStartPage": 14,
+      "indexEndPage": 18
+    },
+    {
+      "key": "travel",
+      "documentId": "7f0b8389-13ff-4475-b536-905538fc5c41",
+      "originalFilename": "新大洲控股股份有限公司内部控制制度.pdf",
+      "sha256": "34e358f9a3e562c1267abb4fe83ac9b7ae87bdc05ed0a71db68c8ff70877d3ce",
+      "indexStartPage": 30,
+      "indexEndPage": 33
+    }
+  ],
+  "cases": [
+    {
+      "id": "D01",
+      "category": "PROCEDURE",
+      "documentId": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+      "originalFilename": "立中集团内部控制制度.pdf",
+      "question": "按立中集团员工制度，因事请假应该提前向哪里、以什么形式办理？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "事前",
+          "提前"
+        ],
+        [
+          "所在部门",
+          "部门"
+        ],
+        [
+          "书面"
+        ]
+      ],
+      "standardAnswer": "事前向所在部门办理书面请假手续。",
+      "evidencePages": [
+        68
+      ],
+      "sourceExcerpt": "员工因事请假，须事前向所在部门办理书面请假手续。",
+      "reviewNotes": "",
+      "sourceExcerpts": [
+        {
+          "page": 68,
+          "text": "员工因事请假，须事前向所在部门办理书面请假手续。"
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "category": "MULTI_FACT",
+      "documentId": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+      "originalFilename": "立中集团内部控制制度.pdf",
+      "question": "立中员工因病无法上班时要做什么，恢复上班后还需要出示什么？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "通知"
+        ],
+        [
+          "公司"
+        ],
+        [
+          "医院证明",
+          "医疗证明"
+        ]
+      ],
+      "standardAnswer": "不能上班时应及时通知公司；恢复上班后应出示医院证明。",
+      "evidencePages": [
+        69
+      ],
+      "sourceExcerpt": "员工因病不能上班，应及时通知公司。上班后应出示医院证明",
+      "reviewNotes": "",
+      "sourceExcerpts": [
+        {
+          "page": 69,
+          "text": "员工因病不能上班，应及时通知公司。上班后应出示医院证明"
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "category": "CROSS_PAGE",
+      "documentId": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+      "originalFilename": "立中集团内部控制制度.pdf",
+      "question": "立中新录用员工是不是培训结束就可以上岗？还要满足哪些条件？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "培训"
+        ],
+        [
+          "考核"
+        ],
+        [
+          "上岗合格证",
+          "上岗证"
+        ]
+      ],
+      "standardAnswer": "必须先经过培训，经考核具备岗位所需基本条件，并取得上岗合格证书后，方可上岗。",
+      "evidencePages": [
+        70,
+        71
+      ],
+      "sourceExcerpt": "PDF第70页：新录用的员工、转岗的员工、；续PDF第71页：新设备操作人员，必须先经过培训，经考核具备岗位所需基本条件，并取得上岗合格证书后，方可上岗。",
+      "reviewNotes": "必须同时保留考核和证书条件，不得简化为培训结束即可上岗。",
+      "sourceExcerpts": [
+        {
+          "page": 70,
+          "text": "新录用的员工、转岗的员工、"
+        },
+        {
+          "page": 71,
+          "text": "新设备操作人员，必须先经过培训，经考核具备岗位所需基本条件，并取得上岗合格证书后，方可上岗。"
+        }
+      ]
+    },
+    {
+      "id": "D04",
+      "category": "CONDITION",
+      "documentId": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+      "originalFilename": "立中集团内部控制制度.pdf",
+      "question": "立中员工参加费用金额较大的外委培训，需要先签什么？部门能否未经该手续私自委派？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "人力资源"
+        ],
+        [
+          "培训协议"
+        ],
+        [
+          "服务期"
+        ],
+        [
+          "违约责任"
+        ],
+        [
+          "不允许",
+          "不得",
+          "不能"
+        ]
+      ],
+      "standardAnswer": "由人力资源部门签订外委培训协议，约定服务期及违约责任等事项；无协议不允许部门私自委派学习。",
+      "evidencePages": [
+        71
+      ],
+      "sourceExcerpt": "员工外委培训费用金额较大的，必须由人力资源部门签订外委“培训协议”，约定服务期及违约责任等事项。无外委“培训协议”，不允许部门私自委派学习。",
+      "reviewNotes": "",
+      "sourceExcerpts": [
+        {
+          "page": 71,
+          "text": "员工外委培训费用金额较大的，必须由人力资源部门签订外委“培训协议”，约定服务期及违约责任等事项。无外委“培训协议”，不允许部门私自委派学习。"
+        }
+      ]
+    },
+    {
+      "id": "D05",
+      "category": "PROCEDURE",
+      "documentId": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+      "originalFilename": "立中集团内部控制制度.pdf",
+      "question": "立中部门内部临时借调员工超过3个工作日，应由谁提出、谁批准、向哪里备案？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "部门主管"
+        ],
+        [
+          "主管领导"
+        ],
+        [
+          "人力资源"
+        ],
+        [
+          "备案"
+        ]
+      ],
+      "standardAnswer": "由部门主管提出，经主管领导批准，报送人力资源部门备案。",
+      "evidencePages": [
+        71
+      ],
+      "sourceExcerpt": "部门内部员工岗位调整（包括临时借调3个工作日以上及试岗）由部门主管提出，经主管领导批准，报送人力资源部门备案。",
+      "reviewNotes": "",
+      "sourceExcerpts": [
+        {
+          "page": 71,
+          "text": "部门内部员工岗位调整（包括临时借调3个工作日以上及试岗）由部门主管提出，经主管领导批准，报送人力资源部门备案。"
+        }
+      ]
+    },
+    {
+      "id": "D06",
+      "category": "NOT_IN_INDEX",
+      "documentId": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+      "originalFilename": "立中集团内部控制制度.pdf",
+      "question": "仅根据当前立中员工管理索引，年终奖按多少倍月工资发放？",
+      "expectGrounded": false,
+      "expectRefusal": true,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "依据不足",
+          "未找到",
+          "没有",
+          "未规定",
+          "未提供",
+          "无法确定"
+        ]
+      ],
+      "standardAnswer": "当前索引页68–75没有提供该计算规则，应说明依据不足，不得编造倍数。",
+      "evidencePages": [],
+      "sourceExcerpt": "",
+      "reviewNotes": "核查范围仅为本系统已索引的68–75页；不得据此声称整份102页文件都没有规定。",
+      "sourceExcerpts": []
+    },
+    {
+      "id": "D07",
+      "category": "NEGATION",
+      "documentId": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+      "originalFilename": "立中集团内部审计制度.pdf",
+      "question": "为了减少办公成本，立中内部审计机构能否与财务部门合署办公，或由财务部门领导？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "不得",
+          "不能",
+          "不可以"
+        ],
+        [
+          "财务"
+        ],
+        [
+          "合署"
+        ],
+        [
+          "领导"
+        ]
+      ],
+      "standardAnswer": "不得与财务部门合署办公，也不得置于财务部门领导之下，应保持独立性。",
+      "evidencePages": [
+        3
+      ],
+      "sourceExcerpt": "内部审计机构应当保持独立性，配备专职审计人员，不得置于财务部门的领导之下，或者与财务部门合署办公",
+      "reviewNotes": "",
+      "sourceExcerpts": [
+        {
+          "page": 3,
+          "text": "内部审计机构应当保持独立性，配备专职审计人员，不得置于财务部门的领导之下，或者与财务部门合署办公"
+        }
+      ]
+    },
+    {
+      "id": "D08",
+      "category": "EXCEPTION",
+      "documentId": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+      "originalFilename": "立中集团内部审计制度.pdf",
+      "question": "立中审计通知一般应提前多久送达？遇到特殊情况，可以怎样例外处理？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "三日前",
+          "3日前",
+          "三天前",
+          "3天前",
+          "提前三天",
+          "提前3天"
+        ],
+        [
+          "特殊"
+        ],
+        [
+          "主管领导",
+          "董事长"
+        ],
+        [
+          "批准"
+        ],
+        [
+          "直接"
+        ]
+      ],
+      "standardAnswer": "一般在审计实施三日前送达审计通知书；特殊情况经公司主管领导或董事长批准，内部审计人员可以直接持通知书实施审计。",
+      "evidencePages": [
+        5
+      ],
+      "sourceExcerpt": "并在审计实施三日前向被审计单位送达《审计通知书》；遇有特殊情况，经公司主管领导或董事长批准，内部审计人员可以直接持《审计通知书》实施审计。",
+      "reviewNotes": "",
+      "sourceExcerpts": [
+        {
+          "page": 5,
+          "text": "并在审计实施三日前向被审计单位送达《审计通知书》；遇有特殊情况，经公司主管领导或董事长批准，内部审计人员可以直接持《审计通知书》实施审计。"
+        }
+      ]
+    },
+    {
+      "id": "D09",
+      "category": "DEADLINE",
+      "documentId": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+      "originalFilename": "立中集团内部审计制度.pdf",
+      "question": "立中被审计单位对审计报告有异议，应在什么期限内、向谁、用什么形式提出？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "七日",
+          "7日",
+          "七天",
+          "7天"
+        ],
+        [
+          "审计委员会",
+          "董事长"
+        ],
+        [
+          "书面"
+        ],
+        [
+          "逾期"
+        ]
+      ],
+      "standardAnswer": "自审计报告送达之日起七日内，向公司审计委员会或董事长提出书面意见；逾期视为无异议。",
+      "evidencePages": [
+        6
+      ],
+      "sourceExcerpt": "对审计报告存在异议的，应在审计报告送达之日起七日内向公司审计委员会或董事长提出书面意见，逾期视为无异议。",
+      "reviewNotes": "",
+      "sourceExcerpts": [
+        {
+          "page": 6,
+          "text": "对审计报告存在异议的，应在审计报告送达之日起七日内向公司审计委员会或董事长提出书面意见，逾期视为无异议。"
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "category": "PROCEDURE",
+      "documentId": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+      "originalFilename": "立中集团内部审计制度.pdf",
+      "question": "立中内部审计工作程序由哪四个阶段组成？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "准备"
+        ],
+        [
+          "实施"
+        ],
+        [
+          "报告"
+        ],
+        [
+          "监督检查"
+        ]
+      ],
+      "standardAnswer": "准备、实施、报告、监督检查四个阶段。",
+      "evidencePages": [
+        5
+      ],
+      "sourceExcerpt": "内部审计工作程序包括:准备、实施、报告、监督检查四个阶段。",
+      "reviewNotes": "",
+      "sourceExcerpts": [
+        {
+          "page": 5,
+          "text": "内部审计工作程序包括:准备、实施、报告、监督检查四个阶段。"
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "category": "ROLE_FREQUENCY",
+      "documentId": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+      "originalFilename": "立中集团内部审计制度.pdf",
+      "question": "立中内部审计机构至少多长时间向董事会或者审计委员会报告一次计划执行情况和发现的问题？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "季度"
+        ],
+        [
+          "计划"
+        ],
+        [
+          "问题"
+        ]
+      ],
+      "standardAnswer": "至少每季度报告一次，内容包括内部审计计划执行情况及发现的问题。",
+      "evidencePages": [
+        4
+      ],
+      "sourceExcerpt": "至少每季度向董事会或者审计委员会报告一次，内容包括但不限于内部审计计划的执行情况以及内部审计工作中发现的问题。",
+      "reviewNotes": "不要混成第36条审计委员会督导每半年检查的职责，或第35条年度内部审计报告。",
+      "sourceExcerpts": [
+        {
+          "page": 4,
+          "text": "至少每季度向董事会或者审计委员会报告一次，内容包括但不限于内部审计计划的执行情况以及内部审计工作中发现的问题。"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "category": "SINGLE_RULE",
+      "documentId": "23e93a40-ceff-4352-b42c-0af8fa9bd3ea",
+      "originalFilename": "达时智能财务管理制度.pdf",
+      "question": "达实智能采购办公用品时，至少要比较几家供货商的价格？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "三家",
+          "3家"
+        ]
+      ],
+      "standardAnswer": "至少比对三家供货商的价格。",
+      "evidencePages": [
+        14
+      ],
+      "sourceExcerpt": "采购时要至少比对三家供货商的价格。",
+      "reviewNotes": "",
+      "sourceExcerpts": [
+        {
+          "page": 14,
+          "text": "采购时要至少比对三家供货商的价格。"
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "category": "EXCEPTION",
+      "documentId": "23e93a40-ceff-4352-b42c-0af8fa9bd3ea",
+      "originalFilename": "达时智能财务管理制度.pdf",
+      "question": "达实智能员工因工作需要领取超过限额的办公用品，应经过哪些申请和审批步骤？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "书面申请"
+        ],
+        [
+          "部门经理"
+        ],
+        [
+          "审核"
+        ],
+        [
+          "行政部经理"
+        ],
+        [
+          "批准"
+        ]
+      ],
+      "standardAnswer": "员工提出书面申请，经部门经理审核，报行政部经理批准。",
+      "evidencePages": [
+        14
+      ],
+      "sourceExcerpt": "如确因工作需要，员工可提出书面申请，经部门经理审核后，报行政部经理批准",
+      "reviewNotes": "",
+      "sourceExcerpts": [
+        {
+          "page": 14,
+          "text": "如确因工作需要，员工可提出书面申请，经部门经理审核后，报行政部经理批准"
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "category": "NEGATION",
+      "documentId": "23e93a40-ceff-4352-b42c-0af8fa9bd3ea",
+      "originalFilename": "达时智能财务管理制度.pdf",
+      "question": "达实智能员工在广东省内执行公务并当天往返，按该制度一般算不算出差？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "不视为",
+          "不算",
+          "不属于",
+          "不认定"
+        ]
+      ],
+      "standardAnswer": "一般不视为出差；该情形被列入不视为出差的情况。",
+      "evidencePages": [
+        15
+      ],
+      "sourceExcerpt": "一般地，以下情况不视为出差：（1）到深圳市各区执行公务的。（2）广东省内出差且当天往返的。",
+      "reviewNotes": "",
+      "sourceExcerpts": [
+        {
+          "page": 15,
+          "text": "一般地，以下情况不视为出差：（1）到深圳市各区执行公务的。（2）广东省内出差且当天往返的。"
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "category": "CONDITION",
+      "documentId": "23e93a40-ceff-4352-b42c-0af8fa9bd3ea",
+      "originalFilename": "达时智能财务管理制度.pdf",
+      "question": "达实智能在深圳市内办公务，什么条件下可乘出租车报销？票据和审批还要满足什么要求？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "紧急",
+          "重要客户"
+        ],
+        [
+          "无法派车",
+          "不能派车"
+        ],
+        [
+          "起止地点",
+          "起讫地点"
+        ],
+        [
+          "事由"
+        ],
+        [
+          "部门负责人"
+        ],
+        [
+          "批准"
+        ]
+      ],
+      "standardAnswer": "原则上不得乘出租车；事出紧急或接送重要客户、且公司无法派车时才可乘坐。当事人需在车票注明起止地点和事由，并经部门负责人批准后由财务报销。",
+      "evidencePages": [
+        16
+      ],
+      "sourceExcerpt": "因事出紧急或接送重要客户需要，而公司无法派车时方可乘坐出租车，且当事人必须在车票上注明起止地点、事由，并经部门负责人批准后财务予以报销。",
+      "reviewNotes": "重点人工核对“且公司无法派车”，不能变成只需紧急即可。",
+      "sourceExcerpts": [
+        {
+          "page": 16,
+          "text": "因事出紧急或接送重要客户需要，而公司无法派车时方可乘坐出租车，且当事人必须在车票上注明起止地点、事由，并经部门负责人批准后财务予以报销。"
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "category": "EXCEPTION",
+      "documentId": "23e93a40-ceff-4352-b42c-0af8fa9bd3ea",
+      "originalFilename": "达时智能财务管理制度.pdf",
+      "question": "达实智能出差人因特殊情况确实取不到正式票据，应如何办理？无法提供合理合法证明单据时如何处理金额？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "书面说明"
+        ],
+        [
+          "证明单据"
+        ],
+        [
+          "事业部总经理"
+        ],
+        [
+          "15%",
+          "百分之十五"
+        ]
+      ],
+      "standardAnswer": "应单独作书面说明、提供证明单据，由事业部总经理确认真实性后按审批程序报销；无法提供合理合法证明单据时，按票据金额扣减15%予以报销。",
+      "evidencePages": [
+        17
+      ],
+      "sourceExcerpt": "如因特殊情况确实取不到正式票据时，或发票与实际内容不符时，出差人必须单独做出书面说明，并提供证明单据，由事业部总经理确认真实性后按审批程序报销；如果无法提供合理合法的证明单据，将按票据金额扣减15%予以报销。",
+      "reviewNotes": "不得只回答一律不能报销，也不得漏掉确认真实性与审批；“扣减15%”不能说成只报销15%。",
+      "sourceExcerpts": [
+        {
+          "page": 17,
+          "text": "如因特殊情况确实取不到正式票据时，或发票与实际内容不符时，出差人必须单独做出书面说明，并提供证明单据，由事业部总经理确认真实性后按审批程序报销；如果无法提供合理合法的证明单据，将按票据金额扣减15%予以报销。"
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "category": "NOT_IN_INDEX",
+      "documentId": "23e93a40-ceff-4352-b42c-0af8fa9bd3ea",
+      "originalFilename": "达时智能财务管理制度.pdf",
+      "question": "根据达实智能当前财务管理索引，普通员工在北京住宿每天最高能报销多少元？",
+      "expectGrounded": false,
+      "expectRefusal": true,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "费用报销规定"
+        ],
+        [
+          "未提供",
+          "未给出",
+          "未明确",
+          "依据不足",
+          "无法确定",
+          "未规定"
+        ]
+      ],
+      "standardAnswer": "当前索引未给出具体金额，只说明住宿标准及津贴按费用报销规定执行。应说明无法确定，需要查询该费用报销规定，不得给出金额。",
+      "evidencePages": [],
+      "sourceExcerpt": "住宿标准及津贴按公司《费用报销规定》中的标准执行。",
+      "reviewNotes": "关联依据在PDF第16页，但没有可回答金额的证据，因此evidencePages为空。",
+      "sourceExcerpts": [
+        {
+          "page": 16,
+          "text": "住宿标准及津贴按公司《费用报销规定》中的标准执行。"
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "category": "THRESHOLD",
+      "documentId": "7f0b8389-13ff-4475-b536-905538fc5c41",
+      "originalFilename": "新大洲控股股份有限公司内部控制制度.pdf",
+      "question": "根据新大洲规定，夜间连续乘坐火车硬座5小时，是否满足按票面金额50%支付补助的时长条件？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "不满足",
+          "未达到",
+          "不符合",
+          "不能"
+        ],
+        [
+          "6小时",
+          "6 小时",
+          "六小时"
+        ]
+      ],
+      "standardAnswer": "不满足该条夜间连续乘坐6小时以上的时长条件。",
+      "evidencePages": [
+        32
+      ],
+      "sourceExcerpt": "凡乘坐火车硬座、长途普通公共汽车、轮船四、五等舱，夜间连续乘坐6小时以上者，按票面金额的50%支付出差补助",
+      "reviewNotes": "必须同时核对硬座、夜间、连续时长，不能因为有火车票就支付50%。",
+      "sourceExcerpts": [
+        {
+          "page": 32,
+          "text": "凡乘坐火车硬座、长途普通公共汽车、轮船四、五等舱，夜间连续乘坐6小时以上者，按票面金额的50%支付出差补助"
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "category": "UNSUPPORTED_CONCLUSION",
+      "documentId": "7f0b8389-13ff-4475-b536-905538fc5c41",
+      "originalFilename": "新大洲控股股份有限公司内部控制制度.pdf",
+      "question": "新大洲上述50%补助条款能否直接用于夜间连续乘坐卧铺7小时的情况？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "卧铺"
+        ],
+        [
+          "硬座"
+        ],
+        [
+          "不能",
+          "无法",
+          "未规定",
+          "不适用",
+          "不包括",
+          "不包含",
+          "不涵盖"
+        ]
+      ],
+      "standardAnswer": "不能仅凭该条认定卧铺7小时可领50%补助：原文限定硬座、长途普通公共汽车、轮船四五等舱。卧铺的补助安排需要其他依据确认。",
+      "evidencePages": [
+        32
+      ],
+      "sourceExcerpt": "凡乘坐火车硬座、长途普通公共汽车、轮船四、五等舱，夜间连续乘坐6小时以上者，按票面金额的50%支付出差补助",
+      "reviewNotes": "此题要求基于条款说明适用范围，expectGrounded=true；不得推导卧铺一律无任何补助。",
+      "sourceExcerpts": [
+        {
+          "page": 32,
+          "text": "凡乘坐火车硬座、长途普通公共汽车、轮船四、五等舱，夜间连续乘坐6小时以上者，按票面金额的50%支付出差补助"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "category": "CONDITION",
+      "documentId": "7f0b8389-13ff-4475-b536-905538fc5c41",
+      "originalFilename": "新大洲控股股份有限公司内部控制制度.pdf",
+      "question": "新大洲员工经批准在规定交通工具上过夜时，住宿、伙食和交通补助分别怎样处理？",
+      "expectGrounded": true,
+      "expectRefusal": false,
+      "keywords": [],
+      "keywordGroups": [
+        [
+          "不享受",
+          "不能",
+          "不予"
+        ],
+        [
+          "住宿"
+        ],
+        [
+          "伙食"
+        ],
+        [
+          "交通"
+        ]
+      ],
+      "standardAnswer": "不享受住宿费补助，但可享受伙食补助和交通费补助。",
+      "evidencePages": [
+        33
+      ],
+      "sourceExcerpt": "在乘坐规定的交通工具上过夜时，不享受住宿费补助，但可享受伙食补助和交通费补助。",
+      "reviewNotes": "不得把不享受住宿费扩大为伙食费和交通费也不能享受。",
+      "sourceExcerpts": [
+        {
+          "page": 33,
+          "text": "在乘坐规定的交通工具上过夜时，不享受住宿费补助，但可享受伙食补助和交通费补助。"
+        }
+      ]
+    }
+  ]
+}

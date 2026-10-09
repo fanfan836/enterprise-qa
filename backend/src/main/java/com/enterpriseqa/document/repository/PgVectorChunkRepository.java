@@ -15,6 +15,7 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Optional;
+import java.util.Set;
 import java.util.stream.Collectors;
 
 @Repository
@@ -113,6 +114,25 @@ public class PgVectorChunkRepository implements ChunkRepository {
     }
 
     @Override
+    public List<TextChunk> findActiveByDocumentIds(Set<String> documentIds) {
+        List<String> ids = scopedDocumentIds(documentIds);
+        if (ids.isEmpty()) {
+            return List.of();
+        }
+        return jdbcTemplate.query(
+                """
+                SELECT id, document_id, original_filename, version_key, chunk_index,
+                       page_number, title, content, content_hash, embedding, active
+                FROM document_chunks
+                WHERE active = TRUE AND document_id IN (%s)
+                ORDER BY document_id, chunk_index
+                """.formatted(placeholders(ids.size())),
+                (rs, rowNum) -> mapChunk(rs),
+                ids.toArray()
+        );
+    }
+
+    @Override
     public Optional<String> findActiveVersionKey(String documentId) {
         List<String> keys = jdbcTemplate.query(
                 """
@@ -148,42 +168,65 @@ public class PgVectorChunkRepository implements ChunkRepository {
 
     @Override
     public List<VectorSearchHit> searchSimilarInDocument(String documentId, float[] queryEmbedding, int topK) {
-        return searchInternal(documentId, queryEmbedding, topK);
+        if (documentId == null || documentId.isBlank()) {
+            return List.of();
+        }
+        return searchInternal(List.of(documentId), queryEmbedding, topK);
     }
 
-    private List<VectorSearchHit> searchInternal(String documentId, float[] queryEmbedding, int topK) {
+    @Override
+    public List<VectorSearchHit> searchSimilarInDocuments(
+            Set<String> documentIds, float[] queryEmbedding, int topK
+    ) {
+        List<String> ids = scopedDocumentIds(documentIds);
+        if (ids.isEmpty()) {
+            return List.of();
+        }
+        return searchInternal(ids, queryEmbedding, topK);
+    }
+
+    private List<VectorSearchHit> searchInternal(List<String> documentIds, float[] queryEmbedding, int topK) {
+        if (topK <= 0) {
+            return List.of();
+        }
         if (queryEmbedding.length != embeddingDimensions) {
             throw new IllegalArgumentException(
                     "查询向量维数 " + queryEmbedding.length + " 与配置 " + embeddingDimensions + " 不一致"
             );
         }
         String vector = toVectorLiteral(toFloatList(queryEmbedding));
-        if (documentId == null) {
-            return jdbcTemplate.query(
-                    """
-                    SELECT id, document_id, original_filename, chunk_index, page_number, title, content,
-                           (embedding <=> ?::vector) AS distance
-                    FROM document_chunks
-                    WHERE active = TRUE
-                    ORDER BY embedding <=> ?::vector
-                    LIMIT ?
-                    """,
-                    this::mapHit,
-                    vector, vector, topK
-            );
+        List<Object> parameters = new ArrayList<>();
+        parameters.add(vector);
+        String scope = "";
+        if (documentIds != null) {
+            scope = " AND document_id IN (" + placeholders(documentIds.size()) + ")";
+            parameters.addAll(documentIds);
         }
+        parameters.add(vector);
+        parameters.add(topK);
         return jdbcTemplate.query(
                 """
                 SELECT id, document_id, original_filename, chunk_index, page_number, title, content,
                        (embedding <=> ?::vector) AS distance
                 FROM document_chunks
-                WHERE active = TRUE AND document_id = ?
-                ORDER BY embedding <=> ?::vector
+                WHERE active = TRUE%s
+                ORDER BY embedding <=> ?::vector, id
                 LIMIT ?
-                """,
+                """.formatted(scope),
                 this::mapHit,
-                vector, documentId, vector, topK
+                parameters.toArray()
         );
+    }
+
+    private List<String> scopedDocumentIds(Set<String> documentIds) {
+        return documentIds == null ? List.of() : documentIds.stream()
+                .filter(id -> id != null && !id.isBlank())
+                .sorted()
+                .toList();
+    }
+
+    private String placeholders(int count) {
+        return String.join(", ", java.util.Collections.nCopies(count, "?"));
     }
 
     private VectorSearchHit mapHit(ResultSet rs, int rowNum) throws SQLException {

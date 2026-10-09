@@ -1,0 +1,30 @@
+{
+  "RAGAs_2024": {
+    "source_url": "https://aclanthology.org/2024.eacl-demo.16.pdf",
+    "sha256": "e2038b8cff7574bf5302e1ceb6bfbac6d2471c352073b27f21460910936febce",
+    "pages": 9,
+    "status": "downloaded_for_reading",
+    "download_count": "未公开/未核验"
+  },
+  "ALCE_2023": {
+    "source_url": "https://aclanthology.org/2023.emnlp-main.398.pdf",
+    "sha256": "ae9868f07f0f7ffaae5346778f79b7827d9ec6b13b1e6aae4dff6b2ffc37a2e1",
+    "pages": 24,
+    "status": "downloaded_for_reading",
+    "download_count": "未公开/未核验"
+  },
+  "DenseX_2024": {
+    "source_url": "https://aclanthology.org/2024.emnlp-main.845.pdf",
+    "sha256": "28296441e7a995a64436dd9e065814faac24a395fd6754ccd2c58149f3ace660",
+    "pages": 19,
+    "status": "downloaded_for_reading",
+    "download_count": "未公开/未核验"
+  },
+  "LostMiddle_2024": {
+    "source_url": "https://aclanthology.org/2024.tacl-1.9.pdf",
+    "sha256": "f37f6fabe0fe0d8c73b67579cd115dbf14e282cfb7b7af655ae8109638402c9b",
+    "pages": 17,
+    "status": "downloaded_for_reading",
+    "download_count": "未公开/未核验"
+  }
+}

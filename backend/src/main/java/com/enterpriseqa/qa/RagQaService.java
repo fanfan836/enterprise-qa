@@ -12,6 +12,7 @@ import com.enterpriseqa.document.service.DocumentPublishService;
 import com.enterpriseqa.qa.conversation.ConversationQueryRewriter;
 import com.enterpriseqa.qa.conversation.ConversationTurn;
 import com.enterpriseqa.qa.dto.AskRequest;
+import com.enterpriseqa.retrieval.RetrievalMode;
 import com.enterpriseqa.qa.dto.AskResponse;
 import com.enterpriseqa.knowledge.KnowledgeBaseAccessService;
 import com.enterpriseqa.retrieval.ChunkRetrievalService;
@@ -78,8 +79,14 @@ public class RagQaService {
     }
 
     public AskResponse ask(String documentId, AskRequest request, List<ConversationTurn> conversationContext) {
-        return generate(documentId, request, conversationContext, delta -> {
-        });
+        return ask(documentId, request, conversationContext, ragProperties.getRetrievalMode());
+    }
+
+    /** 评估采用请求内检索模式，不修改其他用户正在使用的配置。 */
+    public AskResponse ask(String documentId, AskRequest request, List<ConversationTurn> conversationContext,
+            RetrievalMode mode) {
+        return withSources(generate(documentId, request, conversationContext, delta -> {
+        }, mode), conversationContext);
     }
 
     public AskResponse streamAsk(
@@ -88,7 +95,7 @@ public class RagQaService {
             List<ConversationTurn> conversationContext,
             Consumer<String> onDelta
     ) {
-        return generate(documentId, request, conversationContext, onDelta);
+        return withSources(generate(documentId, request, conversationContext, onDelta, ragProperties.getRetrievalMode()), conversationContext);
     }
 
     public AskResponse streamAskAcrossAccessible(
@@ -96,7 +103,43 @@ public class RagQaService {
             List<ConversationTurn> conversationContext,
             Consumer<String> onDelta
     ) {
-        return generateAcrossAccessible(request, conversationContext, onDelta);
+        return withSources(generateAcrossAccessible(request, conversationContext, onDelta), conversationContext);
+    }
+
+    private AskResponse withSources(AskResponse response, List<ConversationTurn> context) {
+        Set<String> sources = new LinkedHashSet<>();
+        if (!QaScope.isMultiDocumentScope(response.documentId())) {
+            sources.add(response.documentId());
+        }
+        response.candidates().stream().map(AskResponse.Evidence::documentId)
+                .filter(java.util.Objects::nonNull).forEach(sources::add);
+        if (context != null) {
+            context.forEach(turn -> sources.addAll(turn.sourceDocumentIds()));
+        }
+        return response.withSourceDocumentIds(List.copyOf(sources));
+    }
+
+    /** 只有一个可问答知识库时兼容旧客户端；多个企业必须显式选择。 */
+    public String resolveWorkspaceScope(String requestedKnowledgeBaseId) {
+        String kbId = requestedKnowledgeBaseId == null ? "" : requestedKnowledgeBaseId.strip();
+        if (kbId.isEmpty()) {
+            Set<String> accessible = knowledgeBaseAccessService.accessibleDocumentIds();
+            Set<String> kbIds = documentRepository.findAll().stream()
+                    .filter(doc -> accessible.contains(doc.getId()))
+                    .filter(documentPublishService::isQueryable)
+                    .filter(doc -> doc.getIndexStatus() == DocumentIndexStatus.INDEXED)
+                    .map(DocumentRecord::getKnowledgeBaseId)
+                    .filter(id -> id != null && !id.isBlank())
+                    .collect(Collectors.toSet());
+            if (kbIds.size() != 1) {
+                throw new ApiException(HttpStatus.BAD_REQUEST, kbIds.isEmpty()
+                        ? "暂无可问答的制度资料，请联系管理员完成发布与索引"
+                        : "请选择本次咨询的企业知识库");
+            }
+            kbId = kbIds.iterator().next();
+        }
+        knowledgeBaseAccessService.requireQueryableKnowledgeBase(kbId);
+        return QaScope.forKnowledgeBase(kbId);
     }
 
     private AskResponse generateAcrossAccessible(
@@ -106,8 +149,11 @@ public class RagQaService {
     ) {
         List<ConversationTurn> context = conversationContext == null ? List.of() : conversationContext;
         long started = System.currentTimeMillis();
+        String scopeId = resolveWorkspaceScope(request.knowledgeBaseId());
+        String kbId = QaScope.knowledgeBaseId(scopeId);
         Set<String> queryableIds = knowledgeBaseAccessService.accessibleDocumentIds().stream()
                 .filter(id -> documentRepository.findById(id)
+                        .filter(record -> kbId.equals(record.getKnowledgeBaseId()))
                         .filter(documentPublishService::isQueryable)
                         .filter(record -> record.getIndexStatus() == DocumentIndexStatus.INDEXED)
                         .filter(record -> chunkRepository.countActiveByDocumentId(record.getId()) > 0)
@@ -132,8 +178,6 @@ public class RagQaService {
         List<ChunkRepository.VectorSearchHit> usable = retrieval.hits();
         long retrievalMs = System.currentTimeMillis() - retrievalStart;
         int contextTurnCount = ragProperties.isMultiTurnEnabled() ? context.size() : 0;
-        String scopeId = QaScope.ALL_ACCESSIBLE_DOCUMENTS;
-
         List<AskResponse.Evidence> candidates = toEvidences(usable);
 
         if (usable.isEmpty()) {
@@ -198,7 +242,8 @@ public class RagQaService {
             String documentId,
             AskRequest request,
             List<ConversationTurn> conversationContext,
-            Consumer<String> onDelta
+            Consumer<String> onDelta,
+            RetrievalMode mode
     ) {
         List<ConversationTurn> context = conversationContext == null ? List.of() : conversationContext;
         long started = System.currentTimeMillis();
@@ -220,7 +265,7 @@ public class RagQaService {
 
         String retrievalQuery = conversationQueryRewriter.rewriteForRetrieval(question, context);
         long retrievalStart = System.currentTimeMillis();
-        var retrieval = chunkRetrievalService.retrieveInDocument(documentId, retrievalQuery, topK);
+        var retrieval = chunkRetrievalService.retrieveInDocument(documentId, retrievalQuery, topK, mode);
         List<ChunkRepository.VectorSearchHit> usable = retrieval.hits();
         long retrievalMs = System.currentTimeMillis() - retrievalStart;
         int contextTurnCount = ragProperties.isMultiTurnEnabled() ? context.size() : 0;
@@ -388,7 +433,8 @@ public class RagQaService {
                     hit.originalFilename(),
                     hit.title(),
                     hit.text(),
-                    hit.distance()
+                    hit.distance(),
+                    hit.documentId()
             ));
         }
         return evidences;

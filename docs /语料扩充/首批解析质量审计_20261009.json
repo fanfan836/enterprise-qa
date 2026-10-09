@@ -1,0 +1,4982 @@
+{
+  "schema_version": "corpus-parsing-quality-audit-v1",
+  "audit_date": "2026-10-09",
+  "created_at": "2026-10-09T02:23:36.112620+08:00",
+  "registry_path": "/Users/a1234/Documents/enterprise-qa/enterprise-qa/docs /语料扩充/语料登记表_20261009.json",
+  "registry_sha256_at_audit": "ce19e3e0155b20108c4368e1834a738e15ee96defb1afd6d32a9d53c6ccb9f8b",
+  "scope": "Read-only PDFs and metadata; writes only this audit markdown/json. No indexing, parser changes, runtime data changes, source registration changes, question changes, or tuning.",
+  "method": "pypdf all-page text extraction and hash/page count validation; existing PDFBox metadata per-page comparison after stripping whitespace; selected page boundaries and risky pages text review; Poppler 100 dpi rendering with visual inspection of 25 listed pages. No OCR performed.",
+  "clause_count_definition": "在建议完整选段内，按行首第X条检测条款标题；C01/C03按章区分重复条号；子项和跨页续文不另计。数量是可读取的正文结构候选，不是全部已核验可用事实或可生成题数。C04无第X条体例，另计第八节7个一级主题小节，不与条款合并求总事实数。",
+  "article_page_end_note": "end_page_upper_bound为下一个条款起始页或选段终页的包含式上界，未标注字符精确终点；不能直接作为事实证据定位。",
+  "summary": {
+    "sources": 8,
+    "companies": 7,
+    "total_original_pdf_pages": 321,
+    "registered_proposed_selected_pages": 102,
+    "recommended_candidate_selected_pages": 101,
+    "existing_runtime_documents_from_registry": 4,
+    "runtime_documents_added_by_audit": 0,
+    "all_hashes_match": true,
+    "all_page_counts_match": true,
+    "existing_metadata_compared_pages": 277,
+    "existing_metadata_compared_selected_pages": 58,
+    "existing_metadata_text_match_rule": "remove Unicode whitespace; exact codepoint equality",
+    "all_existing_pdfbox_and_pypdf_pages_match_ignoring_whitespace": true,
+    "selected_replacement_characters": 0,
+    "selected_private_use_characters": 0,
+    "visual_review_page_count": 25,
+    "numbered_article_candidate_count": 436,
+    "additional_travel_major_section_count": 7,
+    "fully_verified_usable_fact_count": null,
+    "heldout_company_C08_not_used_for_question_generation_or_tuning": true
+  },
+  "sources": [
+    {
+      "corpus_id": "C01",
+      "company": "立中四通轻合金集团股份有限公司",
+      "title": "内部控制制度",
+      "pdf_path": "/Users/a1234/Documents/enterprise-qa/enterprise-qa/backend/data/files/5153ba53-8a00-49c7-80cf-fa27bfd385d9.pdf",
+      "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+      "registered_hash_matches": true,
+      "pdf_physical_page_count": 102,
+      "registered_page_count_matches": true,
+      "registered_proposed_range_at_audit": [
+        68,
+        97
+      ],
+      "current_runtime_index_range_from_registry": [
+        68,
+        75
+      ],
+      "recommended_candidate_index_range": [
+        68,
+        97
+      ],
+      "recommended_selected_page_count": 30,
+      "recommended_range_executed_by_audit": false,
+      "source_split_role_from_registry": "existing_development_source",
+      "audit_role": "quality_review_only_split_unchanged",
+      "quality_status": "TEXT_PASS_WITH_SOURCE_LIMITATIONS",
+      "printed_page_number_note": "正文印刷页码为物理页序减 3；物理 68 对应印刷 65。",
+      "numbered_article_candidate_count": 138,
+      "alternative_major_section_count": null,
+      "fact_usable_count": null,
+      "fact_usable_count_note": "本次只计读取到的结构单元，不逐条完成业务事实标注；不把标题数等同于可用事实数或独立题数。",
+      "known_not_self_contained_article_count": 5,
+      "metadata_path": "/Users/a1234/Documents/enterprise-qa/enterprise-qa/backend/data/metadata/5153ba53-8a00-49c7-80cf-fa27bfd385d9.json",
+      "metadata_sha256_at_audit": "266c481ea908fd82f4037c8c4cf3905279b0420a9846033e7df4d8bf4f39b787",
+      "metadata_page_sequence_correct": true,
+      "metadata_all_pages_equal_ignoring_whitespace": true,
+      "metadata_comparison_available": true,
+      "new_pdf_runtime_parser_check": "existing_PDFBox_metadata_compared",
+      "selected_nonwhitespace_characters": 14577,
+      "selected_chinese_characters": 12810,
+      "selected_replacement_characters": 0,
+      "selected_private_use_characters": 0,
+      "selected_zero_text_pages": [],
+      "table_risk_pages": [],
+      "cross_page_structure_pairs": [
+        [
+          68,
+          69
+        ],
+        [
+          69,
+          70
+        ],
+        [
+          70,
+          71
+        ],
+        [
+          71,
+          72
+        ],
+        [
+          72,
+          73
+        ],
+        [
+          73,
+          74
+        ],
+        [
+          76,
+          77
+        ],
+        [
+          78,
+          79
+        ],
+        [
+          82,
+          83
+        ],
+        [
+          83,
+          84
+        ],
+        [
+          84,
+          85
+        ],
+        [
+          87,
+          88
+        ],
+        [
+          88,
+          89
+        ],
+        [
+          89,
+          90
+        ],
+        [
+          95,
+          96
+        ],
+        [
+          96,
+          97
+        ]
+      ],
+      "visual_reviewed_physical_pages": [
+        68,
+        70,
+        71,
+        85,
+        97
+      ],
+      "chapter_headers": [
+        {
+          "page": 68,
+          "chapter_id": "第十九章",
+          "title": "员工管理制度"
+        },
+        {
+          "page": 76,
+          "chapter_id": "第二十章",
+          "title": "工资管理制度"
+        },
+        {
+          "page": 78,
+          "chapter_id": "第二十一章",
+          "title": "绩效考核管理制度"
+        },
+        {
+          "page": 80,
+          "chapter_id": "第二十二章",
+          "title": "生产计划管理制度"
+        },
+        {
+          "page": 82,
+          "chapter_id": "第二十三章",
+          "title": "质量管理制度"
+        },
+        {
+          "page": 87,
+          "chapter_id": "第二十四章",
+          "title": "设备管理制度"
+        },
+        {
+          "page": 92,
+          "chapter_id": "第二十五章",
+          "title": "物资采购管理制度"
+        },
+        {
+          "page": 95,
+          "chapter_id": "第二十六章",
+          "title": "销售管理制度"
+        }
+      ],
+      "numbered_article_candidates": [
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第一条",
+          "start_page": 68,
+          "end_page_upper_bound": 68
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第二条",
+          "start_page": 68,
+          "end_page_upper_bound": 68
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第三条",
+          "start_page": 68,
+          "end_page_upper_bound": 68
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第四条",
+          "start_page": 68,
+          "end_page_upper_bound": 68
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第五条",
+          "start_page": 68,
+          "end_page_upper_bound": 69
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第六条",
+          "start_page": 69,
+          "end_page_upper_bound": 69
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第七条",
+          "start_page": 69,
+          "end_page_upper_bound": 70
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第八条",
+          "start_page": 70,
+          "end_page_upper_bound": 70
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第九条",
+          "start_page": 70,
+          "end_page_upper_bound": 70
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第十条",
+          "start_page": 70,
+          "end_page_upper_bound": 70
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第十一条",
+          "start_page": 70,
+          "end_page_upper_bound": 70
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第十二条",
+          "start_page": 70,
+          "end_page_upper_bound": 70
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第十三条",
+          "start_page": 70,
+          "end_page_upper_bound": 70
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第十四条",
+          "start_page": 70,
+          "end_page_upper_bound": 71
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第十五条",
+          "start_page": 71,
+          "end_page_upper_bound": 71
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第十六条",
+          "start_page": 71,
+          "end_page_upper_bound": 71
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第十七条",
+          "start_page": 71,
+          "end_page_upper_bound": 71
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第十八条",
+          "start_page": 71,
+          "end_page_upper_bound": 71
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第十九条",
+          "start_page": 71,
+          "end_page_upper_bound": 71
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第二十条",
+          "start_page": 71,
+          "end_page_upper_bound": 72
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第二十一条",
+          "start_page": 72,
+          "end_page_upper_bound": 72
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第二十二条",
+          "start_page": 72,
+          "end_page_upper_bound": 73
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第二十三条",
+          "start_page": 73,
+          "end_page_upper_bound": 73
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第二十四条",
+          "start_page": 73,
+          "end_page_upper_bound": 74
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第二十五条",
+          "start_page": 74,
+          "end_page_upper_bound": 74
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第二十六条",
+          "start_page": 74,
+          "end_page_upper_bound": 74
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第二十七条",
+          "start_page": 74,
+          "end_page_upper_bound": 74
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第二十八条",
+          "start_page": 74,
+          "end_page_upper_bound": 75
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第二十九条",
+          "start_page": 75,
+          "end_page_upper_bound": 75
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第三十条",
+          "start_page": 75,
+          "end_page_upper_bound": 75
+        },
+        {
+          "chapter_id": "第十九章",
+          "article_id": "第三十一条",
+          "start_page": 75,
+          "end_page_upper_bound": 76
+        },
+        {
+          "chapter_id": "第二十章",
+          "article_id": "第一条",
+          "start_page": 76,
+          "end_page_upper_bound": 76
+        },
+        {
+          "chapter_id": "第二十章",
+          "article_id": "第二条",
+          "start_page": 76,
+          "end_page_upper_bound": 76
+        },
+        {
+          "chapter_id": "第二十章",
+          "article_id": "第三条",
+          "start_page": 76,
+          "end_page_upper_bound": 76
+        },
+        {
+          "chapter_id": "第二十章",
+          "article_id": "第四条",
+          "start_page": 76,
+          "end_page_upper_bound": 77
+        },
+        {
+          "chapter_id": "第二十章",
+          "article_id": "第五条",
+          "start_page": 77,
+          "end_page_upper_bound": 77
+        },
+        {
+          "chapter_id": "第二十章",
+          "article_id": "第六条",
+          "start_page": 77,
+          "end_page_upper_bound": 77
+        },
+        {
+          "chapter_id": "第二十章",
+          "article_id": "第七条",
+          "start_page": 77,
+          "end_page_upper_bound": 78
+        },
+        {
+          "chapter_id": "第二十一章",
+          "article_id": "第一条",
+          "start_page": 78,
+          "end_page_upper_bound": 78
+        },
+        {
+          "chapter_id": "第二十一章",
+          "article_id": "第二条",
+          "start_page": 78,
+          "end_page_upper_bound": 78
+        },
+        {
+          "chapter_id": "第二十一章",
+          "article_id": "第三条",
+          "start_page": 78,
+          "end_page_upper_bound": 78
+        },
+        {
+          "chapter_id": "第二十一章",
+          "article_id": "第四条",
+          "start_page": 78,
+          "end_page_upper_bound": 79
+        },
+        {
+          "chapter_id": "第二十一章",
+          "article_id": "第五条",
+          "start_page": 79,
+          "end_page_upper_bound": 79
+        },
+        {
+          "chapter_id": "第二十一章",
+          "article_id": "第六条",
+          "start_page": 79,
+          "end_page_upper_bound": 79
+        },
+        {
+          "chapter_id": "第二十一章",
+          "article_id": "第七条",
+          "start_page": 79,
+          "end_page_upper_bound": 79
+        },
+        {
+          "chapter_id": "第二十一章",
+          "article_id": "第八条",
+          "start_page": 79,
+          "end_page_upper_bound": 80
+        },
+        {
+          "chapter_id": "第二十二章",
+          "article_id": "第一条",
+          "start_page": 80,
+          "end_page_upper_bound": 80
+        },
+        {
+          "chapter_id": "第二十二章",
+          "article_id": "第二条",
+          "start_page": 80,
+          "end_page_upper_bound": 80
+        },
+        {
+          "chapter_id": "第二十二章",
+          "article_id": "第三条",
+          "start_page": 80,
+          "end_page_upper_bound": 80
+        },
+        {
+          "chapter_id": "第二十二章",
+          "article_id": "第四条",
+          "start_page": 80,
+          "end_page_upper_bound": 80
+        },
+        {
+          "chapter_id": "第二十二章",
+          "article_id": "第五条",
+          "start_page": 80,
+          "end_page_upper_bound": 80
+        },
+        {
+          "chapter_id": "第二十二章",
+          "article_id": "第六条",
+          "start_page": 80,
+          "end_page_upper_bound": 81
+        },
+        {
+          "chapter_id": "第二十二章",
+          "article_id": "第七条",
+          "start_page": 81,
+          "end_page_upper_bound": 81
+        },
+        {
+          "chapter_id": "第二十二章",
+          "article_id": "第八条",
+          "start_page": 81,
+          "end_page_upper_bound": 81
+        },
+        {
+          "chapter_id": "第二十二章",
+          "article_id": "第九条",
+          "start_page": 81,
+          "end_page_upper_bound": 81
+        },
+        {
+          "chapter_id": "第二十二章",
+          "article_id": "第十条",
+          "start_page": 81,
+          "end_page_upper_bound": 81
+        },
+        {
+          "chapter_id": "第二十二章",
+          "article_id": "第十一条",
+          "start_page": 81,
+          "end_page_upper_bound": 81
+        },
+        {
+          "chapter_id": "第二十二章",
+          "article_id": "第十二条",
+          "start_page": 81,
+          "end_page_upper_bound": 81
+        },
+        {
+          "chapter_id": "第二十二章",
+          "article_id": "第十三条",
+          "start_page": 81,
+          "end_page_upper_bound": 81
+        },
+        {
+          "chapter_id": "第二十二章",
+          "article_id": "第十四条",
+          "start_page": 81,
+          "end_page_upper_bound": 82
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第一条",
+          "start_page": 82,
+          "end_page_upper_bound": 82
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第二条",
+          "start_page": 82,
+          "end_page_upper_bound": 82
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第三条",
+          "start_page": 82,
+          "end_page_upper_bound": 82
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第四条",
+          "start_page": 82,
+          "end_page_upper_bound": 83
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第五条",
+          "start_page": 83,
+          "end_page_upper_bound": 83
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第六条",
+          "start_page": 83,
+          "end_page_upper_bound": 84
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第七条",
+          "start_page": 84,
+          "end_page_upper_bound": 84
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第八条",
+          "start_page": 84,
+          "end_page_upper_bound": 84
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第九条",
+          "start_page": 84,
+          "end_page_upper_bound": 85
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第十条",
+          "start_page": 85,
+          "end_page_upper_bound": 85
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第十一条",
+          "start_page": 85,
+          "end_page_upper_bound": 85
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第十二条",
+          "start_page": 85,
+          "end_page_upper_bound": 85
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第十三条",
+          "start_page": 85,
+          "end_page_upper_bound": 85
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第十四条",
+          "start_page": 85,
+          "end_page_upper_bound": 85
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第十五条",
+          "start_page": 85,
+          "end_page_upper_bound": 85
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第十六条",
+          "start_page": 85,
+          "end_page_upper_bound": 85
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第十九条",
+          "start_page": 85,
+          "end_page_upper_bound": 86
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第二十条",
+          "start_page": 86,
+          "end_page_upper_bound": 86
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第二十一条",
+          "start_page": 86,
+          "end_page_upper_bound": 86
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第二十二条",
+          "start_page": 86,
+          "end_page_upper_bound": 86
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第二十三条",
+          "start_page": 86,
+          "end_page_upper_bound": 86
+        },
+        {
+          "chapter_id": "第二十三章",
+          "article_id": "第二十四条",
+          "start_page": 86,
+          "end_page_upper_bound": 87
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第一条",
+          "start_page": 87,
+          "end_page_upper_bound": 87
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第二条",
+          "start_page": 87,
+          "end_page_upper_bound": 87
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第三条",
+          "start_page": 87,
+          "end_page_upper_bound": 87
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第四条",
+          "start_page": 87,
+          "end_page_upper_bound": 87
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第五条",
+          "start_page": 87,
+          "end_page_upper_bound": 87
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第六条",
+          "start_page": 87,
+          "end_page_upper_bound": 88
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第七条",
+          "start_page": 88,
+          "end_page_upper_bound": 89
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第八条",
+          "start_page": 89,
+          "end_page_upper_bound": 89
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第九条",
+          "start_page": 89,
+          "end_page_upper_bound": 90
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第十条",
+          "start_page": 90,
+          "end_page_upper_bound": 90
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第十一条",
+          "start_page": 90,
+          "end_page_upper_bound": 91
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第十二条",
+          "start_page": 91,
+          "end_page_upper_bound": 91
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第十三条",
+          "start_page": 91,
+          "end_page_upper_bound": 91
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第十四条",
+          "start_page": 91,
+          "end_page_upper_bound": 91
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第十五条",
+          "start_page": 91,
+          "end_page_upper_bound": 91
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第十六条",
+          "start_page": 91,
+          "end_page_upper_bound": 91
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第十七条",
+          "start_page": 91,
+          "end_page_upper_bound": 91
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第十八条",
+          "start_page": 91,
+          "end_page_upper_bound": 91
+        },
+        {
+          "chapter_id": "第二十四章",
+          "article_id": "第十九条",
+          "start_page": 91,
+          "end_page_upper_bound": 92
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第一条",
+          "start_page": 92,
+          "end_page_upper_bound": 92
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第二条",
+          "start_page": 92,
+          "end_page_upper_bound": 92
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第三条",
+          "start_page": 92,
+          "end_page_upper_bound": 92
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第四条",
+          "start_page": 92,
+          "end_page_upper_bound": 92
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第五条",
+          "start_page": 92,
+          "end_page_upper_bound": 93
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第六条",
+          "start_page": 93,
+          "end_page_upper_bound": 93
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第七条",
+          "start_page": 93,
+          "end_page_upper_bound": 93
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第八条",
+          "start_page": 93,
+          "end_page_upper_bound": 93
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第九条",
+          "start_page": 93,
+          "end_page_upper_bound": 93
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第十条",
+          "start_page": 93,
+          "end_page_upper_bound": 93
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第十一条",
+          "start_page": 93,
+          "end_page_upper_bound": 93
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第十二条",
+          "start_page": 93,
+          "end_page_upper_bound": 93
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第十三条",
+          "start_page": 93,
+          "end_page_upper_bound": 93
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第十四条",
+          "start_page": 93,
+          "end_page_upper_bound": 93
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第十五条",
+          "start_page": 93,
+          "end_page_upper_bound": 93
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第十六条",
+          "start_page": 93,
+          "end_page_upper_bound": 94
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第十七条",
+          "start_page": 94,
+          "end_page_upper_bound": 94
+        },
+        {
+          "chapter_id": "第二十五章",
+          "article_id": "第十八条",
+          "start_page": 94,
+          "end_page_upper_bound": 95
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第一条",
+          "start_page": 95,
+          "end_page_upper_bound": 95
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第二条",
+          "start_page": 95,
+          "end_page_upper_bound": 95
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第三条",
+          "start_page": 95,
+          "end_page_upper_bound": 95
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第四条",
+          "start_page": 95,
+          "end_page_upper_bound": 95
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第五条",
+          "start_page": 95,
+          "end_page_upper_bound": 95
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第六条",
+          "start_page": 95,
+          "end_page_upper_bound": 95
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第七条",
+          "start_page": 95,
+          "end_page_upper_bound": 95
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第八条",
+          "start_page": 95,
+          "end_page_upper_bound": 95
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第九条",
+          "start_page": 95,
+          "end_page_upper_bound": 96
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第十条",
+          "start_page": 96,
+          "end_page_upper_bound": 96
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第十一条",
+          "start_page": 96,
+          "end_page_upper_bound": 96
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第十二条",
+          "start_page": 96,
+          "end_page_upper_bound": 96
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第十三条",
+          "start_page": 96,
+          "end_page_upper_bound": 96
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第十四条",
+          "start_page": 96,
+          "end_page_upper_bound": 97
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第十五条",
+          "start_page": 97,
+          "end_page_upper_bound": 97
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第十六条",
+          "start_page": 97,
+          "end_page_upper_bound": 97
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第十七条",
+          "start_page": 97,
+          "end_page_upper_bound": 97
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第十八条",
+          "start_page": 97,
+          "end_page_upper_bound": 97
+        },
+        {
+          "chapter_id": "第二十六章",
+          "article_id": "第十九条",
+          "start_page": 97,
+          "end_page_upper_bound": 97
+        }
+      ],
+      "page_metrics": [
+        {
+          "page": 68,
+          "characters": 535,
+          "chinese_characters": 465,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 535,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 69,
+          "characters": 674,
+          "chinese_characters": 587,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 674,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 70,
+          "characters": 651,
+          "chinese_characters": 565,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 651,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 71,
+          "characters": 708,
+          "chinese_characters": 626,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 708,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 72,
+          "characters": 476,
+          "chinese_characters": 387,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 476,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 73,
+          "characters": 556,
+          "chinese_characters": 459,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 556,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 74,
+          "characters": 603,
+          "chinese_characters": 514,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 603,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 75,
+          "characters": 96,
+          "chinese_characters": 88,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 96,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 76,
+          "characters": 446,
+          "chinese_characters": 385,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 446,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 77,
+          "characters": 149,
+          "chinese_characters": 133,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 149,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 78,
+          "characters": 454,
+          "chinese_characters": 397,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 454,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 79,
+          "characters": 282,
+          "chinese_characters": 248,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 282,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 80,
+          "characters": 604,
+          "chinese_characters": 544,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 604,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 81,
+          "characters": 370,
+          "chinese_characters": 340,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 370,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 82,
+          "characters": 381,
+          "chinese_characters": 321,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 381,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 83,
+          "characters": 662,
+          "chinese_characters": 586,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 662,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 84,
+          "characters": 582,
+          "chinese_characters": 511,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 582,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 85,
+          "characters": 554,
+          "chinese_characters": 497,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 554,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 86,
+          "characters": 221,
+          "chinese_characters": 193,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 221,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 87,
+          "characters": 506,
+          "chinese_characters": 453,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 506,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 88,
+          "characters": 657,
+          "chinese_characters": 568,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 657,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 89,
+          "characters": 566,
+          "chinese_characters": 465,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 566,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 90,
+          "characters": 620,
+          "chinese_characters": 536,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 620,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 91,
+          "characters": 332,
+          "chinese_characters": 309,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 332,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 92,
+          "characters": 596,
+          "chinese_characters": 541,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 596,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 93,
+          "characters": 605,
+          "chinese_characters": 561,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 605,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 94,
+          "characters": 63,
+          "chinese_characters": 57,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 63,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 95,
+          "characters": 601,
+          "chinese_characters": 553,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 601,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 96,
+          "characters": 597,
+          "chinese_characters": 534,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 597,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 97,
+          "characters": 430,
+          "chinese_characters": 387,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 430,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        }
+      ],
+      "issues": [
+        {
+          "pages": [
+            70
+          ],
+          "type": "SOURCE_FRAGMENT",
+          "note": "员工管理制度第十三条仅写“公司兼职教师授课的酬金。”，缺少确定的规则内容；不能据此编具体金额或发放办法的事实题。"
+        },
+        {
+          "pages": [
+            85
+          ],
+          "type": "SOURCE_NUMBERING_GAP",
+          "note": "原 PDF 质量管理章从第十六条跳至第十九条；视觉确认是源文件如此，不是文本提取漏字，不补造第十七/十八条。"
+        },
+        {
+          "pages": [
+            85
+          ],
+          "type": "REFERENCE_ONLY",
+          "note": "质量管理章第十一、十二、十三、十五条仅引用其他制度；被引用文件未提供，不能声称本文件给出了相关制度的详细规则。"
+        },
+        {
+          "pages": [
+            70,
+            71,
+            82,
+            83,
+            84,
+            85,
+            88,
+            89,
+            95,
+            96,
+            97
+          ],
+          "type": "CROSS_PAGE",
+          "note": "若只做逐页分块，若干条件/清单/句子会断开；尤其员工培训第十四条跨 70–71，质量第六条跨 83–84，设备第七条跨 88–89，销售第十四条跨 96–97。"
+        }
+      ],
+      "phase_a_planned_index_range": [
+        68,
+        97
+      ]
+    },
+    {
+      "corpus_id": "C02",
+      "company": "立中四通轻合金集团股份有限公司",
+      "title": "内部审计制度",
+      "pdf_path": "/Users/a1234/Documents/enterprise-qa/enterprise-qa/backend/data/files/9cff82e4-7a78-43df-a6e9-55086c51d083.pdf",
+      "sha256": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+      "registered_hash_matches": true,
+      "pdf_physical_page_count": 9,
+      "registered_page_count_matches": true,
+      "registered_proposed_range_at_audit": [
+        1,
+        9
+      ],
+      "current_runtime_index_range_from_registry": [
+        1,
+        9
+      ],
+      "recommended_candidate_index_range": [
+        2,
+        9
+      ],
+      "recommended_selected_page_count": 8,
+      "recommended_range_executed_by_audit": false,
+      "source_split_role_from_registry": "existing_development_source",
+      "audit_role": "quality_review_only_split_unchanged",
+      "quality_status": "TEXT_PASS",
+      "printed_page_number_note": "物理第 1 页为封面；正文印刷页码为物理页序减 1。",
+      "numbered_article_candidate_count": 40,
+      "alternative_major_section_count": null,
+      "fact_usable_count": null,
+      "fact_usable_count_note": "本次只计读取到的结构单元，不逐条完成业务事实标注；不把标题数等同于可用事实数或独立题数。",
+      "known_not_self_contained_article_count": null,
+      "metadata_path": "/Users/a1234/Documents/enterprise-qa/enterprise-qa/backend/data/metadata/9cff82e4-7a78-43df-a6e9-55086c51d083.json",
+      "metadata_sha256_at_audit": "f2ff8a5ce109bf21312f3be6402c176bb0a53fb84734b1842b4f0b1b085ac957",
+      "metadata_page_sequence_correct": true,
+      "metadata_all_pages_equal_ignoring_whitespace": true,
+      "metadata_comparison_available": true,
+      "new_pdf_runtime_parser_check": "existing_PDFBox_metadata_compared",
+      "selected_nonwhitespace_characters": 5427,
+      "selected_chinese_characters": 4927,
+      "selected_replacement_characters": 0,
+      "selected_private_use_characters": 0,
+      "selected_zero_text_pages": [],
+      "table_risk_pages": [],
+      "cross_page_structure_pairs": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "visual_reviewed_physical_pages": [
+        1,
+        2,
+        9
+      ],
+      "chapter_headers": [
+        {
+          "page": 2,
+          "chapter_id": "第一章",
+          "title": "总 则"
+        },
+        {
+          "page": 2,
+          "chapter_id": "第二章",
+          "title": "机构设置"
+        },
+        {
+          "page": 3,
+          "chapter_id": "第三章",
+          "title": "审计范围和方式"
+        },
+        {
+          "page": 4,
+          "chapter_id": "第四章",
+          "title": "职责和权限"
+        },
+        {
+          "page": 5,
+          "chapter_id": "第五章",
+          "title": "审计工作程序"
+        },
+        {
+          "page": 6,
+          "chapter_id": "第六章",
+          "title": "内部审计人员"
+        },
+        {
+          "page": 7,
+          "chapter_id": "第七章",
+          "title": "内部管理"
+        },
+        {
+          "page": 8,
+          "chapter_id": "第八章",
+          "title": "附 则"
+        }
+      ],
+      "numbered_article_candidates": [
+        {
+          "chapter_id": "第一章",
+          "article_id": "第一条",
+          "start_page": 2,
+          "end_page_upper_bound": 2
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第二条",
+          "start_page": 2,
+          "end_page_upper_bound": 2
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第三条",
+          "start_page": 2,
+          "end_page_upper_bound": 2
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第四条",
+          "start_page": 2,
+          "end_page_upper_bound": 2
+        },
+        {
+          "chapter_id": "第二章",
+          "article_id": "第五条",
+          "start_page": 2,
+          "end_page_upper_bound": 3
+        },
+        {
+          "chapter_id": "第二章",
+          "article_id": "第六条",
+          "start_page": 3,
+          "end_page_upper_bound": 3
+        },
+        {
+          "chapter_id": "第二章",
+          "article_id": "第七条",
+          "start_page": 3,
+          "end_page_upper_bound": 3
+        },
+        {
+          "chapter_id": "第二章",
+          "article_id": "第八条",
+          "start_page": 3,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第三章",
+          "article_id": "第九条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第三章",
+          "article_id": "第十条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第十一条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第十二条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第十三条",
+          "start_page": 4,
+          "end_page_upper_bound": 5
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十四条",
+          "start_page": 5,
+          "end_page_upper_bound": 5
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十五条",
+          "start_page": 5,
+          "end_page_upper_bound": 5
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十六条",
+          "start_page": 5,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十七条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十八条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十九条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第二十条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第二十一条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第二十二条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十三条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十四条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十五条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十六条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十七条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十八条",
+          "start_page": 6,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十九条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十一条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十二条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十三条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十四条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十五条",
+          "start_page": 7,
+          "end_page_upper_bound": 8
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十六条",
+          "start_page": 8,
+          "end_page_upper_bound": 8
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十七条",
+          "start_page": 8,
+          "end_page_upper_bound": 9
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第三十八条",
+          "start_page": 9,
+          "end_page_upper_bound": 9
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第三十九条",
+          "start_page": 9,
+          "end_page_upper_bound": 9
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第四十条",
+          "start_page": 9,
+          "end_page_upper_bound": 9
+        }
+      ],
+      "page_metrics": [
+        {
+          "page": 2,
+          "characters": 734,
+          "chinese_characters": 649,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 734,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 3,
+          "characters": 783,
+          "chinese_characters": 714,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 783,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 4,
+          "characters": 739,
+          "chinese_characters": 677,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 739,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 5,
+          "characters": 810,
+          "chinese_characters": 719,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 810,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 6,
+          "characters": 756,
+          "chinese_characters": 705,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 756,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 7,
+          "characters": 765,
+          "chinese_characters": 703,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 765,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 8,
+          "characters": 672,
+          "chinese_characters": 611,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 672,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 9,
+          "characters": 168,
+          "chinese_characters": 149,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 168,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        }
+      ],
+      "issues": [
+        {
+          "pages": [
+            1
+          ],
+          "type": "COVER_ONLY",
+          "note": "仅公司及制度标题，正文索引建议排除；原 PDF 保留。"
+        },
+        {
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          "type": "CROSS_PAGE",
+          "note": "第五条跨 2–3，第十三条跨 4–5，第三十五条跨 7–8；条款与续文应关联，不能把续文当独立条款。"
+        }
+      ],
+      "phase_a_planned_index_range": [
+        2,
+        9
+      ]
+    },
+    {
+      "corpus_id": "C03",
+      "company": "深圳达实智能股份有限公司",
+      "title": "财务管理制度",
+      "pdf_path": "/Users/a1234/Documents/enterprise-qa/enterprise-qa/backend/data/files/23e93a40-ceff-4352-b42c-0af8fa9bd3ea.pdf",
+      "sha256": "8547568277ccdd558767dc5c71e98cd86a9bc191ec07a58a606d794cfd29ac8f",
+      "registered_hash_matches": true,
+      "pdf_physical_page_count": 59,
+      "registered_page_count_matches": true,
+      "registered_proposed_range_at_audit": [
+        14,
+        29
+      ],
+      "current_runtime_index_range_from_registry": [
+        14,
+        18
+      ],
+      "recommended_candidate_index_range": [
+        14,
+        29
+      ],
+      "recommended_selected_page_count": 16,
+      "recommended_range_executed_by_audit": false,
+      "source_split_role_from_registry": "existing_development_source",
+      "audit_role": "quality_review_only_split_unchanged",
+      "quality_status": "TEXT_PASS_TABLES_CONDITIONAL",
+      "printed_page_number_note": "抽检正文印刷页码与 PDF 物理页序一致。",
+      "numbered_article_candidate_count": 63,
+      "alternative_major_section_count": null,
+      "fact_usable_count": null,
+      "fact_usable_count_note": "本次只计读取到的结构单元，不逐条完成业务事实标注；不把标题数等同于可用事实数或独立题数。",
+      "known_not_self_contained_article_count": null,
+      "metadata_path": "/Users/a1234/Documents/enterprise-qa/enterprise-qa/backend/data/metadata/23e93a40-ceff-4352-b42c-0af8fa9bd3ea.json",
+      "metadata_sha256_at_audit": "f3e0e21228b8630f521846fa4fe888f195158668f9f3d0ea2ecd0f91c077306d",
+      "metadata_page_sequence_correct": true,
+      "metadata_all_pages_equal_ignoring_whitespace": true,
+      "metadata_comparison_available": true,
+      "new_pdf_runtime_parser_check": "existing_PDFBox_metadata_compared",
+      "selected_nonwhitespace_characters": 10740,
+      "selected_chinese_characters": 9447,
+      "selected_replacement_characters": 0,
+      "selected_private_use_characters": 0,
+      "selected_zero_text_pages": [],
+      "table_risk_pages": [
+        28
+      ],
+      "cross_page_structure_pairs": [
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          27,
+          28
+        ],
+        [
+          28,
+          29
+        ]
+      ],
+      "visual_reviewed_physical_pages": [
+        14,
+        28,
+        29
+      ],
+      "chapter_headers": [
+        {
+          "page": 14,
+          "chapter_id": "第五章",
+          "title": "费用管理制度"
+        },
+        {
+          "page": 19,
+          "chapter_id": "第六章",
+          "title": "往来账款管理制度"
+        },
+        {
+          "page": 22,
+          "chapter_id": "第七章",
+          "title": "存货管理制度"
+        },
+        {
+          "page": 27,
+          "chapter_id": "第八章",
+          "title": "固定资产管理制度"
+        }
+      ],
+      "numbered_article_candidates": [
+        {
+          "chapter_id": "第五章",
+          "article_id": "第一条",
+          "start_page": 14,
+          "end_page_upper_bound": 14
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第二条",
+          "start_page": 14,
+          "end_page_upper_bound": 14
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第三条",
+          "start_page": 14,
+          "end_page_upper_bound": 14
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第四条",
+          "start_page": 14,
+          "end_page_upper_bound": 14
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第五条",
+          "start_page": 14,
+          "end_page_upper_bound": 15
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第六条",
+          "start_page": 15,
+          "end_page_upper_bound": 15
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第七条",
+          "start_page": 15,
+          "end_page_upper_bound": 15
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第八条",
+          "start_page": 15,
+          "end_page_upper_bound": 16
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第九条",
+          "start_page": 16,
+          "end_page_upper_bound": 16
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十条",
+          "start_page": 16,
+          "end_page_upper_bound": 16
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十一条",
+          "start_page": 16,
+          "end_page_upper_bound": 16
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十二条",
+          "start_page": 16,
+          "end_page_upper_bound": 19
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第一条",
+          "start_page": 19,
+          "end_page_upper_bound": 19
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二条",
+          "start_page": 19,
+          "end_page_upper_bound": 19
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第三条",
+          "start_page": 19,
+          "end_page_upper_bound": 20
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第四条",
+          "start_page": 20,
+          "end_page_upper_bound": 20
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第五条",
+          "start_page": 20,
+          "end_page_upper_bound": 20
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第六条",
+          "start_page": 20,
+          "end_page_upper_bound": 20
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第七条",
+          "start_page": 20,
+          "end_page_upper_bound": 22
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第一条",
+          "start_page": 22,
+          "end_page_upper_bound": 22
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二条",
+          "start_page": 22,
+          "end_page_upper_bound": 22
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三条",
+          "start_page": 22,
+          "end_page_upper_bound": 22
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第四条",
+          "start_page": 22,
+          "end_page_upper_bound": 22
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第五条",
+          "start_page": 22,
+          "end_page_upper_bound": 22
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第六条",
+          "start_page": 22,
+          "end_page_upper_bound": 22
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第七条",
+          "start_page": 22,
+          "end_page_upper_bound": 22
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第八条",
+          "start_page": 22,
+          "end_page_upper_bound": 23
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第九条",
+          "start_page": 23,
+          "end_page_upper_bound": 23
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第十条",
+          "start_page": 23,
+          "end_page_upper_bound": 23
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第十一条",
+          "start_page": 23,
+          "end_page_upper_bound": 23
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第十二条",
+          "start_page": 23,
+          "end_page_upper_bound": 23
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第十三条",
+          "start_page": 23,
+          "end_page_upper_bound": 23
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第十四条",
+          "start_page": 23,
+          "end_page_upper_bound": 23
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第十五条",
+          "start_page": 23,
+          "end_page_upper_bound": 23
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第十六条",
+          "start_page": 23,
+          "end_page_upper_bound": 23
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第十七条",
+          "start_page": 23,
+          "end_page_upper_bound": 24
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第十八条",
+          "start_page": 24,
+          "end_page_upper_bound": 24
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第十九条",
+          "start_page": 24,
+          "end_page_upper_bound": 24
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十条",
+          "start_page": 24,
+          "end_page_upper_bound": 24
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十一条",
+          "start_page": 24,
+          "end_page_upper_bound": 24
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十二条",
+          "start_page": 24,
+          "end_page_upper_bound": 24
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十三条",
+          "start_page": 24,
+          "end_page_upper_bound": 24
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十四条",
+          "start_page": 24,
+          "end_page_upper_bound": 24
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十五条",
+          "start_page": 24,
+          "end_page_upper_bound": 25
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十六条",
+          "start_page": 25,
+          "end_page_upper_bound": 25
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十七条",
+          "start_page": 25,
+          "end_page_upper_bound": 25
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十八条",
+          "start_page": 25,
+          "end_page_upper_bound": 25
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十九条",
+          "start_page": 25,
+          "end_page_upper_bound": 25
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十条",
+          "start_page": 25,
+          "end_page_upper_bound": 25
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十一条",
+          "start_page": 25,
+          "end_page_upper_bound": 25
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十二条",
+          "start_page": 25,
+          "end_page_upper_bound": 26
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十三条",
+          "start_page": 26,
+          "end_page_upper_bound": 27
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第一条",
+          "start_page": 27,
+          "end_page_upper_bound": 27
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第二条",
+          "start_page": 27,
+          "end_page_upper_bound": 27
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第三条",
+          "start_page": 27,
+          "end_page_upper_bound": 27
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第四条",
+          "start_page": 27,
+          "end_page_upper_bound": 27
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第五条",
+          "start_page": 27,
+          "end_page_upper_bound": 28
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第六条",
+          "start_page": 28,
+          "end_page_upper_bound": 28
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第七条",
+          "start_page": 28,
+          "end_page_upper_bound": 28
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第八条",
+          "start_page": 28,
+          "end_page_upper_bound": 28
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第九条",
+          "start_page": 28,
+          "end_page_upper_bound": 28
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第十条",
+          "start_page": 28,
+          "end_page_upper_bound": 28
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第十一条",
+          "start_page": 28,
+          "end_page_upper_bound": 29
+        }
+      ],
+      "page_metrics": [
+        {
+          "page": 14,
+          "characters": 758,
+          "chinese_characters": 657,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 758,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 15,
+          "characters": 778,
+          "chinese_characters": 671,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 778,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 16,
+          "characters": 791,
+          "chinese_characters": 690,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 791,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 17,
+          "characters": 883,
+          "chinese_characters": 736,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 883,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 18,
+          "characters": 342,
+          "chinese_characters": 295,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 342,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 19,
+          "characters": 869,
+          "chinese_characters": 780,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 869,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 20,
+          "characters": 775,
+          "chinese_characters": 679,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 775,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 21,
+          "characters": 30,
+          "chinese_characters": 24,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 30,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 22,
+          "characters": 793,
+          "chinese_characters": 710,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 793,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 23,
+          "characters": 1020,
+          "chinese_characters": 918,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 1020,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 24,
+          "characters": 841,
+          "chinese_characters": 743,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 841,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 25,
+          "characters": 900,
+          "chinese_characters": 826,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 900,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 26,
+          "characters": 120,
+          "chinese_characters": 110,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 120,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 27,
+          "characters": 792,
+          "chinese_characters": 702,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 792,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 28,
+          "characters": 806,
+          "chinese_characters": 697,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 806,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 29,
+          "characters": 242,
+          "chinese_characters": 209,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 242,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        }
+      ],
+      "issues": [
+        {
+          "pages": [
+            1
+          ],
+          "type": "TITLE_METADATA_MISMATCH",
+          "note": "PDF 首页为“深圳达实智能股份有限公司”，上传文件名“达时”为笔误；本审计不修改运行名称。"
+        },
+        {
+          "pages": [
+            21
+          ],
+          "type": "LOW_TEXT_NOT_BLANK",
+          "note": "仅约 30 个非空白字符，为指向《往来账核对管理办法》的收尾引用，不能当成空页删掉或视为已取得被引用制度正文。"
+        },
+        {
+          "pages": [
+            28
+          ],
+          "type": "TABLE",
+          "note": "折旧表 4 个数据行、3 列；视觉确认类别/计提年限/净残值率关系，当前平面文本总体按行排列，但未生成结构化表格。需要保留 27 页第五条上下文。"
+        },
+        {
+          "pages": [
+            29
+          ],
+          "type": "CONTINUATION_NOT_BLANK",
+          "note": "承接 28 页第十一条固定资产清查盘点，虽短但有实质正文，不排除。"
+        },
+        {
+          "pages": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            22,
+            23,
+            24,
+            27,
+            28,
+            29
+          ],
+          "type": "CROSS_PAGE",
+          "note": "费用、应收款、存货及资产条款多处跨页；费用章第十二条分布 16–18，固定资产第五条跨 27–28，第十一条跨 28–29。涉及其他管理办法/年度权限表的具体细则需对应文件。"
+        }
+      ],
+      "phase_a_planned_index_range": [
+        14,
+        29
+      ]
+    },
+    {
+      "corpus_id": "C04",
+      "company": "新大洲控股股份有限公司",
+      "title": "内部控制制度",
+      "pdf_path": "/Users/a1234/Documents/enterprise-qa/enterprise-qa/backend/data/files/7f0b8389-13ff-4475-b536-905538fc5c41.pdf",
+      "sha256": "34e358f9a3e562c1267abb4fe83ac9b7ae87bdc05ed0a71db68c8ff70877d3ce",
+      "registered_hash_matches": true,
+      "pdf_physical_page_count": 107,
+      "registered_page_count_matches": true,
+      "registered_proposed_range_at_audit": [
+        30,
+        33
+      ],
+      "current_runtime_index_range_from_registry": [
+        30,
+        33
+      ],
+      "recommended_candidate_index_range": [
+        31,
+        34
+      ],
+      "recommended_selected_page_count": 4,
+      "recommended_range_executed_by_audit": false,
+      "source_split_role_from_registry": "existing_development_source",
+      "audit_role": "quality_review_only_split_unchanged",
+      "quality_status": "SCOPE_CHANGE_TABLES_CONDITIONAL",
+      "printed_page_number_note": "以 PDF 物理页序作为唯一实验定位；不能用文内子制度分页推断原 PDF 位置。",
+      "numbered_article_candidate_count": 0,
+      "alternative_major_section_count": 7,
+      "fact_usable_count": null,
+      "fact_usable_count_note": "本次只计读取到的结构单元，不逐条完成业务事实标注；不把标题数等同于可用事实数或独立题数。",
+      "known_not_self_contained_article_count": null,
+      "metadata_path": "/Users/a1234/Documents/enterprise-qa/enterprise-qa/backend/data/metadata/7f0b8389-13ff-4475-b536-905538fc5c41.json",
+      "metadata_sha256_at_audit": "ea8757c333ebe5cb7906a207b95cb8997628409a0b3da1e0a384cd1da0815ea7",
+      "metadata_page_sequence_correct": true,
+      "metadata_all_pages_equal_ignoring_whitespace": true,
+      "metadata_comparison_available": true,
+      "new_pdf_runtime_parser_check": "existing_PDFBox_metadata_compared",
+      "selected_nonwhitespace_characters": 2245,
+      "selected_chinese_characters": 1933,
+      "selected_replacement_characters": 0,
+      "selected_private_use_characters": 0,
+      "selected_zero_text_pages": [],
+      "table_risk_pages": [
+        31,
+        34
+      ],
+      "cross_page_structure_pairs": [
+        [
+          31,
+          32
+        ],
+        [
+          32,
+          33
+        ]
+      ],
+      "visual_reviewed_physical_pages": [
+        30,
+        31,
+        34
+      ],
+      "chapter_headers": [],
+      "numbered_article_candidates": [],
+      "page_metrics": [
+        {
+          "page": 31,
+          "characters": 549,
+          "chinese_characters": 475,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 549,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 32,
+          "characters": 758,
+          "chinese_characters": 669,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 758,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 33,
+          "characters": 533,
+          "chinese_characters": 477,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 533,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        },
+        {
+          "page": 34,
+          "characters": 405,
+          "chinese_characters": 312,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": 405,
+          "text_equal_ignoring_whitespace": true,
+          "similarity": 1.0
+        }
+      ],
+      "issues": [
+        {
+          "pages": [
+            30
+          ],
+          "type": "UNRELATED_SELECTED_PAGE",
+          "note": "第 30 页是通讯费与汽油补助表，不属于差旅制度；建议从正式差旅范围排除，旧 30–33 仅保留原回归配置。"
+        },
+        {
+          "pages": [
+            31
+          ],
+          "type": "MIXED_SECTION",
+          "note": "上半页为业务招待费并含合并单元格审批表，下半页才开始第八节因公出差规定；按页索引 31–34 会同时收录招待费，若只统计差旅须再限定第八节正文。"
+        },
+        {
+          "pages": [
+            34
+          ],
+          "type": "MISSING_ANNEX_AND_TABLE",
+          "note": "第 34 页是正文指向的差旅费包干标准附件，旧范围遗漏；建议补入。表格含多行表头与 8 个职级行，须保留职级、交通工具、费用种类、实报实销/定額和合计关系，不将所有数字当同一费用。"
+        },
+        {
+          "pages": [
+            32,
+            33
+          ],
+          "type": "CROSS_PAGE",
+          "note": "第四项差旅费用规定跨 32–33，继续内容包含额外条件；不只读 32 页就给完整结论。"
+        }
+      ],
+      "phase_a_planned_index_range": [
+        30,
+        33
+      ],
+      "phase_a_plan_note": "30–33 为旧回归范围，与完整差旅候选 31–34 分开，不声称附件第 34 页已进入阶段 A。"
+    },
+    {
+      "corpus_id": "C05",
+      "company": "黑龙江北大荒农业股份有限公司",
+      "title": "采购管理制度（修订）",
+      "pdf_path": "/Users/a1234/Documents/enterprise-qa/enterprise-qa/docs /语料扩充/首批新增PDF/C05_北大荒_采购管理制度_20230829.pdf",
+      "sha256": "6daefe3a3c8dca20733580704c7e1a725fbfa09e53460611b904baa2b05fa6b6",
+      "registered_hash_matches": true,
+      "pdf_physical_page_count": 5,
+      "registered_page_count_matches": true,
+      "registered_proposed_range_at_audit": [
+        1,
+        5
+      ],
+      "current_runtime_index_range_from_registry": null,
+      "recommended_candidate_index_range": [
+        1,
+        5
+      ],
+      "recommended_selected_page_count": 5,
+      "recommended_range_executed_by_audit": false,
+      "source_split_role_from_registry": "unassigned_pending_split_freeze",
+      "audit_role": "quality_review_only_split_unchanged",
+      "quality_status": "TEXT_PASS",
+      "printed_page_number_note": "抽检页脚与物理页序一致；第 1 页虽有标题但也有第一至第九条正文。",
+      "numbered_article_candidate_count": 29,
+      "alternative_major_section_count": null,
+      "fact_usable_count": null,
+      "fact_usable_count_note": "本次只计读取到的结构单元，不逐条完成业务事实标注；不把标题数等同于可用事实数或独立题数。",
+      "known_not_self_contained_article_count": null,
+      "metadata_path": null,
+      "metadata_sha256_at_audit": null,
+      "metadata_page_sequence_correct": null,
+      "metadata_all_pages_equal_ignoring_whitespace": null,
+      "metadata_comparison_available": false,
+      "new_pdf_runtime_parser_check": "NOT_RUN",
+      "selected_nonwhitespace_characters": 3801,
+      "selected_chinese_characters": 3407,
+      "selected_replacement_characters": 0,
+      "selected_private_use_characters": 0,
+      "selected_zero_text_pages": [],
+      "table_risk_pages": [],
+      "cross_page_structure_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "visual_reviewed_physical_pages": [
+        1,
+        5
+      ],
+      "chapter_headers": [
+        {
+          "page": 1,
+          "chapter_id": "第一章",
+          "title": "总则"
+        },
+        {
+          "page": 1,
+          "chapter_id": "第二章",
+          "title": "管理机构及职责"
+        },
+        {
+          "page": 2,
+          "chapter_id": "第三章",
+          "title": "采购执行标准"
+        },
+        {
+          "page": 2,
+          "chapter_id": "第四章",
+          "title": "业务审批"
+        },
+        {
+          "page": 3,
+          "chapter_id": "第五章",
+          "title": "特事特办采购项目"
+        },
+        {
+          "page": 3,
+          "chapter_id": "第六章",
+          "title": "公司总部采购管理"
+        },
+        {
+          "page": 3,
+          "chapter_id": "第七章",
+          "title": "实施管理"
+        },
+        {
+          "page": 4,
+          "chapter_id": "第八章",
+          "title": "工作纪律"
+        },
+        {
+          "page": 5,
+          "chapter_id": "第九章",
+          "title": "附则"
+        }
+      ],
+      "numbered_article_candidates": [
+        {
+          "chapter_id": "第一章",
+          "article_id": "第一条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第二条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第三条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第四条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第五条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第六条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第七条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第八条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第二章",
+          "article_id": "第九条",
+          "start_page": 1,
+          "end_page_upper_bound": 2
+        },
+        {
+          "chapter_id": "第二章",
+          "article_id": "第十条",
+          "start_page": 2,
+          "end_page_upper_bound": 2
+        },
+        {
+          "chapter_id": "第三章",
+          "article_id": "第十一条",
+          "start_page": 2,
+          "end_page_upper_bound": 2
+        },
+        {
+          "chapter_id": "第三章",
+          "article_id": "第十二条",
+          "start_page": 2,
+          "end_page_upper_bound": 2
+        },
+        {
+          "chapter_id": "第三章",
+          "article_id": "第十三条",
+          "start_page": 2,
+          "end_page_upper_bound": 2
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第十四条",
+          "start_page": 2,
+          "end_page_upper_bound": 3
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第十五条",
+          "start_page": 3,
+          "end_page_upper_bound": 3
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十六条",
+          "start_page": 3,
+          "end_page_upper_bound": 3
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第十七条",
+          "start_page": 3,
+          "end_page_upper_bound": 3
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第十八条",
+          "start_page": 3,
+          "end_page_upper_bound": 3
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第十九条",
+          "start_page": 3,
+          "end_page_upper_bound": 3
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十条",
+          "start_page": 3,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十一条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十二条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十三条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十四条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十五条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第二十六条",
+          "start_page": 4,
+          "end_page_upper_bound": 5
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第二十七条",
+          "start_page": 5,
+          "end_page_upper_bound": 5
+        },
+        {
+          "chapter_id": "第九章",
+          "article_id": "第二十八条",
+          "start_page": 5,
+          "end_page_upper_bound": 5
+        },
+        {
+          "chapter_id": "第九章",
+          "article_id": "第二十九条",
+          "start_page": 5,
+          "end_page_upper_bound": 5
+        }
+      ],
+      "page_metrics": [
+        {
+          "page": 1,
+          "characters": 848,
+          "chinese_characters": 751,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 2,
+          "characters": 805,
+          "chinese_characters": 715,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 3,
+          "characters": 830,
+          "chinese_characters": 764,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 4,
+          "characters": 851,
+          "chinese_characters": 767,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 5,
+          "characters": 467,
+          "chinese_characters": 410,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        }
+      ],
+      "issues": [
+        {
+          "pages": [
+            1,
+            2
+          ],
+          "type": "CROSS_PAGE",
+          "note": "第九条管理机构成员清单跨 1–2。"
+        },
+        {
+          "pages": [
+            4,
+            5
+          ],
+          "type": "CROSS_PAGE",
+          "note": "第二十六条纪律清单跨 4–5，不能漏掉 5 页续项。"
+        },
+        {
+          "pages": [
+            5
+          ],
+          "type": "EFFECTIVE_DATE_LIMIT",
+          "note": "自印发日起执行，但此 PDF 本身不能单独确定具体印发日；披露日不能自动填为生效日。"
+        }
+      ],
+      "phase_a_planned_index_range": [
+        1,
+        5
+      ]
+    },
+    {
+      "corpus_id": "C06",
+      "company": "天津中绿电投资股份有限公司",
+      "title": "差旅费管理办法",
+      "pdf_path": "/Users/a1234/Documents/enterprise-qa/enterprise-qa/docs /语料扩充/首批新增PDF/C06_天津中绿电_差旅费管理办法_20240430.pdf",
+      "sha256": "8ee3b4ac725bef40d1d7ba2655f46cfec63bc126876c543a33b66f80fb43951c",
+      "registered_hash_matches": true,
+      "pdf_physical_page_count": 7,
+      "registered_page_count_matches": true,
+      "registered_proposed_range_at_audit": [
+        1,
+        7
+      ],
+      "current_runtime_index_range_from_registry": null,
+      "recommended_candidate_index_range": [
+        1,
+        7
+      ],
+      "recommended_selected_page_count": 7,
+      "recommended_range_executed_by_audit": false,
+      "source_split_role_from_registry": "unassigned_pending_split_freeze",
+      "audit_role": "quality_review_only_split_unchanged",
+      "quality_status": "TEXT_PASS_TABLE_STRUCTURE_REQUIRED",
+      "printed_page_number_note": "抽检页未见统一可用于替代物理页序的正文印刷页码；用 PDF 物理 1–7。",
+      "numbered_article_candidate_count": 33,
+      "alternative_major_section_count": null,
+      "fact_usable_count": null,
+      "fact_usable_count_note": "本次只计读取到的结构单元，不逐条完成业务事实标注；不把标题数等同于可用事实数或独立题数。",
+      "known_not_self_contained_article_count": null,
+      "metadata_path": null,
+      "metadata_sha256_at_audit": null,
+      "metadata_page_sequence_correct": null,
+      "metadata_all_pages_equal_ignoring_whitespace": null,
+      "metadata_comparison_available": false,
+      "new_pdf_runtime_parser_check": "NOT_RUN",
+      "selected_nonwhitespace_characters": 4062,
+      "selected_chinese_characters": 3501,
+      "selected_replacement_characters": 0,
+      "selected_private_use_characters": 0,
+      "selected_zero_text_pages": [],
+      "table_risk_pages": [
+        2,
+        3,
+        7
+      ],
+      "cross_page_structure_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "visual_reviewed_physical_pages": [
+        2,
+        3,
+        7
+      ],
+      "chapter_headers": [
+        {
+          "page": 1,
+          "chapter_id": "第一章",
+          "title": "总  则"
+        },
+        {
+          "page": 1,
+          "chapter_id": "第二章",
+          "title": "职责分工"
+        },
+        {
+          "page": 2,
+          "chapter_id": "第三章",
+          "title": "交通费"
+        },
+        {
+          "page": 3,
+          "chapter_id": "第四章",
+          "title": "住宿费、伙食补助和公杂费"
+        },
+        {
+          "page": 4,
+          "chapter_id": "第五章",
+          "title": "参加会议、培训和异地工作的差旅费"
+        },
+        {
+          "page": 5,
+          "chapter_id": "第六章",
+          "title": "工作调动的差旅费"
+        },
+        {
+          "page": 5,
+          "chapter_id": "第七章",
+          "title": "费用管控"
+        },
+        {
+          "page": 5,
+          "chapter_id": "第八章",
+          "title": "检查考核"
+        },
+        {
+          "page": 6,
+          "chapter_id": "第九章",
+          "title": "附  则"
+        }
+      ],
+      "numbered_article_candidates": [
+        {
+          "chapter_id": "第一章",
+          "article_id": "第一条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第二条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第三条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第四条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第二章",
+          "article_id": "第五条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第二章",
+          "article_id": "第六条",
+          "start_page": 1,
+          "end_page_upper_bound": 2
+        },
+        {
+          "chapter_id": "第三章",
+          "article_id": "第七条",
+          "start_page": 2,
+          "end_page_upper_bound": 3
+        },
+        {
+          "chapter_id": "第三章",
+          "article_id": "第八条",
+          "start_page": 3,
+          "end_page_upper_bound": 3
+        },
+        {
+          "chapter_id": "第三章",
+          "article_id": "第九条",
+          "start_page": 3,
+          "end_page_upper_bound": 3
+        },
+        {
+          "chapter_id": "第三章",
+          "article_id": "第十条",
+          "start_page": 3,
+          "end_page_upper_bound": 3
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第十一条",
+          "start_page": 3,
+          "end_page_upper_bound": 3
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第十二条",
+          "start_page": 3,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第十三条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第十四条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第十五条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第十六条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十七条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十八条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十九条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第二十条",
+          "start_page": 4,
+          "end_page_upper_bound": 5
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十一条",
+          "start_page": 5,
+          "end_page_upper_bound": 5
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十二条",
+          "start_page": 5,
+          "end_page_upper_bound": 5
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十三条",
+          "start_page": 5,
+          "end_page_upper_bound": 5
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十四条",
+          "start_page": 5,
+          "end_page_upper_bound": 5
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十五条",
+          "start_page": 5,
+          "end_page_upper_bound": 5
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十六条",
+          "start_page": 5,
+          "end_page_upper_bound": 5
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十七条",
+          "start_page": 5,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第二十八条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第二十九条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第三十条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第九章",
+          "article_id": "第三十一条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第九章",
+          "article_id": "第三十二条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第九章",
+          "article_id": "第三十三条",
+          "start_page": 6,
+          "end_page_upper_bound": 7
+        }
+      ],
+      "page_metrics": [
+        {
+          "page": 1,
+          "characters": 530,
+          "chinese_characters": 479,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 2,
+          "characters": 677,
+          "chinese_characters": 593,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 3,
+          "characters": 694,
+          "chinese_characters": 596,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 4,
+          "characters": 752,
+          "chinese_characters": 638,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 5,
+          "characters": 590,
+          "chinese_characters": 543,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 6,
+          "characters": 495,
+          "chinese_characters": 437,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 7,
+          "characters": 324,
+          "chinese_characters": 215,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        }
+      ],
+      "issues": [
+        {
+          "pages": [
+            2,
+            3
+          ],
+          "type": "TABLE_AND_CROSS_PAGE",
+          "note": "第七条包括交通等级表与跨 2–3 的例外条件；平面文本把交通工具和人员等级展平，不能只根据邻近词组配对。"
+        },
+        {
+          "pages": [
+            3
+          ],
+          "type": "TABLE_HEADER_ORDER",
+          "note": "住宿表左上角斜线表头“城市/级别”在 pypdf 平面文本中被抽到表格和后文之后；无乱码并不意味着正确的表格阅读顺序。"
+        },
+        {
+          "pages": [
+            3,
+            4,
+            7
+          ],
+          "type": "DEPENDENT_ANNEX",
+          "note": "第十二条旺季上浮说明跨 3–4，并引用第 7 页地区/期间附件；判断适用性需要条款及附件一起读取。"
+        },
+        {
+          "pages": [
+            7
+          ],
+          "type": "MERGED_CELL_TABLE",
+          "note": "完整附件是合并单元格表，省份/地区/旺季期间必须按行关联且向下继承合并值；不排除原件，结构化复核前主实验不从这些单元格编题。"
+        },
+        {
+          "pages": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "type": "CROSS_PAGE",
+          "note": "第六条职责跨 1–2，第二十条异地工作条件跨 4–5。推荐保留全文，但混合表格页的数值、城市和职级题均须额外复核。"
+        }
+      ],
+      "phase_a_planned_index_range": [
+        4,
+        6
+      ],
+      "phase_a_numbered_article_candidates": 21,
+      "phase_a_plan_note": "4–6 文字子集从第十三条起计；第 4 页开头是第十二条尾句，不能独立编题。第十九/二十条引用的具体交通、住宿标准与第 7 页附件在范围外，不据子集回答具体完整标准。第二十条跨 4–5。"
+    },
+    {
+      "corpus_id": "C07",
+      "company": "重庆惠程信息科技股份有限公司",
+      "title": "合同管理制度（2024年4月）",
+      "pdf_path": "/Users/a1234/Documents/enterprise-qa/enterprise-qa/docs /语料扩充/首批新增PDF/C07_惠程科技_合同管理制度_20240420.pdf",
+      "sha256": "df40e76f6b08d2138f9b159d6dbe77215f9f3bea60e8bb7d3d71cc156ec69ea5",
+      "registered_hash_matches": true,
+      "pdf_physical_page_count": 20,
+      "registered_page_count_matches": true,
+      "registered_proposed_range_at_audit": [
+        1,
+        20
+      ],
+      "current_runtime_index_range_from_registry": null,
+      "recommended_candidate_index_range": [
+        1,
+        20
+      ],
+      "recommended_selected_page_count": 20,
+      "recommended_range_executed_by_audit": false,
+      "source_split_role_from_registry": "unassigned_pending_split_freeze",
+      "audit_role": "quality_review_only_split_unchanged",
+      "quality_status": "TEXT_PASS_WITH_BOUNDARY_AMBIGUITY",
+      "printed_page_number_note": "抽检正文印刷页码与物理页序一致；第 1 页含第一至第九条，不是纯封面。",
+      "numbered_article_candidate_count": 84,
+      "alternative_major_section_count": null,
+      "fact_usable_count": null,
+      "fact_usable_count_note": "本次只计读取到的结构单元，不逐条完成业务事实标注；不把标题数等同于可用事实数或独立题数。",
+      "known_not_self_contained_article_count": null,
+      "metadata_path": null,
+      "metadata_sha256_at_audit": null,
+      "metadata_page_sequence_correct": null,
+      "metadata_all_pages_equal_ignoring_whitespace": null,
+      "metadata_comparison_available": false,
+      "new_pdf_runtime_parser_check": "NOT_RUN",
+      "selected_nonwhitespace_characters": 11816,
+      "selected_chinese_characters": 10343,
+      "selected_replacement_characters": 0,
+      "selected_private_use_characters": 0,
+      "selected_zero_text_pages": [],
+      "table_risk_pages": [],
+      "cross_page_structure_pairs": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          17,
+          18
+        ]
+      ],
+      "visual_reviewed_physical_pages": [
+        12,
+        13,
+        20
+      ],
+      "chapter_headers": [
+        {
+          "page": 1,
+          "chapter_id": "第一章",
+          "title": "总则"
+        },
+        {
+          "page": 2,
+          "chapter_id": "第二章",
+          "title": "合同分类"
+        },
+        {
+          "page": 3,
+          "chapter_id": "第三章",
+          "title": "合同管理机构和职责划分"
+        },
+        {
+          "page": 7,
+          "chapter_id": "第四章",
+          "title": "合同的谈判与拟定"
+        },
+        {
+          "page": 9,
+          "chapter_id": "第五章",
+          "title": "合同审查"
+        },
+        {
+          "page": 12,
+          "chapter_id": "第六章",
+          "title": "合同审批及签章"
+        },
+        {
+          "page": 13,
+          "chapter_id": "第七章",
+          "title": "重大合同的信息披露"
+        },
+        {
+          "page": 14,
+          "chapter_id": "第八章",
+          "title": "合同归档管理"
+        },
+        {
+          "page": 14,
+          "chapter_id": "第九章",
+          "title": "合同的履行"
+        },
+        {
+          "page": 16,
+          "chapter_id": "第十章",
+          "title": "合同的变更和解除"
+        },
+        {
+          "page": 17,
+          "chapter_id": "第十一章",
+          "title": "合同纠纷的处理"
+        },
+        {
+          "page": 19,
+          "chapter_id": "第十二章",
+          "title": "合同管理的纪律"
+        },
+        {
+          "page": 20,
+          "chapter_id": "第十三章",
+          "title": "附则"
+        }
+      ],
+      "numbered_article_candidates": [
+        {
+          "chapter_id": "第一章",
+          "article_id": "第一条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第二条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第三条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第四条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第五条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第六条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第七条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第八条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第九条",
+          "start_page": 1,
+          "end_page_upper_bound": 2
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第十条",
+          "start_page": 2,
+          "end_page_upper_bound": 2
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第十一条",
+          "start_page": 2,
+          "end_page_upper_bound": 2
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第十二条",
+          "start_page": 2,
+          "end_page_upper_bound": 2
+        },
+        {
+          "chapter_id": "第二章",
+          "article_id": "第十三条",
+          "start_page": 2,
+          "end_page_upper_bound": 3
+        },
+        {
+          "chapter_id": "第二章",
+          "article_id": "第十四条",
+          "start_page": 3,
+          "end_page_upper_bound": 3
+        },
+        {
+          "chapter_id": "第三章",
+          "article_id": "第十五条",
+          "start_page": 3,
+          "end_page_upper_bound": 3
+        },
+        {
+          "chapter_id": "第三章",
+          "article_id": "第十六条",
+          "start_page": 3,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第三章",
+          "article_id": "第十七条",
+          "start_page": 4,
+          "end_page_upper_bound": 5
+        },
+        {
+          "chapter_id": "第三章",
+          "article_id": "第十八条",
+          "start_page": 5,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第三章",
+          "article_id": "第十九条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第三章",
+          "article_id": "第二十条",
+          "start_page": 6,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第二十一条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第二十二条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第二十三条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第二十四条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第二十五条",
+          "start_page": 7,
+          "end_page_upper_bound": 8
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第二十六条",
+          "start_page": 8,
+          "end_page_upper_bound": 8
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第二十七条",
+          "start_page": 8,
+          "end_page_upper_bound": 8
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第二十八条",
+          "start_page": 8,
+          "end_page_upper_bound": 8
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第二十九条",
+          "start_page": 8,
+          "end_page_upper_bound": 9
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第三十条",
+          "start_page": 9,
+          "end_page_upper_bound": 9
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第三十一条",
+          "start_page": 9,
+          "end_page_upper_bound": 9
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第三十二条",
+          "start_page": 9,
+          "end_page_upper_bound": 9
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第三十三条",
+          "start_page": 9,
+          "end_page_upper_bound": 9
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第三十四条",
+          "start_page": 9,
+          "end_page_upper_bound": 9
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第三十五条",
+          "start_page": 9,
+          "end_page_upper_bound": 10
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第三十六条",
+          "start_page": 10,
+          "end_page_upper_bound": 10
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第三十七条",
+          "start_page": 10,
+          "end_page_upper_bound": 11
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第三十八条",
+          "start_page": 11,
+          "end_page_upper_bound": 11
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第三十九条",
+          "start_page": 11,
+          "end_page_upper_bound": 12
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第四十条",
+          "start_page": 12,
+          "end_page_upper_bound": 12
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第四十一条",
+          "start_page": 12,
+          "end_page_upper_bound": 12
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第四十二条",
+          "start_page": 12,
+          "end_page_upper_bound": 12
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第四十三条",
+          "start_page": 12,
+          "end_page_upper_bound": 12
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第四十四条",
+          "start_page": 12,
+          "end_page_upper_bound": 12
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第四十五条",
+          "start_page": 12,
+          "end_page_upper_bound": 13
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第四十六条",
+          "start_page": 13,
+          "end_page_upper_bound": 13
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第四十七条",
+          "start_page": 13,
+          "end_page_upper_bound": 14
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第四十八条",
+          "start_page": 14,
+          "end_page_upper_bound": 14
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第四十九条",
+          "start_page": 14,
+          "end_page_upper_bound": 14
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第五十条",
+          "start_page": 14,
+          "end_page_upper_bound": 14
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第五十一条",
+          "start_page": 14,
+          "end_page_upper_bound": 14
+        },
+        {
+          "chapter_id": "第九章",
+          "article_id": "第五十二条",
+          "start_page": 14,
+          "end_page_upper_bound": 14
+        },
+        {
+          "chapter_id": "第九章",
+          "article_id": "第五十三条",
+          "start_page": 14,
+          "end_page_upper_bound": 15
+        },
+        {
+          "chapter_id": "第九章",
+          "article_id": "第五十四条",
+          "start_page": 15,
+          "end_page_upper_bound": 15
+        },
+        {
+          "chapter_id": "第九章",
+          "article_id": "第五十五条",
+          "start_page": 15,
+          "end_page_upper_bound": 15
+        },
+        {
+          "chapter_id": "第九章",
+          "article_id": "第五十六条",
+          "start_page": 15,
+          "end_page_upper_bound": 16
+        },
+        {
+          "chapter_id": "第九章",
+          "article_id": "第五十七条",
+          "start_page": 16,
+          "end_page_upper_bound": 16
+        },
+        {
+          "chapter_id": "第九章",
+          "article_id": "第五十八条",
+          "start_page": 16,
+          "end_page_upper_bound": 16
+        },
+        {
+          "chapter_id": "第九章",
+          "article_id": "第五十九条",
+          "start_page": 16,
+          "end_page_upper_bound": 16
+        },
+        {
+          "chapter_id": "第九章",
+          "article_id": "第六十条",
+          "start_page": 16,
+          "end_page_upper_bound": 16
+        },
+        {
+          "chapter_id": "第十章",
+          "article_id": "第六十一条",
+          "start_page": 16,
+          "end_page_upper_bound": 16
+        },
+        {
+          "chapter_id": "第十章",
+          "article_id": "第六十二条",
+          "start_page": 16,
+          "end_page_upper_bound": 16
+        },
+        {
+          "chapter_id": "第十章",
+          "article_id": "第六十三条",
+          "start_page": 16,
+          "end_page_upper_bound": 16
+        },
+        {
+          "chapter_id": "第十章",
+          "article_id": "第六十四条",
+          "start_page": 16,
+          "end_page_upper_bound": 16
+        },
+        {
+          "chapter_id": "第十章",
+          "article_id": "第六十五条",
+          "start_page": 16,
+          "end_page_upper_bound": 16
+        },
+        {
+          "chapter_id": "第十章",
+          "article_id": "第六十六条",
+          "start_page": 16,
+          "end_page_upper_bound": 17
+        },
+        {
+          "chapter_id": "第十章",
+          "article_id": "第六十七条",
+          "start_page": 17,
+          "end_page_upper_bound": 17
+        },
+        {
+          "chapter_id": "第十一章",
+          "article_id": "第六十八条",
+          "start_page": 17,
+          "end_page_upper_bound": 17
+        },
+        {
+          "chapter_id": "第十一章",
+          "article_id": "第六十九条",
+          "start_page": 17,
+          "end_page_upper_bound": 17
+        },
+        {
+          "chapter_id": "第十一章",
+          "article_id": "第七十条",
+          "start_page": 17,
+          "end_page_upper_bound": 18
+        },
+        {
+          "chapter_id": "第十一章",
+          "article_id": "第七十一条",
+          "start_page": 18,
+          "end_page_upper_bound": 18
+        },
+        {
+          "chapter_id": "第十一章",
+          "article_id": "第七十二条",
+          "start_page": 18,
+          "end_page_upper_bound": 18
+        },
+        {
+          "chapter_id": "第十一章",
+          "article_id": "第七十三条",
+          "start_page": 18,
+          "end_page_upper_bound": 18
+        },
+        {
+          "chapter_id": "第十一章",
+          "article_id": "第七十四条",
+          "start_page": 18,
+          "end_page_upper_bound": 18
+        },
+        {
+          "chapter_id": "第十一章",
+          "article_id": "第七十五条",
+          "start_page": 18,
+          "end_page_upper_bound": 18
+        },
+        {
+          "chapter_id": "第十一章",
+          "article_id": "第七十六条",
+          "start_page": 18,
+          "end_page_upper_bound": 18
+        },
+        {
+          "chapter_id": "第十一章",
+          "article_id": "第七十七条",
+          "start_page": 18,
+          "end_page_upper_bound": 19
+        },
+        {
+          "chapter_id": "第十一章",
+          "article_id": "第七十八条",
+          "start_page": 19,
+          "end_page_upper_bound": 19
+        },
+        {
+          "chapter_id": "第十二章",
+          "article_id": "第七十九条",
+          "start_page": 19,
+          "end_page_upper_bound": 19
+        },
+        {
+          "chapter_id": "第十二章",
+          "article_id": "第八十条",
+          "start_page": 19,
+          "end_page_upper_bound": 19
+        },
+        {
+          "chapter_id": "第十二章",
+          "article_id": "第八十一条",
+          "start_page": 19,
+          "end_page_upper_bound": 20
+        },
+        {
+          "chapter_id": "第十三章",
+          "article_id": "第八十二条",
+          "start_page": 20,
+          "end_page_upper_bound": 20
+        },
+        {
+          "chapter_id": "第十三章",
+          "article_id": "第八十三条",
+          "start_page": 20,
+          "end_page_upper_bound": 20
+        },
+        {
+          "chapter_id": "第十三章",
+          "article_id": "第八十四条",
+          "start_page": 20,
+          "end_page_upper_bound": 20
+        }
+      ],
+      "page_metrics": [
+        {
+          "page": 1,
+          "characters": 571,
+          "chinese_characters": 515,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 2,
+          "characters": 546,
+          "chinese_characters": 449,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 3,
+          "characters": 651,
+          "chinese_characters": 564,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 4,
+          "characters": 670,
+          "chinese_characters": 580,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 5,
+          "characters": 584,
+          "chinese_characters": 501,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 6,
+          "characters": 574,
+          "chinese_characters": 498,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 7,
+          "characters": 647,
+          "chinese_characters": 579,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 8,
+          "characters": 556,
+          "chinese_characters": 485,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 9,
+          "characters": 654,
+          "chinese_characters": 581,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 10,
+          "characters": 437,
+          "chinese_characters": 343,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 11,
+          "characters": 518,
+          "chinese_characters": 420,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 12,
+          "characters": 704,
+          "chinese_characters": 628,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 13,
+          "characters": 711,
+          "chinese_characters": 639,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 14,
+          "characters": 652,
+          "chinese_characters": 598,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 15,
+          "characters": 657,
+          "chinese_characters": 583,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 16,
+          "characters": 689,
+          "chinese_characters": 627,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 17,
+          "characters": 560,
+          "chinese_characters": 466,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 18,
+          "characters": 649,
+          "chinese_characters": 585,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 19,
+          "characters": 578,
+          "chinese_characters": 516,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 20,
+          "characters": 208,
+          "chinese_characters": 186,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        }
+      ],
+      "issues": [
+        {
+          "pages": [
+            12,
+            13
+          ],
+          "type": "CROSS_PAGE",
+          "note": "第四十五条审批流程跨 12–13，不能只用某页得到完整审批链。"
+        },
+        {
+          "pages": [
+            2,
+            12
+          ],
+          "type": "EXACT_THRESHOLD_AMBIGUITY",
+          "note": "合同分类及一般合同审批使用“以上/以下”描述金额区间；本次未找到对 30/100/1000 万元等精确临界点是否包含本数的统一定义。对恰等于边界的题暂不定唯一答案，不能用模型推测补规则。"
+        },
+        {
+          "pages": [
+            3,
+            4,
+            4,
+            5,
+            5,
+            6,
+            9,
+            10,
+            10,
+            11,
+            11,
+            12,
+            16,
+            17,
+            17,
+            18
+          ],
+          "type": "CROSS_PAGE",
+          "note": "职责清单、审核内容及变更/纠纷材料清单多处跨页。章/条号及续文需保持来源关联。"
+        }
+      ],
+      "phase_a_planned_index_range": [
+        1,
+        20
+      ]
+    },
+    {
+      "corpus_id": "C08",
+      "company": "北京中科三环高技术股份有限公司",
+      "title": "合同管理制度",
+      "pdf_path": "/Users/a1234/Documents/enterprise-qa/enterprise-qa/docs /语料扩充/首批新增PDF/C08_中科三环_合同管理制度_20251111.pdf",
+      "sha256": "20dc514b19adc18291c5e49b8b38565ecf651ee8efe86a6428fec50beb305b2e",
+      "registered_hash_matches": true,
+      "pdf_physical_page_count": 12,
+      "registered_page_count_matches": true,
+      "registered_proposed_range_at_audit": [
+        1,
+        11
+      ],
+      "current_runtime_index_range_from_registry": null,
+      "recommended_candidate_index_range": [
+        1,
+        11
+      ],
+      "recommended_selected_page_count": 11,
+      "recommended_range_executed_by_audit": false,
+      "source_split_role_from_registry": "unassigned_pending_split_freeze",
+      "audit_role": "held_out_company_quality_review_only",
+      "quality_status": "TEXT_PASS_HOLDOUT",
+      "printed_page_number_note": "抽检正文印刷页码与物理页序一致；第 1 页有正文，不是纯封面。",
+      "numbered_article_candidate_count": 49,
+      "alternative_major_section_count": null,
+      "fact_usable_count": null,
+      "fact_usable_count_note": "本次只计读取到的结构单元，不逐条完成业务事实标注；不把标题数等同于可用事实数或独立题数。",
+      "known_not_self_contained_article_count": null,
+      "metadata_path": null,
+      "metadata_sha256_at_audit": null,
+      "metadata_page_sequence_correct": null,
+      "metadata_all_pages_equal_ignoring_whitespace": null,
+      "metadata_comparison_available": false,
+      "new_pdf_runtime_parser_check": "NOT_RUN",
+      "selected_nonwhitespace_characters": 6058,
+      "selected_chinese_characters": 5376,
+      "selected_replacement_characters": 0,
+      "selected_private_use_characters": 0,
+      "selected_zero_text_pages": [],
+      "table_risk_pages": [],
+      "cross_page_structure_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "visual_reviewed_physical_pages": [
+        1,
+        11,
+        12
+      ],
+      "chapter_headers": [
+        {
+          "page": 1,
+          "chapter_id": "第一章",
+          "title": "总 则"
+        },
+        {
+          "page": 2,
+          "chapter_id": "第二章",
+          "title": "合同分类"
+        },
+        {
+          "page": 4,
+          "chapter_id": "第三章",
+          "title": "合同审批流程"
+        },
+        {
+          "page": 4,
+          "chapter_id": "第四章",
+          "title": "合同的起草、审核及签订"
+        },
+        {
+          "page": 6,
+          "chapter_id": "第五章",
+          "title": "合同的履行"
+        },
+        {
+          "page": 7,
+          "chapter_id": "第六章",
+          "title": "合同的变更和解除"
+        },
+        {
+          "page": 8,
+          "chapter_id": "第七章",
+          "title": "合同纠纷处理"
+        },
+        {
+          "page": 9,
+          "chapter_id": "第八章",
+          "title": "合同资料的保管"
+        },
+        {
+          "page": 10,
+          "chapter_id": "第九章",
+          "title": "合同的查阅和调用"
+        },
+        {
+          "page": 10,
+          "chapter_id": "第十章",
+          "title": "合同交接"
+        },
+        {
+          "page": 10,
+          "chapter_id": "第十一章",
+          "title": "奖 惩"
+        },
+        {
+          "page": 11,
+          "chapter_id": "第十二章",
+          "title": "附 则"
+        }
+      ],
+      "numbered_article_candidates": [
+        {
+          "chapter_id": "第一章",
+          "article_id": "第一条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第二条",
+          "start_page": 1,
+          "end_page_upper_bound": 1
+        },
+        {
+          "chapter_id": "第一章",
+          "article_id": "第三条",
+          "start_page": 1,
+          "end_page_upper_bound": 2
+        },
+        {
+          "chapter_id": "第二章",
+          "article_id": "第四条",
+          "start_page": 2,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第三章",
+          "article_id": "第五条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第六条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第七条",
+          "start_page": 4,
+          "end_page_upper_bound": 4
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第八条",
+          "start_page": 4,
+          "end_page_upper_bound": 5
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第九条",
+          "start_page": 5,
+          "end_page_upper_bound": 5
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第十条",
+          "start_page": 5,
+          "end_page_upper_bound": 5
+        },
+        {
+          "chapter_id": "第四章",
+          "article_id": "第十一条",
+          "start_page": 5,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十二条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十三条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十四条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十五条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十六条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十七条",
+          "start_page": 6,
+          "end_page_upper_bound": 6
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十八条",
+          "start_page": 6,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第十九条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第五章",
+          "article_id": "第二十条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十一条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十二条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十三条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十四条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十五条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十六条",
+          "start_page": 7,
+          "end_page_upper_bound": 7
+        },
+        {
+          "chapter_id": "第六章",
+          "article_id": "第二十七条",
+          "start_page": 7,
+          "end_page_upper_bound": 8
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十八条",
+          "start_page": 8,
+          "end_page_upper_bound": 8
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第二十九条",
+          "start_page": 8,
+          "end_page_upper_bound": 8
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十条",
+          "start_page": 8,
+          "end_page_upper_bound": 8
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十一条",
+          "start_page": 8,
+          "end_page_upper_bound": 8
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十二条",
+          "start_page": 8,
+          "end_page_upper_bound": 8
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十三条",
+          "start_page": 8,
+          "end_page_upper_bound": 8
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十四条",
+          "start_page": 8,
+          "end_page_upper_bound": 9
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十五条",
+          "start_page": 9,
+          "end_page_upper_bound": 9
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十六条",
+          "start_page": 9,
+          "end_page_upper_bound": 9
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十七条",
+          "start_page": 9,
+          "end_page_upper_bound": 9
+        },
+        {
+          "chapter_id": "第七章",
+          "article_id": "第三十八条",
+          "start_page": 9,
+          "end_page_upper_bound": 9
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第三十九条",
+          "start_page": 9,
+          "end_page_upper_bound": 9
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第四十条",
+          "start_page": 9,
+          "end_page_upper_bound": 10
+        },
+        {
+          "chapter_id": "第八章",
+          "article_id": "第四十一条",
+          "start_page": 10,
+          "end_page_upper_bound": 10
+        },
+        {
+          "chapter_id": "第九章",
+          "article_id": "第四十二条",
+          "start_page": 10,
+          "end_page_upper_bound": 10
+        },
+        {
+          "chapter_id": "第九章",
+          "article_id": "第四十三条",
+          "start_page": 10,
+          "end_page_upper_bound": 10
+        },
+        {
+          "chapter_id": "第十章",
+          "article_id": "第四十四条",
+          "start_page": 10,
+          "end_page_upper_bound": 10
+        },
+        {
+          "chapter_id": "第十章",
+          "article_id": "第四十五条",
+          "start_page": 10,
+          "end_page_upper_bound": 11
+        },
+        {
+          "chapter_id": "第十一章",
+          "article_id": "第四十六条",
+          "start_page": 11,
+          "end_page_upper_bound": 11
+        },
+        {
+          "chapter_id": "第十二章",
+          "article_id": "第四十七条",
+          "start_page": 11,
+          "end_page_upper_bound": 11
+        },
+        {
+          "chapter_id": "第十二章",
+          "article_id": "第四十八条",
+          "start_page": 11,
+          "end_page_upper_bound": 11
+        },
+        {
+          "chapter_id": "第十二章",
+          "article_id": "第四十九条",
+          "start_page": 11,
+          "end_page_upper_bound": 11
+        }
+      ],
+      "page_metrics": [
+        {
+          "page": 1,
+          "characters": 565,
+          "chinese_characters": 494,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 2,
+          "characters": 497,
+          "chinese_characters": 445,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 3,
+          "characters": 555,
+          "chinese_characters": 487,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 4,
+          "characters": 510,
+          "chinese_characters": 460,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 5,
+          "characters": 569,
+          "chinese_characters": 470,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 6,
+          "characters": 706,
+          "chinese_characters": 646,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 7,
+          "characters": 680,
+          "chinese_characters": 612,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 8,
+          "characters": 621,
+          "chinese_characters": 537,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 9,
+          "characters": 627,
+          "chinese_characters": 560,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 10,
+          "characters": 539,
+          "chinese_characters": 495,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        },
+        {
+          "page": 11,
+          "characters": 189,
+          "chinese_characters": 170,
+          "replacement_characters": 0,
+          "private_use": 0,
+          "metadata_characters": null,
+          "text_equal_ignoring_whitespace": null,
+          "similarity": null
+        }
+      ],
+      "issues": [
+        {
+          "pages": [
+            12
+          ],
+          "type": "EMPTY_FORM",
+          "note": "空白合同审批表仅有字段名，没有已填写的业务事实；正文索引排除，原 PDF 附件保留。"
+        },
+        {
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "type": "CROSS_PAGE",
+          "note": "仅记录跨页结构风险，不提取测试问答或针对本来源的算法规则。C08 按主任务指定作为留出企业，不参与开发题、调参或失败案例驱动的修订。"
+        }
+      ],
+      "phase_a_planned_index_range": [
+        1,
+        11
+      ],
+      "phase_a_plan_note": "拟索引 1–11 后 DRAFT；留出企业知识库停用，不进入开发问答或调参。此为计划而非本审计验收确认。"
+    }
+  ],
+  "phase_a_plan_from_parent": {
+    "execution_confirmed_by_this_audit": false,
+    "notice_date": "2026-10-09",
+    "range_pages_total": 97,
+    "C08_isolated_pages": 11,
+    "other_planned_pages_total": 86,
+    "note": "主任务通知阶段 A 计划，未由只读审计确认实际执行；C04 保留旧回归，C06 暂用纯文字子集，C08 拟 DRAFT 且留出企业知识库停用。"
+  }
+}

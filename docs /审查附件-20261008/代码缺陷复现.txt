@@ -1,0 +1,6 @@
+Invalid citation accepted: true; answer=报销应在999个工作日内办理。[99]
+All-scope history bypass: restricted=false; answer=REVOKED_CONTENT
+History fed into new prompt: [ConversationTurn[question=question, answer=REVOKED_CONTENT]]
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+Global vector retrieval after permission filtering: 0
+Same accessible document queried directly: 1

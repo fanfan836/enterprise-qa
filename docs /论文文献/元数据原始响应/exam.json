@@ -1,0 +1,888 @@
+{
+  "id": "https://openalex.org/W4398795761",
+  "doi": "https://doi.org/10.48550/arxiv.2405.13622",
+  "title": "Automated Evaluation of Retrieval-Augmented Language Models with Task-Specific Exam Generation",
+  "display_name": "Automated Evaluation of Retrieval-Augmented Language Models with Task-Specific Exam Generation",
+  "publication_year": 2024,
+  "publication_date": "2024-05-22",
+  "ids": {
+    "openalex": "https://openalex.org/W4398795761",
+    "doi": "https://doi.org/10.48550/arxiv.2405.13622"
+  },
+  "language": "en",
+  "primary_location": {
+    "id": "pmh:oai:arXiv.org:2405.13622",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/2405.13622",
+    "pdf_url": "https://arxiv.org/pdf/2405.13622",
+    "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv (Cornell University)",
+      "issn_l": "2331-8422",
+      "issn": [
+        "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I205783295",
+      "host_organization_name": "Cornell University",
+      "host_organization_lineage": [
+        "https://openalex.org/I205783295"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+  },
+  "type": "preprint",
+  "indexed_in": [
+    "arxiv",
+    "datacite"
+  ],
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://arxiv.org/pdf/2405.13622",
+    "any_repository_has_fulltext": true
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": "https://openalex.org/A5002667318",
+        "display_name": "Gauthier Guinet",
+        "orcid": "https://orcid.org/0009-0007-9477-1234",
+        "observed_orcids": [
+          "https://orcid.org/0009-0007-9477-1234"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Guinet, Gauthier",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5074877973",
+        "display_name": "Behrooz Omidvar-Tehrani",
+        "orcid": "https://orcid.org/0000-0001-9103-0114",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-9103-0114",
+          "https://orcid.org/0000-0002-9405-3386"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Omidvar-Tehrani, Behrooz",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5000621526",
+        "display_name": "Anoop Deoras",
+        "orcid": "https://orcid.org/0009-0007-4566-8767",
+        "observed_orcids": [
+          "https://orcid.org/0009-0007-4566-8767"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Deoras, Anoop",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "last",
+      "author": {
+        "id": "https://openalex.org/A5005854300",
+        "display_name": "Laurent Callot",
+        "orcid": "https://orcid.org/0000-0002-0756-8120",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-0756-8120"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Callot, Laurent",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 0,
+  "institutions_distinct_count": 0,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": null,
+  "has_fulltext": true,
+  "cited_by_count": 6,
+  "citation_normalized_percentile": null,
+  "cited_by_percentile_year": null,
+  "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+  },
+  "is_retracted": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T10028",
+    "display_name": "Topic Modeling",
+    "score": 0.9199000000953674,
+    "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T10028",
+      "display_name": "Topic Modeling",
+      "score": 0.9199000000953674,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1702",
+        "display_name": "Artificial Intelligence"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10286",
+      "display_name": "Information Retrieval and Search Behavior",
+      "score": 0.0674000009894371,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1710",
+        "display_name": "Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11714",
+      "display_name": "Multimodal Machine Learning Applications",
+      "score": 0.003000000026077032,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1707",
+        "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/retrieval-augmented-generation",
+      "display_name": "retrieval-augmented generation",
+      "score": 0.972000002861023
+    },
+    {
+      "id": "https://openalex.org/keywords/large-language-models",
+      "display_name": "large language models",
+      "score": 0.7940000295639038
+    },
+    {
+      "id": "https://openalex.org/keywords/automated-assessment",
+      "display_name": "automated assessment",
+      "score": 0.6399999856948853
+    },
+    {
+      "id": "https://openalex.org/keywords/multiple-choice-questions",
+      "display_name": "multiple-choice questions",
+      "score": 0.625
+    },
+    {
+      "id": "https://openalex.org/keywords/item-response-theory",
+      "display_name": "item response theory",
+      "score": 0.9800000190734863
+    },
+    {
+      "id": "https://openalex.org/keywords/open-ended-question-answering",
+      "display_name": "open-ended question answering",
+      "score": 0.859000027179718
+    },
+    {
+      "id": "https://openalex.org/keywords/prompting",
+      "display_name": "prompting",
+      "score": 0.33799999952316284
+    },
+    {
+      "id": "https://openalex.org/keywords/fine-tuning",
+      "display_name": "fine-tuning",
+      "score": 0.875
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.7277718186378479
+    },
+    {
+      "id": "https://openalex.org/C204321447",
+      "wikidata": "https://www.wikidata.org/wiki/Q30642",
+      "display_name": "Natural language processing",
+      "level": 1,
+      "score": 0.7006376385688782
+    },
+    {
+      "id": "https://openalex.org/C2780451532",
+      "wikidata": "https://www.wikidata.org/wiki/Q759676",
+      "display_name": "Task (project management)",
+      "level": 2,
+      "score": 0.6807911396026611
+    },
+    {
+      "id": "https://openalex.org/C137293760",
+      "wikidata": "https://www.wikidata.org/wiki/Q3621696",
+      "display_name": "Language model",
+      "level": 2,
+      "score": 0.5645800828933716
+    },
+    {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.548025369644165
+    },
+    {
+      "id": "https://openalex.org/C23123220",
+      "wikidata": "https://www.wikidata.org/wiki/Q816826",
+      "display_name": "Information retrieval",
+      "level": 1,
+      "score": 0.42596524953842163
+    },
+    {
+      "id": "https://openalex.org/C187736073",
+      "wikidata": "https://www.wikidata.org/wiki/Q2920921",
+      "display_name": "Management",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C162324750",
+      "wikidata": "https://www.wikidata.org/wiki/Q8134",
+      "display_name": "Economics",
+      "level": 0,
+      "score": 0.0
+    }
+  ],
+  "mesh": [],
+  "locations_count": 2,
+  "locations": [
+    {
+      "id": "pmh:oai:arXiv.org:2405.13622",
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/abs/2405.13622",
+      "pdf_url": "https://arxiv.org/pdf/2405.13622",
+      "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv (Cornell University)",
+        "issn_l": "2331-8422",
+        "issn": [
+          "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I205783295",
+        "host_organization_name": "Cornell University",
+        "host_organization_lineage": [
+          "https://openalex.org/I205783295"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2405.13622",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.48550/arxiv.2405.13622",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv (Cornell University)",
+        "issn_l": "2331-8422",
+        "issn": [
+          "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I205783295",
+        "host_organization_name": "Cornell University",
+        "host_organization_lineage": [
+          "https://openalex.org/I205783295"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": null,
+      "raw_source_name": null,
+      "raw_type": "Preprint"
+    }
+  ],
+  "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2405.13622",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/2405.13622",
+    "pdf_url": "https://arxiv.org/pdf/2405.13622",
+    "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv (Cornell University)",
+      "issn_l": "2331-8422",
+      "issn": [
+        "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I205783295",
+      "host_organization_name": "Cornell University",
+      "host_organization_lineage": [
+        "https://openalex.org/I205783295"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+  },
+  "sustainable_development_goals": [],
+  "sustainable_development_goals_aurora": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+  },
+  "content_urls": {
+    "pdf": "https://content.openalex.org/works/W4398795761.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W4398795761.grobid-xml"
+  },
+  "referenced_works_count": 0,
+  "referenced_works": [],
+  "related_works": [
+    "https://openalex.org/W2169518243",
+    "https://openalex.org/W3188962172",
+    "https://openalex.org/W4389443772",
+    "https://openalex.org/W2772917594",
+    "https://openalex.org/W4306742369",
+    "https://openalex.org/W2548721895",
+    "https://openalex.org/W4303457083",
+    "https://openalex.org/W2373456246",
+    "https://openalex.org/W3204019825",
+    "https://openalex.org/W3098003361"
+  ],
+  "abstract_inverted_index": {
+    "We": [
+      0,
+      62,
+      106
+    ],
+    "propose": [
+      1
+    ],
+    "a": [
+      2,
+      59,
+      84,
+      103,
+      169
+    ],
+    "new": [
+      3,
+      112
+    ],
+    "method": [
+      4,
+      44
+    ],
+    "to": [
+      5,
+      53,
+      68,
+      87,
+      162
+    ],
+    "measure": [
+      6
+    ],
+    "the": [
+      7,
+      21,
+      35,
+      41,
+      55,
+      70,
+      90,
+      94,
+      156
+    ],
+    "task-specific": [
+      8,
+      79
+    ],
+    "accuracy": [
+      9
+    ],
+    "of": [
+      10,
+      29,
+      37,
+      72
+    ],
+    "Retrieval-Augmented": [
+      11
+    ],
+    "Large": [
+      12
+    ],
+    "Language": [
+      13
+    ],
+    "Models": [
+      14
+    ],
+    "(RAG).": [
+      15
+    ],
+    "Evaluation": [
+      16
+    ],
+    "is": [
+      17,
+      45
+    ],
+    "performed": [
+      18
+    ],
+    "by": [
+      19,
+      92
+    ],
+    "scoring": [
+      20
+    ],
+    "RAG": [
+      22,
+      60,
+      140
+    ],
+    "on": [
+      23,
+      34,
+      78,
+      110,
+      117
+    ],
+    "an": [
+      24,
+      46,
+      73
+    ],
+    "automatically-generated": [
+      25
+    ],
+    "synthetic": [
+      26
+    ],
+    "exam": [
+      27,
+      74,
+      91,
+      95
+    ],
+    "composed": [
+      28
+    ],
+    "multiple": [
+      30
+    ],
+    "choice": [
+      31
+    ],
+    "questions": [
+      32,
+      96
+    ],
+    "based": [
+      33,
+      116
+    ],
+    "corpus": [
+      36
+    ],
+    "documents": [
+      38
+    ],
+    "associated": [
+      39
+    ],
+    "with": [
+      40
+    ],
+    "task.": [
+      42
+    ],
+    "Our": [
+      43
+    ],
+    "automated,": [
+      47
+    ],
+    "cost-efficient,": [
+      48
+    ],
+    "interpretable,": [
+      49
+    ],
+    "and": [
+      50,
+      75,
+      126,
+      147
+    ],
+    "robust": [
+      51
+    ],
+    "strategy": [
+      52
+    ],
+    "select": [
+      54
+    ],
+    "optimal": [
+      56
+    ],
+    "components": [
+      57
+    ],
+    "for": [
+      58
+    ],
+    "system.": [
+      61
+    ],
+    "leverage": [
+      63
+    ],
+    "Item": [
+      64
+    ],
+    "Response": [
+      65
+    ],
+    "Theory": [
+      66
+    ],
+    "(IRT)": [
+      67
+    ],
+    "estimate": [
+      69
+    ],
+    "quality": [
+      71
+    ],
+    "its": [
+      76
+    ],
+    "informativeness": [
+      77
+    ],
+    "accuracy.": [
+      80
+    ],
+    "IRT": [
+      81
+    ],
+    "also": [
+      82
+    ],
+    "provides": [
+      83
+    ],
+    "natural": [
+      85
+    ],
+    "way": [
+      86
+    ],
+    "iteratively": [
+      88
+    ],
+    "improve": [
+      89
+    ],
+    "eliminating": [
+      93
+    ],
+    "that": [
+      97,
+      154
+    ],
+    "are": [
+      98
+    ],
+    "not": [
+      99
+    ],
+    "sufficiently": [
+      100
+    ],
+    "informative": [
+      101
+    ],
+    "about": [
+      102
+    ],
+    "model's": [
+      104
+    ],
+    "ability.": [
+      105
+    ],
+    "demonstrate": [
+      107
+    ],
+    "our": [
+      108,
+      131,
+      151
+    ],
+    "approach": [
+      109
+    ],
+    "four": [
+      111
+    ],
+    "open-ended": [
+      113
+    ],
+    "Question-Answering": [
+      114
+    ],
+    "tasks": [
+      115
+    ],
+    "Arxiv": [
+      118
+    ],
+    "abstracts,": [
+      119
+    ],
+    "StackExchange": [
+      120
+    ],
+    "questions,": [
+      121
+    ],
+    "AWS": [
+      122
+    ],
+    "DevOps": [
+      123
+    ],
+    "troubleshooting": [
+      124
+    ],
+    "guides,": [
+      125
+    ],
+    "SEC": [
+      127
+    ],
+    "filings.": [
+      128
+    ],
+    "In": [
+      129
+    ],
+    "addition,": [
+      130
+    ],
+    "experiments": [
+      132
+    ],
+    "reveal": [
+      133
+    ],
+    "more": [
+      134
+    ],
+    "general": [
+      135
+    ],
+    "insights": [
+      136
+    ],
+    "into": [
+      137
+    ],
+    "factors": [
+      138
+    ],
+    "impacting": [
+      139
+    ],
+    "performance": [
+      141,
+      164
+    ],
+    "like": [
+      142
+    ],
+    "size,": [
+      143
+    ],
+    "retrieval": [
+      144,
+      158
+    ],
+    "mechanism,": [
+      145
+    ],
+    "prompting": [
+      146
+    ],
+    "fine-tuning.": [
+      148
+    ],
+    "Most": [
+      149
+    ],
+    "notably,": [
+      150
+    ],
+    "findings": [
+      152
+    ],
+    "show": [
+      153
+    ],
+    "choosing": [
+      155
+    ],
+    "right": [
+      157
+    ],
+    "algorithms": [
+      159
+    ],
+    "often": [
+      160
+    ],
+    "leads": [
+      161
+    ],
+    "bigger": [
+      163
+    ],
+    "gains": [
+      165
+    ],
+    "than": [
+      166
+    ],
+    "simply": [
+      167
+    ],
+    "using": [
+      168
+    ],
+    "larger": [
+      170
+    ],
+    "language": [
+      171
+    ],
+    "model.": [
+      172
+    ]
+  },
+  "counts_by_year": [
+    {
+      "year": 2025,
+      "cited_by_count": 3
+    },
+    {
+      "year": 2024,
+      "cited_by_count": 3
+    }
+  ],
+  "updated_date": "2026-09-27T08:07:27.782135",
+  "created_date": "2025-10-10T00:00:00"
+}

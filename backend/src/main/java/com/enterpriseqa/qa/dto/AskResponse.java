@@ -25,8 +25,27 @@ public record AskResponse(
         int contextTurnCount,
         /** 持久化会话标识；未落库时为 null */
         String sessionId,
-        String messageId
+        String messageId,
+        /** 回答及其多轮上下文依赖的文档；null 表示旧记录来源不完整 */
+        List<String> sourceDocumentIds
 ) {
+    public AskResponse(String documentId, String question, String answer, boolean grounded,
+            String status, String chatModel, String embeddingModel, Integer indexStartPage,
+            Integer indexEndPage, int candidateCount, int citedCount, long retrievalMs,
+            long generationMs, long totalMs, List<Evidence> candidates, List<Evidence> evidences,
+            int contextTurnCount, String sessionId, String messageId) {
+        this(documentId, question, answer, grounded, status, chatModel, embeddingModel,
+                indexStartPage, indexEndPage, candidateCount, citedCount, retrievalMs,
+                generationMs, totalMs, candidates, evidences, contextTurnCount, sessionId, messageId, null);
+    }
+
+    public AskResponse withSourceDocumentIds(List<String> sources) {
+        return new AskResponse(documentId, question, answer, grounded, status, chatModel, embeddingModel,
+                indexStartPage, indexEndPage, candidateCount, citedCount, retrievalMs,
+                generationMs, totalMs, candidates, evidences, contextTurnCount, sessionId, messageId,
+                List.copyOf(sources));
+    }
+
     public record Evidence(
             int citation,
             String chunkId,
@@ -35,7 +54,12 @@ public record AskResponse(
             String originalFilename,
             String title,
             String text,
-            double distance
+            double distance,
+            String documentId
     ) {
+        public Evidence(int citation, String chunkId, int chunkIndex, int pageNumber,
+                String originalFilename, String title, String text, double distance) {
+            this(citation, chunkId, chunkIndex, pageNumber, originalFilename, title, text, distance, null);
+        }
     }
 }

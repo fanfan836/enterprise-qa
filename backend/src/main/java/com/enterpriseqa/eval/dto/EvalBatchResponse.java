@@ -19,6 +19,9 @@ public record EvalBatchResponse(
         double avgRetrievalMs,
         double avgGenerationMs,
         double avgTotalMs,
-        List<EvalCaseResult> results
+        List<EvalCaseResult> results,
+        int topK,
+        String split,
+        Double avgEvidencePageCoverage
 ) {
 }

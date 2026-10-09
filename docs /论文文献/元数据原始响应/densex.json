@@ -1,0 +1,1015 @@
+{
+  "id": "https://openalex.org/W4404783040",
+  "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.845",
+  "title": "Dense X Retrieval: What Retrieval Granularity Should We Use?",
+  "display_name": "Dense X Retrieval: What Retrieval Granularity Should We Use?",
+  "publication_year": 2024,
+  "publication_date": "2024-01-01",
+  "ids": {
+    "openalex": "https://openalex.org/W4404783040",
+    "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.845"
+  },
+  "language": "en",
+  "primary_location": {
+    "id": "doi:10.18653/v1/2024.emnlp-main.845",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.18653/v1/2024.emnlp-main.845",
+    "pdf_url": "https://aclanthology.org/2024.emnlp-main.845.pdf",
+    "source": {
+      "id": "https://openalex.org/S4363608991",
+      "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+    "raw_type": "proceedings-article"
+  },
+  "type": "conference-paper",
+  "indexed_in": [
+    "crossref"
+  ],
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://aclanthology.org/2024.emnlp-main.845.pdf",
+    "any_repository_has_fulltext": false
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": "https://openalex.org/A5004108186",
+        "display_name": "Tong Chen",
+        "orcid": "https://orcid.org/0000-0003-0056-9857",
+        "observed_orcids": [
+          "https://orcid.org/0000-0003-0056-9857"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I201448701",
+          "display_name": "University of Washington",
+          "ror": "https://ror.org/00cvxb145",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I201448701"
+          ]
+        },
+        {
+          "id": "https://openalex.org/I74973139",
+          "display_name": "Carnegie Mellon University",
+          "ror": "https://ror.org/05x2bcf33",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I74973139"
+          ]
+        },
+        {
+          "id": "https://openalex.org/I79576946",
+          "display_name": "University of Pennsylvania",
+          "ror": "https://ror.org/00b30xv10",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I79576946"
+          ]
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Tong Chen",
+      "raw_affiliation_strings": [
+        "University of Washington ♢ Tencent AI Lab ♡ University of Pennsylvania ♠ Carnegie Mellon University"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "University of Washington ♢ Tencent AI Lab ♡ University of Pennsylvania ♠ Carnegie Mellon University",
+          "institution_ids": [
+            "https://openalex.org/I201448701",
+            "https://openalex.org/I74973139",
+            "https://openalex.org/I79576946"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5058046389",
+        "display_name": "Hongwei Wang",
+        "orcid": "https://orcid.org/0000-0002-8598-2343",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-8598-2343",
+          "https://orcid.org/0009-0001-6845-9294"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I201448701",
+          "display_name": "University of Washington",
+          "ror": "https://ror.org/00cvxb145",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I201448701"
+          ]
+        },
+        {
+          "id": "https://openalex.org/I74973139",
+          "display_name": "Carnegie Mellon University",
+          "ror": "https://ror.org/05x2bcf33",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I74973139"
+          ]
+        },
+        {
+          "id": "https://openalex.org/I79576946",
+          "display_name": "University of Pennsylvania",
+          "ror": "https://ror.org/00b30xv10",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I79576946"
+          ]
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Hongwei Wang",
+      "raw_affiliation_strings": [
+        "University of Washington ♢ Tencent AI Lab ♡ University of Pennsylvania ♠ Carnegie Mellon University"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "University of Washington ♢ Tencent AI Lab ♡ University of Pennsylvania ♠ Carnegie Mellon University",
+          "institution_ids": [
+            "https://openalex.org/I201448701",
+            "https://openalex.org/I74973139",
+            "https://openalex.org/I79576946"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5101823158",
+        "display_name": "Sihao Chen",
+        "orcid": "https://orcid.org/0000-0001-6401-9366",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-6401-9366",
+          "https://orcid.org/0000-0001-8416-4261"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Sihao Chen",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5114860703",
+        "display_name": "Wenhao Yu",
+        "orcid": "https://orcid.org/0000-0002-9671-8652",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-9671-8652"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Wenhao Yu",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5038055180",
+        "display_name": "Kaixin Ma",
+        "orcid": "https://orcid.org/0000-0001-7414-5673",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-7414-5673"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Kaixin Ma",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5103238250",
+        "display_name": "Xinran Zhao",
+        "orcid": "https://orcid.org/0009-0005-1774-0130",
+        "observed_orcids": [
+          "https://orcid.org/0009-0005-1774-0130",
+          "https://orcid.org/0000-0002-6977-6822"
+        ]
+      },
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "raw_author_name": "Xinran Zhao",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": null,
+        "display_name": "Hongming Zhang",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I201448701",
+          "display_name": "University of Washington",
+          "ror": "https://ror.org/00cvxb145",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I201448701"
+          ]
+        },
+        {
+          "id": "https://openalex.org/I74973139",
+          "display_name": "Carnegie Mellon University",
+          "ror": "https://ror.org/05x2bcf33",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I74973139"
+          ]
+        },
+        {
+          "id": "https://openalex.org/I79576946",
+          "display_name": "University of Pennsylvania",
+          "ror": "https://ror.org/00b30xv10",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I79576946"
+          ]
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Hongming Zhang",
+      "raw_affiliation_strings": [
+        "University of Washington ♢ Tencent AI Lab ♡ University of Pennsylvania ♠ Carnegie Mellon University"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "University of Washington ♢ Tencent AI Lab ♡ University of Pennsylvania ♠ Carnegie Mellon University",
+          "institution_ids": [
+            "https://openalex.org/I201448701",
+            "https://openalex.org/I74973139",
+            "https://openalex.org/I79576946"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "last",
+      "author": {
+        "id": "https://openalex.org/A5034476404",
+        "display_name": "Dong Yu",
+        "orcid": "https://orcid.org/0000-0003-0520-6844",
+        "observed_orcids": [
+          "https://orcid.org/0000-0003-0520-6844"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I201448701",
+          "display_name": "University of Washington",
+          "ror": "https://ror.org/00cvxb145",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I201448701"
+          ]
+        },
+        {
+          "id": "https://openalex.org/I74973139",
+          "display_name": "Carnegie Mellon University",
+          "ror": "https://ror.org/05x2bcf33",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I74973139"
+          ]
+        },
+        {
+          "id": "https://openalex.org/I79576946",
+          "display_name": "University of Pennsylvania",
+          "ror": "https://ror.org/00b30xv10",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I79576946"
+          ]
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Dong Yu",
+      "raw_affiliation_strings": [
+        "University of Washington ♢ Tencent AI Lab ♡ University of Pennsylvania ♠ Carnegie Mellon University"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "University of Washington ♢ Tencent AI Lab ♡ University of Pennsylvania ♠ Carnegie Mellon University",
+          "institution_ids": [
+            "https://openalex.org/I201448701",
+            "https://openalex.org/I74973139",
+            "https://openalex.org/I79576946"
+          ]
+        }
+      ]
+    }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 3,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 21.4593,
+  "has_fulltext": true,
+  "cited_by_count": 67,
+  "citation_normalized_percentile": {
+    "value": 0.99720203,
+    "is_in_top_1_percent": true,
+    "is_in_top_10_percent": true
+  },
+  "cited_by_percentile_year": {
+    "min": 89,
+    "max": 100
+  },
+  "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "15159",
+    "last_page": "15177"
+  },
+  "is_retracted": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T10028",
+    "display_name": "Topic Modeling",
+    "score": 0.6439999938011169,
+    "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T10028",
+      "display_name": "Topic Modeling",
+      "score": 0.6439999938011169,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1702",
+        "display_name": "Artificial Intelligence"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10286",
+      "display_name": "Information Retrieval and Search Behavior",
+      "score": 0.3463999927043915,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1710",
+        "display_name": "Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11714",
+      "display_name": "Multimodal Machine Learning Applications",
+      "score": 0.0019000000320374966,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1707",
+        "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/dense-retrieval",
+      "display_name": "dense retrieval",
+      "score": 0.9890000224113464
+    },
+    {
+      "id": "https://openalex.org/keywords/propositions",
+      "display_name": "propositions",
+      "score": 0.828000009059906
+    },
+    {
+      "id": "https://openalex.org/keywords/document-indexing",
+      "display_name": "document indexing",
+      "score": 0.5630000233650208
+    },
+    {
+      "id": "https://openalex.org/keywords/retrieval-augmented-generation",
+      "display_name": "retrieval-augmented generation",
+      "score": 0.8579999804496765
+    },
+    {
+      "id": "https://openalex.org/keywords/prompt-construction",
+      "display_name": "prompt construction",
+      "score": 0.621999979019165
+    },
+    {
+      "id": "https://openalex.org/keywords/question-answering",
+      "display_name": "question answering",
+      "score": 0.6949999928474426
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C177774035",
+      "wikidata": "https://www.wikidata.org/wiki/Q1246948",
+      "display_name": "Granularity",
+      "level": 2,
+      "score": 0.8408985733985901
+    },
+    {
+      "id": "https://openalex.org/C23123220",
+      "wikidata": "https://www.wikidata.org/wiki/Q816826",
+      "display_name": "Information retrieval",
+      "level": 1,
+      "score": 0.7094044089317322
+    },
+    {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.6879985928535461
+    },
+    {
+      "id": "https://openalex.org/C199360897",
+      "wikidata": "https://www.wikidata.org/wiki/Q9143",
+      "display_name": "Programming language",
+      "level": 1,
+      "score": 0.055886298418045044
+    }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+    {
+      "id": "doi:10.18653/v1/2024.emnlp-main.845",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.18653/v1/2024.emnlp-main.845",
+      "pdf_url": "https://aclanthology.org/2024.emnlp-main.845.pdf",
+      "source": {
+        "id": "https://openalex.org/S4363608991",
+        "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": null,
+        "host_organization_name": null,
+        "host_organization_lineage": [],
+        "host_organization_lineage_names": [],
+        "type": "conference"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+      "raw_type": "proceedings-article"
+    }
+  ],
+  "best_oa_location": {
+    "id": "doi:10.18653/v1/2024.emnlp-main.845",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.18653/v1/2024.emnlp-main.845",
+    "pdf_url": "https://aclanthology.org/2024.emnlp-main.845.pdf",
+    "source": {
+      "id": "https://openalex.org/S4363608991",
+      "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+    "raw_type": "proceedings-article"
+  },
+  "sustainable_development_goals": [],
+  "sustainable_development_goals_aurora": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [
+    {
+      "id": "https://openalex.org/F4320337345",
+      "display_name": "Office of Naval Research",
+      "ror": "https://ror.org/00rk2pe57"
+    }
+  ],
+  "has_content": {
+    "pdf": true,
+    "grobid_xml": true
+  },
+  "content_urls": {
+    "pdf": "https://content.openalex.org/works/W4404783040.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W4404783040.grobid-xml"
+  },
+  "referenced_works_count": 0,
+  "referenced_works": [],
+  "related_works": [
+    "https://openalex.org/W4391375266",
+    "https://openalex.org/W2899084033",
+    "https://openalex.org/W2748952813",
+    "https://openalex.org/W2931688134",
+    "https://openalex.org/W2377919138",
+    "https://openalex.org/W2378857091",
+    "https://openalex.org/W103652678",
+    "https://openalex.org/W4226090359",
+    "https://openalex.org/W2059697060",
+    "https://openalex.org/W936373746"
+  ],
+  "abstract_inverted_index": {
+    "Dense": [
+      0
+    ],
+    "retrieval": [
+      1,
+      26,
+      37,
+      52,
+      61,
+      78,
+      111,
+      130
+    ],
+    "has": [
+      2
+    ],
+    "become": [
+      3
+    ],
+    "a": [
+      4,
+      20,
+      25,
+      76,
+      93,
+      99,
+      117,
+      150
+    ],
+    "prominent": [
+      5
+    ],
+    "method": [
+      6
+    ],
+    "to": [
+      7
+    ],
+    "obtain": [
+      8
+    ],
+    "relevant": [
+      9
+    ],
+    "context": [
+      10
+    ],
+    "or": [
+      11,
+      47,
+      72
+    ],
+    "world": [
+      12
+    ],
+    "knowledge": [
+      13
+    ],
+    "in": [
+      14,
+      39,
+      98,
+      129
+    ],
+    "open-domain": [
+      15
+    ],
+    "NLP": [
+      16
+    ],
+    "tasks.When": [
+      17
+    ],
+    "we": [
+      18,
+      74
+    ],
+    "use": [
+      19
+    ],
+    "learned": [
+      21
+    ],
+    "dense": [
+      22,
+      82
+    ],
+    "retriever": [
+      23
+    ],
+    "on": [
+      24
+    ],
+    "corpus": [
+      27,
+      42,
+      118
+    ],
+    "at": [
+      28
+    ],
+    "inference": [
+      29
+    ],
+    "time,": [
+      30
+    ],
+    "an": [
+      31,
+      106
+    ],
+    "often-overlooked": [
+      32
+    ],
+    "design": [
+      33
+    ],
+    "choice": [
+      34,
+      54
+    ],
+    "is": [
+      35,
+      43
+    ],
+    "the": [
+      36,
+      41,
+      51,
+      57,
+      66,
+      143
+    ],
+    "unit": [
+      38,
+      53
+    ],
+    "which": [
+      40
+    ],
+    "indexed,": [
+      44
+    ],
+    "e.g.document,": [
+      45
+    ],
+    "passage,": [
+      46
+    ],
+    "sentence.We": [
+      48
+    ],
+    "discover": [
+      49
+    ],
+    "that": [
+      50,
+      115
+    ],
+    "significantly": [
+      55,
+      125
+    ],
+    "impacts": [
+      56
+    ],
+    "performance": [
+      58,
+      144
+    ],
+    "of": [
+      59,
+      69,
+      109,
+      145
+    ],
+    "both": [
+      60
+    ],
+    "and": [
+      62,
+      96
+    ],
+    "downstream": [
+      63,
+      146
+    ],
+    "tasks.Distinct": [
+      64
+    ],
+    "from": [
+      65
+    ],
+    "typical": [
+      67
+    ],
+    "approach": [
+      68
+    ],
+    "using": [
+      70
+    ],
+    "passages": [
+      71
+    ],
+    "sentences,": [
+      73
+    ],
+    "introduce": [
+      75
+    ],
+    "novel": [
+      77
+    ],
+    "unit,": [
+      79
+    ],
+    "proposition,": [
+      80
+    ],
+    "for": [
+      81,
+      138
+    ],
+    "retrieval.Propositions": [
+      83
+    ],
+    "are": [
+      84
+    ],
+    "defined": [
+      85
+    ],
+    "as": [
+      86,
+      123
+    ],
+    "atomic": [
+      87
+    ],
+    "expressions": [
+      88
+    ],
+    "within": [
+      89
+    ],
+    "text,": [
+      90
+    ],
+    "each": [
+      91
+    ],
+    "encapsulating": [
+      92
+    ],
+    "distinct": [
+      94
+    ],
+    "factoid": [
+      95
+    ],
+    "presented": [
+      97
+    ],
+    "concise,": [
+      100
+    ],
+    "self-contained": [
+      101
+    ],
+    "natural": [
+      102
+    ],
+    "language": [
+      103,
+      140
+    ],
+    "format.We": [
+      104
+    ],
+    "conduct": [
+      105
+    ],
+    "empirical": [
+      107
+    ],
+    "comparison": [
+      108
+    ],
+    "different": [
+      110
+    ],
+    "granularity.Our": [
+      112
+    ],
+    "experiments": [
+      113
+    ],
+    "reveal": [
+      114
+    ],
+    "indexing": [
+      116
+    ],
+    "by": [
+      119
+    ],
+    "fine-grained": [
+      120,
+      135
+    ],
+    "units": [
+      121,
+      128,
+      137
+    ],
+    "such": [
+      122
+    ],
+    "propositions": [
+      124
+    ],
+    "outperforms": [
+      126
+    ],
+    "passage-level": [
+      127
+    ],
+    "tasks.Moreover,": [
+      131
+    ],
+    "constructing": [
+      132
+    ],
+    "prompts": [
+      133
+    ],
+    "with": [
+      134
+    ],
+    "retrieved": [
+      136
+    ],
+    "retrievalaugmented": [
+      139
+    ],
+    "models": [
+      141
+    ],
+    "improves": [
+      142
+    ],
+    "QA": [
+      147
+    ],
+    "tasks": [
+      148
+    ],
+    "given": [
+      149
+    ],
+    "specific": [
+      151
+    ],
+    "computation": [
+      152
+    ],
+    "budget.": [
+      153
+    ]
+  },
+  "counts_by_year": [
+    {
+      "year": 2026,
+      "cited_by_count": 26
+    },
+    {
+      "year": 2025,
+      "cited_by_count": 40
+    },
+    {
+      "year": 2024,
+      "cited_by_count": 1
+    }
+  ],
+  "updated_date": "2026-10-05T09:50:58.205359",
+  "created_date": "2025-10-10T00:00:00"
+}

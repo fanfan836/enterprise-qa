@@ -1,0 +1,48 @@
+{
+  "created_at": "2026-10-09T02:21:16.002086+08:00",
+  "backup_path": "/Users/a1234/.codex/backups/enterprise-qa/20261009_022115",
+  "database_dump_bytes": 337281,
+  "database_dump_sha256": "e0a0cabac9f160e35b3da0c76c7bb28df7bd2c9a68f17eeb42bde3fedfbf7c30",
+  "metadata": [
+    {
+      "id": "23e93a40-ceff-4352-b42c-0af8fa9bd3ea",
+      "fileHash": "8547568277ccdd558767dc5c71e98cd86a9bc191ec07a58a606d794cfd29ac8f",
+      "knowledgeBaseId": "e75e9bf5-fe44-41ec-a287-b8705a7fffa6",
+      "indexStartPage": 14,
+      "indexEndPage": 18,
+      "indexVersionKey": "8aaa48f4329dc81299a6cd16e439b5dc6ebb46efd6ad71e003caa238d144c16f",
+      "chunkCount": 9,
+      "publishStatus": "PUBLISHED"
+    },
+    {
+      "id": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+      "fileHash": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+      "knowledgeBaseId": "e022248f-44cf-4be5-bf4a-6ec6526821e3",
+      "indexStartPage": 68,
+      "indexEndPage": 75,
+      "indexVersionKey": "629eff5322edf2bf400322eb9ae04a30800e00e1de812b4830d9139a1734eccb",
+      "chunkCount": 15,
+      "publishStatus": "PUBLISHED"
+    },
+    {
+      "id": "7f0b8389-13ff-4475-b536-905538fc5c41",
+      "fileHash": "34e358f9a3e562c1267abb4fe83ac9b7ae87bdc05ed0a71db68c8ff70877d3ce",
+      "knowledgeBaseId": "default-kb",
+      "indexStartPage": 30,
+      "indexEndPage": 33,
+      "indexVersionKey": "adbbf34c52f5350ffda435166b9ec369ae9f89079a8428d713eddb7651e0ad62",
+      "chunkCount": 7,
+      "publishStatus": "PUBLISHED"
+    },
+    {
+      "id": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+      "fileHash": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+      "knowledgeBaseId": "e022248f-44cf-4be5-bf4a-6ec6526821e3",
+      "indexStartPage": 1,
+      "indexEndPage": 9,
+      "indexVersionKey": "8b7f78bbb854eee627f1fe14641f80ff89943c6273d13c9ca68bc9d6cc8fe5f9",
+      "chunkCount": 16,
+      "publishStatus": "PUBLISHED"
+    }
+  ]
+}
