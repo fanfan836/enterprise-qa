@@ -1,0 +1,35 @@
+{
+  "documents": [
+    {
+      "corpus_id": "XH-ATT",
+      "chunkCount": 39,
+      "mode": "fixed",
+      "baseline_version_matches": true
+    },
+    {
+      "corpus_id": "XH-HR",
+      "chunkCount": 21,
+      "mode": "fixed",
+      "baseline_version_matches": true
+    },
+    {
+      "corpus_id": "XH-PAY",
+      "chunkCount": 23,
+      "mode": "fixed",
+      "baseline_version_matches": true
+    },
+    {
+      "corpus_id": "XH-TRAVEL",
+      "chunkCount": 10,
+      "mode": "fixed",
+      "baseline_version_matches": true
+    }
+  ],
+  "employee_scope": {
+    "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "accessible_to_employee": false,
+    "accessible_kbs": [
+      "e022248f-44cf-4be5-bf4a-6ec6526821e3"
+    ]
+  }
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "id": "XH-DEV-01",
+    "question": "员工请假包含哪些步骤？",
+    "same_candidate_text_and_order": true,
+    "stages": [
+      {
+        "stage": "审批条件对照开发结果_v0",
+        "answer": "员工请假包含申请、审批、登记、销假四个步骤。具体步骤包括：1. 本人事先提出书面申请（如填写《职工请假条》或出示相关证明）；2. 按管理权限和请假种类进行审批（高管、中层、一般职工不同审批流程）；3. 登记备案（部分请假类型需人力资源部门审批备案）；4. 按规定时间销假。不同请假类型（事假、病假等）有特定要求，如病假需医院证明，事假需正当理由且超过三天需人力资源部门审批。[1]",
+        "status": "ANSWERED",
+        "session_id": "841b72b8-1081-42c1-9188-b6630ec86348",
+        "message_id": "61235718-0a98-4210-ba80-4309837d6722"
+      },
+      {
+        "stage": "审批条件提示开发结果_v1",
+        "answer": "员工请假包含申请、审批、登记、销假四个步骤。具体步骤包括：1. 职工须事先提出书面申请（如填写《职工请假条》或出示相关证明）；2. 按管理权限和请假种类进行审批（高管、中层、一般职工不同审批流程）；3. 完成登记手续；4. 按规定时间销假。不同请假类型（事假、病假等）有特定要求，如事假需本人亲自办理、提供正当理由等。[1]",
+        "status": "ANSWERED",
+        "session_id": "74d33634-e691-44a2-8fd9-ea76cdb7095f",
+        "message_id": "2ed41bf4-7f04-42a3-b038-c9aaf6e3220f"
+      },
+      {
+        "stage": "审批界限核验开发结果_v2",
+        "answer": "员工请假包含申请、审批、登记、销假四个步骤。具体步骤包括：1. 职工须事先提出书面申请（如填写《职工请假条》或出示相关证明）；2. 按管理权限和请假种类进行审批（高管、中层、一般职工不同层级的审批流程）；3. 完成登记手续；4. 按规定时间销假。不同请假类型（事假、病假等）有特定要求，如事假需有正当理由且超过三天需人力资源部门审批。[1]",
+        "status": "ANSWERED",
+        "session_id": "a2990a63-6339-4da4-b459-5641c8f94af8",
+        "message_id": "756d7d42-b69b-4848-a6de-d8a2b227a81e"
+      },
+      {
+        "stage": "审批原句个案开发结果_v3",
+        "answer": "员工请假包含申请、审批、登记、销假四个步骤。具体流程：1. 职工须本人事先提出书面申请（如填写《职工请假条》或出示相关证明）；2. 按管理权限和请假种类进行审批（高管、中层、一般职工不同层级审批要求）；3. 完成审批后登记；4. 休假结束后需销假。特殊情形（如病假、婚假等）需额外提供证明材料。[1]",
+        "status": "ANSWERED",
+        "session_id": "bf9e942f-0ade-4e5c-8f92-50d318819d12",
+        "message_id": "fcf1decc-22a3-492e-b3d3-7102cd0e9942"
+      }
+    ]
+  },
+  {
+    "id": "XH-DEV-02",
+    "question": "一般职工请事假4天，需要哪些审批？",
+    "same_candidate_text_and_order": true,
+    "stages": [
+      {
+        "stage": "审批条件对照开发结果_v0",
+        "answer": "一般职工请事假4天，需本人亲自办理请假手续，经班组、车间（部、室）行政主管领导批准；超过3天的，还需经人力资源管理部门审批备案。[1]",
+        "status": "ANSWERED",
+        "session_id": "3c401f2b-1f00-45f8-8e56-93c69f43b57a",
+        "message_id": "894f23b9-2433-4323-aee9-023ae57dbad1"
+      },
+      {
+        "stage": "审批条件提示开发结果_v1",
+        "answer": "一般职工请事假4天，需本人亲自办理请假手续，经班组、车间（部、室）行政主管领导批准；超过3天的，还须经人力资源管理部门审批备案。[1]",
+        "status": "ANSWERED",
+        "session_id": "2a47d663-f767-411e-b075-76a00349c0ed",
+        "message_id": "5c443546-de45-4291-867c-57a90df60b17"
+      },
+      {
+        "stage": "审批界限核验开发结果_v2",
+        "answer": "一般职工请事假4天，需本人亲自办理请假手续，经班组、车间（部、室）行政主管领导批准；超过3天的，还须经人力资源管理部门审批备案。[1]",
+        "status": "ANSWERED",
+        "session_id": "2af0d34a-4ff8-4a53-80ac-233c9bf96142",
+        "message_id": "6c884b30-aa8a-4e25-a6db-7c947510a9bf"
+      },
+      {
+        "stage": "审批原句个案开发结果_v3",
+        "answer": "一般职工请事假4天，需本人亲自办理请假手续，经班组、车间（部、室）行政主管领导批准；超过3天的，还须经人力资源管理部门审批备案。[1]",
+        "status": "ANSWERED",
+        "session_id": "0cc7be5c-27bf-47bc-8fae-f7cdbb2094f5",
+        "message_id": "d664282e-635c-487c-8210-bbc6ac375c75"
+      }
+    ]
+  },
+  {
+    "id": "XH-DEV-03",
+    "question": "休假结束回来后什么时候销假？",
+    "same_candidate_text_and_order": true,
+    "stages": [
+      {
+        "stage": "审批条件对照开发结果_v0",
+        "answer": "休假结束回来后应在半天内向考勤员和单位领导销假。[1]",
+        "status": "ANSWERED",
+        "session_id": "96936e14-9b86-46ac-b8b6-ab2362d78191",
+        "message_id": "9f34d421-93b2-4dc8-8efd-1d5fba30bd55"
+      },
+      {
+        "stage": "审批条件提示开发结果_v1",
+        "answer": "休假结束回来后应在半天内向考勤员和单位领导销假。[1]",
+        "status": "ANSWERED",
+        "session_id": "716d6b65-789d-4260-9597-f27fa12e0d55",
+        "message_id": "34860449-c4bc-4044-ab78-5205367b215d"
+      },
+      {
+        "stage": "审批界限核验开发结果_v2",
+        "answer": "休假结束回来后应在半天内向考勤员和单位领导销假。[1]",
+        "status": "ANSWERED",
+        "session_id": "bf251618-d5bd-41bc-8ef7-c10a6abe2b77",
+        "message_id": "063bd932-56b0-43a9-a73a-2a0d72ee6ca8"
+      },
+      {
+        "stage": "审批原句个案开发结果_v3",
+        "answer": "职工休假完毕上班后，应在半天内向考勤员和单位领导销假。[1]",
+        "status": "ANSWERED",
+        "session_id": "2b3a6782-4a23-4375-894a-2fe7a34465ba",
+        "message_id": "4ad4145b-89d9-4f96-893a-3ffa3113fd67"
+      }
+    ]
+  },
+  {
+    "id": "XH-DEV-04",
+    "question": "中层副职请假2天与4天的审批有什么不同？",
+    "same_candidate_text_and_order": true,
+    "stages": [
+      {
+        "stage": "审批条件对照开发结果_v0",
+        "answer": "中层副职请假2天与4天的审批不同：请假2天（含）以内由主管副总经理批准；超过2天（含）的需经总经理批准。依据制度第十七条第（二）款，中层管理人员副职，休假在三天以内的由主管副总经理批准；超过三天的还须经总经理批准。注意：此处的‘三天’是包含3天的，因此2天属于三天以内，4天超过三天需总经理批准。[1]",
+        "status": "ANSWERED",
+        "session_id": "c5ce5993-102b-471f-8c93-847dd4ea4262",
+        "message_id": "09e9b16a-f5f5-4d71-9203-ec599471eaf9"
+      },
+      {
+        "stage": "审批条件提示开发结果_v1",
+        "answer": "中层副职请假2天与4天的审批不同：请假2天（含）以内由主管副总经理批准；超过3天（含）需经总经理批准。若为事假，超过3天的还须经人力资源管理部门审批备案。[1]",
+        "status": "ANSWERED",
+        "session_id": "ad2c1ea8-1ca8-4979-aa31-3e2ae87b2faa",
+        "message_id": "934ffc5d-7e30-4774-9b85-280f10a8f87f"
+      },
+      {
+        "stage": "审批界限核验开发结果_v2",
+        "answer": "依据不足，未找到足够制度依据",
+        "status": "MODEL_REFUSAL_OR_INSUFFICIENT",
+        "session_id": "72e08561-99c1-44d7-ba9d-708b3c90f6d9",
+        "message_id": "5dd4b52f-afc7-43f7-a128-3be862201add"
+      },
+      {
+        "stage": "审批原句个案开发结果_v3",
+        "answer": "依据不足，未找到足够制度依据",
+        "status": "MODEL_REFUSAL_OR_INSUFFICIENT",
+        "session_id": "bc30ed4d-0b9b-4177-8487-b683b3315ea3",
+        "message_id": "cd27bbdb-20f7-4a11-9661-8e3d856f5313"
+      }
+    ]
+  },
+  {
+    "id": "XH-DEV-05",
+    "question": "事假和病假申请分别需要什么凭证？",
+    "same_candidate_text_and_order": true,
+    "stages": [
+      {
+        "stage": "审批条件对照开发结果_v0",
+        "answer": "事假需本人填写《职工请假条》；病假需直接出示医院休假证明。[1]",
+        "status": "ANSWERED",
+        "session_id": "23ef8506-d677-4a3c-826e-8721d9616735",
+        "message_id": "4ffcd974-5097-4483-9199-474c0bd218c8"
+      },
+      {
+        "stage": "审批条件提示开发结果_v1",
+        "answer": "事假需本人填写《职工请假条》；病假需直接出示医院休假证明。[1]",
+        "status": "ANSWERED",
+        "session_id": "102893cb-c524-433b-8998-e48e9fce55c5",
+        "message_id": "62b6d565-11d6-4353-880e-f004ea052e47"
+      },
+      {
+        "stage": "审批界限核验开发结果_v2",
+        "answer": "事假需本人填写《职工请假条》；病假需直接出示医院休假证明。[1]",
+        "status": "ANSWERED",
+        "session_id": "40734786-6388-477f-b311-c292b8271e48",
+        "message_id": "c47fa6d2-cf81-4185-96a9-69a67739e92c"
+      },
+      {
+        "stage": "审批原句个案开发结果_v3",
+        "answer": "事假需要本人填写《职工请假条》并经批准；病假需要直接出示医院休假证明。[1]",
+        "status": "ANSWERED",
+        "session_id": "494ad867-4d63-4651-9496-5296a6e24f6a",
+        "message_id": "a672bd76-f601-4e67-8939-80157e715a34"
+      }
+    ]
+  },
+  {
+    "id": "XH-DEV-06",
+    "question": "试用员工是否适用劳动人事管理制度？",
+    "same_candidate_text_and_order": true,
+    "stages": [
+      {
+        "stage": "审批条件对照开发结果_v0",
+        "answer": "试用员工适用劳动人事管理制度，该制度明确适用于公司所有员工，包括试用工。[1]",
+        "status": "ANSWERED",
+        "session_id": "ef282c3e-61a9-4e07-8f29-dcb18b5294f5",
+        "message_id": "ec102cfd-7ec9-4ba9-9c71-ddd83d70e5e3"
+      },
+      {
+        "stage": "审批条件提示开发结果_v1",
+        "answer": "试用员工适用劳动人事管理制度，该制度明确适用于公司所有员工，包括试用工。[1]",
+        "status": "ANSWERED",
+        "session_id": "7d43886d-32c5-4a55-8fda-ad47def06cc9",
+        "message_id": "b480b0c0-d92b-43b3-9968-f282a81c9c53"
+      },
+      {
+        "stage": "审批界限核验开发结果_v2",
+        "answer": "试用员工适用劳动人事管理制度，该制度明确适用于公司所有员工，包括试用工。[1]",
+        "status": "ANSWERED",
+        "session_id": "e1a1159c-2851-4133-a411-3ccac18d2320",
+        "message_id": "e72ced0b-d971-4f69-9f51-ae9f5a5a2fee"
+      },
+      {
+        "stage": "审批原句个案开发结果_v3",
+        "answer": "试用员工适用劳动人事管理制度，该制度明确适用于公司所有员工，包括试用工。[1]",
+        "status": "ANSWERED",
+        "session_id": "d40a2a9a-f143-4eb0-a05e-8e738ca2bc44",
+        "message_id": "bcfd5e1e-ef45-4864-8a07-df1d4921e2b9"
+      }
+    ]
+  },
+  {
+    "id": "XH-DEV-07",
+    "question": "该劳动人事制度只适用于母公司吗？",
+    "same_candidate_text_and_order": true,
+    "stages": [
+      {
+        "stage": "审批条件对照开发结果_v0",
+        "answer": "依据不足，未找到足够制度依据",
+        "status": "MODEL_REFUSAL_OR_INSUFFICIENT",
+        "session_id": "862eaab4-6d98-404f-bef7-e5cfba360766",
+        "message_id": "fe502290-6f53-4307-a538-5d74f32da2e4"
+      },
+      {
+        "stage": "审批条件提示开发结果_v1",
+        "answer": "依据不足，未找到足够制度依据",
+        "status": "MODEL_REFUSAL_OR_INSUFFICIENT",
+        "session_id": "fd169c24-8128-4217-9d37-7363c4fc40fa",
+        "message_id": "a9f4b23b-4f47-4b55-9a14-581342415145"
+      },
+      {
+        "stage": "审批界限核验开发结果_v2",
+        "answer": "依据不足，未找到足够制度依据",
+        "status": "MODEL_REFUSAL_OR_INSUFFICIENT",
+        "session_id": "b86d638e-4e7b-483b-be48-d19f533f254a",
+        "message_id": "d70533c0-9d62-4b4e-8a87-d32f07140ebc"
+      },
+      {
+        "stage": "审批原句个案开发结果_v3",
+        "answer": "依据不足，未找到足够制度依据",
+        "status": "MODEL_REFUSAL_OR_INSUFFICIENT",
+        "session_id": "e426c0ef-fb3e-4e64-afe0-894ac9dcac73",
+        "message_id": "993b3d2c-5199-429f-9fec-6a2a68dcfbde"
+      }
+    ]
+  },
+  {
+    "id": "XH-DEV-08",
+    "question": "应聘时需要提供哪些证件？",
+    "same_candidate_text_and_order": true,
+    "stages": [
+      {
+        "stage": "审批条件对照开发结果_v0",
+        "answer": "应聘人员应聘时需提供身份证、毕业证、技能等级证等相关证件，不能借用或伪造证件欺骗公司。[1]",
+        "status": "ANSWERED",
+        "session_id": "b54b08cf-e02c-4818-a613-090ea504a750",
+        "message_id": "a8ad2b44-50be-40e5-bd24-f99e96d2ae9b"
+      },
+      {
+        "stage": "审批条件提示开发结果_v1",
+        "answer": "应聘人员应聘时需提供身份证、毕业证、技能等级证等相关证件，不能借用或伪造证件欺骗公司。[1]",
+        "status": "ANSWERED",
+        "session_id": "bd888344-fb1c-4ba2-9b49-c69c4dfd8ca2",
+        "message_id": "4aeba39b-374e-49fb-838f-4957e707e6ca"
+      },
+      {
+        "stage": "审批界限核验开发结果_v2",
+        "answer": "应聘人员应聘时需提供身份证、毕业证、技能等级证等相关证件，不能借用或伪造证件欺骗公司。[1]",
+        "status": "ANSWERED",
+        "session_id": "f1030c25-11ff-4e4d-b6d5-09af925460e9",
+        "message_id": "235fcce6-a8ad-4dbc-9e64-ee275a6543d5"
+      },
+      {
+        "stage": "审批原句个案开发结果_v3",
+        "answer": "应聘人员应聘时需提供身份证、毕业证、技能等级证等相关证件，不能借用或伪造证件欺骗公司。[1]",
+        "status": "ANSWERED",
+        "session_id": "d635df31-9635-417f-9a9e-385439faf372",
+        "message_id": "85b62dc7-63ec-4a07-92a8-8facb87a9dab"
+      }
+    ]
+  },
+  {
+    "id": "XH-DEV-09",
+    "question": "出差结束后必须几天内报销？",
+    "same_candidate_text_and_order": true,
+    "stages": [
+      {
+        "stage": "审批条件对照开发结果_v0",
+        "answer": "出差结束后应及时办理报销手续，具体天数未在制度中明确规定。[1]",
+        "status": "ANSWERED",
+        "session_id": "d45f654c-1784-4cb9-9d1f-29372c6d9ef7",
+        "message_id": "57c54d89-bd1a-4f12-84b4-c6ce82856be8"
+      },
+      {
+        "stage": "审批条件提示开发结果_v1",
+        "answer": "出差结束后应及时办理报销手续，具体天数未在制度中明确规定。[1]",
+        "status": "ANSWERED",
+        "session_id": "af985af0-46cd-4ecf-8285-0135e19ea35d",
+        "message_id": "bd085c59-58fa-45d2-b0aa-899857f23f6d"
+      },
+      {
+        "stage": "审批界限核验开发结果_v2",
+        "answer": "出差结束后必须及时办理报销手续，具体天数未在制度中明确规定。[1]",
+        "status": "ANSWERED",
+        "session_id": "116e3526-471f-4e6e-9b02-e68326c789a1",
+        "message_id": "018ecbf6-bb77-4987-a36c-d6f4e371dce3"
+      },
+      {
+        "stage": "审批原句个案开发结果_v3",
+        "answer": "出差结束后应及时办理报销手续，具体天数未在制度中明确规定。[1]",
+        "status": "ANSWERED",
+        "session_id": "e4c39b98-a286-49e8-8d87-e8600404c386",
+        "message_id": "a3552460-80c4-44d9-8cba-69d49a373985"
+      }
+    ]
+  },
+  {
+    "id": "XH-DEV-10",
+    "question": "其他员工去北京住宿上限是多少？",
+    "same_candidate_text_and_order": true,
+    "stages": [
+      {
+        "stage": "审批条件对照开发结果_v0",
+        "answer": "其他员工去北京住宿上限为550元/人·天，适用于一线城市（北京、上海、广州、深圳）且符合公司差旅费管理办法规定的人员职级。[1]",
+        "status": "ANSWERED",
+        "session_id": "43dd455f-d065-4f16-8b15-7fb67e94f8a2",
+        "message_id": "72e6083c-a218-4e55-84ef-a13fc0f8647d"
+      },
+      {
+        "stage": "审批条件提示开发结果_v1",
+        "answer": "其他员工去北京住宿上限为550元/人·天。[1]",
+        "status": "ANSWERED",
+        "session_id": "43711a81-2ddc-441c-914a-5ef20bd98fd6",
+        "message_id": "3bd15dc9-10a7-42a4-bbde-335905591fa2"
+      },
+      {
+        "stage": "审批界限核验开发结果_v2",
+        "answer": "其他员工去北京住宿上限为550元/人·天。[1]",
+        "status": "ANSWERED",
+        "session_id": "bc6559db-8b1e-4415-8c87-20423399c1c9",
+        "message_id": "7bd84dc6-4ffd-4e12-ba6d-02c19856cc96"
+      },
+      {
+        "stage": "审批原句个案开发结果_v3",
+        "answer": "其他员工去北京住宿上限为550元/人·天，适用于一线城市（北京、上海、广州、深圳）且符合公司差旅费管理办法规定的人员职级。[1]",
+        "status": "ANSWERED",
+        "session_id": "6cd2f548-79b2-418d-8c88-034b6396951d",
+        "message_id": "6b6ff1c2-9a90-4b41-843e-8fa4bf122fb5"
+      }
+    ]
+  },
+  {
+    "id": "XH-DEV-11",
+    "question": "去境外出差能直接用这份境内办法吗？",
+    "same_candidate_text_and_order": true,
+    "stages": [
+      {
+        "stage": "审批条件对照开发结果_v0",
+        "answer": "本办法仅适用于公司及所属全资、控股子公司的境内出差管理，境外出差需按照公司相关规定执行，未明确具体境外出差的管理办法。[1]",
+        "status": "ANSWERED",
+        "session_id": "5b17562d-62e6-448f-b356-b7ab7bd7d62f",
+        "message_id": "d7d8dfd7-cde7-49f4-b8b0-6608e478381c"
+      },
+      {
+        "stage": "审批条件提示开发结果_v1",
+        "answer": "根据陕西兴化化学股份有限公司差旅费管理办法第二条，本办法适用于公司及所属全资、控股子公司的境内出差管理，境外出差按照公司相关规定执行。因此，境外出差不能直接适用本境内办法。[1]",
+        "status": "ANSWERED",
+        "session_id": "ad41d61f-7d02-4118-b32c-641a94a8f59d",
+        "message_id": "9b2bf343-5c6c-46a1-bb63-c0ef55014695"
+      },
+      {
+        "stage": "审批界限核验开发结果_v2",
+        "answer": "根据陕西兴化化学股份有限公司差旅费管理办法第二条，本办法适用于公司及所属全资、控股子公司的境内出差管理，境外出差按照公司相关规定执行。因此，境外出差不能直接适用本境内办法。[1]",
+        "status": "ANSWERED",
+        "session_id": "71e43662-e022-4000-ab0e-6fc9dd2bb4d2",
+        "message_id": "c77b4731-8f19-4315-9659-13d7ddae6aff"
+      },
+      {
+        "stage": "审批原句个案开发结果_v3",
+        "answer": "本办法仅适用于公司及所属全资、控股子公司的境内出差管理，境外出差需按照公司相关规定执行，但未明确具体规定境外出差的执行细则。[1]",
+        "status": "ANSWERED",
+        "session_id": "b63ceeb8-678d-4d2e-9d18-1a7c15c38215",
+        "message_id": "b0ef906c-444e-4608-a473-f1f64294dc6a"
+      }
+    ]
+  },
+  {
+    "id": "XH-DEV-12",
+    "question": "子公司员工都能按集团上限全额报销吗？",
+    "same_candidate_text_and_order": true,
+    "stages": [
+      {
+        "stage": "审批条件对照开发结果_v0",
+        "answer": "子公司员工的差旅住宿费报销标准根据出差地和职级不同，其他员工在省内城市上限为350元/人·天、省外其他城市上限为450元/人·天、一线城市上限为550元/人·天，不按集团统一上限全额报销。[4]",
+        "status": "ANSWERED",
+        "session_id": "e5e5b396-6df5-4cda-8ed2-1ef3574d94d6",
+        "message_id": "ab8feebd-4a6b-4236-a43b-69a22ab55e80"
+      },
+      {
+        "stage": "审批条件提示开发结果_v1",
+        "answer": "子公司员工不能按集团上限全额报销，其住宿费上限根据所在城市和职级确定，具体为：省内城市350元/人·天、省外其他城市450元/人·天、一线城市550元/人·天（其他员工）。[1]",
+        "status": "ANSWERED",
+        "session_id": "0e442546-4702-4261-b90d-28a6b14f089f",
+        "message_id": "e3a79e5a-8a75-4b70-81d6-4a3b6830fcc8"
+      },
+      {
+        "stage": "审批界限核验开发结果_v2",
+        "answer": "子公司员工（其他员工）的差旅住宿费报销上限根据出差地和职级确定，省内城市为350元/人·天，省外其他城市为450元/人·天，一线城市为550元/人·天，不统一按集团上限全额报销。[1]",
+        "status": "ANSWERED",
+        "session_id": "c218a6ca-1e18-4b1d-ad9a-269e36643768",
+        "message_id": "31c87201-00e2-4e3d-8280-c9b1490c6388"
+      },
+      {
+        "stage": "审批原句个案开发结果_v3",
+        "answer": "子公司员工不能按集团上限全额报销，其住宿费上限根据所在城市和职级确定，一线城市其他员工上限为550元/人·天，省内城市为350元/人·天，省外其他城市为450元/人·天。[1]",
+        "status": "ANSWERED",
+        "session_id": "e9b1e4e7-0afd-43a4-b3a3-5a918f68a39a",
+        "message_id": "22c4f61d-6e19-4d9b-8ea5-c60bbd5eed10"
+      }
+    ]
+  }
+]

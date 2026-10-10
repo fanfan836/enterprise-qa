@@ -1,0 +1,16 @@
+{
+  "development_only": true,
+  "model": "qwen3:4b",
+  "embedding": "qwen3-embedding:0.6b",
+  "retrieval": "single-document HYBRID, topK5, RRF60, multiplier3",
+  "shared_flags": {
+    "approval_answer_focus": true,
+    "approval_threshold_check": true,
+    "approval_case_decomposition": true
+  },
+  "other_research_flags": false,
+  "variable": "approval_condition_check false/true",
+  "prompt_change": "两组均使用新增同主体审批完整性及个案适用说明提示；本轮仅隔离整个条件核验开关，不能拆分归因旧条件检查与新增审批行为检查各自贡献。",
+  "scope": "仅临时将考勤一份文件改为policy_table87，其他三份保持fixed；不扩大员工授权",
+  "evidence_rule": "原始输出及失败全部留存，代表截图仅用于可能进入论文的问题分析；不以开发集计算正式准确率。"
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "file": "代表截图/01_重答补全审批备案.jpg",
+    "captured_at_recorded": "2026-10-09T19:52:04.762412+00:00",
+    "generated_at": "2026-10-09T19:51:27.609582+00:00",
+    "session_id": "50c90181-b571-4bc9-b6c1-6671ed1674c5",
+    "message_id": "1b653628-7ac6-49dc-b0a7-ff0936c8965c",
+    "kind": "development_case_analysis_candidate",
+    "sha256": "a2d20d691fa698a984bf8213c6539945990894473c17421bf067b4cb47f7d0da",
+    "explanation": "只回显真实最终答案；初答漏项及核验触发须结合目标题两次原模型输出.json解释。截图中引用折叠，完整原文保存在JSON。"
+  }
+]

@@ -32,6 +32,7 @@ class WorkspaceKnowledgeBaseScopeTest {
     private final ChunkRetrievalService retrieval = mock(ChunkRetrievalService.class);
     private final OllamaChatService chat = mock(OllamaChatService.class);
     private RagQaService service;
+    private AppRagProperties properties;
 
     @BeforeEach void setup() {
         var rewriter = mock(ConversationQueryRewriter.class);
@@ -41,8 +42,9 @@ class WorkspaceKnowledgeBaseScopeTest {
         when(chunks.countActiveByDocumentId(anyString())).thenReturn(1);
         when(retrieval.retrieveAcrossDocuments(anyString(), anyInt(), anySet()))
                 .thenReturn(new ChunkRetrievalService.RetrievalResult(RetrievalMode.HYBRID, List.of()));
+        properties = new AppRagProperties();
         service = new RagQaService(documents, chunks, mock(OllamaEmbeddingService.class), chat,
-                new AppRagProperties(), publish, retrieval, rewriter, access);
+                properties, publish, retrieval, rewriter, access);
     }
 
     private DocumentRecord document(String id, String kb) {
@@ -78,6 +80,29 @@ class WorkspaceKnowledgeBaseScopeTest {
         assertThatThrownBy(() -> service.resolveWorkspaceScope(null)).isInstanceOf(ApiException.class)
                 .hasMessageContaining("请选择");
         verifyNoInteractions(retrieval, chat);
+    }
+
+    @Test void explicitPolicyScopeIsResolvedOnlyInsideSelectedPublishedKnowledgeBase() {
+        properties.setDocumentIntentScopeEnabled(true);
+        var hr = document("hr", "company-a"); hr.setOriginalFilename("A_劳动人事管理制度.pdf");
+        var pay = document("pay", "company-a"); pay.setOriginalFilename("A_工资管理制度.pdf");
+        var foreign = document("foreign", "company-b"); foreign.setOriginalFilename("B_劳动人事管理制度.pdf");
+        var draft = document("draft", "company-a"); draft.setOriginalFilename("A_劳动人事管理制度草案.pdf");
+        draft.setPublishStatus(DocumentPublishStatus.DRAFT);
+        seed(hr, pay, foreign, draft);
+        service.streamAskAcrossAccessible(new AskRequest("该劳动人事制度只适用于母公司吗？", 5, null, "company-a"),
+                List.of(), delta -> {});
+        verify(retrieval).retrieveAcrossDocuments("该劳动人事制度只适用于母公司吗？", 5, Set.of("hr"));
+    }
+
+    @Test void policyNameOutsideSelectedKnowledgeBaseCannotBroadenScope() {
+        properties.setDocumentIntentScopeEnabled(true);
+        var pay = document("pay", "company-a"); pay.setOriginalFilename("A_工资管理制度.pdf");
+        var travel = document("travel", "company-b"); travel.setOriginalFilename("B_差旅管理办法.pdf");
+        seed(pay, travel);
+        service.streamAskAcrossAccessible(new AskRequest("差旅管理办法有哪些要求？", 5, null, "company-a"),
+                List.of(), delta -> {});
+        verify(retrieval).retrieveAcrossDocuments("差旅管理办法有哪些要求？", 5, Set.of("pay"));
     }
 
     @Test void oldClientWithOnlyOneCompanyResolvesToThatCompany() {

@@ -1,0 +1,182 @@
+{
+  "profile_version": "single-company-primary-v1-20261010",
+  "application_scope": "single_enterprise_research_prototype",
+  "primary_company": "立中四通轻合金集团股份有限公司",
+  "knowledge_base_id": "e022248f-44cf-4be5-bf4a-6ec6526821e3",
+  "demo_account": "employee",
+  "primary_sources": [
+    {
+      "corpus_id": "C01",
+      "company": "立中四通轻合金集团股份有限公司",
+      "canonical_title": "内部控制制度",
+      "uploaded_filename": "立中集团内部控制制度.pdf",
+      "runtime_document_id": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+      "runtime_knowledge_base_id": "e022248f-44cf-4be5-bf4a-6ec6526821e3",
+      "local_pdf": "backend/data/files/5153ba53-8a00-49c7-80cf-fa27bfd385d9.pdf",
+      "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+      "pages": 102,
+      "current_index_range": [
+        68,
+        97
+      ],
+      "proposed_index_range": [
+        68,
+        97
+      ],
+      "metadata_chunk_count": 49,
+      "publish_status_from_metadata": "PUBLISHED",
+      "topics": [
+        "人事",
+        "培训",
+        "工资",
+        "绩效",
+        "采购",
+        "资产"
+      ],
+      "formal_corpus_status": "pending_source_version_and_selected_pages_review",
+      "split_role": "development_source",
+      "official_source_url": null,
+      "source_url_status": "待将官方公告与本地文件哈希校对后补齐",
+      "status": "indexed_published",
+      "metadata_snapshot_sha256": "266c481ea908fd82f4037c8c4cf3905279b0420a9846033e7df4d8bf4f39b787",
+      "note": "本轮未重建索引；当前范围与拟范围分别保存。",
+      "active_chunk_count_verified_from_database_backed_api": 49,
+      "index_version_key": "a9c10fa58938ece79d7c3f957f4ae81d13a1600fbd51cfae4896e8f68f227043",
+      "publish_status_from_runtime": "PUBLISHED",
+      "executed_range_note": "按质量审计选页。",
+      "original_preparation_snapshot": "语料登记表_20261009.json",
+      "checked_at": "2026-10-09T02:29:28.308979+08:00"
+    },
+    {
+      "corpus_id": "C02",
+      "company": "立中四通轻合金集团股份有限公司",
+      "canonical_title": "内部审计制度",
+      "uploaded_filename": "立中集团内部审计制度.pdf",
+      "runtime_document_id": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+      "runtime_knowledge_base_id": "e022248f-44cf-4be5-bf4a-6ec6526821e3",
+      "local_pdf": "backend/data/files/9cff82e4-7a78-43df-a6e9-55086c51d083.pdf",
+      "sha256": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+      "pages": 9,
+      "current_index_range": [
+        2,
+        9
+      ],
+      "proposed_index_range": [
+        1,
+        9
+      ],
+      "metadata_chunk_count": 15,
+      "publish_status_from_metadata": "PUBLISHED",
+      "topics": [
+        "审计"
+      ],
+      "formal_corpus_status": "pending_source_version_and_selected_pages_review",
+      "split_role": "development_source",
+      "official_source_url": null,
+      "source_url_status": "待将官方公告与本地文件哈希校对后补齐",
+      "status": "indexed_published",
+      "metadata_snapshot_sha256": "f2ff8a5ce109bf21312f3be6402c176bb0a53fb84734b1842b4f0b1b085ac957",
+      "note": "本轮未重建索引；当前范围与拟范围分别保存。",
+      "active_chunk_count_verified_from_database_backed_api": 15,
+      "index_version_key": "7c87c153ed32788ee14d7bd6649638d5a4c5e314426b1cc2701c976f23db0360",
+      "publish_status_from_runtime": "PUBLISHED",
+      "executed_range_note": "排除纯封面。",
+      "original_preparation_snapshot": "语料登记表_20261009.json",
+      "checked_at": "2026-10-09T02:29:30.050920+08:00"
+    }
+  ],
+  "reserved_source": [
+    {
+      "candidate_id": "S2-06",
+      "company_name_in_source": "立中四通轻合金集团股份有限公司",
+      "company_short": "立中集团",
+      "security_code": "300428",
+      "company_identity_group": "SEC_300428",
+      "company_aliases": [],
+      "related_first_batch_ids": [
+        "C01",
+        "C02"
+      ],
+      "canonical_title_from_body": "子公司管理制度（2025年10月）",
+      "pdf_internal_title_untrusted": "附件二",
+      "document_version_label": "2025年10月",
+      "disclosure_date": "2025-10-15",
+      "date_basis": "巨潮官方披露PDF路径；9份另有巨潮公告标题接口精确adjunctUrl匹配。惠程3份由官方PDF及同日董事会决议交叉核验。",
+      "approval_date": null,
+      "document_signature_date": null,
+      "effective_date": null,
+      "effective_date_basis": "具体生效日未独立核验",
+      "effective_rule": "第四十三条：自公司董事会审议通过之日起施行。",
+      "date_note": "正文署2025年10月，官方披露2025-10-15；董事会具体通过日未独立核验，不将披露日填入生效日。",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-15/1224711287.PDF",
+      "local_pdf": "docs /语料扩充/第二批候选PDF/S2-06_立中集团_子公司管理制度_20251015.pdf",
+      "sha256": "accacf47d52882a0d6bae57d31649395a9e7168362c609d84113f2ec4f25b694",
+      "size_bytes": 154911,
+      "original_physical_pages": 9,
+      "pdf_text_pages": 9,
+      "downloaded_complete_pdf": true,
+      "proposed_physical_page_ranges": [
+        [
+          2,
+          9
+        ]
+      ],
+      "proposed_selected_page_count": 8,
+      "printed_page_labels_for_selected_range": "1–8",
+      "page_number_convention": "physical_1_based_in_original_pdf",
+      "topics": [
+        "子公司经营管理",
+        "财务报告与资金控制",
+        "信息报告",
+        "内部审计配合"
+      ],
+      "priority": "medium",
+      "candidate_data_split": "same_company_document_holdout_candidate",
+      "candidate_data_split_label": "同公司新文档留出候选",
+      "split_frozen": false,
+      "question_count_created": 0,
+      "answer_annotations_created": 0,
+      "allowed_for_parameter_tuning": false,
+      "runtime_imported": false,
+      "status": "verified_source_candidate_not_imported",
+      "duplicate_screen": {
+        "sha256_duplicate_in_first_batch": false,
+        "sha256_duplicate_in_second_batch": false,
+        "semantic_or_evidence_clause_overlap_check": "pending_before_split_freeze_or_question_annotation"
+      },
+      "visual_qa_physical_pages": [
+        2,
+        9
+      ],
+      "visual_qa_scope": "定点抽查标题/首末正文/选页边界及特殊版式；不是全PDF逐页视觉审阅。",
+      "quality_notes": [
+        "物理第1页为封面；业务财务/经营配套内容保留，纯治理条款不作为主要目标。",
+        "可能与立中内控中子公司管理段落重合，须先做证据条款近重复分组。"
+      ],
+      "supporting_official_disclosures": [],
+      "announcement_lookup": {
+        "query_url": "https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=%E7%AB%8B%E4%B8%AD+%E5%AD%90%E5%85%AC%E5%8F%B8%E7%AE%A1%E7%90%86%E5%88%B6%E5%BA%A6&sdate=2020-01-01&edate=2026-10-09&isfulltext=false&sortName=pubdate&sortType=desc&pageNum=1&pageSize=50&type=",
+        "query_key": "立中 子公司管理制度",
+        "raw_path": "docs /语料扩充/第二批来源原始响应/S2-06_巨潮标题查询.json",
+        "sha256": "123a7cbb88899959308986d105fbbd7a97b42e5b4e472139e99e70f4ba1d6dae",
+        "matched": true,
+        "returned_total": 2,
+        "exact_matched_announcement": {
+          "secCode": "300428",
+          "secName": "立中集团",
+          "announcementId": "1224711287",
+          "announcementTime": 1760457600000,
+          "adjunctUrl": "finalpage/2025-10-15/1224711287.PDF",
+          "announcementTitle": "立中集团：子公司管理制度"
+        }
+      }
+    }
+  ],
+  "primary_draft_question_count": 18,
+  "supplementary_draft_question_count": 32,
+  "independent_test_complete": false,
+  "source_version_verified": false,
+  "note": "公开制度研究样本；并非立中真实上线系统。保留候选留出状态，尚未确认制度现行有效。",
+  "primary_company_selection_status": "provisional_pending_new_company_comparison",
+  "selection_update": "用户允许重新选择新企业；优先继续核验绿城水务，立中暂用于演示。"
+}

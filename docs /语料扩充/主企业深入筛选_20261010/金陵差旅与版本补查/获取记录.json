@@ -1,0 +1,92 @@
+[
+  {
+    "name": "公司规章目录",
+    "url": "https://zcgs.jit.edu.cn/index/gsgz.htm",
+    "final_url": "https://zcgs.jit.edu.cn/index/gsgz.htm",
+    "retrieved_at": "2026-10-09T17:24:59.297714+00:00",
+    "sha256": "454937bca2c6d9ac3021d9bc59a5e654bd1b7509d2029c1192f4e9eba9ab0713",
+    "status": "archived",
+    "text_note": "网页可读文本含导航；未作为已清洗的正式语料"
+  },
+  {
+    "name": "公司下载专区",
+    "url": "https://zcgs.jit.edu.cn/index/xzzq.htm",
+    "final_url": "https://zcgs.jit.edu.cn/index/xzzq.htm",
+    "retrieved_at": "2026-10-09T17:24:59.318212+00:00",
+    "sha256": "fca03bb4790ef780ed77b663ccf5f54c3814936b6661f608dee134940a2befbd",
+    "status": "archived",
+    "text_note": "网页可读文本含导航；未作为已清洗的正式语料"
+  },
+  {
+    "name": "公司通知公告",
+    "url": "https://zcgs.jit.edu.cn/index/tzgg.htm",
+    "final_url": "https://zcgs.jit.edu.cn/index/tzgg.htm",
+    "retrieved_at": "2026-10-09T17:24:59.318624+00:00",
+    "sha256": "aa58a8112500930ac57749d2d777d16e3926fd310f9f30b7a71928ec7ba4df6b",
+    "status": "archived",
+    "text_note": "网页可读文本含导航；未作为已清洗的正式语料"
+  },
+  {
+    "name": "公司政策法规",
+    "url": "https://zcgs.jit.edu.cn/bszn1/zcfg.htm",
+    "final_url": "https://zcgs.jit.edu.cn/bszn1/zcfg.htm",
+    "retrieved_at": "2026-10-09T17:24:59.297781+00:00",
+    "sha256": "0bd078b814ccc83f05cd14ac3a7b00096aa56a412879f7907e4360e36ed5c7c2",
+    "status": "archived",
+    "text_note": "网页可读文本含导航；未作为已清洗的正式语料"
+  },
+  {
+    "name": "公司官网财务",
+    "url": "https://zcgs.jit.edu.cn/info/1085/1064.htm",
+    "final_url": "https://zcgs.jit.edu.cn/info/1085/1064.htm",
+    "retrieved_at": "2026-10-09T17:24:59.336029+00:00",
+    "sha256": "4d47187e2d34afdccaaa99ff6b5844efa8681bd4db491903c516dbcddd8d5192",
+    "status": "archived",
+    "text_note": "网页可读文本含导航；未作为已清洗的正式语料"
+  },
+  {
+    "name": "公司官网人力",
+    "url": "https://zcgs.jit.edu.cn/info/1085/1076.htm",
+    "final_url": "https://zcgs.jit.edu.cn/info/1085/1076.htm",
+    "retrieved_at": "2026-10-09T17:24:59.613782+00:00",
+    "sha256": "5804569053faddae94b084978f7c4af9c4043812b6af340962b4e85a06dd18fa",
+    "status": "archived",
+    "text_note": "网页可读文本含导航；未作为已清洗的正式语料"
+  },
+  {
+    "name": "公司官网内控",
+    "url": "https://zcgs.jit.edu.cn/info/1085/1077.htm",
+    "final_url": "https://zcgs.jit.edu.cn/info/1085/1077.htm",
+    "retrieved_at": "2026-10-09T17:24:59.613616+00:00",
+    "sha256": "41580c086e26a2fdd2a432c03fd0112c55bed24d78287f351f326232891c9a6f",
+    "status": "archived",
+    "text_note": "网页可读文本含导航；未作为已清洗的正式语料"
+  },
+  {
+    "name": "公司官网合同",
+    "url": "https://zcgs.jit.edu.cn/info/1085/1063.htm",
+    "final_url": "https://zcgs.jit.edu.cn/info/1085/1063.htm",
+    "retrieved_at": "2026-10-09T17:24:59.554718+00:00",
+    "sha256": "2e9e76ea718a8672288a86008366a9434b98deefbbe0c3465cd9239727d0fd8a",
+    "status": "archived",
+    "text_note": "网页可读文本含导航；未作为已清洗的正式语料"
+  },
+  {
+    "name": "2026董事会消息",
+    "url": "https://infopen.jit.edu.cn/info/1175/21585.htm",
+    "final_url": "https://infopen.jit.edu.cn/info/1175/21585.htm",
+    "retrieved_at": "2026-10-09T17:24:59.634509+00:00",
+    "sha256": "539b7f423f741c1199384fa26b7550d5af98653fae155f2dfce6a4f181ceaedf",
+    "status": "archived",
+    "text_note": "网页可读文本含导航；未作为已清洗的正式语料"
+  },
+  {
+    "name": "学校2023差旅通知",
+    "url": "https://cwc.jit.edu.cn/info/1015/2070.htm",
+    "final_url": "https://cwc.jit.edu.cn/info/1015/2070.htm",
+    "retrieved_at": "2026-10-09T17:24:59.629114+00:00",
+    "sha256": "93423b5f791429280fd8c5c9f90b302b1bd45b874159f65b1b4a3291f70385e8",
+    "status": "archived",
+    "text_note": "网页可读文本含导航；未作为已清洗的正式语料"
+  }
+]

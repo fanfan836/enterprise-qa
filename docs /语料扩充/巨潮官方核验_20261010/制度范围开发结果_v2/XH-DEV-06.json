@@ -1,0 +1,104 @@
+{
+  "id": "XH-DEV-06",
+  "question": "试用员工是否适用劳动人事管理制度？",
+  "reference_answer": "适用于所有员工，包括试用工。",
+  "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+  "completed_at": "2026-10-09T18:59:31.683079+00:00",
+  "wall_seconds": 2.45,
+  "response": {
+    "documentId": "__KB__:1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "question": "试用员工是否适用劳动人事管理制度？",
+    "answer": "试用员工适用劳动人事管理制度，本制度适用于公司所有员工，包括试用工。[1]",
+    "grounded": true,
+    "status": "ANSWERED",
+    "chatModel": "qwen3:4b",
+    "embeddingModel": "qwen3-embedding:0.6b",
+    "indexStartPage": null,
+    "indexEndPage": null,
+    "candidateCount": 5,
+    "citedCount": 1,
+    "retrievalMs": 152,
+    "generationMs": 2264,
+    "totalMs": 2433,
+    "candidates": [
+      {
+        "citation": 1,
+        "chunkId": "6acb206a8c887be964ed059f413bb5b6",
+        "chunkIndex": 5,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第四条 · 第2页",
+        "text": "【第四条】\n【原PDF第2页】\n第四条 本制度适用于公司所有员工，包括试用工。",
+        "distance": 0.9682539682539683,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      },
+      {
+        "citation": 2,
+        "chunkId": "65b0ec63798b92b78c8d8ab4dd0d7a45",
+        "chunkIndex": 4,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第三条 · 第2页",
+        "text": "【第三条】\n【原PDF第2页】\n第三条 本制度所称的公司是指公司及控股子公司；员工是公司及控股子\n公司招用的所有人员。",
+        "distance": 0.9692232535417684,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      },
+      {
+        "citation": 3,
+        "chunkId": "77382139115f762b8cb3c15c9d93491e",
+        "chunkIndex": 23,
+        "pageNumber": 4,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十九条 · 第4页",
+        "text": "【第十九条】\n【原PDF第4页】\n2. 文化技术或身体素质暂不能胜任本岗位工作的；\n3. 正在受公安、检察部门审查的；\n4. 在签订合同前半年内被公安机关处以拘留的；\n5. 其它不宜签订中期以上合同的。\n（四）以上规定以外的员工可与公司签订中期劳动合同。\n（五）凡被招聘到我公司的员工均实行三至六个月的试用期：\n1. 大学本科及其以上学历者试用期为三个月，大专生、高职生试用期为四\n个月，中专生试用期五个月、技校及其以下毕业生试用期为六个月；\n2. 调入或招聘到本公司的员工，同行业、同工种试用期为三个月，不同行\n业、不同工种试用期为六个月；\n3. 安置到本公司的部队转业干部、复员军人试用期为六个月。",
+        "distance": 0.9692307692307693,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      },
+      {
+        "citation": 4,
+        "chunkId": "fd87356a2bd4af2c9b10348fc36e3fa4",
+        "chunkIndex": 10,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第八条 · 第2页",
+        "text": "【第八条】\n【原PDF第2页】\n第八条 公司招用员工实行全面考核、择优录用、任人唯贤、先内部选用\n后对外招聘的原则，不招用不符合条件的员工。",
+        "distance": 0.9699230589881092,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      },
+      {
+        "citation": 5,
+        "chunkId": "7418137f512d6209fb30ca2b7dcbd569",
+        "chunkIndex": 19,
+        "pageNumber": 3,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十六条 · 第3页",
+        "text": "【第十六条】\n【原PDF第3页】\n第十六条  公司招用员工均实行劳动合同制度，自员工进厂之日起 30 日内\n签订书面劳动合同，劳动合同由双方各执一份。",
+        "distance": 0.9711846318036287,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      }
+    ],
+    "evidences": [
+      {
+        "citation": 1,
+        "chunkId": "6acb206a8c887be964ed059f413bb5b6",
+        "chunkIndex": 5,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第四条 · 第2页",
+        "text": "【第四条】\n【原PDF第2页】\n第四条 本制度适用于公司所有员工，包括试用工。",
+        "distance": 0.9682539682539683,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      }
+    ],
+    "contextTurnCount": 0,
+    "sessionId": "86164bbc-553d-4f92-b87c-081ef8f1aa25",
+    "messageId": "3fd57e6e-1401-455f-ae70-b466a7beedf6",
+    "sourceDocumentIds": [
+      "3026760b-5068-4dff-a7bd-f3b46948995d"
+    ]
+  },
+  "error": null,
+  "foreign_evidence": [],
+  "manual_grade": "pending",
+  "purpose": "development_baseline_not_formal_experiment"
+}

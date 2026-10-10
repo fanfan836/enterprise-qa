@@ -1,0 +1,13 @@
+{
+  "backend_tests": 139,
+  "failures": 0,
+  "errors": 0,
+  "paired_single_questions": 4,
+  "paired_candidates_identical": true,
+  "comparison_regression_questions": 4,
+  "target_actual_approval_omission_triggered": true,
+  "target_retry_count": 1,
+  "held_out": false,
+  "frontend_changes": false,
+  "formal_accuracy_claim": false
+}

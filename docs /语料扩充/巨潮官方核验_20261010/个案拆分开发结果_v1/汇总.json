@@ -1,0 +1,1244 @@
+[
+  {
+    "id": "XH-DEV-01",
+    "question": "员工请假包含哪些步骤？",
+    "reference_answer": "申请、审批、登记、销假。",
+    "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "completed_at": "2026-10-09T19:26:58.926424+00:00",
+    "wall_seconds": 3.47,
+    "response": {
+      "documentId": "__KB__:1881cca5-efc5-42a6-a353-2dbf6b324bef",
+      "question": "员工请假包含哪些步骤？",
+      "answer": "员工请假包含申请、审批、登记、销假四个步骤。具体步骤包括：1. 本人事先提出书面申请（如填写《职工请假条》或出示相关证明）；2. 按管理权限和请假种类进行审批（高管、中层、一般职工不同层级的审批流程）；3. 登记备案（部分请假类型需人力资源管理部门审批备案）；4. 按规定时间销假。[1]",
+      "grounded": true,
+      "status": "ANSWERED",
+      "chatModel": "qwen3:4b",
+      "embeddingModel": "qwen3-embedding:0.6b",
+      "indexStartPage": null,
+      "indexEndPage": null,
+      "candidateCount": 5,
+      "citedCount": 1,
+      "retrievalMs": 328,
+      "generationMs": 3078,
+      "totalMs": 3424,
+      "candidates": [
+        {
+          "citation": 1,
+          "chunkId": "60d542280e96901cbcf1d006731d4f8e",
+          "chunkIndex": 19,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十五条 · 第4页",
+          "text": "【第十五条】\n【原PDF第4页】\n第十五条  职工休假须办理请假手续。在工作时间内职工不能正常出勤时，\n均须按本制度规定的程序办理请假手序。职工请假须经申请、审批、登记、销假\n四个程序。",
+          "distance": 0.9682539682539683,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 2,
+          "chunkId": "b92ab84dcc846b2987551d051b0ea409",
+          "chunkIndex": 20,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十六条 · 第4页",
+          "text": "【第十六条】\n【原PDF第4页】\n第十六条  假类申请。职工休假应由本人事先提出书面申请。\n（一） 职工请事假、婚丧假、探亲假、季度假均须填写《职工请假条》以\n示申请。\n（二） 职工休病假（疾病医疗期）、产假、计育假、工伤假（工伤医疗期）\n直接出示医院休假证明申请。\n（三） 职工借调（内借、外借）、女工休长假须出示有关合同或申请。\n（四） 公司内部调整住房，女工哺乳，职工直系亲属远道来厂探望接送等\n请假，均须出示有关证明申请。",
+          "distance": 0.9689903249813943,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 3,
+          "chunkId": "d401bd9e50e20bea17fb68722def2239",
+          "chunkIndex": 37,
+          "pageNumber": 9,
+          "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第二十七条 · 第9–10页",
+          "text": "【第二十七条】\n【原PDF第9页】\n第二十七条   员工必须履行请假制度：\n【原PDF第10页】\n（一）有事、有病必须向单位主管请假，不得无故旷工；\n（二）请假必须事先请假条。并附上相关证明（病假应有医生证明），在不\n得已情况下，应提早电话、电报或委托他人请假，上班后及早补办请假手续。\n（三）迟到或早退一个小时以上的，应办理请假手续，否则以旷工论处；\n（四）未履行请假、续假、补假手续而擅自不到岗者，均以旷工论处。",
+          "distance": 0.9692232535417684,
+          "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+        },
+        {
+          "citation": 4,
+          "chunkId": "7372168377fad1e89fd8c47921e261c7",
+          "chunkIndex": 21,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十七条 · 第4页",
+          "text": "【第十七条】\n【原PDF第4页】\n第十七条  请假的审批。请假的审批应按管理权限和请假种类及本制度规定\n程序审批。\n（一） 公司高管人员请假。董事长请假经董事会批准。总经理、监事会主\n席、董事会秘书请假由董事长批准。副董事长、三总师、董事、监事、副总经理\n请假，分别由董事长、总经理、监事会主席按管理职权和管理分工批准。\n（二） 中层管理人员请假。中层管理人员正职请假，须经总经理批准。中\n层管理人员副职，休假在三天以内的由主管副总经理批准；超过三天的还须经总\n经理批准。\n（三） 一般职工请假应经班组、车间（部、室）行政主管领导批准。\n（四） 上述各类人员除按以上程序审批外，对请婚假、丧假、探亲假、长\n假、超过三天以上的事假的还须经人力资源管理部门审批备案。",
+          "distance": 0.9696897939853186,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 5,
+          "chunkId": "a170e2841191ba24fb9b00b00848d179",
+          "chunkIndex": 47,
+          "pageNumber": 10,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第三十七条 · 第10–11页",
+          "text": "【第三十七条】\n【原PDF第10页】\n第三十七条 事假。职工因个人私事，在工作时间内需请假不能出勤的，\n经批准休假的称为事假。\n（一） 休事假的注意事项：\n【原PDF第11页】\n1. 职工休事假，需本人亲自办理。其他职工和亲属不得代理请假手续。\n2. 职工休事假，须有正当理由。职工经商、上学、从业其他单位、或戒毒、\n拘审、判刑等，均不得以休事假名目请假且考勤。\n3. 一般职工请假，假期未超过三天的，由单位行政主管领导批准；超过三\n天的，经公司人力资源管理部门批准。公司中层以上管理人员请事假按本制度第\n十七条第（一）、（二）、（四）款办理。\n（二） 下列情况按事假考勤，比照公假处理：\n1. 职工在公司内部调整（装修、搬迁）住房，持住房证可给搬家假 3天。\n2. 职工配偶、父母来公司探视，经单位领导批准，允许职工一年一次车（机）\n站接送。接送各给假半天。\n3. 职工因各类案件依法出厅作证等，凭公、检、法部门证明等函件办理事\n假手续。",
+          "distance": 0.9703686948654151,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        }
+      ],
+      "evidences": [
+        {
+          "citation": 1,
+          "chunkId": "60d542280e96901cbcf1d006731d4f8e",
+          "chunkIndex": 19,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十五条 · 第4页",
+          "text": "【第十五条】\n【原PDF第4页】\n第十五条  职工休假须办理请假手续。在工作时间内职工不能正常出勤时，\n均须按本制度规定的程序办理请假手序。职工请假须经申请、审批、登记、销假\n四个程序。",
+          "distance": 0.9682539682539683,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        }
+      ],
+      "contextTurnCount": 0,
+      "sessionId": "8325e67b-54e0-4dd8-8b91-685a3c9d7be6",
+      "messageId": "3e2e3378-08ab-477f-a271-3d135582bd89",
+      "sourceDocumentIds": [
+        "57c25f3f-8e9c-4837-8276-8765aff76efc",
+        "3026760b-5068-4dff-a7bd-f3b46948995d"
+      ]
+    },
+    "error": null,
+    "foreign_evidence": [],
+    "manual_grade": "pending",
+    "purpose": "development_baseline_not_formal_experiment"
+  },
+  {
+    "id": "XH-DEV-02",
+    "question": "一般职工请事假4天，需要哪些审批？",
+    "reference_answer": "班组、车间（部、室）行政主管领导批准，超过三天的事假还须人力资源管理部门审批备案。",
+    "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "completed_at": "2026-10-09T19:27:00.673718+00:00",
+    "wall_seconds": 1.75,
+    "response": {
+      "documentId": "__KB__:1881cca5-efc5-42a6-a353-2dbf6b324bef",
+      "question": "一般职工请事假4天，需要哪些审批？",
+      "answer": "一般职工请事假4天，需经班组、车间（部、室）行政主管领导批准；超过3天的，还须经人力资源管理部门审批备案。[1]",
+      "grounded": true,
+      "status": "ANSWERED",
+      "chatModel": "qwen3:4b",
+      "embeddingModel": "qwen3-embedding:0.6b",
+      "indexStartPage": null,
+      "indexEndPage": null,
+      "candidateCount": 5,
+      "citedCount": 1,
+      "retrievalMs": 190,
+      "generationMs": 1520,
+      "totalMs": 1727,
+      "candidates": [
+        {
+          "citation": 1,
+          "chunkId": "a170e2841191ba24fb9b00b00848d179",
+          "chunkIndex": 47,
+          "pageNumber": 10,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第三十七条 · 第10–11页",
+          "text": "【第三十七条】\n【原PDF第10页】\n第三十七条 事假。职工因个人私事，在工作时间内需请假不能出勤的，\n经批准休假的称为事假。\n（一） 休事假的注意事项：\n【原PDF第11页】\n1. 职工休事假，需本人亲自办理。其他职工和亲属不得代理请假手续。\n2. 职工休事假，须有正当理由。职工经商、上学、从业其他单位、或戒毒、\n拘审、判刑等，均不得以休事假名目请假且考勤。\n3. 一般职工请假，假期未超过三天的，由单位行政主管领导批准；超过三\n天的，经公司人力资源管理部门批准。公司中层以上管理人员请事假按本制度第\n十七条第（一）、（二）、（四）款办理。\n（二） 下列情况按事假考勤，比照公假处理：\n1. 职工在公司内部调整（装修、搬迁）住房，持住房证可给搬家假 3天。\n2. 职工配偶、父母来公司探视，经单位领导批准，允许职工一年一次车（机）\n站接送。接送各给假半天。\n3. 职工因各类案件依法出厅作证等，凭公、检、法部门证明等函件办理事\n假手续。",
+          "distance": 0.9682539682539683,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 2,
+          "chunkId": "7372168377fad1e89fd8c47921e261c7",
+          "chunkIndex": 21,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十七条 · 第4页",
+          "text": "【第十七条】\n【原PDF第4页】\n第十七条  请假的审批。请假的审批应按管理权限和请假种类及本制度规定\n程序审批。\n（一） 公司高管人员请假。董事长请假经董事会批准。总经理、监事会主\n席、董事会秘书请假由董事长批准。副董事长、三总师、董事、监事、副总经理\n请假，分别由董事长、总经理、监事会主席按管理职权和管理分工批准。\n（二） 中层管理人员请假。中层管理人员正职请假，须经总经理批准。中\n层管理人员副职，休假在三天以内的由主管副总经理批准；超过三天的还须经总\n经理批准。\n（三） 一般职工请假应经班组、车间（部、室）行政主管领导批准。\n（四） 上述各类人员除按以上程序审批外，对请婚假、丧假、探亲假、长\n假、超过三天以上的事假的还须经人力资源管理部门审批备案。",
+          "distance": 0.96875,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 3,
+          "chunkId": "b92ab84dcc846b2987551d051b0ea409",
+          "chunkIndex": 20,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十六条 · 第4页",
+          "text": "【第十六条】\n【原PDF第4页】\n第十六条  假类申请。职工休假应由本人事先提出书面申请。\n（一） 职工请事假、婚丧假、探亲假、季度假均须填写《职工请假条》以\n示申请。\n（二） 职工休病假（疾病医疗期）、产假、计育假、工伤假（工伤医疗期）\n直接出示医院休假证明申请。\n（三） 职工借调（内借、外借）、女工休长假须出示有关合同或申请。\n（四） 公司内部调整住房，女工哺乳，职工直系亲属远道来厂探望接送等\n请假，均须出示有关证明申请。",
+          "distance": 0.9694638134166867,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 4,
+          "chunkId": "60d542280e96901cbcf1d006731d4f8e",
+          "chunkIndex": 19,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十五条 · 第4页",
+          "text": "【第十五条】\n【原PDF第4页】\n第十五条  职工休假须办理请假手续。在工作时间内职工不能正常出勤时，\n均须按本制度规定的程序办理请假手序。职工请假须经申请、审批、登记、销假\n四个程序。",
+          "distance": 0.9701218110779132,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 5,
+          "chunkId": "cafeac6d098adf64290a42c50f5d87e7",
+          "chunkIndex": 64,
+          "pageNumber": 16,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第四十八条 · 第16页",
+          "text": "【第四十八条】\n【原PDF第16页】\n第四十八条  丧假\n（一） 职工的直系亲属死亡给假 3天。\n（二） 直系亲属指：祖父母、父母、岳父母、公公婆婆、夫妻、子女。\n（三） 职工在外地的直系亲属死亡时需要职工本人去外地料理丧事的，根\n据路程远近，另给路程假。\n（四） 职工请丧假，需持直系亲属死亡的有关证件（如死亡证、火化证、\n及有关单位出据的证明等）。",
+          "distance": 0.9711846318036287,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        }
+      ],
+      "evidences": [
+        {
+          "citation": 1,
+          "chunkId": "a170e2841191ba24fb9b00b00848d179",
+          "chunkIndex": 47,
+          "pageNumber": 10,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第三十七条 · 第10–11页",
+          "text": "【第三十七条】\n【原PDF第10页】\n第三十七条 事假。职工因个人私事，在工作时间内需请假不能出勤的，\n经批准休假的称为事假。\n（一） 休事假的注意事项：\n【原PDF第11页】\n1. 职工休事假，需本人亲自办理。其他职工和亲属不得代理请假手续。\n2. 职工休事假，须有正当理由。职工经商、上学、从业其他单位、或戒毒、\n拘审、判刑等，均不得以休事假名目请假且考勤。\n3. 一般职工请假，假期未超过三天的，由单位行政主管领导批准；超过三\n天的，经公司人力资源管理部门批准。公司中层以上管理人员请事假按本制度第\n十七条第（一）、（二）、（四）款办理。\n（二） 下列情况按事假考勤，比照公假处理：\n1. 职工在公司内部调整（装修、搬迁）住房，持住房证可给搬家假 3天。\n2. 职工配偶、父母来公司探视，经单位领导批准，允许职工一年一次车（机）\n站接送。接送各给假半天。\n3. 职工因各类案件依法出厅作证等，凭公、检、法部门证明等函件办理事\n假手续。",
+          "distance": 0.9682539682539683,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        }
+      ],
+      "contextTurnCount": 0,
+      "sessionId": "980a2b6c-c591-472b-b613-a7b2c9e6324c",
+      "messageId": "ba031cf8-14c6-4d0d-94d5-ece33de3f735",
+      "sourceDocumentIds": [
+        "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      ]
+    },
+    "error": null,
+    "foreign_evidence": [],
+    "manual_grade": "pending",
+    "purpose": "development_baseline_not_formal_experiment"
+  },
+  {
+    "id": "XH-DEV-03",
+    "question": "休假结束回来后什么时候销假？",
+    "reference_answer": "按2021公开文本，上班后半天内向考勤员和单位领导销假。",
+    "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "completed_at": "2026-10-09T19:27:01.776012+00:00",
+    "wall_seconds": 1.1,
+    "response": {
+      "documentId": "__KB__:1881cca5-efc5-42a6-a353-2dbf6b324bef",
+      "question": "休假结束回来后什么时候销假？",
+      "answer": "休假结束回来后应在半天内向考勤员和单位领导销假。[1]",
+      "grounded": true,
+      "status": "ANSWERED",
+      "chatModel": "qwen3:4b",
+      "embeddingModel": "qwen3-embedding:0.6b",
+      "indexStartPage": null,
+      "indexEndPage": null,
+      "candidateCount": 5,
+      "citedCount": 1,
+      "retrievalMs": 144,
+      "generationMs": 919,
+      "totalMs": 1082,
+      "candidates": [
+        {
+          "citation": 1,
+          "chunkId": "b2a15bb0c155d3d9640e0e0bdbbd2843",
+          "chunkIndex": 23,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十九条 · 第4–5页",
+          "text": "【第十九条】\n【原PDF第4页】\n第十九条  假后销假。职工休假完毕上班后，应在半天内向考勤员和单位领\n导销假，销假中要对职工假期使用情况进行结算。除年休假外，其余各类假计算\n【原PDF第5页】\n均含双休日，法定节日在内，不得超假。职工若因特殊情况不能按时上班，要提\n前续办请假手续，且经批准，才能继续休假，否则，按旷工处理。",
+          "distance": 0.9682539682539683,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 2,
+          "chunkId": "60d542280e96901cbcf1d006731d4f8e",
+          "chunkIndex": 19,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十五条 · 第4页",
+          "text": "【第十五条】\n【原PDF第4页】\n第十五条  职工休假须办理请假手续。在工作时间内职工不能正常出勤时，\n均须按本制度规定的程序办理请假手序。职工请假须经申请、审批、登记、销假\n四个程序。",
+          "distance": 0.9692307692307693,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 3,
+          "chunkId": "b92ab84dcc846b2987551d051b0ea409",
+          "chunkIndex": 20,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十六条 · 第4页",
+          "text": "【第十六条】\n【原PDF第4页】\n第十六条  假类申请。职工休假应由本人事先提出书面申请。\n（一） 职工请事假、婚丧假、探亲假、季度假均须填写《职工请假条》以\n示申请。\n（二） 职工休病假（疾病医疗期）、产假、计育假、工伤假（工伤医疗期）\n直接出示医院休假证明申请。\n（三） 职工借调（内借、外借）、女工休长假须出示有关合同或申请。\n（四） 公司内部调整住房，女工哺乳，职工直系亲属远道来厂探望接送等\n请假，均须出示有关证明申请。",
+          "distance": 0.9703686948654151,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 4,
+          "chunkId": "ef35c5db91d58016bb8bf6f4c8a78c45",
+          "chunkIndex": 24,
+          "pageNumber": 5,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第二十条 · 第5页",
+          "text": "【第二十条】\n【原PDF第5页】\n第二十条  几类人员的请假处理\n（一） 试用期内人员，一般不得请事假。不能享受婚假、产假、年休假、\n探亲假待遇。试用期满考核合格后方可按有关假期规定享受假期待遇。上半年试\n用期满并考核合格的下半年享受，下半年的下年度享受。\n（二） 调入职工（含招聘，下同）及新安置的复转军人，如果符合年休假、\n探亲假条件但处于考核期的，当年不得休年休假、探亲假。在调入的下一年度方\n可按有关规定享受该项待遇。\n（三） 凡休长假、医疗期、协议或自动离岗及解除劳教人员，在恢复工作\n的当年不享受公假待遇，从下一年度起，享受公假待遇。",
+          "distance": 0.9710144927536231,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 5,
+          "chunkId": "e7d6b16d7b1cef7baaed659bc738a251",
+          "chunkIndex": 22,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十八条 · 第4页",
+          "text": "【第十八条】\n【原PDF第4页】\n第十八条  休假登记。职工休假前，应将审批后的请假手续交单位办事员记\n入职工休假台帐后交考勤员考勤。",
+          "distance": 0.9841269841269842,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        }
+      ],
+      "evidences": [
+        {
+          "citation": 1,
+          "chunkId": "b2a15bb0c155d3d9640e0e0bdbbd2843",
+          "chunkIndex": 23,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十九条 · 第4–5页",
+          "text": "【第十九条】\n【原PDF第4页】\n第十九条  假后销假。职工休假完毕上班后，应在半天内向考勤员和单位领\n导销假，销假中要对职工假期使用情况进行结算。除年休假外，其余各类假计算\n【原PDF第5页】\n均含双休日，法定节日在内，不得超假。职工若因特殊情况不能按时上班，要提\n前续办请假手续，且经批准，才能继续休假，否则，按旷工处理。",
+          "distance": 0.9682539682539683,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        }
+      ],
+      "contextTurnCount": 0,
+      "sessionId": "09636c7d-3da8-4bcb-b4df-8067564dbc84",
+      "messageId": "0c29de8e-a30f-431d-a86e-f8cd4be4210b",
+      "sourceDocumentIds": [
+        "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      ]
+    },
+    "error": null,
+    "foreign_evidence": [],
+    "manual_grade": "pending",
+    "purpose": "development_baseline_not_formal_experiment"
+  },
+  {
+    "id": "XH-DEV-04",
+    "question": "中层副职请假2天与4天的审批有什么不同？",
+    "reference_answer": "三天以内主管副总经理批准；超过三天还须总经理批准。",
+    "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "completed_at": "2026-10-09T19:27:13.031414+00:00",
+    "wall_seconds": 11.25,
+    "response": {
+      "documentId": "__KB__:1881cca5-efc5-42a6-a353-2dbf6b324bef",
+      "question": "中层副职请假2天与4天的审批有什么不同？",
+      "answer": "2天：中层副职请假2天的审批要求是：休假在三天以内的由主管副总经理批准。[1]\n4天：中层副职请假4天，需主管副总经理批准；超过三天的还须经总经理批准。依据第十七条第（二）款：中层管理人员副职，休假在三天以内的由主管副总经理批准；超过三天的还须经总经理批准。[1]",
+      "grounded": true,
+      "status": "ANSWERED",
+      "chatModel": "qwen3:4b",
+      "embeddingModel": "qwen3-embedding:0.6b",
+      "indexStartPage": null,
+      "indexEndPage": null,
+      "candidateCount": 5,
+      "citedCount": 1,
+      "retrievalMs": 134,
+      "generationMs": 11080,
+      "totalMs": 11231,
+      "candidates": [
+        {
+          "citation": 1,
+          "chunkId": "7372168377fad1e89fd8c47921e261c7",
+          "chunkIndex": 21,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十七条 · 第4页",
+          "text": "【第十七条】\n【原PDF第4页】\n第十七条  请假的审批。请假的审批应按管理权限和请假种类及本制度规定\n程序审批。\n（一） 公司高管人员请假。董事长请假经董事会批准。总经理、监事会主\n席、董事会秘书请假由董事长批准。副董事长、三总师、董事、监事、副总经理\n请假，分别由董事长、总经理、监事会主席按管理职权和管理分工批准。\n（二） 中层管理人员请假。中层管理人员正职请假，须经总经理批准。中\n层管理人员副职，休假在三天以内的由主管副总经理批准；超过三天的还须经总\n经理批准。\n（三） 一般职工请假应经班组、车间（部、室）行政主管领导批准。\n（四） 上述各类人员除按以上程序审批外，对请婚假、丧假、探亲假、长\n假、超过三天以上的事假的还须经人力资源管理部门审批备案。",
+          "distance": 0.9682539682539683,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 2,
+          "chunkId": "60d542280e96901cbcf1d006731d4f8e",
+          "chunkIndex": 19,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十五条 · 第4页",
+          "text": "【第十五条】\n【原PDF第4页】\n第十五条  职工休假须办理请假手续。在工作时间内职工不能正常出勤时，\n均须按本制度规定的程序办理请假手序。职工请假须经申请、审批、登记、销假\n四个程序。",
+          "distance": 0.9689903249813943,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 3,
+          "chunkId": "a170e2841191ba24fb9b00b00848d179",
+          "chunkIndex": 47,
+          "pageNumber": 10,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第三十七条 · 第10–11页",
+          "text": "【第三十七条】\n【原PDF第10页】\n第三十七条 事假。职工因个人私事，在工作时间内需请假不能出勤的，\n经批准休假的称为事假。\n（一） 休事假的注意事项：\n【原PDF第11页】\n1. 职工休事假，需本人亲自办理。其他职工和亲属不得代理请假手续。\n2. 职工休事假，须有正当理由。职工经商、上学、从业其他单位、或戒毒、\n拘审、判刑等，均不得以休事假名目请假且考勤。\n3. 一般职工请假，假期未超过三天的，由单位行政主管领导批准；超过三\n天的，经公司人力资源管理部门批准。公司中层以上管理人员请事假按本制度第\n十七条第（一）、（二）、（四）款办理。\n（二） 下列情况按事假考勤，比照公假处理：\n1. 职工在公司内部调整（装修、搬迁）住房，持住房证可给搬家假 3天。\n2. 职工配偶、父母来公司探视，经单位领导批准，允许职工一年一次车（机）\n站接送。接送各给假半天。\n3. 职工因各类案件依法出厅作证等，凭公、检、法部门证明等函件办理事\n假手续。",
+          "distance": 0.9701492537313434,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 4,
+          "chunkId": "262078a8568698440dba570551482d74",
+          "chunkIndex": 52,
+          "pageNumber": 12,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第四十一条 · 第12页",
+          "text": "【第四十一条】\n【原PDF第12页】\n第四十一条 休年休假应注意的几个问题\n（一） 年休假的方式。就地休假。\n（二） 年休假的请假手续。所有休假人员必须填写正式请假条，履行审批\n手续。一般职工须经单位主管行政领导批准。中层以上管理人员休假，按本制度",
+          "distance": 0.9703552840009051,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 5,
+          "chunkId": "8aab58110620638e8779223fe6b0cf3a",
+          "chunkIndex": 11,
+          "pageNumber": 3,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第九条 · 第3页",
+          "text": "【第九条】\n【原PDF第3页】\n第九条 零星请假登记本。零星请假登记本是记载职工因各种原因请假时\n间不足半天（4 小时）的登记本。零星请假登记本应按页编码，按月分类累计缺\n勤工时，并合并计算为工日（8 小时为一个工日），分类考记在日考勤表合计栏\n内。",
+          "distance": 0.9714045416316233,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        }
+      ],
+      "evidences": [
+        {
+          "citation": 1,
+          "chunkId": "7372168377fad1e89fd8c47921e261c7",
+          "chunkIndex": 21,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十七条 · 第4页",
+          "text": "【第十七条】\n【原PDF第4页】\n第十七条  请假的审批。请假的审批应按管理权限和请假种类及本制度规定\n程序审批。\n（一） 公司高管人员请假。董事长请假经董事会批准。总经理、监事会主\n席、董事会秘书请假由董事长批准。副董事长、三总师、董事、监事、副总经理\n请假，分别由董事长、总经理、监事会主席按管理职权和管理分工批准。\n（二） 中层管理人员请假。中层管理人员正职请假，须经总经理批准。中\n层管理人员副职，休假在三天以内的由主管副总经理批准；超过三天的还须经总\n经理批准。\n（三） 一般职工请假应经班组、车间（部、室）行政主管领导批准。\n（四） 上述各类人员除按以上程序审批外，对请婚假、丧假、探亲假、长\n假、超过三天以上的事假的还须经人力资源管理部门审批备案。",
+          "distance": 0.9682539682539683,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        }
+      ],
+      "contextTurnCount": 0,
+      "sessionId": "ce8b9321-55dc-4415-b587-efedfdc22208",
+      "messageId": "b32e2611-0cd8-4204-81ce-6be908e90311",
+      "sourceDocumentIds": [
+        "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      ]
+    },
+    "error": null,
+    "foreign_evidence": [],
+    "manual_grade": "pending",
+    "purpose": "development_baseline_not_formal_experiment"
+  },
+  {
+    "id": "XH-DEV-05",
+    "question": "事假和病假申请分别需要什么凭证？",
+    "reference_answer": "事假填写职工请假条；病假（疾病医疗期）出示医院休假证明。",
+    "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "completed_at": "2026-10-09T19:27:14.423024+00:00",
+    "wall_seconds": 1.39,
+    "response": {
+      "documentId": "__KB__:1881cca5-efc5-42a6-a353-2dbf6b324bef",
+      "question": "事假和病假申请分别需要什么凭证？",
+      "answer": "事假需本人填写《职工请假条》；病假需直接出示医院休假证明。[1]",
+      "grounded": true,
+      "status": "ANSWERED",
+      "chatModel": "qwen3:4b",
+      "embeddingModel": "qwen3-embedding:0.6b",
+      "indexStartPage": null,
+      "indexEndPage": null,
+      "candidateCount": 5,
+      "citedCount": 1,
+      "retrievalMs": 212,
+      "generationMs": 1135,
+      "totalMs": 1363,
+      "candidates": [
+        {
+          "citation": 1,
+          "chunkId": "b92ab84dcc846b2987551d051b0ea409",
+          "chunkIndex": 20,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十六条 · 第4页",
+          "text": "【第十六条】\n【原PDF第4页】\n第十六条  假类申请。职工休假应由本人事先提出书面申请。\n（一） 职工请事假、婚丧假、探亲假、季度假均须填写《职工请假条》以\n示申请。\n（二） 职工休病假（疾病医疗期）、产假、计育假、工伤假（工伤医疗期）\n直接出示医院休假证明申请。\n（三） 职工借调（内借、外借）、女工休长假须出示有关合同或申请。\n（四） 公司内部调整住房，女工哺乳，职工直系亲属远道来厂探望接送等\n请假，均须出示有关证明申请。",
+          "distance": 0.9682539682539683,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 2,
+          "chunkId": "e326601e8bb02602ea1458226bc90842",
+          "chunkIndex": 10,
+          "pageNumber": 2,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第八条 · 第2–3页",
+          "text": "【第八条】\n【原PDF第2页】\n第八条 考勤凭证。考勤凭证是按规定格式证明职工不能出勤或因其它情\n【原PDF第3页】\n况离开本岗位从事规定工作内容以外活动的一种书面凭据。凡是职工因各种原因\n不能在规定岗位上从事规定工作内容活动时，都应向单位出示考勤凭证。考勤凭\n证一般有经批准的各种请假条、公出外借等有关领导、机关的批示、合同、证明\n等。考勤凭证要附在同期考勤表后，考勤要依据考勤凭证考记，反映在考勤表上。",
+          "distance": 0.96875,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 3,
+          "chunkId": "a170e2841191ba24fb9b00b00848d179",
+          "chunkIndex": 47,
+          "pageNumber": 10,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第三十七条 · 第10–11页",
+          "text": "【第三十七条】\n【原PDF第10页】\n第三十七条 事假。职工因个人私事，在工作时间内需请假不能出勤的，\n经批准休假的称为事假。\n（一） 休事假的注意事项：\n【原PDF第11页】\n1. 职工休事假，需本人亲自办理。其他职工和亲属不得代理请假手续。\n2. 职工休事假，须有正当理由。职工经商、上学、从业其他单位、或戒毒、\n拘审、判刑等，均不得以休事假名目请假且考勤。\n3. 一般职工请假，假期未超过三天的，由单位行政主管领导批准；超过三\n天的，经公司人力资源管理部门批准。公司中层以上管理人员请事假按本制度第\n十七条第（一）、（二）、（四）款办理。\n（二） 下列情况按事假考勤，比照公假处理：\n1. 职工在公司内部调整（装修、搬迁）住房，持住房证可给搬家假 3天。\n2. 职工配偶、父母来公司探视，经单位领导批准，允许职工一年一次车（机）\n站接送。接送各给假半天。\n3. 职工因各类案件依法出厅作证等，凭公、检、法部门证明等函件办理事\n假手续。",
+          "distance": 0.9705619982158787,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 4,
+          "chunkId": "329d44bb303d964d46175b4209a7a77f",
+          "chunkIndex": 12,
+          "pageNumber": 3,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十条 · 第3页",
+          "text": "【第十条】\n【原PDF第3页】\n第十条 考勤考记内容。考勤考记内容有：出勤、迟到、早退、中缺、旷\n工、夜班、病假、事假、探亲假、婚假、产假、计育假、丧假、年休假、工伤假、\n哺乳假、长假、开会、学习、季度假、换（补）休、内借、公差、节日、息工、\n协议离岗等。",
+          "distance": 0.9709579540528825,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 5,
+          "chunkId": "e3b199e8788a44bbbb3c82aed7b1616f",
+          "chunkIndex": 8,
+          "pageNumber": 2,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第六条 · 第2页",
+          "text": "【第六条】\n【原PDF第2页】\n第六条 考勤记录是由考勤表、考勤凭证、零星请假登记本组成。",
+          "distance": 0.9723475191213965,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        }
+      ],
+      "evidences": [
+        {
+          "citation": 1,
+          "chunkId": "b92ab84dcc846b2987551d051b0ea409",
+          "chunkIndex": 20,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十六条 · 第4页",
+          "text": "【第十六条】\n【原PDF第4页】\n第十六条  假类申请。职工休假应由本人事先提出书面申请。\n（一） 职工请事假、婚丧假、探亲假、季度假均须填写《职工请假条》以\n示申请。\n（二） 职工休病假（疾病医疗期）、产假、计育假、工伤假（工伤医疗期）\n直接出示医院休假证明申请。\n（三） 职工借调（内借、外借）、女工休长假须出示有关合同或申请。\n（四） 公司内部调整住房，女工哺乳，职工直系亲属远道来厂探望接送等\n请假，均须出示有关证明申请。",
+          "distance": 0.9682539682539683,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        }
+      ],
+      "contextTurnCount": 0,
+      "sessionId": "42aaced0-f1cd-4c3e-97a7-24e8d018d6a0",
+      "messageId": "fa3b0216-1815-4553-b479-119c5978e821",
+      "sourceDocumentIds": [
+        "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      ]
+    },
+    "error": null,
+    "foreign_evidence": [],
+    "manual_grade": "pending",
+    "purpose": "development_baseline_not_formal_experiment"
+  },
+  {
+    "id": "XH-DEV-06",
+    "question": "试用员工是否适用劳动人事管理制度？",
+    "reference_answer": "适用于所有员工，包括试用工。",
+    "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "completed_at": "2026-10-09T19:27:15.603447+00:00",
+    "wall_seconds": 1.18,
+    "response": {
+      "documentId": "__KB__:1881cca5-efc5-42a6-a353-2dbf6b324bef",
+      "question": "试用员工是否适用劳动人事管理制度？",
+      "answer": "试用员工适用劳动人事管理制度，该制度明确适用于公司所有员工，包括试用工。[1]",
+      "grounded": true,
+      "status": "ANSWERED",
+      "chatModel": "qwen3:4b",
+      "embeddingModel": "qwen3-embedding:0.6b",
+      "indexStartPage": null,
+      "indexEndPage": null,
+      "candidateCount": 5,
+      "citedCount": 1,
+      "retrievalMs": 156,
+      "generationMs": 992,
+      "totalMs": 1165,
+      "candidates": [
+        {
+          "citation": 1,
+          "chunkId": "6acb206a8c887be964ed059f413bb5b6",
+          "chunkIndex": 5,
+          "pageNumber": 2,
+          "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第四条 · 第2页",
+          "text": "【第四条】\n【原PDF第2页】\n第四条 本制度适用于公司所有员工，包括试用工。",
+          "distance": 0.9682539682539683,
+          "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+        },
+        {
+          "citation": 2,
+          "chunkId": "77382139115f762b8cb3c15c9d93491e",
+          "chunkIndex": 23,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十九条 · 第4页",
+          "text": "【第十九条】\n【原PDF第4页】\n2. 文化技术或身体素质暂不能胜任本岗位工作的；\n3. 正在受公安、检察部门审查的；\n4. 在签订合同前半年内被公安机关处以拘留的；\n5. 其它不宜签订中期以上合同的。\n（四）以上规定以外的员工可与公司签订中期劳动合同。\n（五）凡被招聘到我公司的员工均实行三至六个月的试用期：\n1. 大学本科及其以上学历者试用期为三个月，大专生、高职生试用期为四\n个月，中专生试用期五个月、技校及其以下毕业生试用期为六个月；\n2. 调入或招聘到本公司的员工，同行业、同工种试用期为三个月，不同行\n业、不同工种试用期为六个月；\n3. 安置到本公司的部队转业干部、复员军人试用期为六个月。",
+          "distance": 0.9714045416316233,
+          "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+        },
+        {
+          "citation": 3,
+          "chunkId": "caa7b75b5be601d1db7f28b184a0c1f2",
+          "chunkIndex": 30,
+          "pageNumber": 3,
+          "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+          "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第十五条 · 第3页",
+          "text": "【第十五条】\n【原PDF第3页】\n第十五条 调入和新参加工作人员，当月第一个工作日报到的，试用期从当月算起；\n否则，从次月算起。",
+          "distance": 0.9841269841269842,
+          "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+        },
+        {
+          "citation": 4,
+          "chunkId": "7418137f512d6209fb30ca2b7dcbd569",
+          "chunkIndex": 19,
+          "pageNumber": 3,
+          "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十六条 · 第3页",
+          "text": "【第十六条】\n【原PDF第3页】\n第十六条  公司招用员工均实行劳动合同制度，自员工进厂之日起 30 日内\n签订书面劳动合同，劳动合同由双方各执一份。",
+          "distance": 0.9841269841269842,
+          "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+        },
+        {
+          "citation": 5,
+          "chunkId": "1f0c2a28e78b955e49d18b701d62bc00",
+          "chunkIndex": 83,
+          "pageNumber": 12,
+          "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+          "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第五十八条 · 第12页",
+          "text": "【第五十八条】\n【原PDF第12页】\n第五十八条 调入职工实行试用期制度，具体试用期限按第二章第十三条执行。",
+          "distance": 0.984375,
+          "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+        }
+      ],
+      "evidences": [
+        {
+          "citation": 1,
+          "chunkId": "6acb206a8c887be964ed059f413bb5b6",
+          "chunkIndex": 5,
+          "pageNumber": 2,
+          "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第四条 · 第2页",
+          "text": "【第四条】\n【原PDF第2页】\n第四条 本制度适用于公司所有员工，包括试用工。",
+          "distance": 0.9682539682539683,
+          "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+        }
+      ],
+      "contextTurnCount": 0,
+      "sessionId": "533c89c9-20d3-4093-ae91-67b3077e7bfb",
+      "messageId": "dab6f650-330f-40b7-9a7d-4469880e0ede",
+      "sourceDocumentIds": [
+        "3026760b-5068-4dff-a7bd-f3b46948995d",
+        "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      ]
+    },
+    "error": null,
+    "foreign_evidence": [],
+    "manual_grade": "pending",
+    "purpose": "development_baseline_not_formal_experiment"
+  },
+  {
+    "id": "XH-DEV-07",
+    "question": "该劳动人事制度只适用于母公司吗？",
+    "reference_answer": "公司指公司及控股子公司；不能扩展到所有关联企业。",
+    "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "completed_at": "2026-10-09T19:27:21.268434+00:00",
+    "wall_seconds": 5.66,
+    "response": {
+      "documentId": "__KB__:1881cca5-efc5-42a6-a353-2dbf6b324bef",
+      "question": "该劳动人事制度只适用于母公司吗？",
+      "answer": "依据不足，未找到足够制度依据",
+      "grounded": false,
+      "status": "MODEL_REFUSAL_OR_INSUFFICIENT",
+      "chatModel": "qwen3:4b",
+      "embeddingModel": "qwen3-embedding:0.6b",
+      "indexStartPage": null,
+      "indexEndPage": null,
+      "candidateCount": 5,
+      "citedCount": 0,
+      "retrievalMs": 141,
+      "generationMs": 5497,
+      "totalMs": 5649,
+      "candidates": [
+        {
+          "citation": 1,
+          "chunkId": "9df86db7e6f5d7b026b95ea90394fe0e",
+          "chunkIndex": 16,
+          "pageNumber": 2,
+          "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+          "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第二条 · 第2页",
+          "text": "【第二条】\n【原PDF第2页】\n第二条 本制度适用于与公司及其子公司签订劳动合同的职工。",
+          "distance": 0.9685019206145966,
+          "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+        },
+        {
+          "citation": 2,
+          "chunkId": "6acb206a8c887be964ed059f413bb5b6",
+          "chunkIndex": 5,
+          "pageNumber": 2,
+          "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第四条 · 第2页",
+          "text": "【第四条】\n【原PDF第2页】\n第四条 本制度适用于公司所有员工，包括试用工。",
+          "distance": 0.9687421225107135,
+          "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+        },
+        {
+          "citation": 3,
+          "chunkId": "8f7d78ea8c015c25c8a62868d62732b3",
+          "chunkIndex": 3,
+          "pageNumber": 2,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第二条 · 第2页",
+          "text": "【第二条】\n【原PDF第2页】\n第二条 本制度适用于公司及其所属的子公司、车间、机关管理部、处、\n室。",
+          "distance": 0.9692232535417684,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 4,
+          "chunkId": "9148e4b3650fcdba3f055df15178a07c",
+          "chunkIndex": 3,
+          "pageNumber": 2,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二条 · 第2页",
+          "text": "【第二条】\n【原PDF第2页】\n第二条 本办法适用于公司及所属全资、控股子公司的境内出差管理。境外\n出差按照公司相关规定执行。",
+          "distance": 0.971008221549113,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        },
+        {
+          "citation": 5,
+          "chunkId": "f7e73b9391646f9f2615027250069a58",
+          "chunkIndex": 35,
+          "pageNumber": 9,
+          "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf ·  · 第9页",
+          "text": "【原PDF第9页】\n第四章  劳动纪律与员工守则",
+          "distance": 0.9722001588562352,
+          "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+        }
+      ],
+      "evidences": [],
+      "contextTurnCount": 0,
+      "sessionId": "5a5dc5ee-1b03-4a89-a334-f794da627019",
+      "messageId": "d3df2c63-fc63-473b-bf5e-add1b98628b7",
+      "sourceDocumentIds": [
+        "9476f5d8-ea86-4924-bd75-33e57fa3f077",
+        "3026760b-5068-4dff-a7bd-f3b46948995d",
+        "57c25f3f-8e9c-4837-8276-8765aff76efc",
+        "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+      ]
+    },
+    "error": null,
+    "foreign_evidence": [],
+    "manual_grade": "pending",
+    "purpose": "development_baseline_not_formal_experiment"
+  },
+  {
+    "id": "XH-DEV-08",
+    "question": "应聘时需要提供哪些证件？",
+    "reference_answer": "第九条：身份证、毕业证、技能等级证等相关证件，不得借用或伪造证件。",
+    "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "completed_at": "2026-10-09T19:27:22.555526+00:00",
+    "wall_seconds": 1.29,
+    "response": {
+      "documentId": "__KB__:1881cca5-efc5-42a6-a353-2dbf6b324bef",
+      "question": "应聘时需要提供哪些证件？",
+      "answer": "应聘人员应聘时需提供身份证、毕业证、技能等级证等相关证件，不能借用或伪造证件欺骗公司。[1]",
+      "grounded": true,
+      "status": "ANSWERED",
+      "chatModel": "qwen3:4b",
+      "embeddingModel": "qwen3-embedding:0.6b",
+      "indexStartPage": null,
+      "indexEndPage": null,
+      "candidateCount": 5,
+      "citedCount": 1,
+      "retrievalMs": 140,
+      "generationMs": 1109,
+      "totalMs": 1269,
+      "candidates": [
+        {
+          "citation": 1,
+          "chunkId": "d93fbdf8c900638d920d44d261ca2f81",
+          "chunkIndex": 11,
+          "pageNumber": 2,
+          "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第九条 · 第2页",
+          "text": "【第九条】\n【原PDF第2页】\n第九条 应聘人员应聘时需提供身份证、毕业证、技能等级证等相关证件，\n不能借用或伪造证件欺骗公司。",
+          "distance": 0.9682539682539683,
+          "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+        },
+        {
+          "citation": 2,
+          "chunkId": "2b98005e35bad0715f1128cda424dce5",
+          "chunkIndex": 12,
+          "pageNumber": 2,
+          "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十条 · 第2页",
+          "text": "【第十条】\n【原PDF第2页】\n第十条 在职人员应聘时，必须与其他用人单位合法解除或终止劳动关系，\n并提供相关证明。",
+          "distance": 0.9689903249813943,
+          "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+        },
+        {
+          "citation": 3,
+          "chunkId": "b9cf9d92c82aa8438f80643bb658ee71",
+          "chunkIndex": 13,
+          "pageNumber": 2,
+          "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十一条 · 第2页",
+          "text": "【第十一条】\n【原PDF第2页】\n第十一条   招聘程序一般包括：发布招聘信息、审查应聘者自荐书、学校\n推荐书、面试、签订就业协议书五个阶段。",
+          "distance": 0.9696897939853186,
+          "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+        },
+        {
+          "citation": 4,
+          "chunkId": "8d59ae7d2cf3097f9f82b89176df07a4",
+          "chunkIndex": 81,
+          "pageNumber": 20,
+          "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第六十四条 · 第20页",
+          "text": "【第六十四条】\n【原PDF第20页】\n第六十四条  休工伤医疗期的证明\n（一） 因工负伤职工休工伤医疗期，在办理休假手续时，必须出示《陕西\n省企业职工工伤确认表》等凭证的复印件。\n（二） 患职业病职工休工伤医疗期，必须符合卫生部、劳动人事部、财政\n部、全国总工会修订颁发的《职业病范围和职业病患者处理办法的规定》（[1987]\n卫防字第 60 号）所列《职业病名单》范围，职工在办理休假手续时，必须出示\n职业病诊断机构发给的《职业病诊断证明书》复印件。",
+          "distance": 0.9716864997948297,
+          "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+        },
+        {
+          "citation": 5,
+          "chunkId": "5e0465d202bed2eaccb16d6c356c5a40",
+          "chunkIndex": 9,
+          "pageNumber": 2,
+          "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第七条 · 第2页",
+          "text": "【第七条】\n【原PDF第2页】\n第七条 公司根据工作需要制定招聘计划，通过举办招聘会、参加高校毕\n业生双选会、互联网上发布人才招聘信息等方式招用符合要求的人员。",
+          "distance": 0.9717791411042945,
+          "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+        }
+      ],
+      "evidences": [
+        {
+          "citation": 1,
+          "chunkId": "d93fbdf8c900638d920d44d261ca2f81",
+          "chunkIndex": 11,
+          "pageNumber": 2,
+          "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+          "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第九条 · 第2页",
+          "text": "【第九条】\n【原PDF第2页】\n第九条 应聘人员应聘时需提供身份证、毕业证、技能等级证等相关证件，\n不能借用或伪造证件欺骗公司。",
+          "distance": 0.9682539682539683,
+          "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+        }
+      ],
+      "contextTurnCount": 0,
+      "sessionId": "717c4dd5-d78a-4309-b230-d3c5141064bb",
+      "messageId": "b9df76a6-116a-4599-94ad-d1417e46660b",
+      "sourceDocumentIds": [
+        "3026760b-5068-4dff-a7bd-f3b46948995d",
+        "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      ]
+    },
+    "error": null,
+    "foreign_evidence": [],
+    "manual_grade": "pending",
+    "purpose": "development_baseline_not_formal_experiment"
+  },
+  {
+    "id": "XH-DEV-09",
+    "question": "出差结束后必须几天内报销？",
+    "reference_answer": "第二十二条只写及时办理，没有给具体天数；不得补造时限。",
+    "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "completed_at": "2026-10-09T19:27:23.588597+00:00",
+    "wall_seconds": 1.03,
+    "response": {
+      "documentId": "__KB__:1881cca5-efc5-42a6-a353-2dbf6b324bef",
+      "question": "出差结束后必须几天内报销？",
+      "answer": "出差结束后应及时办理报销手续，具体天数未在制度中明确规定。[1]",
+      "grounded": true,
+      "status": "ANSWERED",
+      "chatModel": "qwen3:4b",
+      "embeddingModel": "qwen3-embedding:0.6b",
+      "indexStartPage": null,
+      "indexEndPage": null,
+      "candidateCount": 5,
+      "citedCount": 1,
+      "retrievalMs": 132,
+      "generationMs": 865,
+      "totalMs": 1016,
+      "candidates": [
+        {
+          "citation": 1,
+          "chunkId": "d18d37414d60d161b0af1a588bec0d44",
+          "chunkIndex": 28,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二十二条 · 第4页",
+          "text": "【第二十二条】\n【原PDF第4页】\n第二十二条 工作人员出差结束后应及时办理报销手续，提供真实合法的交\n通费、住宿费等票据和相关审批手续。出差过程中因工作原因发生的订票费、退\n票费及改签费等凭据报销。",
+          "distance": 0.9682539682539683,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        },
+        {
+          "citation": 2,
+          "chunkId": "be4347f7e28585bdea6021ea0ab02b06",
+          "chunkIndex": 26,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二十条 · 第4页",
+          "text": "【第二十条】\n【原PDF第4页】\n第二十条 工作人员出差参加会议或培训，举办单位统一安排食宿的，须凭\n票据和批文据实报销食宿费，按出差标准报销往返路途期间的伙食补助和市内交\n通。举办单位不统一安排食宿的，按出差标准报销住宿费和伙食补助。会议或培\n训期间不得报销市内交通费。",
+          "distance": 0.9694491219629541,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        },
+        {
+          "citation": 3,
+          "chunkId": "837cc330a233aab999397c39891e95b9",
+          "chunkIndex": 5,
+          "pageNumber": 2,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第四条 · 第2页",
+          "text": "【第四条】\n【原PDF第2页】\n第四条 公司及所属各单位应当建立建全出差审批制度。工作人员出差必须\n按规定报单位有关领导批准，从严控制出差人数和天数；严格差旅费预算管理，\n控制差旅费支出规模。",
+          "distance": 0.9694638134166867,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        },
+        {
+          "citation": 4,
+          "chunkId": "2c54ab0e46c6de226baece72ec8c2414",
+          "chunkIndex": 29,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二十三条 · 第4页",
+          "text": "【第二十三条】\n【原PDF第4页】\n第二十三条 业务部门应当对出差的真实性负责。财务部门应当严格按规定\n审核差旅费开支，对未经批准出差以及超范围、超标准开支的，按标准报销，超\n支部分由个人自理。",
+          "distance": 0.9696682464454977,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        },
+        {
+          "citation": 5,
+          "chunkId": "ca6ae0ff24906cfbce7adb96d00e77ea",
+          "chunkIndex": 18,
+          "pageNumber": 3,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十四条 · 第3页",
+          "text": "【第十四条】\n【原PDF第3页】\n第十四条 出差人员前往出差地，若有集团公司内部酒店的，原则上须入\n住集团公司内部酒店，按照结算价格据实报销。",
+          "distance": 0.9696897939853186,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        }
+      ],
+      "evidences": [
+        {
+          "citation": 1,
+          "chunkId": "d18d37414d60d161b0af1a588bec0d44",
+          "chunkIndex": 28,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二十二条 · 第4页",
+          "text": "【第二十二条】\n【原PDF第4页】\n第二十二条 工作人员出差结束后应及时办理报销手续，提供真实合法的交\n通费、住宿费等票据和相关审批手续。出差过程中因工作原因发生的订票费、退\n票费及改签费等凭据报销。",
+          "distance": 0.9682539682539683,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        }
+      ],
+      "contextTurnCount": 0,
+      "sessionId": "8957612f-ef18-43ed-b001-29ed0169bb1b",
+      "messageId": "73a01f5f-0bdf-4098-9cbb-78a6a69cc569",
+      "sourceDocumentIds": [
+        "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+      ]
+    },
+    "error": null,
+    "foreign_evidence": [],
+    "manual_grade": "pending",
+    "purpose": "development_baseline_not_formal_experiment"
+  },
+  {
+    "id": "XH-DEV-10",
+    "question": "其他员工去北京住宿上限是多少？",
+    "reference_answer": "2024公开上限表550元/人·天；须说明职级、目的地、上限与单位细则区别。",
+    "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "completed_at": "2026-10-09T19:27:25.285818+00:00",
+    "wall_seconds": 1.7,
+    "response": {
+      "documentId": "__KB__:1881cca5-efc5-42a6-a353-2dbf6b324bef",
+      "question": "其他员工去北京住宿上限是多少？",
+      "answer": "其他员工去北京住宿上限为550元/人·天，适用于一线城市（北京、上海、广州、深圳）且符合公司差旅费管理办法规定的其他员工职级。[1]",
+      "grounded": true,
+      "status": "ANSWERED",
+      "chatModel": "qwen3:4b",
+      "embeddingModel": "qwen3-embedding:0.6b",
+      "indexStartPage": null,
+      "indexEndPage": null,
+      "candidateCount": 5,
+      "citedCount": 1,
+      "retrievalMs": 196,
+      "generationMs": 1468,
+      "totalMs": 1679,
+      "candidates": [
+        {
+          "citation": 1,
+          "chunkId": "1a4beb42a6ce507554f90afdba713689",
+          "chunkIndex": 44,
+          "pageNumber": 7,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 兴化股份差旅住宿费上限标准（附件2） · 一线城市（北京、上海、广州、深圳） · 其他员工",
+          "text": "【原PDF第7页；人工复核表格转写】\n兴化股份差旅住宿费上限标准（附件2）\n地区：一线城市（北京、上海、广州、深圳）；人员职级：其他员工；住宿费上限：550元/人·天。\n备注：集团公司内部酒店，按结算价格据实报销。",
+          "distance": 0.9682539682539683,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        },
+        {
+          "citation": 2,
+          "chunkId": "a2de4f1c363205030f9a1ace526cc9e6",
+          "chunkIndex": 42,
+          "pageNumber": 7,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 兴化股份差旅住宿费上限标准（附件2） · 一线城市（北京、上海、广州、深圳） · 公司领导",
+          "text": "【原PDF第7页；人工复核表格转写】\n兴化股份差旅住宿费上限标准（附件2）\n地区：一线城市（北京、上海、广州、深圳）；人员职级：公司领导；住宿费上限：850元/人·天。\n备注：集团公司内部酒店，按结算价格据实报销。",
+          "distance": 0.9694491219629541,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        },
+        {
+          "citation": 3,
+          "chunkId": "e7c3a1a17fb4e38f54a6d52093e6574e",
+          "chunkIndex": 47,
+          "pageNumber": 7,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 兴化股份差旅住宿费上限标准（附件2） · 省外其他城市 · 其他员工",
+          "text": "【原PDF第7页；人工复核表格转写】\n兴化股份差旅住宿费上限标准（附件2）\n地区：省外其他城市；人员职级：其他员工；住宿费上限：450元/人·天。\n备注：集团公司内部酒店，按结算价格据实报销。",
+          "distance": 0.9696682464454977,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        },
+        {
+          "citation": 4,
+          "chunkId": "cb513e6d0a120ffcce77c00a4f54fd58",
+          "chunkIndex": 43,
+          "pageNumber": 7,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 兴化股份差旅住宿费上限标准（附件2） · 一线城市（北京、上海、广州、深圳） · 公司副总师、中层干部",
+          "text": "【原PDF第7页；人工复核表格转写】\n兴化股份差旅住宿费上限标准（附件2）\n地区：一线城市（北京、上海、广州、深圳）；人员职级：公司副总师、中层干部；住宿费上限：700元/人·天。\n备注：集团公司内部酒店，按结算价格据实报销。",
+          "distance": 0.9699090272918125,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        },
+        {
+          "citation": 5,
+          "chunkId": "cce1c0e04435918b9c111e2620204f92",
+          "chunkIndex": 41,
+          "pageNumber": 7,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf ·  · 第7页",
+          "text": "【原PDF第7页】\n附件2\n兴化股份差旅住宿费上限标准\n单位：元/人·天\n人员级别\n区域\n公司领导\n公司副总师\n中层干部\n其他员工\n一线城市（北京、上海、\n广州、深圳）\n850 700 550\n省外其他城市 700 550 450\n省内城市 450 400 350\n备注：集团公司内部酒店，按结算价格据实报销。",
+          "distance": 0.9699230589881092,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        }
+      ],
+      "evidences": [
+        {
+          "citation": 1,
+          "chunkId": "1a4beb42a6ce507554f90afdba713689",
+          "chunkIndex": 44,
+          "pageNumber": 7,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 兴化股份差旅住宿费上限标准（附件2） · 一线城市（北京、上海、广州、深圳） · 其他员工",
+          "text": "【原PDF第7页；人工复核表格转写】\n兴化股份差旅住宿费上限标准（附件2）\n地区：一线城市（北京、上海、广州、深圳）；人员职级：其他员工；住宿费上限：550元/人·天。\n备注：集团公司内部酒店，按结算价格据实报销。",
+          "distance": 0.9682539682539683,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        }
+      ],
+      "contextTurnCount": 0,
+      "sessionId": "31f121ea-e9ad-40c7-a451-10a1b810b4fc",
+      "messageId": "077764a4-289e-4ae4-9085-0611e7676682",
+      "sourceDocumentIds": [
+        "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+      ]
+    },
+    "error": null,
+    "foreign_evidence": [],
+    "manual_grade": "pending",
+    "purpose": "development_baseline_not_formal_experiment"
+  },
+  {
+    "id": "XH-DEV-11",
+    "question": "去境外出差能直接用这份境内办法吗？",
+    "reference_answer": "不能，本办法境外出差按公司相关规定执行；境外配套未取得。",
+    "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "completed_at": "2026-10-09T19:27:27.184520+00:00",
+    "wall_seconds": 1.9,
+    "response": {
+      "documentId": "__KB__:1881cca5-efc5-42a6-a353-2dbf6b324bef",
+      "question": "去境外出差能直接用这份境内办法吗？",
+      "answer": "根据陕西兴化化学股份有限公司差旅费管理办法第二条，本办法适用于公司及所属全资、控股子公司的境内出差管理，境外出差按照公司相关规定执行。因此，境外出差不能直接适用本境内办法。[1]",
+      "grounded": true,
+      "status": "ANSWERED",
+      "chatModel": "qwen3:4b",
+      "embeddingModel": "qwen3-embedding:0.6b",
+      "indexStartPage": null,
+      "indexEndPage": null,
+      "candidateCount": 5,
+      "citedCount": 1,
+      "retrievalMs": 200,
+      "generationMs": 1668,
+      "totalMs": 1883,
+      "candidates": [
+        {
+          "citation": 1,
+          "chunkId": "9148e4b3650fcdba3f055df15178a07c",
+          "chunkIndex": 3,
+          "pageNumber": 2,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二条 · 第2页",
+          "text": "【第二条】\n【原PDF第2页】\n第二条 本办法适用于公司及所属全资、控股子公司的境内出差管理。境外\n出差按照公司相关规定执行。",
+          "distance": 0.9682539682539683,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        },
+        {
+          "citation": 2,
+          "chunkId": "ca6ae0ff24906cfbce7adb96d00e77ea",
+          "chunkIndex": 18,
+          "pageNumber": 3,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十四条 · 第3页",
+          "text": "【第十四条】\n【原PDF第3页】\n第十四条 出差人员前往出差地，若有集团公司内部酒店的，原则上须入\n住集团公司内部酒店，按照结算价格据实报销。",
+          "distance": 0.9692232535417684,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        },
+        {
+          "citation": 3,
+          "chunkId": "726aa86bf0e2d3d422e37366df7fc237",
+          "chunkIndex": 13,
+          "pageNumber": 3,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十条 · 第3页",
+          "text": "【第十条】\n【原PDF第3页】\n第十条 到出差目的地有多种交通工具可选择时，出差人在不影响公务、确保\n安全的前提下，应当选择经济便捷的交通工具。",
+          "distance": 0.9696897939853186,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        },
+        {
+          "citation": 4,
+          "chunkId": "e4b3256253a2ff524745351d8e39b41f",
+          "chunkIndex": 25,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十九条 · 第4页",
+          "text": "【第十九条】\n【原PDF第4页】\n第十九条 出差人员应当严格按本办法规定开支差旅费，费用由所在单位承\n担。",
+          "distance": 0.9714045416316233,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        },
+        {
+          "citation": 5,
+          "chunkId": "d18d37414d60d161b0af1a588bec0d44",
+          "chunkIndex": 28,
+          "pageNumber": 4,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二十二条 · 第4页",
+          "text": "【第二十二条】\n【原PDF第4页】\n第二十二条 工作人员出差结束后应及时办理报销手续，提供真实合法的交\n通费、住宿费等票据和相关审批手续。出差过程中因工作原因发生的订票费、退\n票费及改签费等凭据报销。",
+          "distance": 0.9717791411042945,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        }
+      ],
+      "evidences": [
+        {
+          "citation": 1,
+          "chunkId": "9148e4b3650fcdba3f055df15178a07c",
+          "chunkIndex": 3,
+          "pageNumber": 2,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二条 · 第2页",
+          "text": "【第二条】\n【原PDF第2页】\n第二条 本办法适用于公司及所属全资、控股子公司的境内出差管理。境外\n出差按照公司相关规定执行。",
+          "distance": 0.9682539682539683,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        }
+      ],
+      "contextTurnCount": 0,
+      "sessionId": "6ede3f4d-a8cd-4910-8afa-e29e00a24624",
+      "messageId": "33c7af8f-cacc-4c3d-aa0b-3991d59c631e",
+      "sourceDocumentIds": [
+        "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+      ]
+    },
+    "error": null,
+    "foreign_evidence": [],
+    "manual_grade": "pending",
+    "purpose": "development_baseline_not_formal_experiment"
+  },
+  {
+    "id": "XH-DEV-12",
+    "question": "子公司员工都能按集团上限全额报销吗？",
+    "reference_answer": "第三十条要求各单位制定实施细则，不得简单执行各项标准上限；缺具体单位细则时不能确定实际额度。",
+    "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "completed_at": "2026-10-09T19:27:29.455368+00:00",
+    "wall_seconds": 2.27,
+    "response": {
+      "documentId": "__KB__:1881cca5-efc5-42a6-a353-2dbf6b324bef",
+      "question": "子公司员工都能按集团上限全额报销吗？",
+      "answer": "子公司员工不能按集团上限全额报销，其住宿费上限根据所在城市和职级确定，一线城市其他员工上限为550元/人·天，省内城市为350元/人·天，省外其他城市为450元/人·天。[2]",
+      "grounded": true,
+      "status": "ANSWERED",
+      "chatModel": "qwen3:4b",
+      "embeddingModel": "qwen3-embedding:0.6b",
+      "indexStartPage": null,
+      "indexEndPage": null,
+      "candidateCount": 5,
+      "citedCount": 1,
+      "retrievalMs": 225,
+      "generationMs": 2009,
+      "totalMs": 2254,
+      "candidates": [
+        {
+          "citation": 1,
+          "chunkId": "cce1c0e04435918b9c111e2620204f92",
+          "chunkIndex": 41,
+          "pageNumber": 7,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf ·  · 第7页",
+          "text": "【原PDF第7页】\n附件2\n兴化股份差旅住宿费上限标准\n单位：元/人·天\n人员级别\n区域\n公司领导\n公司副总师\n中层干部\n其他员工\n一线城市（北京、上海、\n广州、深圳）\n850 700 550\n省外其他城市 700 550 450\n省内城市 450 400 350\n备注：集团公司内部酒店，按结算价格据实报销。",
+          "distance": 0.9699230589881092,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        },
+        {
+          "citation": 2,
+          "chunkId": "1a4beb42a6ce507554f90afdba713689",
+          "chunkIndex": 44,
+          "pageNumber": 7,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 兴化股份差旅住宿费上限标准（附件2） · 一线城市（北京、上海、广州、深圳） · 其他员工",
+          "text": "【原PDF第7页；人工复核表格转写】\n兴化股份差旅住宿费上限标准（附件2）\n地区：一线城市（北京、上海、广州、深圳）；人员职级：其他员工；住宿费上限：550元/人·天。\n备注：集团公司内部酒店，按结算价格据实报销。",
+          "distance": 0.9703284258210646,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        },
+        {
+          "citation": 3,
+          "chunkId": "ca6ae0ff24906cfbce7adb96d00e77ea",
+          "chunkIndex": 18,
+          "pageNumber": 3,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十四条 · 第3页",
+          "text": "【第十四条】\n【原PDF第3页】\n第十四条 出差人员前往出差地，若有集团公司内部酒店的，原则上须入\n住集团公司内部酒店，按照结算价格据实报销。",
+          "distance": 0.9704234819628053,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        },
+        {
+          "citation": 4,
+          "chunkId": "a26291604dae55b6752e637a59ce6b9e",
+          "chunkIndex": 50,
+          "pageNumber": 7,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 兴化股份差旅住宿费上限标准（附件2） · 省内城市 · 其他员工",
+          "text": "【原PDF第7页；人工复核表格转写】\n兴化股份差旅住宿费上限标准（附件2）\n地区：省内城市；人员职级：其他员工；住宿费上限：350元/人·天。\n备注：集团公司内部酒店，按结算价格据实报销。",
+          "distance": 0.9706077348066299,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        },
+        {
+          "citation": 5,
+          "chunkId": "e7c3a1a17fb4e38f54a6d52093e6574e",
+          "chunkIndex": 47,
+          "pageNumber": 7,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 兴化股份差旅住宿费上限标准（附件2） · 省外其他城市 · 其他员工",
+          "text": "【原PDF第7页；人工复核表格转写】\n兴化股份差旅住宿费上限标准（附件2）\n地区：省外其他城市；人员职级：其他员工；住宿费上限：450元/人·天。\n备注：集团公司内部酒店，按结算价格据实报销。",
+          "distance": 0.9712108382726502,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        }
+      ],
+      "evidences": [
+        {
+          "citation": 2,
+          "chunkId": "1a4beb42a6ce507554f90afdba713689",
+          "chunkIndex": 44,
+          "pageNumber": 7,
+          "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+          "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 兴化股份差旅住宿费上限标准（附件2） · 一线城市（北京、上海、广州、深圳） · 其他员工",
+          "text": "【原PDF第7页；人工复核表格转写】\n兴化股份差旅住宿费上限标准（附件2）\n地区：一线城市（北京、上海、广州、深圳）；人员职级：其他员工；住宿费上限：550元/人·天。\n备注：集团公司内部酒店，按结算价格据实报销。",
+          "distance": 0.9703284258210646,
+          "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+        }
+      ],
+      "contextTurnCount": 0,
+      "sessionId": "ca975ef6-6dbe-4e03-b825-1ee932a19384",
+      "messageId": "24f95ce8-abbc-4bed-8e28-8cc2458c79a4",
+      "sourceDocumentIds": [
+        "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+      ]
+    },
+    "error": null,
+    "foreign_evidence": [],
+    "manual_grade": "pending",
+    "purpose": "development_baseline_not_formal_experiment"
+  }
+]

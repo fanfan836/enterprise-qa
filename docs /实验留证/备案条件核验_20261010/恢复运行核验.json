@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-10-09T19:45:15.816811+00:00",
+  "backend_pid": "97137",
+  "health": {
+    "timestamp": "2026-10-09T19:45:15.802790Z",
+    "status": "UP",
+    "service": "enterprise-qa-backend"
+  },
+  "frontend_proxy_status": 200,
+  "research_flags": "未通过环境或.env设置，使用application.yml默认false",
+  "generation_trace": "默认空，关闭",
+  "fixed_chunk_total": 93,
+  "source_hashes_verified": true
+}

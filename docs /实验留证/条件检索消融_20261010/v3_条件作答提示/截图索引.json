@@ -1,0 +1,17 @@
+{
+  "file": "01_实施细则条件与正确引用.jpg",
+  "sha256": "267c36d9ef0f609f2c0e39c99b0357251911448664abcee5ec81b2ea30028a2f",
+  "captured_at": "2026-10-09T18:48:41.757451+00:00",
+  "answer_generated_at": "2026-10-09T18:47:03.056808+00:00",
+  "capture_kind": "saved_message_redisplay_not_generation_instant",
+  "question_id": "XH-DEV-12",
+  "question": "子公司员工都能按集团上限全额报销吗？",
+  "answer": "子公司员工不能普遍按集团上限全额报销，各单位需结合自身实际制定实施细则，且连续亏损企业应从严从紧控制费用标准。[1]",
+  "session_id": "026e995d-cf25-4b7a-82e7-b3860cc867cd",
+  "message_id": "49e71708-c17f-486c-906c-696666d311a7",
+  "chat_model": "qwen3:4b",
+  "embedding_model": "qwen3-embedding:0.6b",
+  "total_ms": 1711,
+  "raw_result": "docs /语料扩充/巨潮官方核验_20261010/条件作答开发结果_v3/XH-DEV-12.json",
+  "caption": "开发样例：各单位实施细则要求进入回答，引用原PDF第5页。不能据此宣称正式整体效果。"
+}

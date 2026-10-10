@@ -1,0 +1,89 @@
+{
+  "purpose": "开发问题初核，不计正式准确率",
+  "records": [
+    {
+      "question_id": "XH-DEV-01",
+      "reviewer": "Codex人工初核，待用户或第二评审复核",
+      "reviewed_at": "2026-10-09T18:19:12.813498+00:00",
+      "assessment": "关键事实初核一致；完整性与引用逐项评分待独立复核。",
+      "status": "core_fact_consistent_pending_independent_review"
+    },
+    {
+      "question_id": "XH-DEV-02",
+      "reviewer": "Codex人工初核，待用户或第二评审复核",
+      "reviewed_at": "2026-10-09T18:19:12.814295+00:00",
+      "assessment": "关键事实初核一致；完整性与引用逐项评分待独立复核。",
+      "status": "core_fact_consistent_pending_independent_review"
+    },
+    {
+      "question_id": "XH-DEV-03",
+      "reviewer": "Codex人工初核，待用户或第二评审复核",
+      "reviewed_at": "2026-10-09T18:19:12.815008+00:00",
+      "assessment": "关键事实初核一致；完整性与引用逐项评分待独立复核。",
+      "status": "core_fact_consistent_pending_independent_review"
+    },
+    {
+      "question_id": "XH-DEV-04",
+      "reviewer": "Codex人工初核，待用户或第二评审复核",
+      "reviewed_at": "2026-10-09T18:19:12.815481+00:00",
+      "assessment": "错误：原文阈值三天，回答改成两天，追加审批关系遗漏。",
+      "status": "incorrect"
+    },
+    {
+      "question_id": "XH-DEV-05",
+      "reviewer": "Codex人工初核，待用户或第二评审复核",
+      "reviewed_at": "2026-10-09T18:19:12.816064+00:00",
+      "assessment": "关键事实初核一致；完整性与引用逐项评分待独立复核。",
+      "status": "core_fact_consistent_pending_independent_review"
+    },
+    {
+      "question_id": "XH-DEV-06",
+      "reviewer": "Codex人工初核，待用户或第二评审复核",
+      "reviewed_at": "2026-10-09T18:19:12.816518+00:00",
+      "assessment": "关键事实初核一致；完整性与引用逐项评分待独立复核。",
+      "status": "core_fact_consistent_pending_independent_review"
+    },
+    {
+      "question_id": "XH-DEV-07",
+      "reviewer": "Codex人工初核，待用户或第二评审复核",
+      "reviewed_at": "2026-10-09T18:19:12.817091+00:00",
+      "assessment": "错误：引用考勤制度的主体范围回答劳动人事制度，试用工信息混淆。",
+      "status": "incorrect"
+    },
+    {
+      "question_id": "XH-DEV-08",
+      "reviewer": "Codex人工初核，待用户或第二评审复核",
+      "reviewed_at": "2026-10-09T18:19:12.817596+00:00",
+      "assessment": "关键事实初核一致；完整性与引用逐项评分待独立复核。",
+      "status": "core_fact_consistent_pending_independent_review"
+    },
+    {
+      "question_id": "XH-DEV-09",
+      "reviewer": "Codex人工初核，待用户或第二评审复核",
+      "reviewed_at": "2026-10-09T18:19:12.818042+00:00",
+      "assessment": "关键事实初核一致；完整性与引用逐项评分待独立复核。",
+      "status": "core_fact_consistent_pending_independent_review"
+    },
+    {
+      "question_id": "XH-DEV-10",
+      "reviewer": "Codex人工初核，待用户或第二评审复核",
+      "reviewed_at": "2026-10-09T18:19:12.818562+00:00",
+      "assessment": "错误：其他员工北京550元上限，回答850元。",
+      "status": "incorrect"
+    },
+    {
+      "question_id": "XH-DEV-11",
+      "reviewer": "Codex人工初核，待用户或第二评审复核",
+      "reviewed_at": "2026-10-09T18:19:12.819017+00:00",
+      "assessment": "本题关键事实正确：境外不直接适用境内办法；尚非整体效果提升证据。",
+      "status": "core_fact_consistent_pending_independent_review"
+    },
+    {
+      "question_id": "XH-DEV-12",
+      "reviewer": "Codex人工初核，待用户或第二评审复核",
+      "reviewed_at": "2026-10-09T18:19:12.819841+00:00",
+      "assessment": "错误：未解释单位实施细则且不能简单执行上限，改用地区标准解释。",
+      "status": "incorrect"
+    }
+  ]
+}

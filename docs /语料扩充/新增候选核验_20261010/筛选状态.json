@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-10",
+  "priority_candidate": "泗水圣源热电有限公司",
+  "status": "priority_for_corpus_validation",
+  "formal_test_frozen": false,
+  "runtime_changed": false,
+  "imported": false,
+  "gaps": [
+    "2023修订与2026公开汇编休假门槛冲突",
+    "生效日期与现行性尚未逐制度核验",
+    "HTML正文和住宿表格尚未正式清洗"
+  ],
+  "archived_html": 4,
+  "archived_pdf": 1,
+  "pdf_pages": 22,
+  "review_questions": 12,
+  "report": "docs /语料扩充/新增候选核验_20261010/新增候选比较与核验结论.md"
+}

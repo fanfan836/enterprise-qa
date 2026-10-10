@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-10-09T19:54:02.675145+00:00",
+  "health": {
+    "service": "enterprise-qa-backend",
+    "timestamp": "2026-10-09T19:54:02.667373Z",
+    "status": "UP"
+  },
+  "proxy_status": 200,
+  "backend_pid": "98623",
+  "research_overrides": "环境与.env无相关覆盖，application.yml默认false；生成诊断默认空",
+  "fixed_chunk_total": 93
+}

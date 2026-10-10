@@ -109,6 +109,38 @@ class DocumentIndexServiceTest {
     }
 
     @Test
+    void shouldVersionChunkingModesIndependentlyAndKeepSelectedModeOnRetry() {
+        DocumentRecord record = buildParsedRecord();
+        documentRepository.save(record);
+        var fixed = documentIndexService.indexDocument(record.getId());
+        var policy = documentIndexService.indexDocument(record.getId(), "policy");
+        var retry = documentIndexService.indexDocument(record.getId());
+        var table = documentIndexService.indexDocument(record.getId(), "policy_table");
+        var tableRetry = documentIndexService.indexDocument(record.getId());
+        var restored = documentIndexService.indexDocument(record.getId(), "fixed");
+
+        assertThat(policy.indexVersionKey()).isNotEqualTo(fixed.indexVersionKey());
+        assertThat(retry.skipped()).isTrue();
+        assertThat(retry.indexVersionKey()).isEqualTo(policy.indexVersionKey());
+        assertThat(table.indexVersionKey()).isNotIn(fixed.indexVersionKey(), policy.indexVersionKey());
+        assertThat(tableRetry.skipped()).isTrue();
+        assertThat(tableRetry.indexVersionKey()).isEqualTo(table.indexVersionKey());
+        assertThat(restored.indexVersionKey()).isEqualTo(fixed.indexVersionKey());
+        assertThat(documentRepository.findById(record.getId()).orElseThrow().getChunkingMode()).isEqualTo("fixed");
+    }
+
+    @Test
+    void shouldRejectUnknownModeWithoutChangingExistingIndex() {
+        DocumentRecord record = buildParsedRecord();
+        documentRepository.save(record);
+        var existing = documentIndexService.indexDocument(record.getId());
+        assertThatThrownBy(() -> documentIndexService.indexDocument(record.getId(), "unknown"))
+                .isInstanceOf(ApiException.class);
+        assertThat(documentRepository.findById(record.getId()).orElseThrow().getIndexVersionKey())
+                .isEqualTo(existing.indexVersionKey());
+    }
+
+    @Test
     void shouldKeepOldActiveChunksWhenReindexFails() {
         DocumentRecord record = buildParsedRecord();
         documentRepository.save(record);

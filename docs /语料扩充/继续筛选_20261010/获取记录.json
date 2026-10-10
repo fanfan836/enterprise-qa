@@ -1,0 +1,27 @@
+[
+  {
+    "name": "中昌_行政人事2022",
+    "url": "https://30906747.s21i.faiusr.com/61/ABUIABA9GAAgmongpAYorJ_j4wc.pdf",
+    "sha256": "03045c32930cb1ee6c0cd606ed87706151611a1a62501e84dd57da213b454f5e",
+    "pages": 296,
+    "status": "downloaded_pending_review",
+    "recorded_at": "2026-10-09T17:34:19.611221+00:00"
+  },
+  {
+    "name": "第三方平台_员工手册2025_主体待核验",
+    "url": "https://img203.kttx.cn/images/files/20250530/6ba9b0710c6740d887fb2439aafcf880.pdf",
+    "sha256": "63fc2fef399e5b4ecb46238a158aae24ab8b7d625ac3f49806d020c2d5efcc81",
+    "pages": 28,
+    "status": "downloaded_pending_review",
+    "recorded_at": "2026-10-09T17:34:19.616557+00:00"
+  },
+  {
+    "name": "强村公司_经营管理制度",
+    "url": "https://www.shiquan.gov.cn/Content-2678117.html",
+    "sha256": "52db82ce09ada2e5f6e96097c6c88e967d65086caabddccbae989918b5670057",
+    "retrieved_at": "2026-10-09T17:33:17.801761+00:00",
+    "status": "downloaded_reviewed_scope",
+    "chars_with_navigation": 6979,
+    "recorded_at": "2026-10-09T17:34:19.616985+00:00"
+  }
+]

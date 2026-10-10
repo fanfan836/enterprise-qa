@@ -22,10 +22,22 @@ public class TextChunkerService {
     }
 
     public List<ChunkDraft> chunkDocument(DocumentRecord record) {
+        return chunkDocument(record, record.getChunkingMode());
+    }
+
+    public List<ChunkDraft> chunkDocument(DocumentRecord record, String mode) {
         Integer startPage = record.getIndexStartPage();
         Integer endPage = record.getIndexEndPage();
         if (startPage == null || endPage == null) {
             throw new IllegalArgumentException("未设置入库页码范围");
+        }
+
+        if ("policy".equals(mode)) {
+            return PolicyClauseChunker.chunk(record, indexProperties.getChunkSize());
+        }
+        if ("policy_table".equals(mode)) {
+            return ReviewedTableEvidence.enrich(record,
+                    PolicyClauseChunker.chunk(record, indexProperties.getChunkSize()));
         }
 
         int chunkSize = Math.max(1, indexProperties.getChunkSize());

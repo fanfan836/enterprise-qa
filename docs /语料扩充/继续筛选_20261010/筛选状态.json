@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-10",
+  "new_capacity_candidate": "岱山中昌海运有限公司",
+  "document_snapshot": "2022年4月行政、人事制度汇编修订本",
+  "pdf_pages": 296,
+  "status": "historical_snapshot_candidate_pending_full_audit",
+  "formal_test_frozen": false,
+  "imported": false,
+  "runtime_changed": false,
+  "gaps": [
+    "未取得公司栏目对该PDF的直接链接与签发证明",
+    "公司制度栏目要求登录；未取得更新版本",
+    "各章节下属单位、地区与职级适用规则需完整审核"
+  ],
+  "other_candidate": "石泉县强村发展有限公司",
+  "other_gap": "2023试用一年条款与网页有效标记待澄清"
+}

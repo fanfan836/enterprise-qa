@@ -1,0 +1,6 @@
+{
+  "OLLAMA_CHAT_MODEL": "qwen3:4b",
+  "OLLAMA_EMBEDDING_MODEL": "qwen3-embedding:0.6b",
+  "APP_INDEX_CHUNK_SIZE": "500",
+  "APP_INDEX_CHUNK_OVERLAP": "50"
+}

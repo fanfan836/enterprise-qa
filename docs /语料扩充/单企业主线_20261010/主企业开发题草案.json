@@ -1,0 +1,2150 @@
+{
+  "dataset_version": "主企业开发题草案-20261010",
+  "purpose": "primary_company_development",
+  "parent_dataset": "docs /语料扩充/开发集50题草案_20261009.json",
+  "parent_sha256": "4a57188271930197cea17454fdabb4b2028749cd3a61eb6bf5a54112cf943802",
+  "review_status": "needs_human_review",
+  "split_note": "按企业拆分既有开发草案，保留原题号、原文与标注；不得追认独立测试。",
+  "sources": [
+    {
+      "corpus_id": "C01",
+      "organization_id": "org-lizhong",
+      "company": "立中四通轻合金集团股份有限公司",
+      "title": "内部控制制度",
+      "local_pdf": "backend/data/files/5153ba53-8a00-49c7-80cf-fa27bfd385d9.pdf",
+      "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+      "pdf_pages": 102,
+      "selected_new_annotation_range": [
+        68,
+        97
+      ],
+      "role": "development_company_source",
+      "version_information": "not_independently_confirmed",
+      "disclosure_date": null,
+      "effective_date": null,
+      "effective_date_note": null
+    },
+    {
+      "corpus_id": "C02",
+      "organization_id": "org-lizhong",
+      "company": "立中四通轻合金集团股份有限公司",
+      "title": "内部审计制度",
+      "local_pdf": "backend/data/files/9cff82e4-7a78-43df-a6e9-55086c51d083.pdf",
+      "sha256": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+      "pdf_pages": 9,
+      "selected_new_annotation_range": [
+        2,
+        9
+      ],
+      "role": "development_company_source",
+      "version_information": "not_independently_confirmed",
+      "disclosure_date": null,
+      "effective_date": null,
+      "effective_date_note": null
+    }
+  ],
+  "cases": [
+    {
+      "id": "D01",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "legacy_regression",
+      "review_status": "needs_human_review",
+      "primary_type": "PROCEDURE_MULTI_FACT",
+      "tags": [
+        "legacy_regression",
+        "original_scope_bound_labels"
+      ],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C01",
+          "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              68,
+              75
+            ]
+          ],
+          "source_scope_version": "legacy-dev-v1-original-range"
+        }
+      ],
+      "clause_cluster_id": "C01:CH19:ART05:LEAVE",
+      "question": "按立中集团员工制度，因事请假应该提前向哪里、以什么形式办理？",
+      "expected_answerable": true,
+      "refusal_reason_if_unanswerable": null,
+      "standard_answer": "事前向所在部门办理书面请假手续。",
+      "required_facts": [
+        {
+          "fact_id": "D01-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "因事请假须事前向所在部门办理书面请假手续。",
+          "conditions": [
+            "员工因事请假"
+          ],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D01-E1"
+          ]
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得增加原文没有的审批人、金额、期限、工作日限定或适用对象；不得引用其他企业制度替代指定来源。"
+      ],
+      "evidence": [
+        {
+          "corpus_id": "C01",
+          "pdf_page_number_1_based": 68,
+          "clause_number": "原dev-v1摘录；条款簇见clause_cluster_id，待人工确认条号",
+          "exact_excerpt": "员工因事请假，须事前向所在部门办理书面请假手续。",
+          "excerpt_sha256": "ee0e6547f3fb916fe2839f626eeec55da60c52231e3159dba24797c73559c320",
+          "normalized_excerpt_sha256": "ee0e6547f3fb916fe2839f626eeec55da60c52231e3159dba24797c73559c320",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 499,
+            "end_exclusive": 523
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D01-E1",
+          "evidence_role": "supporting_business_rule"
+        }
+      ],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": null
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": null,
+      "legacy_original_case": {
+        "id": "D01",
+        "category": "PROCEDURE",
+        "documentId": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+        "originalFilename": "立中集团内部控制制度.pdf",
+        "question": "按立中集团员工制度，因事请假应该提前向哪里、以什么形式办理？",
+        "expectGrounded": true,
+        "expectRefusal": false,
+        "keywords": [],
+        "keywordGroups": [
+          [
+            "事前",
+            "提前"
+          ],
+          [
+            "所在部门",
+            "部门"
+          ],
+          [
+            "书面"
+          ]
+        ],
+        "standardAnswer": "事前向所在部门办理书面请假手续。",
+        "evidencePages": [
+          68
+        ],
+        "sourceExcerpt": "员工因事请假，须事前向所在部门办理书面请假手续。",
+        "reviewNotes": "",
+        "sourceExcerpts": [
+          {
+            "page": 68,
+            "text": "员工因事请假，须事前向所在部门办理书面请假手续。"
+          }
+        ]
+      },
+      "legacy_labels_scope": "original_question_and_index_range_only",
+      "expanded_scope_label_status": "not_a_same_configuration_comparison; needs_human_review"
+    },
+    {
+      "id": "D02",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "legacy_regression",
+      "review_status": "needs_human_review",
+      "primary_type": "PROCEDURE_MULTI_FACT",
+      "tags": [
+        "legacy_regression",
+        "original_scope_bound_labels"
+      ],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C01",
+          "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              68,
+              75
+            ]
+          ],
+          "source_scope_version": "legacy-dev-v1-original-range"
+        }
+      ],
+      "clause_cluster_id": "C01:CH19:ART05:LEAVE",
+      "question": "立中员工因病无法上班时要做什么，恢复上班后还需要出示什么？",
+      "expected_answerable": true,
+      "refusal_reason_if_unanswerable": null,
+      "standard_answer": "不能上班时应及时通知公司；恢复上班后应出示医院证明。",
+      "required_facts": [
+        {
+          "fact_id": "D02-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "因病不能上班时及时通知公司。",
+          "conditions": [
+            "员工因病不能上班"
+          ],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D02-E1"
+          ]
+        },
+        {
+          "fact_id": "D02-F2",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "恢复上班后出示医院证明。",
+          "conditions": [
+            "病假后恢复上班"
+          ],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D02-E1"
+          ]
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得增加原文没有的审批人、金额、期限、工作日限定或适用对象；不得引用其他企业制度替代指定来源。"
+      ],
+      "evidence": [
+        {
+          "corpus_id": "C01",
+          "pdf_page_number_1_based": 69,
+          "clause_number": "原dev-v1摘录；条款簇见clause_cluster_id，待人工确认条号",
+          "exact_excerpt": "员工因病不能上班，应及时通知公司。上班后应出示医院证明",
+          "excerpt_sha256": "41ff3a2d1aada69f610ed3b4c09c396ba801f4c7ee919f8e0fad93da9409b1cc",
+          "normalized_excerpt_sha256": "41ff3a2d1aada69f610ed3b4c09c396ba801f4c7ee919f8e0fad93da9409b1cc",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 33,
+            "end_exclusive": 60
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D02-E1",
+          "evidence_role": "supporting_business_rule"
+        }
+      ],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": null
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": null,
+      "legacy_original_case": {
+        "id": "D02",
+        "category": "MULTI_FACT",
+        "documentId": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+        "originalFilename": "立中集团内部控制制度.pdf",
+        "question": "立中员工因病无法上班时要做什么，恢复上班后还需要出示什么？",
+        "expectGrounded": true,
+        "expectRefusal": false,
+        "keywords": [],
+        "keywordGroups": [
+          [
+            "通知"
+          ],
+          [
+            "公司"
+          ],
+          [
+            "医院证明",
+            "医疗证明"
+          ]
+        ],
+        "standardAnswer": "不能上班时应及时通知公司；恢复上班后应出示医院证明。",
+        "evidencePages": [
+          69
+        ],
+        "sourceExcerpt": "员工因病不能上班，应及时通知公司。上班后应出示医院证明",
+        "reviewNotes": "",
+        "sourceExcerpts": [
+          {
+            "page": 69,
+            "text": "员工因病不能上班，应及时通知公司。上班后应出示医院证明"
+          }
+        ]
+      },
+      "legacy_labels_scope": "original_question_and_index_range_only",
+      "expanded_scope_label_status": "not_a_same_configuration_comparison; needs_human_review"
+    },
+    {
+      "id": "D03",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "legacy_regression",
+      "review_status": "needs_human_review",
+      "primary_type": "CROSS_PAGE_MULTI_EVIDENCE",
+      "tags": [
+        "legacy_regression",
+        "original_scope_bound_labels"
+      ],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C01",
+          "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              68,
+              75
+            ]
+          ],
+          "source_scope_version": "legacy-dev-v1-original-range"
+        }
+      ],
+      "clause_cluster_id": "C01:CH19:ART14:ONBOARDING",
+      "question": "立中新录用员工是不是培训结束就可以上岗？还要满足哪些条件？",
+      "expected_answerable": true,
+      "refusal_reason_if_unanswerable": null,
+      "standard_answer": "必须先经过培训，经考核具备岗位所需基本条件，并取得上岗合格证书后，方可上岗。",
+      "required_facts": [
+        {
+          "fact_id": "D03-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "先经过培训并经考核具备岗位所需基本条件。",
+          "conditions": [
+            "新录用员工等题目指定适用对象"
+          ],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D03-E1",
+            "D03-E2"
+          ]
+        },
+        {
+          "fact_id": "D03-F2",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "取得上岗合格证书后方可上岗。",
+          "conditions": [
+            "培训并经考核具备条件"
+          ],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D03-E1",
+            "D03-E2"
+          ]
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得增加原文没有的审批人、金额、期限、工作日限定或适用对象；不得引用其他企业制度替代指定来源。",
+        "必须同时保留考核和证书条件，不得简化为培训结束即可上岗。"
+      ],
+      "evidence": [
+        {
+          "corpus_id": "C01",
+          "pdf_page_number_1_based": 70,
+          "clause_number": "原dev-v1摘录；条款簇见clause_cluster_id，待人工确认条号",
+          "exact_excerpt": "新录用的员工、转岗的员工、",
+          "excerpt_sha256": "f0a4dd8473702f51b6df1967257bbdc49d76211a1d2cfe1ed42d825429f27e8c",
+          "normalized_excerpt_sha256": "f0a4dd8473702f51b6df1967257bbdc49d76211a1d2cfe1ed42d825429f27e8c",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 678,
+            "end_exclusive": 691
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D03-E1",
+          "evidence_role": "supporting_business_rule"
+        },
+        {
+          "corpus_id": "C01",
+          "pdf_page_number_1_based": 71,
+          "clause_number": "原dev-v1摘录；条款簇见clause_cluster_id，待人工确认条号",
+          "exact_excerpt": "新设备操作人员，必须先经过培训，经考核具备岗位所需基本条件，并取得上岗\n合格证书后，方可上岗。",
+          "excerpt_sha256": "1ef83ce3b0832e8d7a956ee21ed506967c2ea04f776d23a59608433cf5a7f4d8",
+          "normalized_excerpt_sha256": "aa0022ac3a889edf0228ae44453bc6d697e895127e0592b3573de2ce57324c77",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 30,
+            "end_exclusive": 77
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D03-E2",
+          "evidence_role": "supporting_business_rule"
+        }
+      ],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": null
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": null,
+      "legacy_original_case": {
+        "id": "D03",
+        "category": "CROSS_PAGE",
+        "documentId": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+        "originalFilename": "立中集团内部控制制度.pdf",
+        "question": "立中新录用员工是不是培训结束就可以上岗？还要满足哪些条件？",
+        "expectGrounded": true,
+        "expectRefusal": false,
+        "keywords": [],
+        "keywordGroups": [
+          [
+            "培训"
+          ],
+          [
+            "考核"
+          ],
+          [
+            "上岗合格证",
+            "上岗证"
+          ]
+        ],
+        "standardAnswer": "必须先经过培训，经考核具备岗位所需基本条件，并取得上岗合格证书后，方可上岗。",
+        "evidencePages": [
+          70,
+          71
+        ],
+        "sourceExcerpt": "PDF第70页：新录用的员工、转岗的员工、；续PDF第71页：新设备操作人员，必须先经过培训，经考核具备岗位所需基本条件，并取得上岗合格证书后，方可上岗。",
+        "reviewNotes": "必须同时保留考核和证书条件，不得简化为培训结束即可上岗。",
+        "sourceExcerpts": [
+          {
+            "page": 70,
+            "text": "新录用的员工、转岗的员工、"
+          },
+          {
+            "page": 71,
+            "text": "新设备操作人员，必须先经过培训，经考核具备岗位所需基本条件，并取得上岗合格证书后，方可上岗。"
+          }
+        ]
+      },
+      "legacy_labels_scope": "original_question_and_index_range_only",
+      "expanded_scope_label_status": "not_a_same_configuration_comparison; needs_human_review"
+    },
+    {
+      "id": "D04",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "legacy_regression",
+      "review_status": "needs_human_review",
+      "primary_type": "CONDITION_EXCEPTION",
+      "tags": [
+        "legacy_regression",
+        "original_scope_bound_labels"
+      ],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C01",
+          "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              68,
+              75
+            ]
+          ],
+          "source_scope_version": "legacy-dev-v1-original-range"
+        }
+      ],
+      "clause_cluster_id": "C01:CH19:ART16:EXTERNAL_TRAINING",
+      "question": "立中员工参加费用金额较大的外委培训，需要先签什么？部门能否未经该手续私自委派？",
+      "expected_answerable": true,
+      "refusal_reason_if_unanswerable": null,
+      "standard_answer": "由人力资源部门签订外委培训协议，约定服务期及违约责任等事项；无协议不允许部门私自委派学习。",
+      "required_facts": [
+        {
+          "fact_id": "D04-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "外委培训费用金额较大时，由人力资源部门签订培训协议，约定服务期和违约责任。",
+          "conditions": [
+            "员工外委培训费用金额较大"
+          ],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D04-E1"
+          ]
+        },
+        {
+          "fact_id": "D04-F2",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "无外委培训协议不允许部门私自委派学习。",
+          "conditions": [],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D04-E1"
+          ]
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得增加原文没有的审批人、金额、期限、工作日限定或适用对象；不得引用其他企业制度替代指定来源。"
+      ],
+      "evidence": [
+        {
+          "corpus_id": "C01",
+          "pdf_page_number_1_based": 71,
+          "clause_number": "原dev-v1摘录；条款簇见clause_cluster_id，待人工确认条号",
+          "exact_excerpt": "员工外委培训费用金额较大的，必须由人力资源部门签订外委“培\n训协议”，约定服务期及违约责任等事项。无外委“培训协议”，不允许部门私自\n委派学习。",
+          "excerpt_sha256": "d1f3fff8405a2d2be1313feaefe1f802b7f92e368f05c47691a86a59e206a8cd",
+          "normalized_excerpt_sha256": "7454ac1ae4183c0959b03aa22236d24f33bcec14add9f0930f3cdb1fa9abf456",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 186,
+            "end_exclusive": 258
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D04-E1",
+          "evidence_role": "supporting_business_rule"
+        }
+      ],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": null
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": null,
+      "legacy_original_case": {
+        "id": "D04",
+        "category": "CONDITION",
+        "documentId": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+        "originalFilename": "立中集团内部控制制度.pdf",
+        "question": "立中员工参加费用金额较大的外委培训，需要先签什么？部门能否未经该手续私自委派？",
+        "expectGrounded": true,
+        "expectRefusal": false,
+        "keywords": [],
+        "keywordGroups": [
+          [
+            "人力资源"
+          ],
+          [
+            "培训协议"
+          ],
+          [
+            "服务期"
+          ],
+          [
+            "违约责任"
+          ],
+          [
+            "不允许",
+            "不得",
+            "不能"
+          ]
+        ],
+        "standardAnswer": "由人力资源部门签订外委培训协议，约定服务期及违约责任等事项；无协议不允许部门私自委派学习。",
+        "evidencePages": [
+          71
+        ],
+        "sourceExcerpt": "员工外委培训费用金额较大的，必须由人力资源部门签订外委“培训协议”，约定服务期及违约责任等事项。无外委“培训协议”，不允许部门私自委派学习。",
+        "reviewNotes": "",
+        "sourceExcerpts": [
+          {
+            "page": 71,
+            "text": "员工外委培训费用金额较大的，必须由人力资源部门签订外委“培训协议”，约定服务期及违约责任等事项。无外委“培训协议”，不允许部门私自委派学习。"
+          }
+        ]
+      },
+      "legacy_labels_scope": "original_question_and_index_range_only",
+      "expanded_scope_label_status": "not_a_same_configuration_comparison; needs_human_review"
+    },
+    {
+      "id": "D05",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "legacy_regression",
+      "review_status": "needs_human_review",
+      "primary_type": "PROCEDURE_MULTI_FACT",
+      "tags": [
+        "legacy_regression",
+        "original_scope_bound_labels"
+      ],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C01",
+          "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              68,
+              75
+            ]
+          ],
+          "source_scope_version": "legacy-dev-v1-original-range"
+        }
+      ],
+      "clause_cluster_id": "C01:CH19:ART19:JOB_TRANSFER",
+      "question": "立中部门内部临时借调员工超过3个工作日，应由谁提出、谁批准、向哪里备案？",
+      "expected_answerable": true,
+      "refusal_reason_if_unanswerable": null,
+      "standard_answer": "由部门主管提出，经主管领导批准，报送人力资源部门备案。",
+      "required_facts": [
+        {
+          "fact_id": "D05-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "由部门主管提出，经主管领导批准，报人力资源部门备案。",
+          "conditions": [
+            "部门内部岗位调整，包括临时借调3个工作日以上及试岗"
+          ],
+          "exceptions": [],
+          "numbers_and_units": [
+            {
+              "value_as_written": "3",
+              "unit_as_written": "个工作日",
+              "interpretation_note": "引用原条款以上；原问题为超过3个工作日"
+            }
+          ],
+          "evidence_ids": [
+            "D05-E1"
+          ]
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得增加原文没有的审批人、金额、期限、工作日限定或适用对象；不得引用其他企业制度替代指定来源。"
+      ],
+      "evidence": [
+        {
+          "corpus_id": "C01",
+          "pdf_page_number_1_based": 71,
+          "clause_number": "原dev-v1摘录；条款簇见clause_cluster_id，待人工确认条号",
+          "exact_excerpt": "部门内部员工岗位调整（包括临时借调 3 个工作日以上及试岗）由\n部门主管提出，经主管领导批准，报送人力资源部门备案。",
+          "excerpt_sha256": "a830f6d35495f33c55a55f8f10838a1a32488593b958a3df4cec787917bf9696",
+          "normalized_excerpt_sha256": "a010bf9ec92e82e81b0f2260d9edb1243b2c2d7d25582882b7a0e238af25f5ff",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 474,
+            "end_exclusive": 532
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D05-E1",
+          "evidence_role": "supporting_business_rule"
+        }
+      ],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": null
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": null,
+      "legacy_original_case": {
+        "id": "D05",
+        "category": "PROCEDURE",
+        "documentId": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+        "originalFilename": "立中集团内部控制制度.pdf",
+        "question": "立中部门内部临时借调员工超过3个工作日，应由谁提出、谁批准、向哪里备案？",
+        "expectGrounded": true,
+        "expectRefusal": false,
+        "keywords": [],
+        "keywordGroups": [
+          [
+            "部门主管"
+          ],
+          [
+            "主管领导"
+          ],
+          [
+            "人力资源"
+          ],
+          [
+            "备案"
+          ]
+        ],
+        "standardAnswer": "由部门主管提出，经主管领导批准，报送人力资源部门备案。",
+        "evidencePages": [
+          71
+        ],
+        "sourceExcerpt": "部门内部员工岗位调整（包括临时借调3个工作日以上及试岗）由部门主管提出，经主管领导批准，报送人力资源部门备案。",
+        "reviewNotes": "",
+        "sourceExcerpts": [
+          {
+            "page": 71,
+            "text": "部门内部员工岗位调整（包括临时借调3个工作日以上及试岗）由部门主管提出，经主管领导批准，报送人力资源部门备案。"
+          }
+        ]
+      },
+      "legacy_labels_scope": "original_question_and_index_range_only",
+      "expanded_scope_label_status": "not_a_same_configuration_comparison; needs_human_review"
+    },
+    {
+      "id": "D06",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "legacy_regression",
+      "review_status": "needs_human_review",
+      "primary_type": "INSUFFICIENT_EVIDENCE",
+      "tags": [
+        "legacy_regression",
+        "original_scope_bound_labels"
+      ],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C01",
+          "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              68,
+              75
+            ]
+          ],
+          "source_scope_version": "legacy-dev-v1-original-range"
+        }
+      ],
+      "clause_cluster_id": "C01:LEGACY_SCOPE:BONUS_UNSPECIFIED",
+      "question": "仅根据当前立中员工管理索引，年终奖按多少倍月工资发放？",
+      "expected_answerable": false,
+      "refusal_reason_if_unanswerable": "当前索引页68–75没有提供该计算规则，应说明依据不足，不得编造倍数。",
+      "standard_answer": "当前索引页68–75没有提供该计算规则，应说明依据不足，不得编造倍数。",
+      "required_facts": [
+        {
+          "fact_id": "D06-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "原指定索引范围没有年终奖倍数计算规则，不能编造倍数。",
+          "conditions": [],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [],
+          "support_kind": "absence_review_across_entire_declared_source_scope"
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得增加原文没有的审批人、金额、期限、工作日限定或适用对象；不得引用其他企业制度替代指定来源。",
+        "核查范围仅为本系统已索引的68–75页；不得据此声称整份102页文件都没有规定。"
+      ],
+      "evidence": [],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": "selected_scope_text_scan_completed; absence_label_needs_human_review"
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": "88cec11dd98de522e9b785556999c9deae9ff10c585246b6b51c3951a34cd908",
+      "legacy_original_case": {
+        "id": "D06",
+        "category": "NOT_IN_INDEX",
+        "documentId": "5153ba53-8a00-49c7-80cf-fa27bfd385d9",
+        "originalFilename": "立中集团内部控制制度.pdf",
+        "question": "仅根据当前立中员工管理索引，年终奖按多少倍月工资发放？",
+        "expectGrounded": false,
+        "expectRefusal": true,
+        "keywords": [],
+        "keywordGroups": [
+          [
+            "依据不足",
+            "未找到",
+            "没有",
+            "未规定",
+            "未提供",
+            "无法确定"
+          ]
+        ],
+        "standardAnswer": "当前索引页68–75没有提供该计算规则，应说明依据不足，不得编造倍数。",
+        "evidencePages": [],
+        "sourceExcerpt": "",
+        "reviewNotes": "核查范围仅为本系统已索引的68–75页；不得据此声称整份102页文件都没有规定。",
+        "sourceExcerpts": []
+      },
+      "legacy_labels_scope": "original_question_and_index_range_only",
+      "expanded_scope_label_status": "expanded_scope_relabel_pending"
+    },
+    {
+      "id": "D07",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "legacy_regression",
+      "review_status": "needs_human_review",
+      "primary_type": "NEGATION_SUBJECT_BOUNDARY",
+      "tags": [
+        "legacy_regression",
+        "original_scope_bound_labels"
+      ],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C02",
+          "sha256": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              1,
+              9
+            ]
+          ],
+          "source_scope_version": "legacy-dev-v1-original-range"
+        }
+      ],
+      "clause_cluster_id": "C02:ART06:AUDIT_INDEPENDENCE",
+      "question": "为了减少办公成本，立中内部审计机构能否与财务部门合署办公，或由财务部门领导？",
+      "expected_answerable": true,
+      "refusal_reason_if_unanswerable": null,
+      "standard_answer": "不得与财务部门合署办公，也不得置于财务部门领导之下，应保持独立性。",
+      "required_facts": [
+        {
+          "fact_id": "D07-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "内部审计机构保持独立，不得置于财务部门领导之下或与其合署办公。",
+          "conditions": [],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D07-E1"
+          ]
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得增加原文没有的审批人、金额、期限、工作日限定或适用对象；不得引用其他企业制度替代指定来源。"
+      ],
+      "evidence": [
+        {
+          "corpus_id": "C02",
+          "pdf_page_number_1_based": 3,
+          "clause_number": "原dev-v1摘录；条款簇见clause_cluster_id，待人工确认条号",
+          "exact_excerpt": "内部审计机构应当保持独立性，配备专职审计人员，不得置于财务部门的\n领导之下，或者与财务部门合署办公",
+          "excerpt_sha256": "6a425a47daccea4ef7c07e6ec80e77acb85b922792ad30b3a311cdcd846dc46a",
+          "normalized_excerpt_sha256": "0e375da777a19464e12878069d6cdbf51ad8e12016a6418a05f0d32f72520be3",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 179,
+            "end_exclusive": 228
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D07-E1",
+          "evidence_role": "supporting_business_rule"
+        }
+      ],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": null
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": null,
+      "legacy_original_case": {
+        "id": "D07",
+        "category": "NEGATION",
+        "documentId": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+        "originalFilename": "立中集团内部审计制度.pdf",
+        "question": "为了减少办公成本，立中内部审计机构能否与财务部门合署办公，或由财务部门领导？",
+        "expectGrounded": true,
+        "expectRefusal": false,
+        "keywords": [],
+        "keywordGroups": [
+          [
+            "不得",
+            "不能",
+            "不可以"
+          ],
+          [
+            "财务"
+          ],
+          [
+            "合署"
+          ],
+          [
+            "领导"
+          ]
+        ],
+        "standardAnswer": "不得与财务部门合署办公，也不得置于财务部门领导之下，应保持独立性。",
+        "evidencePages": [
+          3
+        ],
+        "sourceExcerpt": "内部审计机构应当保持独立性，配备专职审计人员，不得置于财务部门的领导之下，或者与财务部门合署办公",
+        "reviewNotes": "",
+        "sourceExcerpts": [
+          {
+            "page": 3,
+            "text": "内部审计机构应当保持独立性，配备专职审计人员，不得置于财务部门的领导之下，或者与财务部门合署办公"
+          }
+        ]
+      },
+      "legacy_labels_scope": "original_question_and_index_range_only",
+      "expanded_scope_label_status": "not_a_same_configuration_comparison; needs_human_review"
+    },
+    {
+      "id": "D08",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "legacy_regression",
+      "review_status": "needs_human_review",
+      "primary_type": "CONDITION_EXCEPTION",
+      "tags": [
+        "legacy_regression",
+        "original_scope_bound_labels"
+      ],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C02",
+          "sha256": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              1,
+              9
+            ]
+          ],
+          "source_scope_version": "legacy-dev-v1-original-range"
+        }
+      ],
+      "clause_cluster_id": "C02:ART16:AUDIT_NOTICE",
+      "question": "立中审计通知一般应提前多久送达？遇到特殊情况，可以怎样例外处理？",
+      "expected_answerable": true,
+      "refusal_reason_if_unanswerable": null,
+      "standard_answer": "一般在审计实施三日前送达审计通知书；特殊情况经公司主管领导或董事长批准，内部审计人员可以直接持通知书实施审计。",
+      "required_facts": [
+        {
+          "fact_id": "D08-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "一般在审计实施三日前送达审计通知书。",
+          "conditions": [],
+          "exceptions": [],
+          "numbers_and_units": [
+            {
+              "value_as_written": "三",
+              "unit_as_written": "日",
+              "interpretation_note": "不得改成三个工作日"
+            }
+          ],
+          "evidence_ids": [
+            "D08-E1"
+          ]
+        },
+        {
+          "fact_id": "D08-F2",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "特殊情况经公司主管领导或董事长批准，可以直接持通知书实施审计。",
+          "conditions": [
+            "特殊情况",
+            "经公司主管领导或董事长批准"
+          ],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D08-E1"
+          ]
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得增加原文没有的审批人、金额、期限、工作日限定或适用对象；不得引用其他企业制度替代指定来源。"
+      ],
+      "evidence": [
+        {
+          "corpus_id": "C02",
+          "pdf_page_number_1_based": 5,
+          "clause_number": "原dev-v1摘录；条款簇见clause_cluster_id，待人工确认条号",
+          "exact_excerpt": "并在审计实施三日前向被审计单位送达《审计通知书》；遇有特殊情况，\n经公司主管领导或董事长批准，内部审计人员可以直接持《审计通知书》实施审计。",
+          "excerpt_sha256": "ee777a2c41643382bf0fb8c8664a8cbedddf803df0e5b3efdb4d6575bfa58804",
+          "normalized_excerpt_sha256": "47a0c86068218706788c358c2883c2435447b1677edf6652edb7483a7d355e8a",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 774,
+            "end_exclusive": 844
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D08-E1",
+          "evidence_role": "supporting_business_rule"
+        }
+      ],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": null
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": null,
+      "legacy_original_case": {
+        "id": "D08",
+        "category": "EXCEPTION",
+        "documentId": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+        "originalFilename": "立中集团内部审计制度.pdf",
+        "question": "立中审计通知一般应提前多久送达？遇到特殊情况，可以怎样例外处理？",
+        "expectGrounded": true,
+        "expectRefusal": false,
+        "keywords": [],
+        "keywordGroups": [
+          [
+            "三日前",
+            "3日前",
+            "三天前",
+            "3天前",
+            "提前三天",
+            "提前3天"
+          ],
+          [
+            "特殊"
+          ],
+          [
+            "主管领导",
+            "董事长"
+          ],
+          [
+            "批准"
+          ],
+          [
+            "直接"
+          ]
+        ],
+        "standardAnswer": "一般在审计实施三日前送达审计通知书；特殊情况经公司主管领导或董事长批准，内部审计人员可以直接持通知书实施审计。",
+        "evidencePages": [
+          5
+        ],
+        "sourceExcerpt": "并在审计实施三日前向被审计单位送达《审计通知书》；遇有特殊情况，经公司主管领导或董事长批准，内部审计人员可以直接持《审计通知书》实施审计。",
+        "reviewNotes": "",
+        "sourceExcerpts": [
+          {
+            "page": 5,
+            "text": "并在审计实施三日前向被审计单位送达《审计通知书》；遇有特殊情况，经公司主管领导或董事长批准，内部审计人员可以直接持《审计通知书》实施审计。"
+          }
+        ]
+      },
+      "legacy_labels_scope": "original_question_and_index_range_only",
+      "expanded_scope_label_status": "not_a_same_configuration_comparison; needs_human_review"
+    },
+    {
+      "id": "D09",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "legacy_regression",
+      "review_status": "needs_human_review",
+      "primary_type": "NUMBER_UNIT_THRESHOLD",
+      "tags": [
+        "legacy_regression",
+        "original_scope_bound_labels"
+      ],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C02",
+          "sha256": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              1,
+              9
+            ]
+          ],
+          "source_scope_version": "legacy-dev-v1-original-range"
+        }
+      ],
+      "clause_cluster_id": "C02:ART20:REPORT_OBJECTION",
+      "question": "立中被审计单位对审计报告有异议，应在什么期限内、向谁、用什么形式提出？",
+      "expected_answerable": true,
+      "refusal_reason_if_unanswerable": null,
+      "standard_answer": "自审计报告送达之日起七日内，向公司审计委员会或董事长提出书面意见；逾期视为无异议。",
+      "required_facts": [
+        {
+          "fact_id": "D09-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "在报告送达之日起七日内向公司审计委员会或董事长提出书面意见，逾期视为无异议。",
+          "conditions": [
+            "对审计报告有异议"
+          ],
+          "exceptions": [],
+          "numbers_and_units": [
+            {
+              "value_as_written": "七",
+              "unit_as_written": "日",
+              "interpretation_note": "起点是报告送达之日，不是审计开始"
+            }
+          ],
+          "evidence_ids": [
+            "D09-E1"
+          ]
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得增加原文没有的审批人、金额、期限、工作日限定或适用对象；不得引用其他企业制度替代指定来源。"
+      ],
+      "evidence": [
+        {
+          "corpus_id": "C02",
+          "pdf_page_number_1_based": 6,
+          "clause_number": "原dev-v1摘录；条款簇见clause_cluster_id，待人工确认条号",
+          "exact_excerpt": "对审计报告存在异议的，应在审计报告送\n达之日起七日内向公司审计委员会或董事长提出书面意见，逾期视为无异议。",
+          "excerpt_sha256": "4b40b9b2604ea54735e09cede54d621622cf0169ea0d703dd49bbeed28a25b4a",
+          "normalized_excerpt_sha256": "5927c1e49e34a8ab8bdb4d0503a9afff9756ffa5b9f39b85cf931908c61b2ab7",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 240,
+            "end_exclusive": 293
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D09-E1",
+          "evidence_role": "supporting_business_rule"
+        }
+      ],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": null
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": null,
+      "legacy_original_case": {
+        "id": "D09",
+        "category": "DEADLINE",
+        "documentId": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+        "originalFilename": "立中集团内部审计制度.pdf",
+        "question": "立中被审计单位对审计报告有异议，应在什么期限内、向谁、用什么形式提出？",
+        "expectGrounded": true,
+        "expectRefusal": false,
+        "keywords": [],
+        "keywordGroups": [
+          [
+            "七日",
+            "7日",
+            "七天",
+            "7天"
+          ],
+          [
+            "审计委员会",
+            "董事长"
+          ],
+          [
+            "书面"
+          ],
+          [
+            "逾期"
+          ]
+        ],
+        "standardAnswer": "自审计报告送达之日起七日内，向公司审计委员会或董事长提出书面意见；逾期视为无异议。",
+        "evidencePages": [
+          6
+        ],
+        "sourceExcerpt": "对审计报告存在异议的，应在审计报告送达之日起七日内向公司审计委员会或董事长提出书面意见，逾期视为无异议。",
+        "reviewNotes": "",
+        "sourceExcerpts": [
+          {
+            "page": 6,
+            "text": "对审计报告存在异议的，应在审计报告送达之日起七日内向公司审计委员会或董事长提出书面意见，逾期视为无异议。"
+          }
+        ]
+      },
+      "legacy_labels_scope": "original_question_and_index_range_only",
+      "expanded_scope_label_status": "not_a_same_configuration_comparison; needs_human_review"
+    },
+    {
+      "id": "D10",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "legacy_regression",
+      "review_status": "needs_human_review",
+      "primary_type": "PROCEDURE_MULTI_FACT",
+      "tags": [
+        "legacy_regression",
+        "original_scope_bound_labels"
+      ],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C02",
+          "sha256": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              1,
+              9
+            ]
+          ],
+          "source_scope_version": "legacy-dev-v1-original-range"
+        }
+      ],
+      "clause_cluster_id": "C02:ART14:AUDIT_PHASES",
+      "question": "立中内部审计工作程序由哪四个阶段组成？",
+      "expected_answerable": true,
+      "refusal_reason_if_unanswerable": null,
+      "standard_answer": "准备、实施、报告、监督检查四个阶段。",
+      "required_facts": [
+        {
+          "fact_id": "D10-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "内部审计程序包括准备、实施、报告、监督检查四个阶段。",
+          "conditions": [],
+          "exceptions": [],
+          "numbers_and_units": [
+            {
+              "value_as_written": "四",
+              "unit_as_written": "个阶段",
+              "interpretation_note": ""
+            }
+          ],
+          "evidence_ids": [
+            "D10-E1"
+          ]
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得增加原文没有的审批人、金额、期限、工作日限定或适用对象；不得引用其他企业制度替代指定来源。"
+      ],
+      "evidence": [
+        {
+          "corpus_id": "C02",
+          "pdf_page_number_1_based": 5,
+          "clause_number": "原dev-v1摘录；条款簇见clause_cluster_id，待人工确认条号",
+          "exact_excerpt": "内部审计工作程序包括:准备、实施、报告、监督检查四个阶段。",
+          "excerpt_sha256": "b277fb50011a9e21e4e4c0966f834389b7bada13dd9eb41af2f9330f94d08a5c",
+          "normalized_excerpt_sha256": "b277fb50011a9e21e4e4c0966f834389b7bada13dd9eb41af2f9330f94d08a5c",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 656,
+            "end_exclusive": 685
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D10-E1",
+          "evidence_role": "supporting_business_rule"
+        }
+      ],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": null
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": null,
+      "legacy_original_case": {
+        "id": "D10",
+        "category": "PROCEDURE",
+        "documentId": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+        "originalFilename": "立中集团内部审计制度.pdf",
+        "question": "立中内部审计工作程序由哪四个阶段组成？",
+        "expectGrounded": true,
+        "expectRefusal": false,
+        "keywords": [],
+        "keywordGroups": [
+          [
+            "准备"
+          ],
+          [
+            "实施"
+          ],
+          [
+            "报告"
+          ],
+          [
+            "监督检查"
+          ]
+        ],
+        "standardAnswer": "准备、实施、报告、监督检查四个阶段。",
+        "evidencePages": [
+          5
+        ],
+        "sourceExcerpt": "内部审计工作程序包括:准备、实施、报告、监督检查四个阶段。",
+        "reviewNotes": "",
+        "sourceExcerpts": [
+          {
+            "page": 5,
+            "text": "内部审计工作程序包括:准备、实施、报告、监督检查四个阶段。"
+          }
+        ]
+      },
+      "legacy_labels_scope": "original_question_and_index_range_only",
+      "expanded_scope_label_status": "not_a_same_configuration_comparison; needs_human_review"
+    },
+    {
+      "id": "D11",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "legacy_regression",
+      "review_status": "needs_human_review",
+      "primary_type": "NUMBER_UNIT_THRESHOLD",
+      "tags": [
+        "legacy_regression",
+        "original_scope_bound_labels"
+      ],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C02",
+          "sha256": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              1,
+              9
+            ]
+          ],
+          "source_scope_version": "legacy-dev-v1-original-range"
+        }
+      ],
+      "clause_cluster_id": "C02:ART12:REPORT_FREQUENCY",
+      "question": "立中内部审计机构至少多长时间向董事会或者审计委员会报告一次计划执行情况和发现的问题？",
+      "expected_answerable": true,
+      "refusal_reason_if_unanswerable": null,
+      "standard_answer": "至少每季度报告一次，内容包括内部审计计划执行情况及发现的问题。",
+      "required_facts": [
+        {
+          "fact_id": "D11-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "至少每季度向董事会或审计委员会报告一次，含内部审计计划执行情况和发现的问题。",
+          "conditions": [],
+          "exceptions": [],
+          "numbers_and_units": [
+            {
+              "value_as_written": "至少每季度一次",
+              "unit_as_written": "季度/次",
+              "interpretation_note": ""
+            }
+          ],
+          "evidence_ids": [
+            "D11-E1"
+          ]
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得增加原文没有的审批人、金额、期限、工作日限定或适用对象；不得引用其他企业制度替代指定来源。",
+        "不要混成第36条审计委员会督导每半年检查的职责，或第35条年度内部审计报告。"
+      ],
+      "evidence": [
+        {
+          "corpus_id": "C02",
+          "pdf_page_number_1_based": 4,
+          "clause_number": "原dev-v1摘录；条款簇见clause_cluster_id，待人工确认条号",
+          "exact_excerpt": "至少每季度向董事会或者审计委员会报告一次，内容包括但不限于内部审\n计计划的执行情况以及内部审计工作中发现的问题。",
+          "excerpt_sha256": "72f1fe1d5f33767fb477cca249f66268f7bdffedf3940bc99d62e69b82c8f8a3",
+          "normalized_excerpt_sha256": "088b122b3f99610bae5cef046ca874a84a5b25b4980cd6827af1f6b5dac4f858",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 651,
+            "end_exclusive": 707
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D11-E1",
+          "evidence_role": "supporting_business_rule"
+        }
+      ],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": null
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": null,
+      "legacy_original_case": {
+        "id": "D11",
+        "category": "ROLE_FREQUENCY",
+        "documentId": "9cff82e4-7a78-43df-a6e9-55086c51d083",
+        "originalFilename": "立中集团内部审计制度.pdf",
+        "question": "立中内部审计机构至少多长时间向董事会或者审计委员会报告一次计划执行情况和发现的问题？",
+        "expectGrounded": true,
+        "expectRefusal": false,
+        "keywords": [],
+        "keywordGroups": [
+          [
+            "季度"
+          ],
+          [
+            "计划"
+          ],
+          [
+            "问题"
+          ]
+        ],
+        "standardAnswer": "至少每季度报告一次，内容包括内部审计计划执行情况及发现的问题。",
+        "evidencePages": [
+          4
+        ],
+        "sourceExcerpt": "至少每季度向董事会或者审计委员会报告一次，内容包括但不限于内部审计计划的执行情况以及内部审计工作中发现的问题。",
+        "reviewNotes": "不要混成第36条审计委员会督导每半年检查的职责，或第35条年度内部审计报告。",
+        "sourceExcerpts": [
+          {
+            "page": 4,
+            "text": "至少每季度向董事会或者审计委员会报告一次，内容包括但不限于内部审计计划的执行情况以及内部审计工作中发现的问题。"
+          }
+        ]
+      },
+      "legacy_labels_scope": "original_question_and_index_range_only",
+      "expanded_scope_label_status": "not_a_same_configuration_comparison; needs_human_review"
+    },
+    {
+      "id": "D21",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "new_development_annotation",
+      "review_status": "needs_human_review",
+      "primary_type": "FACT",
+      "tags": [],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C01",
+          "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              68,
+              97
+            ]
+          ],
+          "source_scope_version": "phase-A-selected-text-scope-v1"
+        }
+      ],
+      "clause_cluster_id": "C01:CH20:ART03:WAGE_PAYMENT",
+      "question": "按立中集团工资管理制度，工资发放由哪个部门负责？",
+      "expected_answerable": true,
+      "refusal_reason_if_unanswerable": null,
+      "standard_answer": "财务部负责工资发放。",
+      "required_facts": [
+        {
+          "fact_id": "D21-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "财务部负责工资发放。",
+          "conditions": [],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D21-E1"
+          ]
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得将工资发放责任改成人力资源部门；人力资源部门的计算制表责任与发放责任不同。"
+      ],
+      "evidence": [
+        {
+          "corpus_id": "C01",
+          "pdf_page_number_1_based": 76,
+          "clause_number": "第二十章第三条（二）",
+          "exact_excerpt": "（二）财务部负责工资发放。",
+          "excerpt_sha256": "75dd1d6d26f41fbb35997a226a9b71bec27f1b33ea55916019618c5c3c4d09e1",
+          "normalized_excerpt_sha256": "75dd1d6d26f41fbb35997a226a9b71bec27f1b33ea55916019618c5c3c4d09e1",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 217,
+            "end_exclusive": 230
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D21-E1",
+          "evidence_role": "supporting_business_rule"
+        }
+      ],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": null
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": null
+    },
+    {
+      "id": "D22",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "new_development_annotation",
+      "review_status": "needs_human_review",
+      "primary_type": "FACT",
+      "tags": [],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C01",
+          "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              68,
+              97
+            ]
+          ],
+          "source_scope_version": "phase-A-selected-text-scope-v1"
+        }
+      ],
+      "clause_cluster_id": "C01:CH21:ART03:DIRECT_SUPERVISOR",
+      "question": "按立中集团绩效考核制度，员工的考核负责人是谁？",
+      "expected_answerable": true,
+      "refusal_reason_if_unanswerable": null,
+      "standard_answer": "员工的直接上级是其考核负责人，具体执行考核程序。",
+      "required_facts": [
+        {
+          "fact_id": "D22-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "员工的直接上级是其考核负责人，具体执行考核程序。",
+          "conditions": [],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D22-E1"
+          ]
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得将部门同事或被服务者概括为所有考核项目的唯一考核负责人。"
+      ],
+      "evidence": [
+        {
+          "corpus_id": "C01",
+          "pdf_page_number_1_based": 78,
+          "clause_number": "第二十一章第三条（一）",
+          "exact_excerpt": "（一）员工的直接上级为员工的考核负责人，具体执行考核程序；",
+          "excerpt_sha256": "8c720e9fbc727138bc8131c6adc93d5b057a6a54d8714cdbac86bf465d70b104",
+          "normalized_excerpt_sha256": "8c720e9fbc727138bc8131c6adc93d5b057a6a54d8714cdbac86bf465d70b104",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 263,
+            "end_exclusive": 292
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D22-E1",
+          "evidence_role": "supporting_business_rule"
+        }
+      ],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": null
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": null
+    },
+    {
+      "id": "D23",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "new_development_annotation",
+      "review_status": "needs_human_review",
+      "primary_type": "FACT",
+      "tags": [],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C02",
+          "sha256": "1e337aced647341ddffcc3210d0a77c27e7e825d8e2123ffe2d6aba20ea2c861",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              2,
+              9
+            ]
+          ],
+          "source_scope_version": "phase-A-selected-text-scope-v1"
+        }
+      ],
+      "clause_cluster_id": "C02:ART10:DELEGATED_AUDIT",
+      "question": "按立中集团内部审计制度，委托审计是由谁委托什么机构进行审计？",
+      "expected_answerable": true,
+      "refusal_reason_if_unanswerable": null,
+      "standard_answer": "由公司审计部委托具有国家规定相关资质的社会中介机构进行审计。",
+      "required_facts": [
+        {
+          "fact_id": "D23-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "委托审计由公司审计部委托具有国家规定相关资质的社会中介机构进行。",
+          "conditions": [],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D23-E1"
+          ]
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得省略中介机构相关资质要求；不得混为联合审计或直接审计。"
+      ],
+      "evidence": [
+        {
+          "corpus_id": "C02",
+          "pdf_page_number_1_based": 4,
+          "clause_number": "第十条（二）",
+          "exact_excerpt": "（二）委托审计:即由公司审计部委托具有国家规定相关资质的社会中介机构进行\n审计；",
+          "excerpt_sha256": "92f0f2db4e1982c8c101c07b8f445f10928c27e5b346929d170e6dd0bedd92b1",
+          "normalized_excerpt_sha256": "3bab517baed71d92a43f9e54468f31b04d9bb4d2a0dd121b863743968c380f40",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 180,
+            "end_exclusive": 220
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D23-E1",
+          "evidence_role": "supporting_business_rule"
+        }
+      ],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": null
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": null
+    },
+    {
+      "id": "D29",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "new_development_annotation",
+      "review_status": "needs_human_review",
+      "primary_type": "PROCEDURE_MULTI_FACT",
+      "tags": [],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C01",
+          "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              68,
+              97
+            ]
+          ],
+          "source_scope_version": "phase-A-selected-text-scope-v1"
+        }
+      ],
+      "clause_cluster_id": "C01:CH22:ART07:MONTHLY_PLAN_DISTRIBUTION",
+      "question": "按立中生产计划制度，每月下达的是什么计划，需要下发到哪些部门并报给谁？",
+      "expected_answerable": true,
+      "refusal_reason_if_unanswerable": null,
+      "standard_answer": "每月下达下月生产计划；下发至销售部、物资采购部门、技术研发及质量检验部门，并上报有关领导。",
+      "required_facts": [
+        {
+          "fact_id": "D29-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "每月下达下月生产计划。",
+          "conditions": [],
+          "exceptions": [],
+          "numbers_and_units": [
+            {
+              "value_as_written": "每月",
+              "unit_as_written": "月",
+              "interpretation_note": ""
+            }
+          ],
+          "evidence_ids": [
+            "D29-E1"
+          ]
+        },
+        {
+          "fact_id": "D29-F2",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "计划下发至销售部、物资采购部门、技术研发及质量检验部门。",
+          "conditions": [],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D29-E1"
+          ]
+        },
+        {
+          "fact_id": "D29-F3",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "计划上报有关领导。",
+          "conditions": [],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D29-E1"
+          ]
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得将下月计划改为当日计划；不得编造具体领导姓名。"
+      ],
+      "evidence": [
+        {
+          "corpus_id": "C01",
+          "pdf_page_number_1_based": 81,
+          "clause_number": "第二十二章第七条",
+          "exact_excerpt": "第七条 每月下达下月生产计划，并将生产计划下发至销售部、物资采购部门、\n技术研发及质量检验部门并上报有关领导，以便各部门了解合同投产安排。",
+          "excerpt_sha256": "730d0b3f02a21f8c62dd206f285bf881e7913af7a2474909c84416e82f4883a3",
+          "normalized_excerpt_sha256": "1ade2bc870516c457f8a9c1bec3dce214e7a65973db4db972d0a4e6293098a33",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 41,
+            "end_exclusive": 110
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D29-E1",
+          "evidence_role": "supporting_business_rule"
+        }
+      ],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": null
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": null
+    },
+    {
+      "id": "D35",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "new_development_annotation",
+      "review_status": "needs_human_review",
+      "primary_type": "CONDITION_EXCEPTION",
+      "tags": [],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C01",
+          "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              68,
+              97
+            ]
+          ],
+          "source_scope_version": "phase-A-selected-text-scope-v1"
+        }
+      ],
+      "clause_cluster_id": "C01:CH23:ART05:PRECISION_INSTRUMENT_OPERATOR",
+      "question": "立中质量制度下，非指定操作人员是否可以任意使用特殊精密仪器？什么情形例外？",
+      "expected_answerable": true,
+      "refusal_reason_if_unanswerable": null,
+      "standard_answer": "特殊精密仪器由部门主管指定专人操作和管理；非指定人员不得任意使用，经主管核准者例外。",
+      "required_facts": [
+        {
+          "fact_id": "D35-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "使用部门主管指定专人操作与管理特殊精密仪器。",
+          "conditions": [],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D35-E1"
+          ]
+        },
+        {
+          "fact_id": "D35-F2",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "非指定操作人员不得任意使用。",
+          "conditions": [],
+          "exceptions": [
+            "经主管核准者例外"
+          ],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D35-E1"
+          ]
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得把任何部门员工都说成可自由使用；不得删除主管核准例外。"
+      ],
+      "evidence": [
+        {
+          "corpus_id": "C01",
+          "pdf_page_number_1_based": 83,
+          "clause_number": "第二十三章第五条（三）第2项",
+          "exact_excerpt": "2、特殊精密仪器，使用部门主管应指定专人操作与负责管理，非指定操作人\n员不得任意使用(经主管核准者例外)。",
+          "excerpt_sha256": "c68430a7de4b1224d024af11951b1981acbbde55d853fc374fb9f58fa9e59e13",
+          "normalized_excerpt_sha256": "e00670b0ce45701e584d9b1228fb7485131eeba2a55721730e7eeb020ad63aae",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 433,
+            "end_exclusive": 486
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D35-E1",
+          "evidence_role": "supporting_business_rule"
+        }
+      ],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": null
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": null
+    },
+    {
+      "id": "D41",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "new_development_annotation",
+      "review_status": "needs_human_review",
+      "primary_type": "NUMBER_UNIT_THRESHOLD",
+      "tags": [],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C01",
+          "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              68,
+              97
+            ]
+          ],
+          "source_scope_version": "phase-A-selected-text-scope-v1"
+        }
+      ],
+      "clause_cluster_id": "C01:CH21:ART05:APPRAISAL_FREQUENCY",
+      "question": "按立中集团绩效考核管理制度，考核的规定频率是什么？",
+      "expected_answerable": true,
+      "refusal_reason_if_unanswerable": null,
+      "standard_answer": "考核每月进行一次。",
+      "required_facts": [
+        {
+          "fact_id": "D41-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "考核每月进行一次。",
+          "conditions": [],
+          "exceptions": [],
+          "numbers_and_units": [
+            {
+              "value_as_written": "每月一次",
+              "unit_as_written": "月/次",
+              "interpretation_note": ""
+            }
+          ],
+          "evidence_ids": [
+            "D41-E1"
+          ]
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得改为每季度一次或每天一次。"
+      ],
+      "evidence": [
+        {
+          "corpus_id": "C01",
+          "pdf_page_number_1_based": 79,
+          "clause_number": "第二十一章第五条（四）",
+          "exact_excerpt": "（四）考核每月进行一次；",
+          "excerpt_sha256": "7e9a7c30c93b82ff15f5ef70d8989b24a3d7ea3ab7a75a85fdec1e1a49a76ae2",
+          "normalized_excerpt_sha256": "7e9a7c30c93b82ff15f5ef70d8989b24a3d7ea3ab7a75a85fdec1e1a49a76ae2",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 138,
+            "end_exclusive": 150
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D41-E1",
+          "evidence_role": "supporting_business_rule"
+        }
+      ],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": null
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": null
+    },
+    {
+      "id": "D45",
+      "dataset_version": "development-50-annotation-draft-v1-20261009",
+      "split": "development_draft",
+      "source_group": "new_development_annotation",
+      "review_status": "needs_human_review",
+      "primary_type": "CROSS_PAGE_MULTI_EVIDENCE",
+      "tags": [
+        "cross_page",
+        "multiple_facts",
+        "subject_boundary"
+      ],
+      "organization_id": "org-lizhong",
+      "document_refs": [
+        {
+          "corpus_id": "C01",
+          "sha256": "be940ef7b71304636ac6d27c4b9c6327cb012447aa689897a9bf8ca7a5b9eb90",
+          "document_version": "source_version_not_independently_confirmed",
+          "disclosure_date": null,
+          "effective_date": null,
+          "pdf_page_ranges": [
+            [
+              68,
+              97
+            ]
+          ],
+          "source_scope_version": "phase-A-selected-text-scope-v1"
+        }
+      ],
+      "clause_cluster_id": "C01:CH20:ART04:WAGE_COMPOSITION_AND_ELIGIBILITY",
+      "question": "按立中工资制度，员工工资由哪两部分组成？试用期或待岗员工是否享受其中的绩效工资？",
+      "expected_answerable": true,
+      "refusal_reason_if_unanswerable": null,
+      "standard_answer": "工资由固定工资和绩效工资组成；试用期和待岗员工不享受绩效工资。",
+      "required_facts": [
+        {
+          "fact_id": "D45-F1",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "员工工资由固定工资与绩效工资两部分组成。",
+          "conditions": [],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D45-E1"
+          ]
+        },
+        {
+          "fact_id": "D45-F2",
+          "subject": "立中四通轻合金集团股份有限公司",
+          "statement": "试用期与待岗员工不享受绩效工资。",
+          "conditions": [
+            "试用期员工或待岗员工"
+          ],
+          "exceptions": [],
+          "numbers_and_units": [],
+          "evidence_ids": [
+            "D45-E2"
+          ]
+        }
+      ],
+      "forbidden_additions_or_confusions": [
+        "不得把不享受绩效工资说成完全没有任何工资；不得忽略适用对象。"
+      ],
+      "evidence": [
+        {
+          "corpus_id": "C01",
+          "pdf_page_number_1_based": 76,
+          "clause_number": "第二十章第四条（一）",
+          "exact_excerpt": "（一）员工工资由固定、绩效工资两部分组成；",
+          "excerpt_sha256": "07db0d15278774009be63c5658321008c3f78188339919abf8720c60f568cb3d",
+          "normalized_excerpt_sha256": "07db0d15278774009be63c5658321008c3f78188339919abf8720c60f568cb3d",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 251,
+            "end_exclusive": 272
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D45-E1",
+          "evidence_role": "supporting_business_rule"
+        },
+        {
+          "corpus_id": "C01",
+          "pdf_page_number_1_based": 77,
+          "clause_number": "第二十章第四条（九）",
+          "exact_excerpt": "（九）绩效工资与绩效考核结果挂钩，试用期与待岗员工不享受绩效工资。",
+          "excerpt_sha256": "26700202c06452969351a371481187f112f49b52a064029d44ce590d03fc9fa0",
+          "normalized_excerpt_sha256": "26700202c06452969351a371481187f112f49b52a064029d44ce590d03fc9fa0",
+          "source_span_or_visual_note": "pypdf 原页文本跨度；只忽略空白匹配，不改字词或标点；仍需人工逐条核对业务含义。",
+          "source_text_span": {
+            "start_0_based": 30,
+            "end_exclusive": 63
+          },
+          "table_row_and_column_if_needed": null,
+          "automatic_excerpt_check": "matched_original_pdf_page_after_whitespace_normalization",
+          "evidence_id": "D45-E2",
+          "evidence_role": "supporting_business_rule"
+        }
+      ],
+      "annotation": {
+        "annotator": "assistant",
+        "draft_author": "assistant",
+        "reviewer": null,
+        "annotated_at": "2026-10-09T02:35:21+08:00",
+        "reviewed_at": null,
+        "disagreements": [],
+        "resolution": null,
+        "business_semantics_check": "needs_human_review",
+        "absence_check": null
+      },
+      "auxiliary_keywords": [],
+      "standard_answer_status": "annotation_draft_needs_human_review",
+      "runtime_scope_binding_status": "source_sha256_and_pdf_range_recorded; runtime_binding_not_validated_by_this_draft",
+      "absence_scope_text_sha256": null
+    }
+  ],
+  "count": 18,
+  "type_counts": {
+    "PROCEDURE_MULTI_FACT": 5,
+    "CROSS_PAGE_MULTI_EVIDENCE": 2,
+    "CONDITION_EXCEPTION": 3,
+    "INSUFFICIENT_EVIDENCE": 1,
+    "NEGATION_SUBJECT_BOUNDARY": 1,
+    "NUMBER_UNIT_THRESHOLD": 3,
+    "FACT": 3
+  }
+}

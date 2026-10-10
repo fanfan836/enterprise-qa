@@ -1,0 +1,85 @@
+[
+  {
+    "name": "天津公司_财务报销",
+    "url": "https://www.tjou.edu.cn/info/1009/1151.htm",
+    "status": "failed",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.tjou.edu.cn'. (_ssl.c:1010)>"
+  },
+  {
+    "name": "天津公司_考勤",
+    "url": "https://www.tjou.edu.cn/info/1008/1150.htm",
+    "status": "failed",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.tjou.edu.cn'. (_ssl.c:1010)>"
+  },
+  {
+    "name": "天津公司_聘用",
+    "url": "https://www.tjou.edu.cn/info/1008/1149.htm",
+    "status": "failed",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.tjou.edu.cn'. (_ssl.c:1010)>"
+  },
+  {
+    "name": "天津公司_人事目录",
+    "url": "https://www.tjou.edu.cn/gzzd/rsglzd.htm",
+    "status": "failed",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.tjou.edu.cn'. (_ssl.c:1010)>"
+  },
+  {
+    "name": "天津公司_财务目录",
+    "url": "https://www.tjou.edu.cn/gzzd/cwglzd.htm",
+    "status": "failed",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.tjou.edu.cn'. (_ssl.c:1010)>"
+  },
+  {
+    "name": "天津公司_行政目录",
+    "url": "https://www.tjou.edu.cn/gzzd/xzglzd.htm",
+    "status": "failed",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.tjou.edu.cn'. (_ssl.c:1010)>"
+  },
+  {
+    "name": "颢成_员工手册",
+    "url": "https://www.hoa-design.com.cn/uploadfile/2020/0526/%E5%91%98%E5%B7%A5%E6%89%8B%E5%86%8C.pdf",
+    "final_url": "https://www.hoa-design.com.cn/uploadfile/2020/0526/%E5%91%98%E5%B7%A5%E6%89%8B%E5%86%8C.pdf",
+    "sha256": "20f96562b10067be4f8b5613b1c0a48f5872bb083f8d3e580d7cafb10489a91d",
+    "retrieved_at": "2026-10-09T17:27:30.456840+00:00",
+    "status": "downloaded_pending_review",
+    "pages": 22,
+    "path": "docs /语料扩充/新增候选核验_20261010/颢成_员工手册.pdf",
+    "links": []
+  },
+  {
+    "name": "圣源热电_制度汇编",
+    "url": "https://www.jining.gov.cn/art/2026/4/10/art_93533_2802668.html",
+    "final_url": "https://www.jining.gov.cn/art/2026/4/10/art_93533_2802668.html",
+    "status": "downloaded_pending_review",
+    "sha256": "f73b50f2a520ceef5e9398b39a051d90fddf1093cb676a0e22e0c15e02bc2ae7",
+    "retrieved_at": "2026-10-09T17:28:35.013536+00:00",
+    "path": "docs /语料扩充/新增候选核验_20261010/圣源热电_制度汇编.html"
+  },
+  {
+    "name": "圣源热电_2023休假修订",
+    "url": "https://www.jining.gov.cn/art/2023/6/22/art_93533_2802673.html",
+    "final_url": "https://www.jining.gov.cn/art/2023/6/22/art_93533_2802673.html",
+    "status": "downloaded_pending_review",
+    "sha256": "a9fdb2599f8ec04732472e5467e8326e296494b34db80edf88c8ce15af660498",
+    "retrieved_at": "2026-10-09T17:28:35.267527+00:00",
+    "path": "docs /语料扩充/新增候选核验_20261010/圣源热电_2023休假修订.html"
+  },
+  {
+    "name": "圣源热电_机构职能",
+    "url": "https://www.jining.gov.cn/art/2026/4/13/art_79592_2802696.html",
+    "final_url": "https://www.jining.gov.cn/art/2026/4/13/art_79592_2802696.html",
+    "status": "downloaded_pending_review",
+    "sha256": "5023a12650d11d7f51fd2c8af7bfbfc640ce0c3251e3728f58ded67c2a1aaca0",
+    "retrieved_at": "2026-10-09T17:28:35.504917+00:00",
+    "path": "docs /语料扩充/新增候选核验_20261010/圣源热电_机构职能.html"
+  },
+  {
+    "name": "颢成_公司简介",
+    "url": "https://www.hoa-design.com.cn/html/about/profile/",
+    "final_url": "https://www.hoa-design.com.cn/html/about/profile/",
+    "status": "downloaded_pending_review",
+    "sha256": "a69d1771b4aae235a2d78edaea517d1a9920bfcfc434aafc3824e6c89b9ef982",
+    "retrieved_at": "2026-10-09T17:28:35.610864+00:00",
+    "path": "docs /语料扩充/新增候选核验_20261010/颢成_公司简介.html"
+  }
+]

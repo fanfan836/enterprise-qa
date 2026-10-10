@@ -1,0 +1,34 @@
+[
+  {
+    "corpus_id": "XH-ATT",
+    "document_id": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+    "chunking_mode": "fixed",
+    "chunk_count": 39,
+    "index_version": "86e4d8ade04100a25c2533a5eb992abb26f2bf72fb2f64aa9784f3b3408186be",
+    "matches_fixed_baseline": true
+  },
+  {
+    "corpus_id": "XH-HR",
+    "document_id": "3026760b-5068-4dff-a7bd-f3b46948995d",
+    "chunking_mode": "fixed",
+    "chunk_count": 21,
+    "index_version": "864e9cc54dba038c1f56cf2fb91f3bfee0b41e815e3cd05a5b99ec155a9621aa",
+    "matches_fixed_baseline": true
+  },
+  {
+    "corpus_id": "XH-PAY",
+    "document_id": "9476f5d8-ea86-4924-bd75-33e57fa3f077",
+    "chunking_mode": "fixed",
+    "chunk_count": 23,
+    "index_version": "12f9f8a7e448777be53849ad387e053062bc3360bae048502afda97371180b8a",
+    "matches_fixed_baseline": true
+  },
+  {
+    "corpus_id": "XH-TRAVEL",
+    "document_id": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7",
+    "chunking_mode": "fixed",
+    "chunk_count": 10,
+    "index_version": "e70dacdc85e02554407aeef451f21765b2e5e7c9256e1430cfe902afe7707c53",
+    "matches_fixed_baseline": true
+  }
+]

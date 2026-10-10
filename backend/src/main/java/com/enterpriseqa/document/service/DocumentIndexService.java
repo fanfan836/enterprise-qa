@@ -55,6 +55,10 @@ public class DocumentIndexService {
     }
 
     public DocumentIndexResponse indexDocument(String documentId) {
+        return indexDocument(documentId, null);
+    }
+
+    public DocumentIndexResponse indexDocument(String documentId, String requestedMode) {
         DocumentRecord record = documentRepository.findById(documentId)
                 .orElseThrow(() -> new ApiException(HttpStatus.NOT_FOUND, "文档不存在"));
 
@@ -65,7 +69,12 @@ public class DocumentIndexService {
             throw new ApiException(HttpStatus.BAD_REQUEST, "请先设置入库页码范围");
         }
 
-        String versionKey = buildVersionKey(record);
+        String mode = requestedMode == null ? record.getChunkingMode() : requestedMode;
+        if (mode == null) mode = "fixed";
+        if (!mode.equals("fixed") && !mode.equals("policy") && !mode.equals("policy_table")) {
+            throw new ApiException(HttpStatus.BAD_REQUEST, "分块方式仅支持 fixed、policy 或 policy_table");
+        }
+        String versionKey = buildVersionKey(record, mode);
         if (record.getIndexStatus() == DocumentIndexStatus.INDEXED
                 && versionKey.equals(record.getIndexVersionKey())
                 && chunkRepository.countActiveByDocumentId(documentId) > 0) {
@@ -77,7 +86,7 @@ public class DocumentIndexService {
         documentRepository.save(record);
 
         try {
-            List<TextChunkerService.ChunkDraft> drafts = textChunkerService.chunkDocument(record);
+            List<TextChunkerService.ChunkDraft> drafts = textChunkerService.chunkDocument(record, mode);
             if (drafts.isEmpty()) {
                 record.setIndexStatus(DocumentIndexStatus.INDEX_FAILED);
                 record.setIndexMessage("选定页码范围内没有可入库文字，请调整页码范围或检查 PDF 是否为文字型。");
@@ -119,6 +128,7 @@ public class DocumentIndexService {
             record.setIndexStatus(DocumentIndexStatus.INDEXED);
             record.setIndexMessage("向量入库完成，共 " + chunks.size() + " 个分块");
             record.setIndexVersionKey(versionKey);
+            record.setChunkingMode(mode);
             record.setChunkCount(chunks.size());
             record.setEmbeddingModel(ollamaEmbeddingService.embeddingModel());
             record.setEmbeddingDimensions(embeddings.get(0).length);
@@ -212,13 +222,17 @@ public class DocumentIndexService {
         chunkRepository.deleteByDocumentId(record.getId());
     }
 
-    private String buildVersionKey(DocumentRecord record) {
+    private String buildVersionKey(DocumentRecord record, String mode) {
         String raw = record.getFileHash()
                 + "|" + record.getIndexStartPage()
                 + "|" + record.getIndexEndPage()
                 + "|" + textChunkerService.chunkSize()
                 + "|" + textChunkerService.chunkOverlap()
                 + "|" + ollamaEmbeddingService.embeddingModel();
+        // Preserve legacy fixed-mode keys, while making policy indexes independently versioned.
+        if ("policy".equals(mode)) raw += "|policy-v1";
+        if ("policy_table".equals(mode)) raw += "|policy-v1|reviewed-table-v1|"
+                + ReviewedTableEvidence.versionFingerprint();
         return sha256Hex(raw);
     }
 

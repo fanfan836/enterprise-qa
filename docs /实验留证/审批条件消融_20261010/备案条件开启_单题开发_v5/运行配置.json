@@ -1,0 +1,38 @@
+{
+  "started_at": "2026-10-09T19:42:32.019577+00:00",
+  "kind": "development_not_held_out",
+  "scope": "single_document",
+  "document_id": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+  "original_filename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+  "index_version_key": "3ba085ee87047a16fc64cb97d64a61c0fdb47efad85fc4bf401612c2107e70da",
+  "chunk_count": 87,
+  "approval_answer_focus_enabled": true,
+  "top_k": 5,
+  "runner_sha256": "fec20ed5d8db88a730373009a667ebd1d92adf8bf24c8eedaa6261abd0b54c4b",
+  "questions": [
+    {
+      "id": "APP-DEV-01",
+      "question": "中层副职请假3天，需要谁批准？",
+      "reference": "三天以内由主管副总经理批准；三天本身不触发超过三天的追加总经理审批。",
+      "source_pdf_page": 4
+    },
+    {
+      "id": "APP-DEV-02",
+      "question": "中层副职请假4天，需要谁批准？",
+      "reference": "主管副总经理批准，超过三天还须总经理批准。",
+      "source_pdf_page": 4
+    },
+    {
+      "id": "APP-DEV-03",
+      "question": "中层副职请事假4天，需要哪些审批和备案？",
+      "reference": "主管副总经理、追加总经理批准；超过三天的事假还须人力资源管理部门审批备案。",
+      "source_pdf_page": 4
+    },
+    {
+      "id": "APP-DEV-04",
+      "question": "一般职工请事假2天，需要总经理批准吗？",
+      "reference": "一般职工经班组、车间（部、室）行政主管领导批准；不能套用中层副职或高管审批要求。",
+      "source_pdf_page": 4
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "file": "01_减少表格重复但条件仍遗漏.jpg",
+  "sha256": "ce2e0285d7faa66597fda3cb13935d0eb97ca0b7029aff98b7036f5ae8146e4d",
+  "captured_at": "2026-10-09T18:35:04.813452+00:00",
+  "answer_generated_at": "2026-10-09T18:33:52.142409+00:00",
+  "capture_kind": "saved_message_redisplay",
+  "question_id": "XH-DEV-12",
+  "session_id": "0fc9d860-e251-4970-b3f0-4ee7ef9dcbfc",
+  "message_id": "32ad6465-b366-440e-822b-835e709f5bed",
+  "raw_result": "docs /语料扩充/巨潮官方核验_20261010/候选多样性开发结果_v1/XH-DEV-12.json",
+  "caption": "表格候选降至两项，仍遗漏单位实施细则，不代表答案改善。"
+}

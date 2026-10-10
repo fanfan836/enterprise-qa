@@ -72,6 +72,17 @@ const selectedDocument = computed(
   () => documents.value.find((doc) => doc.id === selectedId.value) ?? null,
 )
 
+const adminHistoryUsesWorkspace = computed(() => auth.isAdmin.value && selectedHistorySession.value !== null
+  && (selectedHistorySession.value.documentId.startsWith(QA_KNOWLEDGE_BASE_PREFIX)
+    || selectedHistorySession.value.documentId === QA_ALL_DOCUMENTS))
+const adminHistoryScopeLabel = computed(() => {
+  const session = selectedHistorySession.value
+  if (!session) return ''
+  if (session.documentId.startsWith(QA_KNOWLEDGE_BASE_PREFIX)) return `知识库：${session.originalFilename}`
+  if (session.documentId === QA_ALL_DOCUMENTS) return '当时可访问的全部已发布资料'
+  return `文档：${session.originalFilename}`
+})
+
 const indexRangeText = computed(() => {
   const doc = selectedDocument.value
   if (!doc || doc.indexStartPage == null || doc.indexEndPage == null) {
@@ -121,7 +132,8 @@ function documentOptionLabel(doc: DocumentSummary) {
   return doc.originalFilename
 }
 
-function groundedLabel(grounded: boolean) {
+function groundedLabel(grounded: boolean, status?: string) {
+  if (status === 'ANSWER_VALIDATION_FAILED') return '条件核验未通过'
   if (auth.isAdmin.value) {
     return grounded ? '已生成' : '依据不足/拒答'
   }
@@ -315,7 +327,7 @@ async function loadSessionHistory(sessionId: string) {
 
 function sessionIdForAsk(): string | null {
   if (auth.isAdmin.value) {
-    return currentSessionId.value
+    return selectedHistorySession.value?.documentId === selectedId.value ? currentSessionId.value : null
   }
   if (!currentSessionId.value) {
     return null
@@ -605,8 +617,9 @@ onMounted(() => {
         <div class="admin-workspace__form" v-loading="loadingList">
           <div class="admin-form-head">
             <span class="admin-form-head__title">智能问答</span>
-            <el-tag type="info" size="small">仅依据所选文档索引</el-tag>
+            <el-tag type="info" size="small">{{ historyMessage ? '历史回答' : '仅依据所选文档索引' }}</el-tag>
           </div>
+          <p v-if="selectedHistorySession" class="hint">历史检索范围：{{ adminHistoryScopeLabel }}</p>
           <el-alert
             v-if="indexedDocuments.length === 0 && !loadingList"
             type="warning"
@@ -616,6 +629,7 @@ onMounted(() => {
             title="暂无已索引文档，请先在「文档」页完成索引与发布。"
           />
           <div class="admin-form-row admin-form-row--controls">
+            <span v-if="adminHistoryUsesWorkspace" class="hint">新提问文档</span>
             <el-select
               v-model="selectedId"
               class="admin-control admin-control--grow"
@@ -631,7 +645,7 @@ onMounted(() => {
               />
             </el-select>
           </div>
-          <p class="hint admin-form-hint admin-form-hint--inline">索引页码：{{ indexRangeText }}</p>
+          <p class="hint admin-form-hint admin-form-hint--inline">{{ adminHistoryUsesWorkspace ? '新提问文档页码' : '索引页码' }}：{{ indexRangeText }}</p>
           <div class="admin-form-row admin-form-row--controls">
             <el-input
               v-model="question"
@@ -665,6 +679,7 @@ onMounted(() => {
             <div class="admin-detail-head">
               <span>历史记录</span>
               <div class="meta-tags">
+                <el-tag v-if="historyMessage.status === 'ANSWER_VALIDATION_FAILED'" type="warning" size="small">条件核验未通过</el-tag>
                 <el-tag type="info" size="small">{{ formatTime(historyMessage.createdAt) }}</el-tag>
                 <el-button
                   v-if="!historyMessage.accessRestricted && feedbackTarget()"
@@ -695,6 +710,7 @@ onMounted(() => {
                       :key="`hist-ev-${item.chunkId}`"
                       :title="`[${item.citation}] 第 ${item.pageNumber} 页`"
                     >
+                      <p class="hint">来源：{{ item.originalFilename }}</p>
                       <el-input type="textarea" :rows="4" readonly :model-value="item.text" />
                     </el-collapse-item>
                   </el-collapse>
@@ -708,6 +724,7 @@ onMounted(() => {
                       :key="`hist-cand-${item.chunkId}`"
                       :title="`候选 [${item.citation}] 第 ${item.pageNumber} 页`"
                     >
+                      <p class="hint">来源：{{ item.originalFilename }}</p>
                       <el-input type="textarea" :rows="3" readonly :model-value="item.text" />
                     </el-collapse-item>
                   </el-collapse>
@@ -722,7 +739,7 @@ onMounted(() => {
               <div class="meta-tags">
                 <el-tag v-if="asking" type="primary" size="small">生成中…</el-tag>
                 <el-tag v-else :type="result.grounded ? 'success' : 'warning'" size="small">
-                  {{ groundedLabel(result.grounded) }}
+                  {{ groundedLabel(result.grounded, result.status) }}
                 </el-tag>
                 <el-tag v-if="!asking" type="info" size="small">总 {{ result.totalMs }} ms</el-tag>
                 <el-tag v-if="!asking" size="small" effect="plain">
@@ -757,7 +774,8 @@ onMounted(() => {
                     :key="`res-ev-${item.chunkId}`"
                     :title="`[${item.citation}] 第 ${item.pageNumber} 页`"
                   >
-                    <el-input type="textarea" :rows="4" readonly :model-value="item.text" />
+                    <p class="hint">来源：{{ item.originalFilename }}</p>
+                      <el-input type="textarea" :rows="4" readonly :model-value="item.text" />
                   </el-collapse-item>
                 </el-collapse>
               </div>
@@ -770,7 +788,8 @@ onMounted(() => {
                     :key="`res-cand-${item.chunkId}`"
                     :title="`候选 [${item.citation}] 第 ${item.pageNumber} 页`"
                   >
-                    <el-input type="textarea" :rows="3" readonly :model-value="item.text" />
+                    <p class="hint">来源：{{ item.originalFilename }}</p>
+                      <el-input type="textarea" :rows="3" readonly :model-value="item.text" />
                   </el-collapse-item>
                 </el-collapse>
               </div>

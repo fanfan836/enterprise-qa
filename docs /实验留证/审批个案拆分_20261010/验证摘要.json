@@ -1,0 +1,21 @@
+{
+  "backend_tests": {
+    "total": 131,
+    "failures": 0,
+    "errors": 0
+  },
+  "same_candidates_in_paired_development_cases": 16,
+  "history_messages_for_original_comparison": 1,
+  "target_case_model_calls": {
+    "off": 1,
+    "on": 3
+  },
+  "research_features_default_enabled": false,
+  "online_fixed_chunk_counts": [
+    39,
+    21,
+    23,
+    10
+  ],
+  "scope": "development_not_held_out"
+}

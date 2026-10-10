@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-10",
+  "primary_company_frozen": false,
+  "temporary_demo_company": "立中集团",
+  "priority_candidate": "绿城水务",
+  "alternative_candidate": "中南传媒",
+  "downloaded_pdf_count": 8,
+  "runtime_imported": false,
+  "annotations_created": 0,
+  "visual_pages_inspected": {
+    "绿城水务_1217346911": [
+      2
+    ],
+    "绿城水务_1222911093": [
+      4
+    ],
+    "中南传媒_1225502549": [
+      79
+    ]
+  },
+  "latest_recommendation": "金陵科技学院南京资产经营有限公司",
+  "latest_recommendation_status": "推荐，待语料清洗、事实簇核查与引用适配验收；未冻结",
+  "latest_report": "../主企业深入筛选_20261010/主企业推荐与证据核验.md"
+}

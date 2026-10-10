@@ -1,0 +1,18 @@
+{
+  "backend_tests": {
+    "total": 118,
+    "failures": 0,
+    "errors": 0
+  },
+  "frontend_build": "passed",
+  "ui_integration": "知识库历史到单文档问答产生独立会话，旧会话消息数保持1；历史范围及证据文件来源可见",
+  "ui_source_at_capture_sha256": "9611d9de639cef7897bf2404a817cdb51356b18a597104644785ac8f6efa39a5",
+  "research_feature_defaults": "all_disabled",
+  "online_index_mode": "fixed",
+  "baseline_chunks": [
+    39,
+    21,
+    23,
+    10
+  ]
+}

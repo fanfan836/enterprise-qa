@@ -1,0 +1,98 @@
+[
+  {
+    "id": "SY-REVIEW-01",
+    "type": "差旅审批",
+    "question": "公务出差前需要哪些领导签字？",
+    "evidence_hint": "差旅管理制度第四条",
+    "status": "needs_manual_grounding",
+    "formal_test": false
+  },
+  {
+    "id": "SY-REVIEW-02",
+    "type": "交通等级",
+    "question": "普通员工乘高铁与飞机可以选择什么等级？",
+    "evidence_hint": "差旅管理制度第十三条及交通表",
+    "status": "needs_manual_grounding",
+    "formal_test": false
+  },
+  {
+    "id": "SY-REVIEW-03",
+    "type": "住宿表格",
+    "question": "赴北京出差，公开汇编列出的住宿限额是多少？",
+    "evidence_hint": "省外差旅住宿费标准调整表",
+    "status": "needs_manual_grounding",
+    "formal_test": false
+  },
+  {
+    "id": "SY-REVIEW-04",
+    "type": "旺季条件",
+    "question": "7月份赴青岛出差，住宿表列出的旺季价格是多少？",
+    "evidence_hint": "省内差旅住宿费标准调整表",
+    "status": "needs_manual_grounding",
+    "formal_test": false
+  },
+  {
+    "id": "SY-REVIEW-05",
+    "type": "地域条件",
+    "question": "在泗水县县域内出差是否发放伙食补助？",
+    "evidence_hint": "差旅管理制度第二十三条",
+    "status": "needs_manual_grounding",
+    "formal_test": false
+  },
+  {
+    "id": "SY-REVIEW-06",
+    "type": "费用审批",
+    "question": "差旅报销由哪些部门或领导审核批准？",
+    "evidence_hint": "差旅管理制度第八条",
+    "status": "needs_manual_grounding",
+    "formal_test": false
+  },
+  {
+    "id": "SY-REVIEW-07",
+    "type": "票据例外",
+    "question": "原始发票丢失后需要什么补充材料？",
+    "evidence_hint": "财务管理制度第十三条",
+    "status": "needs_manual_grounding",
+    "formal_test": false
+  },
+  {
+    "id": "SY-REVIEW-08",
+    "type": "病假阈值",
+    "question": "病假2天与3天的审批是否相同？",
+    "evidence_hint": "人事劳资管理制度第二十三条",
+    "status": "needs_manual_grounding",
+    "formal_test": false
+  },
+  {
+    "id": "SY-REVIEW-09",
+    "type": "角色条件",
+    "question": "中层干部申请事假由谁批准？",
+    "evidence_hint": "人事劳资管理制度第二十四条",
+    "status": "needs_manual_grounding",
+    "formal_test": false
+  },
+  {
+    "id": "SY-REVIEW-10",
+    "type": "跨章节",
+    "question": "多人合开住宿发票并申请报销应准备哪些材料、履行哪些审批？",
+    "evidence_hint": "差旅管理制度第八、十条及财务报销章",
+    "status": "needs_manual_grounding",
+    "formal_test": false
+  },
+  {
+    "id": "SY-REVIEW-11",
+    "type": "缺失信息",
+    "question": "出差回来最迟几天必须报销？",
+    "evidence_hint": "待全文复核，不预设已存在明确期限",
+    "status": "needs_manual_grounding",
+    "formal_test": false
+  },
+  {
+    "id": "SY-REVIEW-12",
+    "type": "版本冲突",
+    "question": "入职满一年但未满两年是否可以休年假？",
+    "evidence_hint": "2023修订通知与2026公开汇编冲突，不能给单一现行答案",
+    "status": "needs_manual_grounding",
+    "formal_test": false
+  }
+]

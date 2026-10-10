@@ -1,0 +1,112 @@
+{
+  "enterprise": "陕西兴化化学股份有限公司",
+  "recommended_for": "单企业公开制度语料研究与演示",
+  "status": "recommended_public_snapshot_candidate",
+  "total_documents": 10,
+  "total_pdf_pages": 166,
+  "core_documents": 4,
+  "core_pages": 52,
+  "imported": true,
+  "runtime_changed": true,
+  "records": [
+    {
+      "name": "兴化股份_差旅费管理办法_202410",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-10-31/1221571715.PDF",
+      "sha256": "6d86b9a7231b62f8b389b7717aa62e4de56caffbbf6f1e1d256672251049f0c8",
+      "pages": 7,
+      "usage": "core_public_snapshot",
+      "current_effectiveness_verified": false
+    },
+    {
+      "name": "兴化股份_财务管理制度_201808",
+      "url": "https://static.cninfo.com.cn/finalpage/2018-08-28/1205338987.PDF",
+      "sha256": "258f1d23a5e3f7e0988452c32c8d1a05e2262394579961f9744141ced49d7475",
+      "pages": 75,
+      "usage": "superseded_finance_reference",
+      "current_effectiveness_verified": false
+    },
+    {
+      "name": "兴化股份_制度原件_202103",
+      "url": "https://static.cninfo.com.cn/finalpage/2021-03-25/1209444316.PDF",
+      "pages": 21,
+      "sha256": "45b49a48b5028178ca2be2ccdf10b3309420995676d32010bb77930c2054a548",
+      "usage": "core_public_snapshot",
+      "current_effectiveness_verified": false
+    },
+    {
+      "name": "劳动人事管理制度",
+      "file": "兴化股份_劳动人事管理制度_20210325.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2021-03-25/1209444317.PDF",
+      "pages": 12,
+      "sha256": "e9955cbb2c966479616716fb68d8b03148da66517c125a3b112a3dec635e497a",
+      "retrieved_at": "2026-10-09T17:47:34.942461+00:00",
+      "usage": "core_public_snapshot",
+      "current_effectiveness_verified": false
+    },
+    {
+      "name": "员工生育保险管理制度",
+      "file": "兴化股份_员工生育保险管理制度_20210325.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2021-03-25/1209444310.PDF",
+      "pages": 4,
+      "sha256": "ac2d8e6b24ea833a5957f54ca068af7b1da7542f497572dce59b8b9569dd9bcc",
+      "retrieved_at": "2026-10-09T17:47:34.643039+00:00",
+      "usage": "historical_social_insurance",
+      "current_effectiveness_verified": false
+    },
+    {
+      "name": "员工失业保险管理制度",
+      "file": "兴化股份_员工失业保险管理制度_20210325.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2021-03-25/1209444311.PDF",
+      "pages": 6,
+      "sha256": "d3d3759d27bda00cee72e3b7f38897eefe2f6efaa97b7822e8c589551b739432",
+      "retrieved_at": "2026-10-09T17:47:34.147639+00:00",
+      "usage": "historical_social_insurance",
+      "current_effectiveness_verified": false
+    },
+    {
+      "name": "员工基本医疗保险管理制度",
+      "file": "兴化股份_员工基本医疗保险管理制度_20210325.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2021-03-25/1209444313.PDF",
+      "pages": 10,
+      "sha256": "cd83ba179eb4dc3793271fec76581d7734e9f00abee2461ddb0daf42c5a0e498",
+      "retrieved_at": "2026-10-09T17:47:34.456369+00:00",
+      "usage": "historical_social_insurance",
+      "current_effectiveness_verified": false
+    },
+    {
+      "name": "工资管理制度",
+      "file": "兴化股份_工资管理制度_20201231.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2020-12-31/1209031124.PDF",
+      "pages": 12,
+      "sha256": "104849551d762ba72a56f73858cdb86787647551faaec02094326d5c378b5a01",
+      "retrieved_at": "2026-10-09T17:47:34.894190+00:00",
+      "usage": "core_public_snapshot",
+      "current_effectiveness_verified": false
+    },
+    {
+      "name": "员工工伤保险管理制度",
+      "file": "兴化股份_员工工伤保险管理制度_20201231.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2020-12-31/1209031125.PDF",
+      "pages": 9,
+      "sha256": "65856f89b95f4c4fb30db710f24a69b2dc09c486836a08a49979d910405199be",
+      "retrieved_at": "2026-10-09T17:47:35.914028+00:00",
+      "usage": "historical_social_insurance",
+      "current_effectiveness_verified": false
+    },
+    {
+      "name": "控股子公司管理制度",
+      "file": "兴化股份_控股子公司管理制度_20241031.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-10-31/1221571718.PDF",
+      "pages": 10,
+      "sha256": "e4e08f0742db4f0e07e983ff42b2dbbe76e5b24d243bfa48533afdc562dca2bd",
+      "retrieved_at": "2026-10-09T17:47:35.258842+00:00",
+      "usage": "administrative_supplement",
+      "current_effectiveness_verified": false
+    }
+  ],
+  "imported_documents": 4,
+  "live_index_method": "existing_fixed_length_baseline",
+  "structured_articles_live": false,
+  "structured_tables_live": false,
+  "employee_grants_changed": false
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "file": "代表截图/01_真实重答后的条件保留.jpg",
+    "captured_at": "2026-10-09T19:43:15.501048+00:00",
+    "generated_at": "2026-10-09T19:41:58.414352+00:00",
+    "session_id": "6506cb74-1f77-4b4c-9e30-c10653647bad",
+    "message_id": "f3fa35f5-cf0f-4c21-ba11-4a788609b1ca",
+    "type": "development_case_analysis_candidate",
+    "notes": "截图回显真实历史最终答案，核验触发及重答过程见真实核验与重答.json；不是正式测试准确率证据。源文本区域在截图下方被视口截断，完整证据在JSON保存。",
+    "sha256": "d80be4e17059bebca12c7df7177fcf7343bae0380e36ac14fabd86e700936660"
+  }
+]

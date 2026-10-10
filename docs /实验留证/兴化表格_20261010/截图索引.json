@@ -1,0 +1,60 @@
+{
+  "timezone": "Asia/Shanghai",
+  "records": [
+    {
+      "file": "01_表格转写_北京其他员工550.jpg",
+      "sha256": "bdab58786acccb91647e12816c581b72a9541e55ef63660eb9ef53e18090305e",
+      "captured_at": "2026-10-09T18:26:28.609058+00:00",
+      "answer_generated_at": "2026-10-09T18:25:38.454191+00:00",
+      "capture_kind": "saved_message_redisplay_not_generation_instant",
+      "question_id": "XH-DEV-10",
+      "question": "其他员工去北京住宿上限是多少？",
+      "session_id": "58ea0a7c-33ff-4327-82da-64e0f6e4dde1",
+      "message_id": "1f6101aa-11c6-4744-9cc9-b3551d08e2a1",
+      "answer": "其他员工去北京住宿上限为550元/人·天。[1]",
+      "chat_model": "qwen3:4b",
+      "embedding_model": "qwen3-embedding:0.6b",
+      "total_ms": 2294,
+      "raw_result": "docs /语料扩充/巨潮官方核验_20261010/表格转写开发结果_v1/XH-DEV-10.json",
+      "interpretation": "本题数值由850改为550，引用人工复核表格行。",
+      "thesis_use": "开发诊断及错误分析，不作为正式测试效果证明"
+    },
+    {
+      "file": "02_表格转写_子公司条件仍遗漏.jpg",
+      "sha256": "613a7cc0b6de3adb0e8f0e0bdf2909458583ffa808fcf43a24a7b26438a59b09",
+      "captured_at": "2026-10-09T18:26:38.243723+00:00",
+      "answer_generated_at": "2026-10-09T18:25:44.933691+00:00",
+      "capture_kind": "saved_message_redisplay_not_generation_instant",
+      "question_id": "XH-DEV-12",
+      "question": "子公司员工都能按集团上限全额报销吗？",
+      "session_id": "7d1b9551-1f98-47c3-bd15-df28611833b2",
+      "message_id": "95ecec45-e7c6-4974-9d00-b2b9e2a3b9bc",
+      "answer": "子公司员工不能按集团上限全额报销，具体报销标准根据所在城市和职级确定，例如省内城市其他员工上限为350元/人·天，省外其他城市上限为450元/人·天，一线城市其他员工上限为550元/人·天。若入住集团公司内部酒店，按结算价格据实报销。[1]",
+      "chat_model": "qwen3:4b",
+      "embedding_model": "qwen3-embedding:0.6b",
+      "total_ms": 3763,
+      "raw_result": "docs /语料扩充/巨潮官方核验_20261010/表格转写开发结果_v1/XH-DEV-12.json",
+      "interpretation": "错误：仍未说明单位实施细则，候选未含第三十条。",
+      "thesis_use": "开发诊断及错误分析，不作为正式测试效果证明"
+    },
+    {
+      "file": "03_表格转写_境外证据命中仍拒答.jpg",
+      "sha256": "c94ca6bc69f129934bf1a1eff2ec4da57ee3e64ce9adc142a72e2cec395ec1c8",
+      "captured_at": "2026-10-09T18:26:52.999701+00:00",
+      "answer_generated_at": "2026-10-09T18:25:41.146070+00:00",
+      "capture_kind": "saved_message_redisplay_not_generation_instant",
+      "question_id": "XH-DEV-11",
+      "question": "去境外出差能直接用这份境内办法吗？",
+      "session_id": "55700794-0f96-4ad4-b7d6-16c707a3b231",
+      "message_id": "4fcf4a62-6a70-4c28-bc4c-513bdac36141",
+      "answer": "依据不足，未找到足够制度依据",
+      "chat_model": "qwen3:4b",
+      "embedding_model": "qwen3-embedding:0.6b",
+      "total_ms": 2678,
+      "raw_result": "docs /语料扩充/巨潮官方核验_20261010/表格转写开发结果_v1/XH-DEV-11.json",
+      "interpretation": "候选命中正确范围条款，回答仍拒答，不能归因于没检索到。",
+      "thesis_use": "开发诊断及错误分析，不作为正式测试效果证明"
+    }
+  ],
+  "runtime_scope": "兴化研究知识库，不以顶部单文档选择器判断历史请求范围"
+}

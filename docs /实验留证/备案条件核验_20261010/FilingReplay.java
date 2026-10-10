@@ -1,0 +1,1 @@
+package com.enterpriseqa.qa; import java.util.*; import java.nio.charset.StandardCharsets; public class FilingReplay { public static void main(String[] args) { var d=Base64.getDecoder(); var s=Arrays.stream(args).map(a->new String(d.decode(a),StandardCharsets.UTF_8)).toList(); System.out.print(ApprovalConditionCheck.problem(s.get(0),s.get(1),s.subList(2,s.size()))); }}

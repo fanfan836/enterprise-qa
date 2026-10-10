@@ -1,0 +1,73 @@
+{
+  "enterprise": "陕西兴化化学股份有限公司",
+  "sources": [
+    {
+      "corpus_id": "XH-ATT",
+      "local_pdf": "docs /语料扩充/巨潮官方核验_20261010/兴化股份_制度原件_202103.pdf",
+      "upload_filename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+      "sha256": "45b49a48b5028178ca2be2ccdf10b3309420995676d32010bb77930c2054a548",
+      "pages": 21,
+      "selected_range": [
+        2,
+        21
+      ],
+      "source_url": "https://static.cninfo.com.cn/finalpage/2021-03-25/1209444316.PDF",
+      "disclosure_date": "2021-03-25",
+      "knowledge_base_name": "兴化股份｜公开制度研究",
+      "knowledge_base_description": "陕西兴化化学股份有限公司公开制度版本研究。考勤/人事2021、工资2020、差旅2024；未核实2026现行效力。差旅为上限，子公司细则另核。",
+      "publish": true,
+      "current_effectiveness_verified": false
+    },
+    {
+      "corpus_id": "XH-HR",
+      "local_pdf": "docs /语料扩充/巨潮官方核验_20261010/兴化股份_劳动人事管理制度_20210325.pdf",
+      "upload_filename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+      "sha256": "e9955cbb2c966479616716fb68d8b03148da66517c125a3b112a3dec635e497a",
+      "pages": 12,
+      "selected_range": [
+        2,
+        12
+      ],
+      "source_url": "https://static.cninfo.com.cn/finalpage/2021-03-25/1209444317.PDF",
+      "disclosure_date": "2021-03-25",
+      "knowledge_base_name": "兴化股份｜公开制度研究",
+      "knowledge_base_description": "陕西兴化化学股份有限公司公开制度版本研究。考勤/人事2021、工资2020、差旅2024；未核实2026现行效力。差旅为上限，子公司细则另核。",
+      "publish": true,
+      "current_effectiveness_verified": false
+    },
+    {
+      "corpus_id": "XH-PAY",
+      "local_pdf": "docs /语料扩充/巨潮官方核验_20261010/兴化股份_工资管理制度_20201231.pdf",
+      "upload_filename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+      "sha256": "104849551d762ba72a56f73858cdb86787647551faaec02094326d5c378b5a01",
+      "pages": 12,
+      "selected_range": [
+        1,
+        12
+      ],
+      "source_url": "https://static.cninfo.com.cn/finalpage/2020-12-31/1209031124.PDF",
+      "disclosure_date": "2020-12-31",
+      "knowledge_base_name": "兴化股份｜公开制度研究",
+      "knowledge_base_description": "陕西兴化化学股份有限公司公开制度版本研究。考勤/人事2021、工资2020、差旅2024；未核实2026现行效力。差旅为上限，子公司细则另核。",
+      "publish": true,
+      "current_effectiveness_verified": false
+    },
+    {
+      "corpus_id": "XH-TRAVEL",
+      "local_pdf": "docs /语料扩充/巨潮官方核验_20261010/兴化股份_差旅费管理办法_202410.pdf",
+      "upload_filename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+      "sha256": "6d86b9a7231b62f8b389b7717aa62e4de56caffbbf6f1e1d256672251049f0c8",
+      "pages": 7,
+      "selected_range": [
+        2,
+        7
+      ],
+      "source_url": "https://static.cninfo.com.cn/finalpage/2024-10-31/1221571715.PDF",
+      "disclosure_date": "2024-10-31",
+      "knowledge_base_name": "兴化股份｜公开制度研究",
+      "knowledge_base_description": "陕西兴化化学股份有限公司公开制度版本研究。考勤/人事2021、工资2020、差旅2024；未核实2026现行效力。差旅为上限，子公司细则另核。",
+      "publish": true,
+      "current_effectiveness_verified": false
+    }
+  ]
+}

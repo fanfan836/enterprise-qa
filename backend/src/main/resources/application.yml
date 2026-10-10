@@ -51,6 +51,16 @@ app:
     retrieval-mode: ${APP_RAG_RETRIEVAL_MODE:hybrid}
     rrf-k: ${APP_RAG_RRF_K:60}
     candidate-multiplier: ${APP_RAG_CANDIDATE_MULTIPLIER:3}
+    table-diversity-enabled: ${APP_RAG_TABLE_DIVERSITY_ENABLED:false}
+    condition-query-expansion-enabled: ${APP_RAG_CONDITION_QUERY_EXPANSION_ENABLED:false}
+    condition-evidence-anchor-enabled: ${APP_RAG_CONDITION_EVIDENCE_ANCHOR_ENABLED:false}
+    condition-answer-focus-enabled: ${APP_RAG_CONDITION_ANSWER_FOCUS_ENABLED:false}
+    document-intent-scope-enabled: ${APP_RAG_DOCUMENT_INTENT_SCOPE_ENABLED:false}
+    approval-answer-focus-enabled: ${APP_RAG_APPROVAL_ANSWER_FOCUS_ENABLED:false}
+    approval-threshold-check-enabled: ${APP_RAG_APPROVAL_THRESHOLD_CHECK_ENABLED:false}
+    approval-case-decomposition-enabled: ${APP_RAG_APPROVAL_CASE_DECOMPOSITION_ENABLED:false}
+    approval-condition-check-enabled: ${APP_RAG_APPROVAL_CONDITION_CHECK_ENABLED:false}
+    generation-trace-directory: ${APP_RAG_GENERATION_TRACE_DIRECTORY:}
     max-context-turns: ${APP_RAG_MAX_CONTEXT_TURNS:3}
     multi-turn-enabled: ${APP_RAG_MULTI_TURN_ENABLED:true}
 

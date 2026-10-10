@@ -1,0 +1,83 @@
+[
+  {
+    "question": "子公司员工都能按集团上限全额报销吗？",
+    "query_tokens": [
+      "子公",
+      "公司",
+      "司员",
+      "员工",
+      "工都",
+      "都能",
+      "能按",
+      "按集",
+      "集团",
+      "团上",
+      "上限",
+      "限全",
+      "全额",
+      "额报",
+      "报销",
+      "销吗",
+      "吗"
+    ],
+    "clause_text": "【第三十条】\n【原PDF第5页】\n第三十条 各单位应结合自身实际，本着厉行节约、规范管理的原则，以本\n办法规定标准为上限制定实施细则，不得简单执行本办法各项标准上限。连续亏\n损企业应从严从紧控制费用标准。",
+    "clause_id": "07767c3c53468bd95756c7c6ea780232",
+    "model": "qwen3-embedding:0.6b",
+    "diagnostic_kind": "read_only_development_diagnosis_recomputed_embeddings_not_stored_vectors",
+    "bm25_rank": 22,
+    "vector_rank": 63,
+    "rrf_full_rank": 29,
+    "rrf_15_per_route_rank": null,
+    "query_terms_matched": [
+      "公司",
+      "上限"
+    ]
+  },
+  {
+    "question": "子公司员工都能按集团上限全额报销吗？ 标准执行条件 实施细则",
+    "query_tokens": [
+      "子公",
+      "公司",
+      "司员",
+      "员工",
+      "工都",
+      "都能",
+      "能按",
+      "按集",
+      "集团",
+      "团上",
+      "上限",
+      "限全",
+      "全额",
+      "额报",
+      "报销",
+      "销吗",
+      "吗",
+      "标准",
+      "准执",
+      "执行",
+      "行条",
+      "条件",
+      "实施",
+      "施细",
+      "细则"
+    ],
+    "clause_text": "【第三十条】\n【原PDF第5页】\n第三十条 各单位应结合自身实际，本着厉行节约、规范管理的原则，以本\n办法规定标准为上限制定实施细则，不得简单执行本办法各项标准上限。连续亏\n损企业应从严从紧控制费用标准。",
+    "clause_id": "07767c3c53468bd95756c7c6ea780232",
+    "model": "qwen3-embedding:0.6b",
+    "diagnostic_kind": "read_only_development_diagnosis_recomputed_embeddings_not_stored_vectors",
+    "bm25_rank": 1,
+    "vector_rank": 35,
+    "rrf_full_rank": 13,
+    "rrf_15_per_route_rank": 10,
+    "query_terms_matched": [
+      "公司",
+      "上限",
+      "标准",
+      "执行",
+      "实施",
+      "施细",
+      "细则"
+    ]
+  }
+]

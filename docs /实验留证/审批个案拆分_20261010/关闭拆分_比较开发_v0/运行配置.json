@@ -1,0 +1,51 @@
+{
+  "started_at": "2026-10-09T19:26:01.308143+00:00",
+  "kind": "development_not_held_out",
+  "scope": "single_document",
+  "document_id": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+  "top_k": 5,
+  "index_version_key": "3ba085ee87047a16fc64cb97d64a61c0fdb47efad85fc4bf401612c2107e70da",
+  "chunk_count": 87,
+  "approval_answer_focus_enabled": true,
+  "approval_threshold_check_enabled": true,
+  "approval_case_decomposition_enabled": false,
+  "runner_sha256": "530169d3939ad5f334dcd3aeccf0a116711e3e68c9d3dc92e8f067adad8c3345",
+  "questions": [
+    {
+      "id": "COMP-DEV-01",
+      "question": "中层副职请事假2天与4天的审批和备案有什么不同？",
+      "reference": "2天由主管副总经理批准；4天还须总经理批准，并须人力资源管理部门审批备案。",
+      "source_pdf_page": 4
+    },
+    {
+      "id": "COMP-DEV-02",
+      "question": "中层副职请假3天与4天的审批有什么不同？",
+      "reference": "3天由主管副总经理批准；4天由主管副总经理批准并追加总经理批准。",
+      "source_pdf_page": 4
+    },
+    {
+      "id": "COMP-DEV-03",
+      "question": "中层正职请假2天与4天的审批有什么不同？",
+      "reference": "中层正职两个时长均须总经理批准；假别不明确，不无条件添加特定假别备案。",
+      "source_pdf_page": 4
+    },
+    {
+      "id": "COMP-DEV-04",
+      "question": "一般职工请事假2天与4天的审批有什么不同？",
+      "reference": "2天经班组、车间（部、室）行政主管批准；4天还需人力资源管理部门审批备案。",
+      "source_pdf_page": 4
+    }
+  ],
+  "runtime_source_snapshot": "docs /实验留证/审批个案拆分_20261010/代码快照.zip",
+  "runtime_source_snapshot_sha256": "04a57606d7a968bdcc5a8c319d7e32479e46b85a504b6c914f8068feddf35f1e",
+  "research_flags": {
+    "approval_answer_focus_enabled": true,
+    "approval_threshold_check_enabled": true,
+    "approval_case_decomposition_enabled": false,
+    "document_intent_scope_enabled": false,
+    "condition_query_expansion_enabled": false,
+    "condition_evidence_anchor_enabled": false,
+    "condition_answer_focus_enabled": false,
+    "table_diversity_enabled": false
+  }
+}

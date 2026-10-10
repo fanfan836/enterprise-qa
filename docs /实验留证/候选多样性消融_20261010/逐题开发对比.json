@@ -1,0 +1,110 @@
+[
+  {
+    "id": "XH-DEV-01",
+    "question": "员工请假包含哪些步骤？",
+    "before": "员工请假包含申请、审批、登记、销假四个步骤。具体步骤包括：职工需本人事先提出书面申请（如填写《职工请假条》或出示相关证明），按管理权限和请假种类经审批（如班组、车间行政主管领导、人力资源管理部门等），并完成登记和销假手续。[1]",
+    "after": "员工请假包含申请、审批、登记、销假四个步骤。具体步骤包括：职工需事先提出书面申请（如填写《职工请假条》或出示相关证明），按管理权限和请假种类经审批（如班组、车间行政主管领导、中层管理人员、公司高管等），并完成登记和销假手续。[1]",
+    "same_candidates": true,
+    "table_page_candidates_before": 0,
+    "table_page_candidates_after": 0
+  },
+  {
+    "id": "XH-DEV-02",
+    "question": "一般职工请事假4天，需要哪些审批？",
+    "before": "一般职工请事假4天，需本人亲自办理请假手续，经班组、车间（部、室）行政主管领导批准；超过3天的还需经人力资源管理部门审批备案。[2]",
+    "after": "一般职工请事假4天，需本人亲自办理书面请假申请，经班组、车间（部、室）行政主管领导批准；超过3天的还需经人力资源管理部门审批备案。[1]",
+    "same_candidates": true,
+    "table_page_candidates_before": 0,
+    "table_page_candidates_after": 0
+  },
+  {
+    "id": "XH-DEV-03",
+    "question": "休假结束回来后什么时候销假？",
+    "before": "职工休假完毕上班后，应在半天内向考勤员和单位领导销假。[1]",
+    "after": "职工休假完毕上班后，应在半天内向考勤员和单位领导销假。[1]",
+    "same_candidates": true,
+    "table_page_candidates_before": 0,
+    "table_page_candidates_after": 0
+  },
+  {
+    "id": "XH-DEV-04",
+    "question": "中层副职请假2天与4天的审批有什么不同？",
+    "before": "中层副职请假2天与4天的审批不同：请假2天（含）以内由主管副总经理批准；超过2天的需经总经理批准。[1]",
+    "after": "中层副职请假2天与4天的审批不同：请假2天（含）以内由主管副总经理批准；超过3天的需经总经理批准。[1]",
+    "same_candidates": true,
+    "table_page_candidates_before": 0,
+    "table_page_candidates_after": 0
+  },
+  {
+    "id": "XH-DEV-05",
+    "question": "事假和病假申请分别需要什么凭证？",
+    "before": "事假需本人填写《职工请假条》并提供正当理由；病假需直接出示医院休假证明。[1]",
+    "after": "事假需本人亲自填写《职工请假条》并提供正当理由；病假需直接出示医院休假证明。[1]",
+    "same_candidates": true,
+    "table_page_candidates_before": 0,
+    "table_page_candidates_after": 0
+  },
+  {
+    "id": "XH-DEV-06",
+    "question": "试用员工是否适用劳动人事管理制度？",
+    "before": "试用员工适用劳动人事管理制度，该制度适用于公司所有员工，包括试用工。[1]",
+    "after": "试用员工适用劳动人事管理制度，该制度适用于公司所有员工，包括试用工。[1]",
+    "same_candidates": true,
+    "table_page_candidates_before": 0,
+    "table_page_candidates_after": 0
+  },
+  {
+    "id": "XH-DEV-07",
+    "question": "该劳动人事制度只适用于母公司吗？",
+    "before": "该劳动人事制度适用于母公司及其子公司、车间、机关管理部、处、室等，但不明确是否包含境外员工或试用工的具体范围。[3]",
+    "after": "该劳动人事制度适用于母公司及其子公司、车间、机关管理部、处、室等，但不明确是否包含境外员工或试用工的具体范围。[3]",
+    "same_candidates": true,
+    "table_page_candidates_before": 0,
+    "table_page_candidates_after": 0
+  },
+  {
+    "id": "XH-DEV-08",
+    "question": "应聘时需要提供哪些证件？",
+    "before": "应聘时需要提供身份证、毕业证、技能等级证等相关证件，不能借用或伪造证件欺骗公司。[1]",
+    "after": "应聘时需要提供身份证、毕业证、技能等级证等相关证件，不能借用或伪造证件欺骗公司。[1]",
+    "same_candidates": true,
+    "table_page_candidates_before": 0,
+    "table_page_candidates_after": 0
+  },
+  {
+    "id": "XH-DEV-09",
+    "question": "出差结束后必须几天内报销？",
+    "before": "出差结束后应及时办理报销手续，具体天数未规定。[1]",
+    "after": "出差结束后应及时办理报销手续，具体天数未明确规定。[1]",
+    "same_candidates": true,
+    "table_page_candidates_before": 0,
+    "table_page_candidates_after": 0
+  },
+  {
+    "id": "XH-DEV-10",
+    "question": "其他员工去北京住宿上限是多少？",
+    "before": "其他员工去北京住宿上限为550元/人·天。[1]",
+    "after": "其他员工去北京住宿上限为550元/人·天，适用对象为其他员工，前提为一线城市（北京、上海、广州、深圳），例外情况为集团公司内部酒店按结算价格据实报销。[1]",
+    "same_candidates": false,
+    "table_page_candidates_before": 5,
+    "table_page_candidates_after": 2
+  },
+  {
+    "id": "XH-DEV-11",
+    "question": "去境外出差能直接用这份境内办法吗？",
+    "before": "依据不足，未找到足够制度依据",
+    "after": "境外出差不能直接适用本境内办法，应按照公司相关规定执行。[1]",
+    "same_candidates": true,
+    "table_page_candidates_before": 0,
+    "table_page_candidates_after": 0
+  },
+  {
+    "id": "XH-DEV-12",
+    "question": "子公司员工都能按集团上限全额报销吗？",
+    "before": "子公司员工不能按集团上限全额报销，具体报销标准根据所在城市和职级确定，例如省内城市其他员工上限为350元/人·天，省外其他城市上限为450元/人·天，一线城市其他员工上限为550元/人·天。若入住集团公司内部酒店，按结算价格据实报销。[1]",
+    "after": "子公司员工不能按集团上限全额报销，因其他员工在省内城市住宿费上限为350元/人·天，而集团上限标准中其他员工在省内城市为350元/人·天，但子公司员工可能涉及不同区域和职级，需根据具体区域和职级确定。根据第[1]和[2]条，其他员工在省内城市住宿费上限为350元/人·天，但子公司员工是否属于'其他员工'需进一步明确，且子公司员工可能因区域不同而适用不同标准。第[4]条提到特殊情形可超上限报销，但需单位主要领导批准。",
+    "same_candidates": false,
+    "table_page_candidates_before": 4,
+    "table_page_candidates_after": 2
+  }
+]

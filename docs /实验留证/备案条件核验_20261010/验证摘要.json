@@ -1,0 +1,11 @@
+{
+  "backend_tests": 137,
+  "failures": 0,
+  "errors": 0,
+  "frontend_build": "passed_with_existing_css_and_bundle_warnings",
+  "paired_comparison_questions": 4,
+  "boundary_questions": 4,
+  "actual_condition_triggered_child": 1,
+  "held_out": false,
+  "formal_accuracy_claim": false
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "default-kb",
+    "name": "新大洲制度库",
+    "description": "新大洲制度库",
+    "status": "ENABLED",
+    "createdAt": "2026-10-07T17:59:05.188458Z",
+    "updatedAt": "2026-10-08T15:25:22.432050Z",
+    "grantCount": 0
+  },
+  {
+    "id": "e022248f-44cf-4be5-bf4a-6ec6526821e3",
+    "name": "立中集团制度库",
+    "description": "立中集团制度库",
+    "status": "ENABLED",
+    "createdAt": "2026-10-08T15:24:13.490494Z",
+    "updatedAt": "2026-10-08T15:24:13.490494Z",
+    "grantCount": 1
+  },
+  {
+    "id": "e75e9bf5-fe44-41ec-a287-b8705a7fffa6",
+    "name": "达实智能制度库",
+    "description": "达实智能制度库",
+    "status": "ENABLED",
+    "createdAt": "2026-10-08T15:24:39.606519Z",
+    "updatedAt": "2026-10-08T15:24:39.606519Z",
+    "grantCount": 0
+  },
+  {
+    "id": "1bc2f708-b282-4fa5-990d-bae930b608f4",
+    "name": "北大荒制度库",
+    "description": "黑龙江北大荒农业股份有限公司；公开披露研究样本，日期按来源登记；开发与演示材料，仅依据本库制度作答。",
+    "status": "ENABLED",
+    "createdAt": "2026-10-08T18:29:33.840160Z",
+    "updatedAt": "2026-10-08T18:29:33.840160Z",
+    "grantCount": 0
+  },
+  {
+    "id": "30986a39-7fd7-44c3-936b-127b46db8423",
+    "name": "天津中绿电制度库（2024披露样本）",
+    "description": "天津中绿电投资股份有限公司；公开披露研究样本，日期按来源登记；开发与演示材料，仅依据本库制度作答。",
+    "status": "ENABLED",
+    "createdAt": "2026-10-08T18:29:35.410375Z",
+    "updatedAt": "2026-10-08T18:29:35.410375Z",
+    "grantCount": 0
+  },
+  {
+    "id": "011e0bad-aa81-42f5-bb7b-10211ca35d85",
+    "name": "惠程科技制度库（2024披露样本）",
+    "description": "重庆惠程信息科技股份有限公司；公开披露研究样本，日期按来源登记；开发与演示材料，仅依据本库制度作答。",
+    "status": "ENABLED",
+    "createdAt": "2026-10-08T18:29:36.300671Z",
+    "updatedAt": "2026-10-08T18:29:36.300671Z",
+    "grantCount": 0
+  },
+  {
+    "id": "6516ade9-e33d-43fd-bde1-1b98f549fcc0",
+    "name": "中科三环制度库（留出候选）",
+    "description": "北京中科三环高技术股份有限公司；公开披露研究样本，日期按来源登记；独立测试留出候选，未发布，未用于开发调参。",
+    "status": "DISABLED",
+    "createdAt": "2026-10-08T18:29:40.489647Z",
+    "updatedAt": "2026-10-08T18:29:40.489647Z",
+    "grantCount": 0
+  },
+  {
+    "id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "name": "兴化股份｜公开制度研究",
+    "description": "陕西兴化化学股份有限公司公开制度版本研究。考勤/人事2021、工资2020、差旅2024；未核实2026现行效力。差旅为上限，子公司细则另核。",
+    "status": "ENABLED",
+    "createdAt": "2026-10-09T17:51:07.693476Z",
+    "updatedAt": "2026-10-09T17:51:07.693476Z",
+    "grantCount": 0
+  }
+]

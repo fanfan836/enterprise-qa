@@ -1,0 +1,109 @@
+[
+  {
+    "name": "DTNO1员工手册",
+    "url": "https://www.dtnoi.cn/handbook/",
+    "retrieved_at": "2026-10-10T01:10:20.523626+08:00",
+    "imported": false,
+    "http_status": 200,
+    "final_url": "https://www.dtnoi.cn/handbook/",
+    "content_type": "text/html",
+    "sha256": "acaccae1c5c6411cd04603186633df3a7db8f3c6935141bf154eaaea897179c7",
+    "bytes": 88551,
+    "text_characters": 24685,
+    "snapshot": "网页快照/DTNO1员工手册.html",
+    "extracted_text": "网页快照/DTNO1员工手册.txt",
+    "status": "reviewed_candidate_not_selected",
+    "declared_entity": "深圳市芯科盈实业有限公司",
+    "coverage": [
+      "入职",
+      "转正",
+      "调动",
+      "离职",
+      "考勤",
+      "休假",
+      "奖惩"
+    ],
+    "gaps": [
+      "费用报销正文缺失，仅引用2022-01-17另一制度",
+      "与公司简介及页脚主体名称不一致",
+      "手册版本及生效日期待核验"
+    ]
+  },
+  {
+    "name": "DTNO1公司简介",
+    "url": "https://www.dtnoi.cn/about/",
+    "retrieved_at": "2026-10-10T01:10:20.524140+08:00",
+    "imported": false,
+    "http_status": 200,
+    "final_url": "https://www.dtnoi.cn/about/",
+    "content_type": "text/html",
+    "sha256": "5e9cd1f40a369f457ffa26e437225acfb4852995e50ed5bb4a0003a8e22f47ac",
+    "bytes": 24265,
+    "text_characters": 2692,
+    "snapshot": "网页快照/DTNO1公司简介.html",
+    "extracted_text": "网页快照/DTNO1公司简介.txt",
+    "status": "reviewed_identity_evidence",
+    "intro_entity": "深圳市芯科云科技有限公司",
+    "footer_entity": "深圳市新科盈数码有限公司",
+    "relationship_to_handbook_entity": "unverified"
+  },
+  {
+    "name": "临沭供热规章制度",
+    "url": "https://www.linshu.gov.cn/info/4963/204322.htm",
+    "retrieved_at": "2026-10-10T01:10:20.524391+08:00",
+    "imported": false,
+    "http_status": 200,
+    "final_url": "https://www.linshu.gov.cn/info/4963/204322.htm",
+    "content_type": "text/html",
+    "sha256": "e81ef63501f48c9c48e9227a20142eb3ebdd44159fc798c82dd54683211a2401",
+    "bytes": 40008,
+    "text_characters": 4605,
+    "snapshot": "网页快照/临沭供热规章制度.html",
+    "extracted_text": "网页快照/临沭供热规章制度.txt",
+    "status": "reviewed_candidate_not_selected",
+    "declared_entity": "临沭县供热服务有限公司",
+    "web_publication_date": "2026-09-29",
+    "stated_effective_date": "2021-03-01",
+    "coverage": [
+      "工作规则",
+      "行为准则",
+      "岗位职责",
+      "服务标准"
+    ],
+    "gaps": [
+      "请休假管理制度仅被引用，未取得正文",
+      "未取得具体差旅报销规则"
+    ]
+  },
+  {
+    "name": "临沭供热公司章程",
+    "url": "https://www.linshu.gov.cn/info/4963/227062.htm",
+    "retrieved_at": "2026-10-10T01:10:20.524557+08:00",
+    "imported": false,
+    "http_status": 200,
+    "final_url": "https://www.linshu.gov.cn/info/4963/227062.htm",
+    "content_type": "text/html",
+    "sha256": "d98c1753a97e376fc6b55352d1f06079050a04a5e35c23287efd8c82f607ca81",
+    "bytes": 42428,
+    "text_characters": 4819,
+    "snapshot": "网页快照/临沭供热公司章程.html",
+    "extracted_text": "网页快照/临沭供热公司章程.txt",
+    "status": "reviewed_context_document",
+    "declared_entity": "临沭县供热服务有限公司",
+    "web_publication_date": "2026-09-29",
+    "document_signature_date": "2025-08-15",
+    "role": "主体与治理背景；不是具体请假报销制度"
+  },
+  {
+    "name": "中京旅服员工手册",
+    "url": "https://m.zhongjinglvfu.com/nd.jsp?id=93",
+    "retrieved_at": "2026-10-10T01:10:20.524733+08:00",
+    "imported": false,
+    "status": "search_index_hit_fetch_failed",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'm.zhongjinglvfu.com'. (_ssl.c:1129)>",
+    "search_index_page_date": "2021-09-01",
+    "search_index_body_entity": "中京旅服（北京）企业管理有限公司",
+    "version_evidence": "搜索索引标示人事资源部[2017]01号；仅线索，正文版本须核验",
+    "role": "待获取原文，不能仅凭索引进入评测语料"
+  }
+]

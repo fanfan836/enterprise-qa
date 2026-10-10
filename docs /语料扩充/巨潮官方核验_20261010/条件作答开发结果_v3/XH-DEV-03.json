@@ -1,0 +1,104 @@
+{
+  "id": "XH-DEV-03",
+  "question": "休假结束回来后什么时候销假？",
+  "reference_answer": "按2021公开文本，上班后半天内向考勤员和单位领导销假。",
+  "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+  "completed_at": "2026-10-09T18:46:50.534605+00:00",
+  "wall_seconds": 1.2,
+  "response": {
+    "documentId": "__KB__:1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "question": "休假结束回来后什么时候销假？",
+    "answer": "职工休假完毕上班后，应在半天内向考勤员和单位领导销假。[1]",
+    "grounded": true,
+    "status": "ANSWERED",
+    "chatModel": "qwen3:4b",
+    "embeddingModel": "qwen3-embedding:0.6b",
+    "indexStartPage": null,
+    "indexEndPage": null,
+    "candidateCount": 5,
+    "citedCount": 1,
+    "retrievalMs": 168,
+    "generationMs": 989,
+    "totalMs": 1176,
+    "candidates": [
+      {
+        "citation": 1,
+        "chunkId": "b2a15bb0c155d3d9640e0e0bdbbd2843",
+        "chunkIndex": 23,
+        "pageNumber": 4,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十九条 · 第4–5页",
+        "text": "【第十九条】\n【原PDF第4页】\n第十九条  假后销假。职工休假完毕上班后，应在半天内向考勤员和单位领\n导销假，销假中要对职工假期使用情况进行结算。除年休假外，其余各类假计算\n【原PDF第5页】\n均含双休日，法定节日在内，不得超假。职工若因特殊情况不能按时上班，要提\n前续办请假手续，且经批准，才能继续休假，否则，按旷工处理。",
+        "distance": 0.9682539682539683,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 2,
+        "chunkId": "60d542280e96901cbcf1d006731d4f8e",
+        "chunkIndex": 19,
+        "pageNumber": 4,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十五条 · 第4页",
+        "text": "【第十五条】\n【原PDF第4页】\n第十五条  职工休假须办理请假手续。在工作时间内职工不能正常出勤时，\n均须按本制度规定的程序办理请假手序。职工请假须经申请、审批、登记、销假\n四个程序。",
+        "distance": 0.9692307692307693,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 3,
+        "chunkId": "b92ab84dcc846b2987551d051b0ea409",
+        "chunkIndex": 20,
+        "pageNumber": 4,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十六条 · 第4页",
+        "text": "【第十六条】\n【原PDF第4页】\n第十六条  假类申请。职工休假应由本人事先提出书面申请。\n（一） 职工请事假、婚丧假、探亲假、季度假均须填写《职工请假条》以\n示申请。\n（二） 职工休病假（疾病医疗期）、产假、计育假、工伤假（工伤医疗期）\n直接出示医院休假证明申请。\n（三） 职工借调（内借、外借）、女工休长假须出示有关合同或申请。\n（四） 公司内部调整住房，女工哺乳，职工直系亲属远道来厂探望接送等\n请假，均须出示有关证明申请。",
+        "distance": 0.9703686948654151,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 4,
+        "chunkId": "ef35c5db91d58016bb8bf6f4c8a78c45",
+        "chunkIndex": 24,
+        "pageNumber": 5,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第二十条 · 第5页",
+        "text": "【第二十条】\n【原PDF第5页】\n第二十条  几类人员的请假处理\n（一） 试用期内人员，一般不得请事假。不能享受婚假、产假、年休假、\n探亲假待遇。试用期满考核合格后方可按有关假期规定享受假期待遇。上半年试\n用期满并考核合格的下半年享受，下半年的下年度享受。\n（二） 调入职工（含招聘，下同）及新安置的复转军人，如果符合年休假、\n探亲假条件但处于考核期的，当年不得休年休假、探亲假。在调入的下一年度方\n可按有关规定享受该项待遇。\n（三） 凡休长假、医疗期、协议或自动离岗及解除劳教人员，在恢复工作\n的当年不享受公假待遇，从下一年度起，享受公假待遇。",
+        "distance": 0.9710144927536231,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 5,
+        "chunkId": "e7d6b16d7b1cef7baaed659bc738a251",
+        "chunkIndex": 22,
+        "pageNumber": 4,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十八条 · 第4页",
+        "text": "【第十八条】\n【原PDF第4页】\n第十八条  休假登记。职工休假前，应将审批后的请假手续交单位办事员记\n入职工休假台帐后交考勤员考勤。",
+        "distance": 0.9841269841269842,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      }
+    ],
+    "evidences": [
+      {
+        "citation": 1,
+        "chunkId": "b2a15bb0c155d3d9640e0e0bdbbd2843",
+        "chunkIndex": 23,
+        "pageNumber": 4,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十九条 · 第4–5页",
+        "text": "【第十九条】\n【原PDF第4页】\n第十九条  假后销假。职工休假完毕上班后，应在半天内向考勤员和单位领\n导销假，销假中要对职工假期使用情况进行结算。除年休假外，其余各类假计算\n【原PDF第5页】\n均含双休日，法定节日在内，不得超假。职工若因特殊情况不能按时上班，要提\n前续办请假手续，且经批准，才能继续休假，否则，按旷工处理。",
+        "distance": 0.9682539682539683,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      }
+    ],
+    "contextTurnCount": 0,
+    "sessionId": "fc6c45cb-8907-47a0-9f1f-37854d4712e3",
+    "messageId": "057004ee-984e-450e-93b6-97f304372037",
+    "sourceDocumentIds": [
+      "57c25f3f-8e9c-4837-8276-8765aff76efc"
+    ]
+  },
+  "error": null,
+  "foreign_evidence": [],
+  "manual_grade": "pending",
+  "purpose": "development_baseline_not_formal_experiment"
+}

@@ -1,0 +1,23 @@
+{
+  "development_only": true,
+  "date": "2026-10-10",
+  "model": "qwen3:4b",
+  "embedding": "qwen3-embedding:0.6b",
+  "retrieval": "HYBRID, RRF60, topK5, multiplier3",
+  "shared_flags": {
+    "approval_answer_focus": true,
+    "approval_threshold_check": true,
+    "approval_case_decomposition": true,
+    "table_diversity": false,
+    "condition_query_expansion": false,
+    "condition_evidence_anchor": false,
+    "condition_answer_focus": false,
+    "document_intent_scope": false
+  },
+  "variable": "approval_condition_check",
+  "notes": [
+    "原模型诊断只在本地实验临时打开，归档不含登录凭据。",
+    "不持久化环境开关，不扩大员工权限。",
+    "索引初次切换期间提前重启导致请求中断；重启后完整重新索引并逐份验证273块版本一致，随后才开始问答实验。"
+  ]
+}

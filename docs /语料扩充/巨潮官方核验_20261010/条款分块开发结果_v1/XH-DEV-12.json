@@ -1,0 +1,109 @@
+{
+  "id": "XH-DEV-12",
+  "question": "子公司员工都能按集团上限全额报销吗？",
+  "reference_answer": "第三十条要求各单位制定实施细则，不得简单执行各项标准上限；缺具体单位细则时不能确定实际额度。",
+  "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+  "completed_at": "2026-10-09T18:12:30.921764+00:00",
+  "wall_seconds": 2.96,
+  "response": {
+    "documentId": "__KB__:1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "question": "子公司员工都能按集团上限全额报销吗？",
+    "answer": "子公司员工不能按集团上限全额报销，因集团规定其他员工在省内城市住宿费上限为350元/人·天，且超出标准需经单位主要领导批准后方可报销。[2]",
+    "grounded": true,
+    "status": "ANSWERED",
+    "chatModel": "qwen3:4b",
+    "embeddingModel": "qwen3-embedding:0.6b",
+    "indexStartPage": null,
+    "indexEndPage": null,
+    "candidateCount": 5,
+    "citedCount": 1,
+    "retrievalMs": 202,
+    "generationMs": 2716,
+    "totalMs": 2935,
+    "candidates": [
+      {
+        "citation": 1,
+        "chunkId": "45855570ee7975537aac591e0951b5b2",
+        "chunkIndex": 18,
+        "pageNumber": 3,
+        "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+        "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十四条 · 第3页",
+        "text": "【第十四条】\n【原PDF第3页】\n第十四条 出差人员前往出差地，若有集团公司内部酒店的，原则上须入\n住集团公司内部酒店，按照结算价格据实报销。",
+        "distance": 0.9685019206145966,
+        "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+      },
+      {
+        "citation": 2,
+        "chunkId": "4ce837f9a7c18937258e861ebc524140",
+        "chunkIndex": 41,
+        "pageNumber": 7,
+        "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+        "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf ·  · 第7页",
+        "text": "【原PDF第7页】\n附件2\n兴化股份差旅住宿费上限标准\n单位：元/人·天\n人员级别\n区域\n公司领导\n公司副总师\n中层干部\n其他员工\n一线城市（北京、上海、\n广州、深圳）\n850 700 550\n省外其他城市 700 550 450\n省内城市 450 400 350\n备注：集团公司内部酒店，按结算价格据实报销。",
+        "distance": 0.9692006844292349,
+        "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+      },
+      {
+        "citation": 3,
+        "chunkId": "730c4798eec46927979ccfc0dd0a498e",
+        "chunkIndex": 32,
+        "pageNumber": 4,
+        "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+        "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二十六条 · 第4页",
+        "text": "【第二十六条】\n【原PDF第4页】\n第二十六条 因参加国际商务活动、重大外事活动以及遇紧急情况或特殊情\n形，住宿费、交通费超出上限标准的，经单位主要领导批准后报销。",
+        "distance": 0.9696969696969697,
+        "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+      },
+      {
+        "citation": 4,
+        "chunkId": "36368b5c17b638dba547a35d26c2d960",
+        "chunkIndex": 26,
+        "pageNumber": 4,
+        "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+        "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二十条 · 第4页",
+        "text": "【第二十条】\n【原PDF第4页】\n第二十条 工作人员出差参加会议或培训，举办单位统一安排食宿的，须凭\n票据和批文据实报销食宿费，按出差标准报销往返路途期间的伙食补助和市内交\n通。举办单位不统一安排食宿的，按出差标准报销住宿费和伙食补助。会议或培\n训期间不得报销市内交通费。",
+        "distance": 0.9721337579617834,
+        "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+      },
+      {
+        "citation": 5,
+        "chunkId": "463bcab4b728509158bc781dd1a0b1e6",
+        "chunkIndex": 3,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+        "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二条 · 第2页",
+        "text": "【第二条】\n【原PDF第2页】\n第二条 本办法适用于公司及所属全资、控股子公司的境内出差管理。境外\n出差按照公司相关规定执行。",
+        "distance": 0.9729678993805143,
+        "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+      }
+    ],
+    "evidences": [
+      {
+        "citation": 2,
+        "chunkId": "4ce837f9a7c18937258e861ebc524140",
+        "chunkIndex": 41,
+        "pageNumber": 7,
+        "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+        "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf ·  · 第7页",
+        "text": "【原PDF第7页】\n附件2\n兴化股份差旅住宿费上限标准\n单位：元/人·天\n人员级别\n区域\n公司领导\n公司副总师\n中层干部\n其他员工\n一线城市（北京、上海、\n广州、深圳）\n850 700 550\n省外其他城市 700 550 450\n省内城市 450 400 350\n备注：集团公司内部酒店，按结算价格据实报销。",
+        "distance": 0.9692006844292349,
+        "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+      }
+    ],
+    "contextTurnCount": 0,
+    "sessionId": "eb7e7bd4-10e1-47b3-bc37-417f5e7c08de",
+    "messageId": "b9f6a843-adba-41be-abce-2fc88856ac93",
+    "sourceDocumentIds": [
+      "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+    ]
+  },
+  "error": null,
+  "foreign_evidence": [],
+  "manual_grade": {
+    "reviewer": "Codex人工初核，待用户或第二评审复核",
+    "reviewed_at": "2026-10-09T18:19:12.819841+00:00",
+    "assessment": "错误：未解释单位实施细则且不能简单执行上限，改用地区标准解释。",
+    "status": "incorrect"
+  },
+  "purpose": "development_baseline_not_formal_experiment"
+}

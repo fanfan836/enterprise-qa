@@ -33,7 +33,8 @@ public record DocumentDetailResponse(
         Instant publishedAt,
         Instant unpublishedAt,
         Instant uploadedAt,
-        Instant parsedAt
+        Instant parsedAt,
+        String chunkingMode
 ) {
     public static DocumentDetailResponse from(DocumentRecord record) {
         return new DocumentDetailResponse(
@@ -60,7 +61,8 @@ public record DocumentDetailResponse(
                 record.getPublishedAt(),
                 record.getUnpublishedAt(),
                 record.getUploadedAt(),
-                record.getParsedAt()
+                record.getParsedAt(),
+                record.getChunkingMode() == null ? "fixed" : record.getChunkingMode()
         );
     }
 }

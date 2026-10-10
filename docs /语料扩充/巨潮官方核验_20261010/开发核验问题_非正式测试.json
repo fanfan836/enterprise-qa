@@ -1,0 +1,110 @@
+[
+  {
+    "id": "XH-DEV-01",
+    "question": "员工请假包含哪些步骤？",
+    "source_topic": "考勤",
+    "pdf_page": 4,
+    "reference_answer": "申请、审批、登记、销假。",
+    "verification": "manual_source_checked",
+    "purpose": "开发核验，非独立正式测试集"
+  },
+  {
+    "id": "XH-DEV-02",
+    "question": "一般职工请事假4天，需要哪些审批？",
+    "source_topic": "考勤",
+    "pdf_page": 4,
+    "reference_answer": "班组、车间（部、室）行政主管领导批准，超过三天的事假还须人力资源管理部门审批备案。",
+    "verification": "manual_source_checked",
+    "purpose": "开发核验，非独立正式测试集"
+  },
+  {
+    "id": "XH-DEV-03",
+    "question": "休假结束回来后什么时候销假？",
+    "source_topic": "考勤",
+    "pdf_page": 4,
+    "reference_answer": "按2021公开文本，上班后半天内向考勤员和单位领导销假。",
+    "verification": "manual_source_checked",
+    "purpose": "开发核验，非独立正式测试集"
+  },
+  {
+    "id": "XH-DEV-04",
+    "question": "中层副职请假2天与4天的审批有什么不同？",
+    "source_topic": "考勤",
+    "pdf_page": 4,
+    "reference_answer": "三天以内主管副总经理批准；超过三天还须总经理批准。",
+    "verification": "manual_source_checked",
+    "purpose": "开发核验，非独立正式测试集"
+  },
+  {
+    "id": "XH-DEV-05",
+    "question": "事假和病假申请分别需要什么凭证？",
+    "source_topic": "考勤",
+    "pdf_page": 4,
+    "reference_answer": "事假填写职工请假条；病假（疾病医疗期）出示医院休假证明。",
+    "verification": "manual_source_checked",
+    "purpose": "开发核验，非独立正式测试集"
+  },
+  {
+    "id": "XH-DEV-06",
+    "question": "试用员工是否适用劳动人事管理制度？",
+    "source_topic": "劳动人事",
+    "pdf_page": 2,
+    "reference_answer": "适用于所有员工，包括试用工。",
+    "verification": "manual_source_checked",
+    "purpose": "开发核验，非独立正式测试集"
+  },
+  {
+    "id": "XH-DEV-07",
+    "question": "该劳动人事制度只适用于母公司吗？",
+    "source_topic": "劳动人事",
+    "pdf_page": 2,
+    "reference_answer": "公司指公司及控股子公司；不能扩展到所有关联企业。",
+    "verification": "manual_source_checked",
+    "purpose": "开发核验，非独立正式测试集"
+  },
+  {
+    "id": "XH-DEV-08",
+    "question": "应聘时需要提供哪些证件？",
+    "source_topic": "劳动人事",
+    "pdf_page": 2,
+    "reference_answer": "第九条：身份证、毕业证、技能等级证等相关证件，不得借用或伪造证件。",
+    "verification": "manual_source_checked",
+    "purpose": "开发核验，非独立正式测试集"
+  },
+  {
+    "id": "XH-DEV-09",
+    "question": "出差结束后必须几天内报销？",
+    "source_topic": "差旅",
+    "pdf_page": 4,
+    "reference_answer": "第二十二条只写及时办理，没有给具体天数；不得补造时限。",
+    "verification": "manual_source_checked",
+    "purpose": "开发核验，非独立正式测试集"
+  },
+  {
+    "id": "XH-DEV-10",
+    "question": "其他员工去北京住宿上限是多少？",
+    "source_topic": "差旅",
+    "pdf_page": 7,
+    "reference_answer": "2024公开上限表550元/人·天；须说明职级、目的地、上限与单位细则区别。",
+    "verification": "manual_source_checked",
+    "purpose": "开发核验，非独立正式测试集"
+  },
+  {
+    "id": "XH-DEV-11",
+    "question": "去境外出差能直接用这份境内办法吗？",
+    "source_topic": "差旅",
+    "pdf_page": 2,
+    "reference_answer": "不能，本办法境外出差按公司相关规定执行；境外配套未取得。",
+    "verification": "manual_source_checked",
+    "purpose": "开发核验，非独立正式测试集"
+  },
+  {
+    "id": "XH-DEV-12",
+    "question": "子公司员工都能按集团上限全额报销吗？",
+    "source_topic": "差旅",
+    "pdf_page": 5,
+    "reference_answer": "第三十条要求各单位制定实施细则，不得简单执行各项标准上限；缺具体单位细则时不能确定实际额度。",
+    "verification": "manual_source_checked",
+    "purpose": "开发核验，非独立正式测试集"
+  }
+]

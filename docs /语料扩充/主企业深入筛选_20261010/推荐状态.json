@@ -1,0 +1,33 @@
+{
+  "date": "2026-10-10",
+  "preferred_candidate": "金陵科技学院南京资产经营有限公司",
+  "preferred_scope": "本公司员工及经办人员",
+  "corpus_snapshot": "公司官网2021/2022发布、学校国资栏目2022-08-29转载的4份制度正文；非生效日期认证",
+  "status": "candidate_on_hold_pending_travel_and_version_evidence",
+  "formal_test_frozen": false,
+  "runtime_changed": true,
+  "imported": false,
+  "gaps": [
+    "完整同主体差旅标准未取得",
+    "2026董事会审议线索对应的全文、结果及生效依据未取得",
+    "学校2023差旅办法对公司员工的采纳依据未取得",
+    "HTML清洗与章节条款引用尚未适配"
+  ],
+  "alternatives": [
+    "重庆博腾制药科技股份有限公司",
+    "江苏南艺后勤服务有限公司",
+    "中南传媒",
+    "绿城水务"
+  ],
+  "latest_review": "2026-10-10差旅与版本补查",
+  "latest_review_report": "docs /语料扩充/主企业深入筛选_20261010/金陵差旅与版本补查/补查结论.md",
+  "main_enterprise_frozen": false,
+  "new_candidate_priority": "泗水圣源热电有限公司",
+  "new_candidate_report": "docs /语料扩充/新增候选核验_20261010/新增候选比较与核验结论.md",
+  "latest_recommendation": "陕西兴化化学股份有限公司",
+  "latest_recommendation_status": "recommended_public_snapshot_candidate",
+  "latest_recommendation_report": "docs /语料扩充/巨潮官方核验_20261010/官方来源核验结论.md",
+  "latest_imported_enterprise": "陕西兴化化学股份有限公司",
+  "latest_imported_core_documents": 4,
+  "demo_employee_enterprise": "立中集团"
+}

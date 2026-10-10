@@ -1,0 +1,17 @@
+{
+  "account": "employee",
+  "expected_knowledge_base_id": "e022248f-44cf-4be5-bf4a-6ec6526821e3",
+  "accessible_knowledge_bases": [
+    {
+      "id": "e022248f-44cf-4be5-bf4a-6ec6526821e3",
+      "name": "立中集团制度库",
+      "description": "立中集团制度库",
+      "status": "ENABLED",
+      "createdAt": "2026-10-08T15:24:13.490494Z",
+      "updatedAt": "2026-10-08T15:24:13.490494Z",
+      "grantCount": 1
+    }
+  ],
+  "passed": true,
+  "scope": "仅检查授权范围，问答语义另行检查。"
+}

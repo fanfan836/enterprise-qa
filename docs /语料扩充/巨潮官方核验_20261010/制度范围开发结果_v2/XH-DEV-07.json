@@ -1,0 +1,104 @@
+{
+  "id": "XH-DEV-07",
+  "question": "该劳动人事制度只适用于母公司吗？",
+  "reference_answer": "公司指公司及控股子公司；不能扩展到所有关联企业。",
+  "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+  "completed_at": "2026-10-09T18:59:33.693789+00:00",
+  "wall_seconds": 2.01,
+  "response": {
+    "documentId": "__KB__:1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "question": "该劳动人事制度只适用于母公司吗？",
+    "answer": "该劳动人事制度适用于母公司及控股子公司所有员工，包括试用工。[2]",
+    "grounded": true,
+    "status": "ANSWERED",
+    "chatModel": "qwen3:4b",
+    "embeddingModel": "qwen3-embedding:0.6b",
+    "indexStartPage": null,
+    "indexEndPage": null,
+    "candidateCount": 5,
+    "citedCount": 1,
+    "retrievalMs": 68,
+    "generationMs": 1913,
+    "totalMs": 1994,
+    "candidates": [
+      {
+        "citation": 1,
+        "chunkId": "6acb206a8c887be964ed059f413bb5b6",
+        "chunkIndex": 5,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第四条 · 第2页",
+        "text": "【第四条】\n【原PDF第2页】\n第四条 本制度适用于公司所有员工，包括试用工。",
+        "distance": 0.9682539682539683,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      },
+      {
+        "citation": 2,
+        "chunkId": "65b0ec63798b92b78c8d8ab4dd0d7a45",
+        "chunkIndex": 4,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第三条 · 第2页",
+        "text": "【第三条】\n【原PDF第2页】\n第三条 本制度所称的公司是指公司及控股子公司；员工是公司及控股子\n公司招用的所有人员。",
+        "distance": 0.9702880471762304,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      },
+      {
+        "citation": 3,
+        "chunkId": "ca2fc30d0dee8190654d0ff5349c850a",
+        "chunkIndex": 2,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第一条 · 第2页",
+        "text": "【第一条】\n【原PDF第2页】\n第一条  为规范陕西兴化化学股份有限公司（以下简称“公司”）和员工行\n为，维护公司和员工双方的合法权益，根据《劳动法》《劳动合同法》及其配套\n法规制度的规定，结合公司的实际情况，制定本制度。",
+        "distance": 0.9703686948654151,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      },
+      {
+        "citation": 4,
+        "chunkId": "7418137f512d6209fb30ca2b7dcbd569",
+        "chunkIndex": 19,
+        "pageNumber": 3,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十六条 · 第3页",
+        "text": "【第十六条】\n【原PDF第3页】\n第十六条  公司招用员工均实行劳动合同制度，自员工进厂之日起 30 日内\n签订书面劳动合同，劳动合同由双方各执一份。",
+        "distance": 0.9707884911047662,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      },
+      {
+        "citation": 5,
+        "chunkId": "f7e73b9391646f9f2615027250069a58",
+        "chunkIndex": 35,
+        "pageNumber": 9,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf ·  · 第9页",
+        "text": "【原PDF第9页】\n第四章  劳动纪律与员工守则",
+        "distance": 0.971008221549113,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      }
+    ],
+    "evidences": [
+      {
+        "citation": 2,
+        "chunkId": "65b0ec63798b92b78c8d8ab4dd0d7a45",
+        "chunkIndex": 4,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第三条 · 第2页",
+        "text": "【第三条】\n【原PDF第2页】\n第三条 本制度所称的公司是指公司及控股子公司；员工是公司及控股子\n公司招用的所有人员。",
+        "distance": 0.9702880471762304,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      }
+    ],
+    "contextTurnCount": 0,
+    "sessionId": "ed3fa860-f2a2-43f5-94e4-4ced4ee46af7",
+    "messageId": "302cd4bc-fa3a-4148-ba94-a011328c39dc",
+    "sourceDocumentIds": [
+      "3026760b-5068-4dff-a7bd-f3b46948995d"
+    ]
+  },
+  "error": null,
+  "foreign_evidence": [],
+  "manual_grade": "pending",
+  "purpose": "development_baseline_not_formal_experiment"
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "primary_cases": 18,
+  "supplementary_cases": 32,
+  "all_original_cases_preserved_exactly": true,
+  "overlap": 0,
+  "primary_source_file_hashes_verified": true,
+  "primary_source_count": 2,
+  "independent_test": false
+}

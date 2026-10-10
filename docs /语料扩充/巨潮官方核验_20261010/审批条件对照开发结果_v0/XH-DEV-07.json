@@ -1,0 +1,95 @@
+{
+  "id": "XH-DEV-07",
+  "question": "该劳动人事制度只适用于母公司吗？",
+  "reference_answer": "公司指公司及控股子公司；不能扩展到所有关联企业。",
+  "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+  "completed_at": "2026-10-09T19:09:14.151555+00:00",
+  "wall_seconds": 6.83,
+  "response": {
+    "documentId": "__KB__:1881cca5-efc5-42a6-a353-2dbf6b324bef",
+    "question": "该劳动人事制度只适用于母公司吗？",
+    "answer": "依据不足，未找到足够制度依据",
+    "grounded": false,
+    "status": "MODEL_REFUSAL_OR_INSUFFICIENT",
+    "chatModel": "qwen3:4b",
+    "embeddingModel": "qwen3-embedding:0.6b",
+    "indexStartPage": null,
+    "indexEndPage": null,
+    "candidateCount": 5,
+    "citedCount": 0,
+    "retrievalMs": 134,
+    "generationMs": 6655,
+    "totalMs": 6810,
+    "candidates": [
+      {
+        "citation": 1,
+        "chunkId": "9df86db7e6f5d7b026b95ea90394fe0e",
+        "chunkIndex": 16,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第二条 · 第2页",
+        "text": "【第二条】\n【原PDF第2页】\n第二条 本制度适用于与公司及其子公司签订劳动合同的职工。",
+        "distance": 0.9685019206145966,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      },
+      {
+        "citation": 2,
+        "chunkId": "6acb206a8c887be964ed059f413bb5b6",
+        "chunkIndex": 5,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第四条 · 第2页",
+        "text": "【第四条】\n【原PDF第2页】\n第四条 本制度适用于公司所有员工，包括试用工。",
+        "distance": 0.9687421225107135,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      },
+      {
+        "citation": 3,
+        "chunkId": "8f7d78ea8c015c25c8a62868d62732b3",
+        "chunkIndex": 3,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第二条 · 第2页",
+        "text": "【第二条】\n【原PDF第2页】\n第二条 本制度适用于公司及其所属的子公司、车间、机关管理部、处、\n室。",
+        "distance": 0.9692232535417684,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 4,
+        "chunkId": "9148e4b3650fcdba3f055df15178a07c",
+        "chunkIndex": 3,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+        "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二条 · 第2页",
+        "text": "【第二条】\n【原PDF第2页】\n第二条 本办法适用于公司及所属全资、控股子公司的境内出差管理。境外\n出差按照公司相关规定执行。",
+        "distance": 0.971008221549113,
+        "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+      },
+      {
+        "citation": 5,
+        "chunkId": "f7e73b9391646f9f2615027250069a58",
+        "chunkIndex": 35,
+        "pageNumber": 9,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf ·  · 第9页",
+        "text": "【原PDF第9页】\n第四章  劳动纪律与员工守则",
+        "distance": 0.9722001588562352,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      }
+    ],
+    "evidences": [],
+    "contextTurnCount": 0,
+    "sessionId": "862eaab4-6d98-404f-bef7-e5cfba360766",
+    "messageId": "fe502290-6f53-4307-a538-5d74f32da2e4",
+    "sourceDocumentIds": [
+      "9476f5d8-ea86-4924-bd75-33e57fa3f077",
+      "3026760b-5068-4dff-a7bd-f3b46948995d",
+      "57c25f3f-8e9c-4837-8276-8765aff76efc",
+      "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+    ]
+  },
+  "error": null,
+  "foreign_evidence": [],
+  "manual_grade": "pending",
+  "purpose": "development_baseline_not_formal_experiment"
+}

@@ -38,12 +38,13 @@ public class ChunkRetrievalService {
         if (documentId == null || documentId.isBlank()) {
             return new RetrievalResult(mode, List.of());
         }
+        String retrievalQuery = ConditionQueryExpansion.expand(query, ragProperties.isConditionQueryExpansionEnabled());
         return retrieve(
-                query,
+                retrievalQuery,
                 topK,
                 mode,
-                () -> chunkRepository.searchSimilarInDocument(documentId, embed(query), candidatePool(topK)),
-                () -> bm25Hits(chunkRepository.findActiveByDocumentId(documentId), query, candidatePool(topK))
+                () -> chunkRepository.searchSimilarInDocument(documentId, embed(retrievalQuery), candidatePool(topK)),
+                () -> bm25Hits(chunkRepository.findActiveByDocumentId(documentId), retrievalQuery, candidatePool(topK))
         );
     }
 
@@ -54,14 +55,15 @@ public class ChunkRetrievalService {
         if (scope.isEmpty()) {
             return new RetrievalResult(ragProperties.getRetrievalMode(), List.of());
         }
+        String retrievalQuery = ConditionQueryExpansion.expand(query, ragProperties.isConditionQueryExpansionEnabled());
         return retrieve(
-                query,
+                retrievalQuery,
                 topK,
                 ragProperties.getRetrievalMode(),
-                () -> chunkRepository.searchSimilarInDocuments(scope, embed(query), candidatePool(topK)),
+                () -> chunkRepository.searchSimilarInDocuments(scope, embed(retrievalQuery), candidatePool(topK)),
                 () -> bm25Hits(
                         chunkRepository.findActiveByDocumentIds(scope),
-                        query,
+                        retrievalQuery,
                         candidatePool(topK)
                 )
         );
@@ -75,22 +77,33 @@ public class ChunkRetrievalService {
             java.util.function.Supplier<List<ChunkRepository.VectorSearchHit>> bm25Supplier
     ) {
         int limit = Math.max(1, Math.min(topK, 10));
+        int poolLimit = ragProperties.isTableDiversityEnabled() ? candidatePool(limit) : limit;
         return switch (mode) {
             case VECTOR -> {
-                List<ChunkRepository.VectorSearchHit> hits = filterVectorByDistance(vectorSupplier.get(), limit);
+                List<ChunkRepository.VectorSearchHit> hits = selectCandidates(filterVectorByDistance(vectorSupplier.get(), poolLimit), limit);
                 yield new RetrievalResult(mode, hits);
             }
-            case BM25 -> new RetrievalResult(mode, bm25Supplier.get().stream().limit(limit).toList());
+            case BM25 -> new RetrievalResult(mode, selectCandidates(bm25Supplier.get().stream().limit(poolLimit).toList(), limit));
             case HYBRID -> {
                 List<ChunkRepository.VectorSearchHit> vectorHits = vectorSupplier.get();
                 List<ChunkRepository.VectorSearchHit> bm25Hits = bm25Supplier.get();
-                List<ChunkRepository.VectorSearchHit> fused = fuseHits(vectorHits, bm25Hits, limit);
+                List<ChunkRepository.VectorSearchHit> fused = fuseHits(vectorHits, bm25Hits, poolLimit);
                 if (fused.isEmpty()) {
-                    fused = filterVectorByDistance(vectorHits, limit);
+                    fused = filterVectorByDistance(vectorHits, poolLimit);
                 }
-                yield new RetrievalResult(mode, fused);
+                List<ChunkRepository.VectorSearchHit> selected = selectCandidates(fused, limit);
+                if (ragProperties.isConditionEvidenceAnchorEnabled() && ragProperties.isConditionQueryExpansionEnabled()
+                        && ConditionQueryExpansion.hasUpperLimitExecutionIntent(query)) {
+                    selected = ConditionEvidenceSelection.select(selected, bm25Hits, limit);
+                }
+                yield new RetrievalResult(mode, selected);
             }
         };
+    }
+
+    private List<ChunkRepository.VectorSearchHit> selectCandidates(List<ChunkRepository.VectorSearchHit> ranked, int limit) {
+        return ragProperties.isTableDiversityEnabled() ? TableEvidenceDiversity.select(ranked, limit)
+                : ranked.stream().limit(limit).toList();
     }
 
     private List<ChunkRepository.VectorSearchHit> fuseHits(

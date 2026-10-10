@@ -1,0 +1,182 @@
+{
+  "tests": 100,
+  "failures": 0,
+  "errors": 0,
+  "reports": [
+    {
+      "test_class": "com.enterpriseqa.retrieval.RequestScopedRetrievalTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "b162a725c5e2cf6fe269007e2b3eb70f45341b28ae3916561f54389086dc0421"
+    },
+    {
+      "test_class": "com.enterpriseqa.eval.DevelopmentEvalTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "866eb5de96db808e5f3540696e44a11bf624889a658676f913043809ed7eea3d"
+    },
+    {
+      "test_class": "com.enterpriseqa.retrieval.AccessibleDocumentRetrievalTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "de52a8170f7968d05bc4cc681d06014aba823acdf9c1512395e0d03c03af38f2"
+    },
+    {
+      "test_class": "com.enterpriseqa.retrieval.RetrievalModeTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "9be5059ec438e6e1d975079b4f5526cb718dddc8792fa0f0bfa97cd2cdfb3b4c"
+    },
+    {
+      "test_class": "com.enterpriseqa.eval.SealedTestSetLoaderTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "9e6b452c21e7917d923fa7014479a310de77c0680530457ba3102a1b5bd811d4"
+    },
+    {
+      "test_class": "com.enterpriseqa.knowledge.KnowledgeBaseAccessTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "12a0de5de5f09d02ae3c57d34ededd1c9c42968eb16ff8a93ba96792243a127b"
+    },
+    {
+      "test_class": "com.enterpriseqa.eval.EvalControllerTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "f6eb5c79a2234658d7b077e713fdd2ffc9db5b8e71fe5ac38e94543a89d5a104"
+    },
+    {
+      "test_class": "com.enterpriseqa.document.repository.PgVectorChunkRepositoryScopeTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "9f0f24101d8f85b9fd3908d882b3e59e79efa6f7cda2c1f6837e651dbcecc2c6"
+    },
+    {
+      "test_class": "com.enterpriseqa.knowledge.HistoricalContentAccessTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "5ed88f3ec26f9f5a09c2b27e0facf641347901346d0c2d9d208500d1ae75dd03"
+    },
+    {
+      "test_class": "com.enterpriseqa.document.service.DocumentPublishServiceTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "d1cd84955834812565d873a5142f38165954becfb5a1112917558ca5f7b9145d"
+    },
+    {
+      "test_class": "com.enterpriseqa.qa.WorkspaceKnowledgeBaseScopeTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "4ffe58a9a0b82aea8c4fcf9f2fc39e759558181f0bb1e930b54ee1168dd7517b"
+    },
+    {
+      "test_class": "com.enterpriseqa.qa.history.QaHistoryPermissionTest",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "1fd1928b821a3cf9ce7b66097e0642e140f9f6efaea4836a6043af6510d96c0b"
+    },
+    {
+      "test_class": "com.enterpriseqa.qa.feedback.QaFeedbackAccessTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "61015d1d471eb20326c14f262bb4b7cc8a77dfa117c98612bc482a6299361f07"
+    },
+    {
+      "test_class": "com.enterpriseqa.document.service.DocumentIndexServiceTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "ebf329cf8f425ae6f2306456e1277eff128933e28d3e55a3963689f91ff3afed"
+    },
+    {
+      "test_class": "com.enterpriseqa.document.service.DocumentServiceTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "4a391f9a26fbf4055dd3ff11ce37da5ccfadda8392482654ed382253aaaddab9"
+    },
+    {
+      "test_class": "com.enterpriseqa.retrieval.Bm25ScorerTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "f23153615728d2067526fe5be388ced480cf384bf92e0bd606c04ddc39daca8e"
+    },
+    {
+      "test_class": "com.enterpriseqa.qa.QaWorkspaceScopeControllerTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "300d15dc9dc58ba3385daccbcbd5f059637865b458329281e571fa2142f1619a"
+    },
+    {
+      "test_class": "com.enterpriseqa.document.service.TextChunkerServiceTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "274bacb484b40ed638fd685f4ba58c880daef3e0d4aa37a322312fa3906a913d"
+    },
+    {
+      "test_class": "com.enterpriseqa.document.controller.DocumentControllerTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "e228c480a66a4d7ff00bba99c63442763418e2f9bed3516e95a80f58270c9534"
+    },
+    {
+      "test_class": "com.enterpriseqa.health.HealthControllerTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "212414737ffaf238e2d2ed67ef7fa2616f23c3996e7f3a14034f44cd1370258a"
+    },
+    {
+      "test_class": "com.enterpriseqa.retrieval.RrfFusionTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "3118208c93e0b4a183651a62015465d0f390a2b62c92ccbd6941b206ba87eb30"
+    },
+    {
+      "test_class": "com.enterpriseqa.qa.history.QaHistoryAccessTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "ebaef8c4580cdc39f288aa73ea011fb37b8ddd6a0ed575489d2f986c1bbe67ba"
+    },
+    {
+      "test_class": "com.enterpriseqa.auth.AuthControllerTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "f65de3d86dcb367ebd7852b9b3cd147d03c174ad12cfc1435cc0e9976154568b"
+    },
+    {
+      "test_class": "com.enterpriseqa.qa.RagQaServiceTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "e1e53f4b338c87fd7305270542a4ad09e8583529f8d10c74f8991d33a58455da"
+    },
+    {
+      "test_class": "com.enterpriseqa.document.service.PdfParseServiceTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "report_sha256": "f70bc4a36ba035b6946636b95fd1c068d292c395362e1db0bc7d0eaab71690de"
+    }
+  ]
+}

@@ -21,6 +21,7 @@ public class DocumentRecord {
     private DocumentIndexStatus indexStatus = DocumentIndexStatus.NOT_INDEXED;
     private String indexMessage;
     private String indexVersionKey;
+    private String chunkingMode;
     private int chunkCount;
     private String embeddingModel;
     private Integer embeddingDimensions;
@@ -35,6 +36,10 @@ public class DocumentRecord {
     public String getId() {
         return id;
     }
+
+    public String getChunkingMode() { return chunkingMode; }
+
+    public void setChunkingMode(String chunkingMode) { this.chunkingMode = chunkingMode; }
 
     public void setId(String id) {
         this.id = id;

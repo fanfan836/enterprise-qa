@@ -1,0 +1,30 @@
+[
+  {
+    "policy": "财务",
+    "old_chars": 5231,
+    "new_chars": 5231,
+    "normalized_exact_match": true,
+    "note": "正文首章或首条至导航前，移除空白比较；标题及页面发布日期不参与，非法律有效性认证"
+  },
+  {
+    "policy": "人力",
+    "old_chars": 6682,
+    "new_chars": 6682,
+    "normalized_exact_match": true,
+    "note": "正文首章或首条至导航前，移除空白比较；标题及页面发布日期不参与，非法律有效性认证"
+  },
+  {
+    "policy": "内控",
+    "old_chars": 5020,
+    "new_chars": 5020,
+    "normalized_exact_match": true,
+    "note": "正文首章或首条至导航前，移除空白比较；标题及页面发布日期不参与，非法律有效性认证"
+  },
+  {
+    "policy": "合同",
+    "old_chars": 1526,
+    "new_chars": 1526,
+    "normalized_exact_match": true,
+    "note": "正文首章或首条至导航前，移除空白比较；标题及页面发布日期不参与，非法律有效性认证"
+  }
+]

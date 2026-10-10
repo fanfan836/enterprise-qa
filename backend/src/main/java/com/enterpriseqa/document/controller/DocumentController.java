@@ -79,8 +79,9 @@ public class DocumentController {
     }
 
     @PostMapping("/{id}/index")
-    public DocumentIndexResponse indexDocument(@PathVariable String id) {
-        return documentIndexService.indexDocument(id);
+    public DocumentIndexResponse indexDocument(@PathVariable String id,
+            @RequestParam(value = "chunkingMode", required = false) String mode) {
+        return mode == null ? documentIndexService.indexDocument(id) : documentIndexService.indexDocument(id, mode);
     }
 
     @GetMapping("/{id}/chunks")

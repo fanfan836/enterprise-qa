@@ -1,0 +1,16 @@
+{
+  "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+  "retrieval_top_k": 5,
+  "generation_evidence_limit": 3,
+  "chunking": "existing_fixed_length_per_page",
+  "dataset": "12 development questions used to diagnose changes; not held out",
+  "baseline_counts": {
+    "pass_count": 9,
+    "partial_count": 1,
+    "safe_refusal_count": 1,
+    "failure_count": 1
+  },
+  "cross_enterprise_evidence_count": 0,
+  "source_current_effectiveness_verified": false,
+  "notes": "这些统计只是开发排查结果，不能作为论文最终准确率；文档来自不同公开版本。"
+}

@@ -46,6 +46,7 @@ class RagQaServiceTest {
     private OllamaChatService chatService;
     private DocumentPublishService documentPublishService;
     private RagQaService ragQaService;
+    private AppRagProperties ragProperties;
 
     @BeforeEach
     void setUp() throws Exception {
@@ -58,7 +59,7 @@ class RagQaServiceTest {
         chatService = mock(OllamaChatService.class);
         documentPublishService = mock(DocumentPublishService.class);
 
-        AppRagProperties ragProperties = new AppRagProperties();
+        ragProperties = new AppRagProperties();
         ragProperties.setTopK(3);
         ragProperties.setMaxDistance(0.9);
         ragProperties.setRetrievalMode(RetrievalMode.VECTOR);
@@ -172,6 +173,29 @@ class RagQaServiceTest {
     }
 
     @Test
+    void optInTraceShouldDistinguishZeroCitationFromExplicitModelRefusal() throws Exception {
+        var record = indexedDocument();
+        documentRepository.save(record);
+        seedChunk(record.getId(), "境外出差按照公司相关规定执行。");
+        var traceDirectory = tempDir.resolve("traces");
+        ragProperties.setGenerationTraceDirectory(traceDirectory.toString());
+        when(chatService.chatOnceJson(anyString(), anyString())).thenReturn(
+                "{\"answer\":\"境外出差应另按公司相关规定执行\",\"cite\":0}",
+                "{\"answer\":\"依据不足，未找到足够制度依据\",\"cite\":0}");
+        var response = ragQaService.ask(record.getId(), new AskRequest("境外如何办理？", 3, null), List.of());
+        assertThat(response.grounded()).isFalse();
+        try (var files = java.nio.file.Files.list(traceDirectory)) {
+            var traces = files.toList();
+            assertThat(traces).hasSize(1);
+            var json = new com.fasterxml.jackson.databind.ObjectMapper().readTree(traces.get(0).toFile());
+            assertThat(json.get("attempts").get(0).get("assessment").asText()).isEqualTo("MODEL_ZERO_CITATION");
+            assertThat(json.get("attempts").get(1).get("assessment").asText()).isEqualTo("MODEL_EXPLICIT_REFUSAL");
+            assertThat(json.get("attempts").get(0).get("raw_response").asText()).contains("境外出差");
+            assertThat(json.get("final_answer").asText()).isEqualTo(response.answer());
+        }
+    }
+
+    @Test
     void shouldRefineWhenFirstDraftIsMetaCommentary() {
         DocumentRecord record = indexedDocument();
         documentRepository.save(record);
@@ -268,6 +292,156 @@ class RagQaServiceTest {
         assertThat(response.sourceDocumentIds()).containsExactly(record.getId(), "prior-source");
         assertThat(response.candidates().get(0).documentId()).isEqualTo(record.getId());
         assertThat(response.grounded()).isTrue();
+    }
+
+    @Test
+    void shouldProvideLaterRetrievedQualifyingClauseToAnswerModel() {
+        DocumentRecord record = indexedDocument();
+        documentRepository.save(record);
+        var chunks = new java.util.ArrayList<TextChunk>();
+        for (int i = 1; i <= 5; i++) {
+            String text = i == 5 ? "各单位须制定实施细则，不得简单执行标准上限" : "差旅费用和住宿标准";
+            chunks.add(new TextChunk("c" + i, record.getId(), "policy.pdf", "v1", i, 33,
+                    "policy.pdf · 第33页", text, "hash" + i,
+                    List.of(1f, 0f, 0f, 0f, 0f, 0f, 0f, 0f), false));
+        }
+        chunkRepository.insertPending(record.getId(), "v1", chunks);
+        chunkRepository.activateVersion(record.getId(), "v1");
+        when(chatService.chatOnceJson(anyString(), anyString())).thenAnswer(inv -> {
+            String prompt = inv.getArgument(1);
+            assertThat(prompt).contains("[5] 来源：policy.pdf · 第33页", "不得简单执行标准上限");
+            return "{\"answer\":\"须按单位实施细则办理，不能简单执行上限\",\"cite\":5}";
+        });
+
+        var response = ragQaService.ask(record.getId(), new AskRequest("能按上限全额报销吗？", 5, null), List.of());
+
+        assertThat(response.candidates()).hasSize(5);
+        assertThat(response.evidences()).extracting(e -> e.citation()).containsExactly(5);
+    }
+
+    @Test
+    void approvalGuidanceIsOptInAndDoesNotChangeRetrievedEvidence() {
+        DocumentRecord record = indexedDocument();
+        documentRepository.save(record);
+        seedChunk(record.getId(), "副职休假在三天以内由主管批准，超过三天还须经理批准。");
+        var prompts = new java.util.ArrayList<String>();
+        when(chatService.chatOnceJson(anyString(), anyString())).thenAnswer(inv -> {
+            prompts.add(inv.getArgument(1));
+            return "{\"answer\":\"请假2天由主管批准，4天由主管批准后还须经理批准\",\"cite\":1}";
+        });
+        var request = new AskRequest("请假2天与4天的审批有什么不同？", 3, null);
+        var baseline = ragQaService.ask(record.getId(), request, List.of());
+        ragProperties.setApprovalAnswerFocusEnabled(true);
+        var focused = ragQaService.ask(record.getId(), request, List.of());
+        assertThat(prompts.get(0)).doesNotContain("【审批条件回答重点】");
+        assertThat(prompts.get(1)).contains("【审批条件回答重点】", "追加审批", "个案天数不是制度阈值");
+        assertThat(focused.candidates()).isEqualTo(baseline.candidates());
+    }
+
+    @Test
+    void unsupportedApprovalBoundRetriesWithoutChangingEvidence() {
+        DocumentRecord record = indexedDocument();
+        documentRepository.save(record);
+        seedChunk(record.getId(), "副职休假在三天以内由主管批准，超过三天还须经理批准。");
+        ragProperties.setApprovalThresholdCheckEnabled(true);
+        when(chatService.chatOnceJson(anyString(), anyString()))
+                .thenReturn("{\"answer\":\"请假2天以内由主管批准，超过2天由经理批准\",\"cite\":1}")
+                .thenReturn("{\"answer\":\"三天以内由主管批准，超过三天还须经理批准；2天由主管批准，4天还须经理批准\",\"cite\":1}");
+        var response = ragQaService.ask(record.getId(), new AskRequest("请假2天与4天的审批有什么不同？",3,null),List.of());
+        assertThat(response.answer()).contains("三天以内", "还须经理").doesNotContain("2天以内");
+        org.mockito.Mockito.verify(chatService,org.mockito.Mockito.times(2)).chatOnceJson(anyString(),anyString());
+    }
+
+    @Test
+    void persistentUnsupportedApprovalBoundsFailClosed() {
+        DocumentRecord record = indexedDocument();
+        documentRepository.save(record);
+        seedChunk(record.getId(), "副职休假在三天以内由主管批准，超过三天还须经理批准。");
+        ragProperties.setApprovalThresholdCheckEnabled(true);
+        when(chatService.chatOnceJson(anyString(), anyString()))
+                .thenReturn("{\"answer\":\"请假2天以内由主管批准，超过2天由经理批准\",\"cite\":1}");
+        var response = ragQaService.ask(record.getId(), new AskRequest("请假2天与4天的审批有什么不同？",3,null),List.of());
+        assertThat(response.grounded()).isFalse();
+        assertThat(response.evidences()).isEmpty();
+        assertThat(response.answer()).contains("未通过制度条件核验");
+        assertThat(response.status()).isEqualTo("ANSWER_VALIDATION_FAILED");
+        org.mockito.Mockito.verify(chatService,org.mockito.Mockito.times(2)).chatOnceJson(anyString(),anyString());
+    }
+
+    @Test
+    void decomposedCasesShareEvidenceAndEmitOneCombinedAnswer() {
+        DocumentRecord record = indexedDocument();
+        documentRepository.save(record);
+        seedChunk(record.getId(), "副职休假在三天以内由主管副总经理批准，超过三天还须总经理批准。");
+        ragProperties.setApprovalCaseDecompositionEnabled(true);
+        ragProperties.setApprovalThresholdCheckEnabled(true);
+        when(chatService.chatOnceJson(anyString(), anyString())).thenAnswer(inv -> {
+            String prompt = inv.getArgument(1);
+            assertThat(prompt).contains("[1] 来源：policy.pdf", "三天以内");
+            assertThat(prompt).doesNotContain("【问题】\n中层副职请假2天与4天");
+            return prompt.contains("【问题】\n中层副职请假2天")
+                    ? "{\"answer\":\"请假2天，须主管副总经理批准\",\"cite\":1}"
+                    : "{\"answer\":\"请假4天，须主管副总经理批准，超过三天还须总经理批准\",\"cite\":1}";
+        });
+        var deltas = new java.util.ArrayList<String>();
+        var response = ragQaService.streamAsk(record.getId(),
+                new AskRequest("中层副职请假2天与4天的审批有什么不同？",3,null),List.of(),deltas::add);
+        assertThat(response.answer()).contains("2天：", "4天：", "还须总经理");
+        assertThat(response.candidates()).hasSize(1);
+        assertThat(response.evidences()).hasSize(1);
+        assertThat(deltas).containsExactly(response.answer());
+        org.mockito.Mockito.verify(chatService,org.mockito.Mockito.times(2)).chatOnceJson(anyString(),anyString());
+    }
+
+    @Test
+    void oneFailedCaseDoesNotExposeAnApparentlyCompleteComparison() {
+        DocumentRecord record = indexedDocument();
+        documentRepository.save(record);
+        seedChunk(record.getId(), "副职休假在三天以内由主管批准，超过三天还须经理批准。");
+        ragProperties.setApprovalCaseDecompositionEnabled(true);
+        when(chatService.chatOnceJson(anyString(), anyString())).thenAnswer(inv -> {
+            String prompt = inv.getArgument(1);
+            return prompt.contains("【问题】\n请假2天")
+                    ? "{\"answer\":\"请假2天，须主管领导批准\",\"cite\":1}"
+                    : "{\"answer\":\"依据不足，未找到足够制度依据\",\"cite\":0}";
+        });
+        var response = ragQaService.ask(record.getId(),new AskRequest("请假2天与4天的审批有什么不同？",3,null),List.of());
+        assertThat(response.grounded()).isFalse();
+        assertThat(response.answer()).doesNotContain("2天：");
+        assertThat(response.evidences()).isEmpty();
+    }
+
+    @Test
+    void filingConditionFailurePropagatesFromChildToOriginalComparison() {
+        DocumentRecord record = indexedDocument();
+        documentRepository.save(record);
+        seedChunk(record.getId(), "副职三天以内由主管批准；超过三天以上的事假的还须经行政部门审批备案。");
+        ragProperties.setApprovalCaseDecompositionEnabled(true);
+        ragProperties.setApprovalConditionCheckEnabled(true);
+        when(chatService.chatOnceJson(anyString(),anyString()))
+                .thenReturn("{\"answer\":\"须主管批准并经行政部门审批备案\",\"cite\":1}");
+        var response = ragQaService.ask(record.getId(),new AskRequest("请事假2天与4天的审批和备案有什么不同？",3,null),List.of());
+        assertThat(response.status()).isEqualTo("ANSWER_VALIDATION_FAILED");
+        assertThat(response.answer()).contains("未通过制度条件核验").doesNotContain("依据不足");
+        assertThat(response.grounded()).isFalse();
+        assertThat(response.evidences()).isEmpty();
+    }
+
+    @Test
+    void omittedActorApprovalRetriesWithSourceBeforePublishing() {
+        DocumentRecord record = indexedDocument();
+        documentRepository.save(record);
+        seedChunk(record.getId(), "超过三天以上的事假的还须经行政部门审批备案。");
+        ragProperties.setApprovalConditionCheckEnabled(true);
+        when(chatService.chatOnceJson(anyString(),anyString()))
+                .thenReturn("{\"answer\":\"需主管批准；行政部门备案\",\"cite\":1}",
+                        "{\"answer\":\"需行政部门审批备案\",\"cite\":1}");
+        var response = ragQaService.ask(record.getId(),new AskRequest("请事假4天需要哪些审批和备案？",3,null),List.of());
+        assertThat(response.status()).isEqualTo("ANSWERED");
+        assertThat(response.answer()).contains("行政部门审批备案");
+        var prompts = org.mockito.ArgumentCaptor.forClass(String.class);
+        org.mockito.Mockito.verify(chatService,org.mockito.Mockito.times(2)).chatOnceJson(anyString(),prompts.capture());
+        assertThat(prompts.getAllValues().get(1)).contains("遗漏原文同一主体的审批行为", "超过三天以上的事假");
     }
 
     private DocumentRecord indexedDocument() {

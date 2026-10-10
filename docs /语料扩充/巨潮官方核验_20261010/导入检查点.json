@@ -1,0 +1,113 @@
+{
+  "sources": {
+    "XH-ATT": {
+      "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+      "document_id": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+      "parse_status": "PARSED",
+      "stage": "verified",
+      "index": {
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+        "indexStatus": "INDEXED",
+        "indexMessage": "向量入库完成，共 39 个分块",
+        "indexVersionKey": "86e4d8ade04100a25c2533a5eb992abb26f2bf72fb2f64aa9784f3b3408186be",
+        "chunkCount": 39,
+        "embeddingModel": "qwen3-embedding:0.6b",
+        "embeddingDimensions": 1024,
+        "indexedAt": "2026-10-09T17:51:15.219268Z",
+        "skipped": false
+      },
+      "selected_range": [
+        2,
+        21
+      ],
+      "chunk_count": 39,
+      "index_version_key": "86e4d8ade04100a25c2533a5eb992abb26f2bf72fb2f64aa9784f3b3408186be",
+      "publish_status": "PUBLISHED",
+      "sha256": "45b49a48b5028178ca2be2ccdf10b3309420995676d32010bb77930c2054a548",
+      "checked_at": "2026-10-10T01:51:15.265195+08:00",
+      "elapsed_seconds": 7.577
+    },
+    "XH-HR": {
+      "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+      "document_id": "3026760b-5068-4dff-a7bd-f3b46948995d",
+      "parse_status": "PARSED",
+      "stage": "verified",
+      "index": {
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d",
+        "indexStatus": "INDEXED",
+        "indexMessage": "向量入库完成，共 21 个分块",
+        "indexVersionKey": "864e9cc54dba038c1f56cf2fb91f3bfee0b41e815e3cd05a5b99ec155a9621aa",
+        "chunkCount": 21,
+        "embeddingModel": "qwen3-embedding:0.6b",
+        "embeddingDimensions": 1024,
+        "indexedAt": "2026-10-09T17:51:17.878137Z",
+        "skipped": false
+      },
+      "selected_range": [
+        2,
+        12
+      ],
+      "chunk_count": 21,
+      "index_version_key": "864e9cc54dba038c1f56cf2fb91f3bfee0b41e815e3cd05a5b99ec155a9621aa",
+      "publish_status": "PUBLISHED",
+      "sha256": "e9955cbb2c966479616716fb68d8b03148da66517c125a3b112a3dec635e497a",
+      "checked_at": "2026-10-10T01:51:17.908863+08:00",
+      "elapsed_seconds": 2.642
+    },
+    "XH-PAY": {
+      "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+      "document_id": "9476f5d8-ea86-4924-bd75-33e57fa3f077",
+      "parse_status": "PARSED",
+      "stage": "verified",
+      "index": {
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077",
+        "indexStatus": "INDEXED",
+        "indexMessage": "向量入库完成，共 23 个分块",
+        "indexVersionKey": "12f9f8a7e448777be53849ad387e053062bc3360bae048502afda97371180b8a",
+        "chunkCount": 23,
+        "embeddingModel": "qwen3-embedding:0.6b",
+        "embeddingDimensions": 1024,
+        "indexedAt": "2026-10-09T17:51:20.949889Z",
+        "skipped": false
+      },
+      "selected_range": [
+        1,
+        12
+      ],
+      "chunk_count": 23,
+      "index_version_key": "12f9f8a7e448777be53849ad387e053062bc3360bae048502afda97371180b8a",
+      "publish_status": "PUBLISHED",
+      "sha256": "104849551d762ba72a56f73858cdb86787647551faaec02094326d5c378b5a01",
+      "checked_at": "2026-10-10T01:51:20.975887+08:00",
+      "elapsed_seconds": 3.065
+    },
+    "XH-TRAVEL": {
+      "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+      "document_id": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7",
+      "parse_status": "PARSED",
+      "stage": "verified",
+      "index": {
+        "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7",
+        "indexStatus": "INDEXED",
+        "indexMessage": "向量入库完成，共 10 个分块",
+        "indexVersionKey": "e70dacdc85e02554407aeef451f21765b2e5e7c9256e1430cfe902afe7707c53",
+        "chunkCount": 10,
+        "embeddingModel": "qwen3-embedding:0.6b",
+        "embeddingDimensions": 1024,
+        "indexedAt": "2026-10-09T17:51:22.098916Z",
+        "skipped": false
+      },
+      "selected_range": [
+        2,
+        7
+      ],
+      "chunk_count": 10,
+      "index_version_key": "e70dacdc85e02554407aeef451f21765b2e5e7c9256e1430cfe902afe7707c53",
+      "publish_status": "PUBLISHED",
+      "sha256": "6d86b9a7231b62f8b389b7717aa62e4de56caffbbf6f1e1d256672251049f0c8",
+      "checked_at": "2026-10-10T01:51:22.118290+08:00",
+      "elapsed_seconds": 1.14
+    }
+  },
+  "manifest_sha256": "f25ea5a2e295311da4790b1e103c1d2ec042d06a01b063a21935fb71eda74dfc"
+}

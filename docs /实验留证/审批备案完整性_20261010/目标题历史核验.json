@@ -1,0 +1,22 @@
+{
+  "id": "1b653628-7ac6-49dc-b0a7-ff0936c8965c",
+  "sessionId": "50c90181-b571-4bc9-b6c1-6671ed1674c5",
+  "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+  "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+  "question": "中层副职请事假4天，需要哪些审批和备案？",
+  "answer": "中层副职请事假4天，需主管副总经理批准；超过三天的还须经总经理批准。事假需人力资源管理部门审批备案。[1]",
+  "grounded": true,
+  "status": "ANSWERED",
+  "chatModel": "qwen3:4b",
+  "embeddingModel": "qwen3-embedding:0.6b",
+  "indexStartPage": 2,
+  "indexEndPage": 21,
+  "candidateCount": 5,
+  "citedCount": 1,
+  "retrievalMs": 87,
+  "generationMs": 3486,
+  "totalMs": 3580,
+  "createdAt": "2026-10-09T19:51:27.603921Z",
+  "accessRestricted": false,
+  "restrictionReason": null
+}
