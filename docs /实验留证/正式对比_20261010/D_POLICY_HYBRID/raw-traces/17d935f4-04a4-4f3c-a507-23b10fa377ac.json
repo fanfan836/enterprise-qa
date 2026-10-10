@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:25:06.165007Z",
+  "question" : "仅依据所选公开制度：在规定的兴平周边区域出差并误餐，伙食补助按什么标准和天数计算？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "b05f5e3443fe7c3e409ecfafcfb77990",
+    "chunkIndex" : 21,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十六条 · 第3页",
+    "text" : "【第十六条】\n【原PDF第3页】\n第十六条 伙食补助费按出差自然（日历）天数计算，按规定标准实行包干使\n用，公司工作人员在兴平周边市区（东至咸阳、西至武功、南至鄂邑区，北至礼\n泉范围）出差并误餐的，按每人每天50元补助。省内上述范围以外每人每天100元，\n省外每人每天150元。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 2,
+    "chunkId" : "0b094af73e2f9dc24baa3400109eee68",
+    "chunkIndex" : 20,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十五条 · 第3页",
+    "text" : "【第十五条】\n【原PDF第3页】\n第十五条 伙食补助费是指对工作人员出差期间误餐给予的伙食补助费用。",
+    "distance" : 0.9689903249813943,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 3,
+    "chunkId" : "83df5e23a55ad318bf46bcbd010d863f",
+    "chunkIndex" : 23,
+    "pageNumber" : 4,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十八条 · 第4页",
+    "text" : "【第十八条】\n【原PDF第4页】\n第十八条 市内交通费标准按出差自然（日历）天数计算，按规定标准实行包\n干使用，省内每人每天30元（本办法第十六条区域除外），省外每人每天50元。其中\n自带车辆出差的工作人员、驾驶员不得领取市内交通费。",
+    "distance" : 0.9698809245855708,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 4,
+    "chunkId" : "a0f80a701fef000b50c908a4c9bf4360",
+    "chunkIndex" : 19,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf ·  · 第3页",
+    "text" : "【原PDF第3页】\n第五章  伙食补助费和市内交通费",
+    "distance" : 0.9699090272918125,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 5,
+    "chunkId" : "36368b5c17b638dba547a35d26c2d960",
+    "chunkIndex" : 26,
+    "pageNumber" : 4,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二十条 · 第4页",
+    "text" : "【第二十条】\n【原PDF第4页】\n第二十条 工作人员出差参加会议或培训，举办单位统一安排食宿的，须凭\n票据和批文据实报销食宿费，按出差标准报销往返路途期间的伙食补助和市内交\n通。举办单位不统一安排食宿的，按出差标准报销住宿费和伙食补助。会议或培\n训期间不得报销市内交通费。",
+    "distance" : 0.9699230589881092,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  } ],
+  "final_answer" : "在兴平周边区域出差并误餐的伙食补助标准为每人每天50元，按出差自然（日历）天数计算。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "在兴平周边区域出差并误餐的伙食补助标准为每人每天50元，按出差自然（日历）天数计算。[1]",
+    "raw_response" : "{\n  \"answer\": \"在兴平周边区域出差并误餐的伙食补助标准为每人每天50元，按出差自然（日历）天数计算。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "17d935f4-04a4-4f3c-a507-23b10fa377ac",
+  "root_trace_id" : "17d935f4-04a4-4f3c-a507-23b10fa377ac",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

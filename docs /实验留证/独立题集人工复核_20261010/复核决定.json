@@ -1,0 +1,582 @@
+{
+  "status": "review_complete_ready_to_freeze",
+  "primary_reviewer": "project_author_user",
+  "assigned_at": "2026-10-10",
+  "source_split_sha256": "9d845e4021aa9a9901af8e09065bad404fa36ecc7f6c83e1f8210adb5b04d209",
+  "instructions": "Set decision only after checking the supplied archived source. Approved, revise or exclude.",
+  "items": [
+    {
+      "id": "CAND-002",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-003",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-004",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-006",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-007",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-008",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-009",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-011",
+      "decision": "revise",
+      "corrected_required_facts": "停工留薪期满，经劳动鉴定委员会鉴定可从事公司安排的本人力所能及的工作，但本人拒不上班的，其缺勤按旷工处理。",
+      "review_note": "改进后可放入正式实验；参考答案改写为完整条件句。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-012",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-013",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-015",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-016",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-017",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-018",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-019",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-021",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-022",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-023",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-024",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-025",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-026",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-027",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-028",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-029",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-030",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-031",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-032",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-034",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-035",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-036",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-037",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-038",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-039",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-040",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-041",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-042",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-043",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-044",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-045",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-046",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-047",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-048",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-049",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-050",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-051",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-052",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-053",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-055",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-056",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-057",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-059",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-060",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-061",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-062",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-063",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-064",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-065",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-066",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-071",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-072",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-073",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-074",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-075",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-076",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-077",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-078",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-079",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-080",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照原始PDF复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-081",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照完整所选制度复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-082",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照完整所选制度复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-083",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照完整所选制度复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-084",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照完整所选制度复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-085",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照完整所选制度复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-086",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照完整所选制度复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-087",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照完整所选制度复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-088",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照完整所选制度复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-089",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照完整所选制度复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-090",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照完整所选制度复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-091",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照完整所选制度复核通过。",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "CAND-092",
+      "decision": "approved",
+      "corrected_required_facts": null,
+      "review_note": "人工对照完整所选制度复核通过。",
+      "reviewed_at": "2026-10-10"
+    }
+  ],
+  "completed_batches": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "review_summary": {
+    "reviewed": 80,
+    "approved": 79,
+    "revised": 1,
+    "excluded": 0,
+    "pending": 0
+  }
+}

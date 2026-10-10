@@ -1,0 +1,273 @@
+{
+  "started_at": "2026-10-10T04:17:47.815813+00:00",
+  "kind": "development",
+  "dataset_sha256": "d22c530a4d827a73c7e1e7c24bf7727047aa497e431db6107b1f2653ab811890",
+  "git_head": "b8f22bb762a3dbfcb70e37663e5a9c2c3695dfa7",
+  "code_sha256": {
+    "backend/src/main/java/com/enterpriseqa/EnterpriseQaApplication.java": "453484311a53e85777e4cb9dc0ec367da8bfca4266fd91511d7b2561b4d4d6db",
+    "backend/src/main/java/com/enterpriseqa/chat/OllamaChatService.java": "b9471b16b6ba5f7f606cedd210001c469ac4e43536b14b7d41cf0200aa22eb0c",
+    "backend/src/main/java/com/enterpriseqa/config/AppRagProperties.java": "f71eff1ac747db0113e327bfd7152ade5f89c5a0048b6a82878d821a062ca663",
+    "backend/src/main/java/com/enterpriseqa/config/SecurityConfig.java": "fbf2043e1e69dcd9e69a30bfbe93fcfc541ad8e31fb24dd85f7e7f39e3f8180a",
+    "backend/src/main/java/com/enterpriseqa/config/OllamaProperties.java": "472f564c22ace43b0349fe02048e5281f2e9b62375ddc9348e8944fe94d32ad7",
+    "backend/src/main/java/com/enterpriseqa/config/AppIndexProperties.java": "c00cb8b4de62c8dd3b84e7784c042c5ff0c285441b7e999595c7c7f94857ec51",
+    "backend/src/main/java/com/enterpriseqa/config/AppAuthProperties.java": "645130c2a92242096813aeb2f41fa25e270e55277e3c3d7c54b1569c7527ef8b",
+    "backend/src/main/java/com/enterpriseqa/config/PgVectorSchemaInitializer.java": "68814b67f8019e8bfc3d797a32dedfd617f21c19b069b564eebfca70222568ab",
+    "backend/src/main/java/com/enterpriseqa/config/WebConfig.java": "b08cecfbef2ae83e7a2078c5f6943654a426e233b2a8e1e1dd8ac3231c299864",
+    "backend/src/main/java/com/enterpriseqa/config/AppStorageProperties.java": "9887e9528124e9688cfc4e000610d6ef0de9831af8bcf937b3638497dd72d538",
+    "backend/src/main/java/com/enterpriseqa/config/SchemaMigrationRepository.java": "f91fe6ec2d839ee10972b4f9ff56fbfd6480309f22a8787d721934c19cd9a527",
+    "backend/src/main/java/com/enterpriseqa/config/AppConfig.java": "c6b53ce35427c0e520e907e0eb91078499444b000c52005910e51b05141b0181",
+    "backend/src/main/java/com/enterpriseqa/auth/AppUserRepository.java": "b2f78db22ce5623fe949b7bbd0c3dab37a727250b412e2c6d1c1950fd06e636f",
+    "backend/src/main/java/com/enterpriseqa/auth/UserRole.java": "2a7adaf27cac3b016ac7621501cd519728f39ecf609fe9dc109a86413f964532",
+    "backend/src/main/java/com/enterpriseqa/auth/AppUserDetailsService.java": "0e2d94faca0f55fdec31cf7c5d6de09dfc69f03319f018b6d8e4e7a66309014e",
+    "backend/src/main/java/com/enterpriseqa/auth/AppUser.java": "d29018102265cc0ef771bc1714760c0f5dd24e791e6c9456c18421c3ac0f1547",
+    "backend/src/main/java/com/enterpriseqa/auth/AuthController.java": "dbf13cf90afc92fdf1c6794d0e35ce363f94285a3a30f30610490db7e3ddeecf",
+    "backend/src/main/java/com/enterpriseqa/auth/Role.java": "918c1c2a6ca59c89de6ce758eea38d184b7cc5acd0318af3a0ca470c45f3e5c9",
+    "backend/src/main/java/com/enterpriseqa/auth/AuthUserSeedInitializer.java": "356002ff7dab50357f42625a94014b4067ea58df2172a38981728bb9218818c5",
+    "backend/src/main/java/com/enterpriseqa/auth/dto/LoginRequest.java": "47341c0af6dd81a32e7e420ceed3dbbfb45687365838d634737d6633b73894b1",
+    "backend/src/main/java/com/enterpriseqa/auth/dto/AuthUserResponse.java": "2fcb77467e1a4ed65b8b61bbe4e2d4b39c7f7c011d57fabcf6a82a96e81661a2",
+    "backend/src/main/java/com/enterpriseqa/health/HealthController.java": "b30e7daa3fc0bd368b1b9149da8a0739d598a89f51b03a2cf659c840c6452380",
+    "backend/src/main/java/com/enterpriseqa/embedding/OllamaEmbeddingService.java": "c39c99bd90abed9debee55fefca0d1043c79cb1b1445d34fbec70af384ee0de4",
+    "backend/src/main/java/com/enterpriseqa/qa/QaController.java": "ee1a8412ba2b2c8632c544d48861bde7e005fbc1f0ed237b5897334692673c22",
+    "backend/src/main/java/com/enterpriseqa/qa/RagQaService.java": "0f26e7019a384dad9dc22d4d888fdc3cc42383d207234fd3cd95fa380c376e3a",
+    "backend/src/main/java/com/enterpriseqa/qa/ApprovalCaseDecomposition.java": "22bc985328e7acc7fff1a102727164797bc91bca72abccd9ba16d017e03c4814",
+    "backend/src/main/java/com/enterpriseqa/qa/ApprovalConditionCheck.java": "6ff3b413b96ddcbec1a4e0138d1c8a0e2fbbf035252eebe7c35ab4e025d96cb1",
+    "backend/src/main/java/com/enterpriseqa/qa/ApprovalAnswerFocus.java": "1d63f3f3837601cb92ea07520649eb18c0755434481e70c91042c3575d1f3185",
+    "backend/src/main/java/com/enterpriseqa/qa/ApprovalThresholdCheck.java": "40d379532c55fc8c47819265fba7efccb84002044368dc133c3620c16da84992",
+    "backend/src/main/java/com/enterpriseqa/qa/QaScope.java": "c60a24b588021b9722487149834b867c27a6d2f10fd3e89a76328d705e0f26e1",
+    "backend/src/main/java/com/enterpriseqa/qa/QaWorkspaceController.java": "50defaae5840e84affb5b35e245f44bafa93df6ffc788fde4bb2465d7ee0695f",
+    "backend/src/main/java/com/enterpriseqa/qa/dto/AskRequest.java": "1d18865dd4eb60980b9a61bdbc913c668205187620f208a398367f004223ab3b",
+    "backend/src/main/java/com/enterpriseqa/qa/dto/AskResponse.java": "1e3d238dea29a69ffe98d9a6c5716b8da23ef9539c049fed7ab33f2f0990cf46",
+    "backend/src/main/java/com/enterpriseqa/qa/feedback/QaFeedbackSchemaInitializer.java": "ca796829106deb88c8c321e5d9f802697328d4d3a3c8adbc916fe1d11a63c6a1",
+    "backend/src/main/java/com/enterpriseqa/qa/feedback/QaFeedbackService.java": "e43d6a2b292f2fb43f883d8ccb6110b3754651daca268b663405d4de11461c77",
+    "backend/src/main/java/com/enterpriseqa/qa/feedback/QaFeedbackAdminController.java": "08141acb79c994452fbf8bbf33d9d8243d44f5b2fd8ed04f1089b27b619e53a8",
+    "backend/src/main/java/com/enterpriseqa/qa/feedback/FeedbackStatus.java": "8fe66c6296e50482a405ae97a9e2c8b4e99aab67edcfa92db128294059f0328b",
+    "backend/src/main/java/com/enterpriseqa/qa/feedback/FeedbackCategory.java": "9dcb2d6360264d73b7d7334a4210a0e41f58c2577d816dcbc4de7709b887b959",
+    "backend/src/main/java/com/enterpriseqa/qa/feedback/QaFeedbackRepository.java": "aef96abb1f0f2e1f18ee1ac1b1cf1127d0f6f26aaee6f1c4f6a8afed31415e84",
+    "backend/src/main/java/com/enterpriseqa/qa/feedback/QaFeedbackController.java": "281b8bf0eece6cf3bcebe470d65325c983e061f880f5b3756a2794ef880f39bf",
+    "backend/src/main/java/com/enterpriseqa/qa/feedback/dto/FeedbackDetailResponse.java": "be8a56e4ac30916a5c6edf712f346e6339e68cd3083c1e6cba8deecdf19ecba0",
+    "backend/src/main/java/com/enterpriseqa/qa/feedback/dto/CreateFeedbackRequest.java": "2556cb0bf584838f0a0cff34671329f9109b7a8c3b68665b9443ecbee9fb29f4",
+    "backend/src/main/java/com/enterpriseqa/qa/feedback/dto/UpdateFeedbackRequest.java": "e77e209d42573417d78384ee2cb5e42503ce5ab2c3fc5572007e4b5a3cd02378",
+    "backend/src/main/java/com/enterpriseqa/qa/feedback/dto/FeedbackSummaryResponse.java": "f2b0b42388efa1c8a31110b96e5fb4d67af1cbb21b53821236344d0a21d8703c",
+    "backend/src/main/java/com/enterpriseqa/qa/history/QaHistoryRepository.java": "45e45f440956f5067d92e78a236b727363e5dda5f901b2d3b8d83742752e1d5a",
+    "backend/src/main/java/com/enterpriseqa/qa/history/QaHistorySchemaInitializer.java": "502c1de24d59407d90d07895db7806c4faae3b0a833a71fec29cd762f95c06a1",
+    "backend/src/main/java/com/enterpriseqa/qa/history/QaHistoryController.java": "be1d641ccec16ba94147c10c47d02663b2336cf7645ae09e2e7390ad2ffef9aa",
+    "backend/src/main/java/com/enterpriseqa/qa/history/QaHistoryService.java": "c31670eeafc1e2378f74fb04a764b4c463d6e76cf1393877b3f17056243e0569",
+    "backend/src/main/java/com/enterpriseqa/qa/history/dto/QaMessageSummary.java": "d2097715e051b307370d117856dfa309d750c08c11ae09691548f86eff32821c",
+    "backend/src/main/java/com/enterpriseqa/qa/history/dto/QaMessageEvidencesResponse.java": "f5772e257670f881e4961b025138d5f20ae298a4e1c530734554dad4aaadc87b",
+    "backend/src/main/java/com/enterpriseqa/qa/history/dto/QaSessionDetail.java": "b39e974c774e695593e929e02ce55515d879bc2a062ee26644715480fdedbdbb",
+    "backend/src/main/java/com/enterpriseqa/qa/history/dto/QaSessionSummary.java": "5fb4d9504bddbb176d64c331898ee2b908b7bb2635107e653daefc92dcea9cd5",
+    "backend/src/main/java/com/enterpriseqa/qa/history/dto/QaMessageDetail.java": "4fa5f716bad12cba1df120aff0b1f8414d2b2ab15ddabc17b609f32d39009959",
+    "backend/src/main/java/com/enterpriseqa/qa/conversation/ConversationTurn.java": "8f457f186042b96ae348cd5a4cf2f81465b929fb3caf5819dfd61c8666f2c27a",
+    "backend/src/main/java/com/enterpriseqa/qa/conversation/ConversationQueryRewriter.java": "c28217f1abd64fef5157c18daa1ab4562a794817fb5bbbfa3e8cd74de33a0d1c",
+    "backend/src/main/java/com/enterpriseqa/document/DocumentPublishMigrationInitializer.java": "47584453bc80c3c5dc900f746f6a923e5823e807f91497bc4e69e41d45783275",
+    "backend/src/main/java/com/enterpriseqa/document/dto/VectorSearchRequest.java": "c398e9a0b2266d4e64995564fbebe39e8f8dd121c704a968427ee9ab38c5d0d5",
+    "backend/src/main/java/com/enterpriseqa/document/dto/ChunkSummaryResponse.java": "2c2e88274bebdba2edb23479a04b48c6796c06e366eb462fb0570e473f542e01",
+    "backend/src/main/java/com/enterpriseqa/document/dto/DocumentDetailResponse.java": "d6a1e5a4aac5b825deb013a6268acf7c230c8e6ccfa90249fab0f56efe60d919",
+    "backend/src/main/java/com/enterpriseqa/document/dto/VectorSearchResponse.java": "b1cd39c0e3a37863bb057da3ef56177fddf11f0f55927699d29d3e8adde36acf",
+    "backend/src/main/java/com/enterpriseqa/document/dto/DocumentSummaryResponse.java": "143be27217e4ddfa9045ad6a4f29907d36ac2ff410a19959f76b87a4c3eaee26",
+    "backend/src/main/java/com/enterpriseqa/document/dto/DocumentIndexResponse.java": "72504d476cf7ce0116a83d6e0d139ed5f9e125b5d262d37fad973fe149621438",
+    "backend/src/main/java/com/enterpriseqa/document/dto/IndexRangeRequest.java": "ce3f5b1fda08bebc45479d33645f90bb8f54fa181c1fbc75d5f37907e7954de9",
+    "backend/src/main/java/com/enterpriseqa/document/dto/PageTextResponse.java": "569e4ec74e4b1f68fea7320bcdd3e4d0c87ece59dffee9b1f2d6e0fbe0b64d7c",
+    "backend/src/main/java/com/enterpriseqa/document/repository/DocumentRepository.java": "a81d596cc780c33ceb8ab0dd980e667eb2bb980884819e3c83237d84844c969f",
+    "backend/src/main/java/com/enterpriseqa/document/repository/InMemoryChunkRepository.java": "2364c4f14185a68a3e253c86a9f89494350f8261db4a7402a989981efca3a3b1",
+    "backend/src/main/java/com/enterpriseqa/document/repository/PgVectorChunkRepository.java": "e5e8ac4078a2acef1bdcfd9d7764218e8f1b1b741ee7968ce1277602ea8ed9e0",
+    "backend/src/main/java/com/enterpriseqa/document/repository/ChunkRepository.java": "ade91e6d9211dd42ca3a85672c800e53441a1cdc27b51763e5b257bf2be84fad",
+    "backend/src/main/java/com/enterpriseqa/document/repository/JsonDocumentRepository.java": "84244b97bfecee470021d76832a52316df3baf2f51d052edb8d2a9136a9673ac",
+    "backend/src/main/java/com/enterpriseqa/document/controller/DocumentController.java": "7ed0961de993be2c8e5225edf7caab0702a89dbbcc7c25cf18feafcbf5b4cf92",
+    "backend/src/main/java/com/enterpriseqa/document/model/TextChunk.java": "c5b63cec9f2923570edd2e8f539ca0c2c892e6d894644468694bee44b068f61e",
+    "backend/src/main/java/com/enterpriseqa/document/model/DocumentPublishStatus.java": "fd623a587747ba703a172e7ca7043f90de76e5da76478f16dd079e0a0cb645c0",
+    "backend/src/main/java/com/enterpriseqa/document/model/DocumentParseStatus.java": "23e977ed472e97f9cb8a3a6be05eb70eb6e10e00ef757d42a629103ed98e6c72",
+    "backend/src/main/java/com/enterpriseqa/document/model/DocumentIndexStatus.java": "9e8ca462d50db0256fd255bdd8fd257137147b42600261edcb735007f34afa72",
+    "backend/src/main/java/com/enterpriseqa/document/model/DocumentPage.java": "2aa32e323189554c936e0cc08a57007eddeb74ca8c367da47a78e89ded4339e3",
+    "backend/src/main/java/com/enterpriseqa/document/model/DocumentRecord.java": "b1cc262e89909ea231067b976a7c550c2684af7dd0b1d9963da00720d1acd4b2",
+    "backend/src/main/java/com/enterpriseqa/document/service/PdfParseService.java": "9c6ba0befd90887027db055cead26f54b20f8d95659f5496d0388f5cded257c4",
+    "backend/src/main/java/com/enterpriseqa/document/service/DocumentIndexService.java": "4a281c54aa85378dff25976aeaafd6d98b617cfc863e7314274acc0d2272e825",
+    "backend/src/main/java/com/enterpriseqa/document/service/ReviewedTableEvidence.java": "ef0af09c830080b80c38a4cef7195f4093c82b8e1c62052328fcc7502ba4ffbc",
+    "backend/src/main/java/com/enterpriseqa/document/service/DocumentService.java": "42a5a8134d57c8d317ec7560f3ea8858d1bbb08b4e6f2980e7982902d5d12352",
+    "backend/src/main/java/com/enterpriseqa/document/service/TextChunkerService.java": "fdc03f9a92b1bedb68a1d4aff98d9117ea99950c729d207ad657c4a980f20d35",
+    "backend/src/main/java/com/enterpriseqa/document/service/PolicyClauseChunker.java": "b0b9736d9d16b8132fd3381b361292ea2da472e0b56683ea93a24c3b92c1c070",
+    "backend/src/main/java/com/enterpriseqa/document/service/DocumentPublishService.java": "ca08414a7f37fa118e1c865f8d0f67abcf303c78ff11bc1657fc6252b6255dfe",
+    "backend/src/main/java/com/enterpriseqa/common/ApiException.java": "c85e30973298b92b9863a4a5746e44ba48f2972e54f26430ee444d46c8b1637b",
+    "backend/src/main/java/com/enterpriseqa/common/GlobalExceptionHandler.java": "abc5062f17648f1608df71f0e6801caeda2ed583f904806b2768f0efbef99da1",
+    "backend/src/main/java/com/enterpriseqa/retrieval/ConditionQueryExpansion.java": "9fa4ca7b590bd12def8e7595447bf63f5ac1e382df1234e6176cf652f2bc9774",
+    "backend/src/main/java/com/enterpriseqa/retrieval/DocumentIntentScope.java": "70023842569ce444a768bc73a499eda347568e7b09d68b96b9ecebd85abba616",
+    "backend/src/main/java/com/enterpriseqa/retrieval/TableEvidenceDiversity.java": "7dfa829813a69def292b8792cc22019215079ffebe00ccf79cb32b82c35652b7",
+    "backend/src/main/java/com/enterpriseqa/retrieval/RrfFusion.java": "46d2200d0f1ba278fad8b272ea4f1af2155be388045aa43d2691f3380e08b4a7",
+    "backend/src/main/java/com/enterpriseqa/retrieval/ChineseTokenizer.java": "81e5250372fe1c0104bd9aa2d0aa0377c5b21eb8caa7f52be03b75dc059b786e",
+    "backend/src/main/java/com/enterpriseqa/retrieval/ChunkRetrievalService.java": "aebdc333a066db4243f526214ee0a3281c19a9429c31baf0faeb1fead6eb115b",
+    "backend/src/main/java/com/enterpriseqa/retrieval/Bm25Scorer.java": "6314f0ea28b0d165f15e11bf4cb5748998eb3310588152dbc7e2fc31b65504a1",
+    "backend/src/main/java/com/enterpriseqa/retrieval/ConditionEvidenceSelection.java": "49c72882cf0d1c7a9f30c69ee63f150a3c02053910cee2dbbea3564d9bb32862",
+    "backend/src/main/java/com/enterpriseqa/retrieval/RetrievalMode.java": "d419fe617a5d5feb99684d9c3c281dff251ebabfe77acf4c1ea05933154ef161",
+    "backend/src/main/java/com/enterpriseqa/knowledge/KnowledgeBaseRecord.java": "46eb7cae0df673f6424e2f07a5c23257ef643667c59bbbc9d4f77eca13697217",
+    "backend/src/main/java/com/enterpriseqa/knowledge/KnowledgeBaseAccessService.java": "4a928bd4306f817ab63be2a75a12af31a2069726a87150821bd17d06b5317064",
+    "backend/src/main/java/com/enterpriseqa/knowledge/KnowledgeBaseController.java": "4e28b75f27fd1a3e5d1ba0684b02bb4ae334a010bf4321cf5c21db1e952e90a9",
+    "backend/src/main/java/com/enterpriseqa/knowledge/KnowledgeBaseRepository.java": "28e4ea6226aaee97277d0ca177bb43eff0066d7bde89a9f2271ed2179cd2201e",
+    "backend/src/main/java/com/enterpriseqa/knowledge/KnowledgeBaseService.java": "cedd6c5abde103e150a61966b4637dd8b01523989d28be9e59ff2f2537019862",
+    "backend/src/main/java/com/enterpriseqa/knowledge/KnowledgeBaseSeedInitializer.java": "54744b0e25928d2551f041e6409c4ea56ab23484a0320e5917fb745c2203ec32",
+    "backend/src/main/java/com/enterpriseqa/knowledge/HistoricalContentAccess.java": "494258649f3d1e949bc91140ebee7a2057e3379c1071d2e7c2bd2af171851a19",
+    "backend/src/main/java/com/enterpriseqa/knowledge/KnowledgeBaseStatus.java": "46d7fa6661c81764fabf6ae76113e9e812329f6b80c21f77df87ca9fca5ad297",
+    "backend/src/main/java/com/enterpriseqa/knowledge/dto/KnowledgeBaseResponse.java": "982739c9b8f641d50cf7194274fef3cf89ebe9ad86dcde0203c4b49b74b2fdd0",
+    "backend/src/main/java/com/enterpriseqa/knowledge/dto/KnowledgeBaseRequest.java": "f92edefd1ee33911f447fbc9bdeba44de2b557530be76cedc5795941b4812c66",
+    "backend/src/main/java/com/enterpriseqa/knowledge/dto/GrantUpdateRequest.java": "621fb306944780d0b49fb7ff49a786f6ba86f3684dac905ecbbc367ddabf6b19",
+    "backend/src/main/java/com/enterpriseqa/eval/EvalBatchService.java": "e3115d51ebaa823506cd4bd70f9728a7fcfe623dd2ed58d959f8f635e17e5a3b",
+    "backend/src/main/java/com/enterpriseqa/eval/EvalController.java": "488672a74fa6b4a6c234cf6e5f5759cb5faf58f6b88af26d81a31bb84e1ae9b0",
+    "backend/src/main/java/com/enterpriseqa/eval/SealedTestSetLoader.java": "3cd0c33f33347d5e48d705a4be9bfe240318b47c94a4fa4701e674ff73abccdc",
+    "backend/src/main/java/com/enterpriseqa/eval/dto/EvalCaseResult.java": "c1d55ce25acddb04d7fcdb5e0d0a77c0b745a996f7128177446ca2cf5b57fadd",
+    "backend/src/main/java/com/enterpriseqa/eval/dto/EvalBatchRequest.java": "03f76983ade7e6b76659b0bddcbf51ebd36e0ecde27cd6972d4cf6322cae24c6",
+    "backend/src/main/java/com/enterpriseqa/eval/dto/EvalBatchResponse.java": "9c4a880ab84ce1c05a57816489cb18d723c88b334b2ab46887f1a18f09b5772e",
+    "scripts/run_research_batch.py": "dd8d191b4f7af331f59e22a7db6622cda551609382cd0d5ecb013ae1d1f5df37",
+    "backend/src/main/resources/reviewed-tables.json": "f33692e2935d3ed056097a86a63fdf970043d0da8d339a77e997371c9d59afa1",
+    "backend/src/main/resources/eval/sealed-test-set-v1.json": "19d10e6287b790a4b85f3c0f45941b59d1f48d9574cd8970f42aefe197c2bf0b",
+    "backend/src/main/resources/eval/development-set-v1.json": "12fb3639511e897bb899ae4648ca9844ad2c70c12beb76809aee0fd524e5c3aa",
+    "backend/src/main/resources/application.yml": "820a566236043916ac11610ec9c6796764c58321917931a8627deb97d426fa37"
+  },
+  "documents": [
+    {
+      "id": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+      "knowledgeBaseId": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+      "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+      "storageFilename": "57c25f3f-8e9c-4837-8276-8765aff76efc.pdf",
+      "fileHash": "45b49a48b5028178ca2be2ccdf10b3309420995676d32010bb77930c2054a548",
+      "fileSizeBytes": 539881,
+      "parseStatus": "PARSED",
+      "parseMessage": "解析成功",
+      "totalPages": 21,
+      "pages": [
+        {
+          "pageNumber": 1,
+          "text": "1 / 21 \n陕西兴化化学股份有限公司 \n考勤管理制度 \n \n目 录 \n第一章 总 则 \n第二章 考勤记录 \n第三章 考勤员 \n第四章 请假 \n第五章 工作时间、工作班和休息 \n第六章 罚 则 \n第七章 夜班 加班 换休 \n第八章 迟到 早退 中缺 旷工 \n第九章 事假 息工 离岗 \n第十章 年休假 探亲假 \n第十一章 丧假 婚假 产假 \n第十二章 医疗期 \n第十三章 附 则",
+          "hasText": true
+        },
+        {
+          "pageNumber": 2,
+          "text": "2 / 21 \n第一章 总 则 \n第一条 为了强化陕西兴化化学股份有限公司（以下简称“公司”）劳动管\n理，加强劳动纪律，提高劳动出勤率和劳动效率，依据国家、省政府有关规定，\n结合本公司实际，特制定本制度。 \n第二条 本制度适用于公司及其所属的子公司、车间、机关管理部、处、\n室。 \n第三条 考勤是考核劳动者的出勤情况和工作效率的原始记录。考勤是向\n职工正确支付劳动报酬和其它待遇的重要依据。考勤是衡量和评价职工劳动态\n度、劳动绩效的重要凭证。 \n第四条 考勤必须坚持公正、公开、真实、准确、及时、标准的原则。 \n第五条 考勤须采用公司统一印制的考勤表式、请假条据、零星请假登记\n本。考勤时须用公司统一规定的《考勤标准符号》考记。《考勤标准符号》附后。 \n第二章 考勤记录 \n第六条 考勤记录是由考勤表、考勤凭证、零星请假登记本组成。 \n第七条 考勤表是记录职工每天实际出勤情况的结论性报表。实行标准工\n时制度岗位的职工，其日考勤按上午和下午分别考记；实行非标准工时制度岗位\n的职工，其日考勤按天、按班考记。 \n（一） 考勤表启用前，考勤员或劳资员须在考勤表上填写单位（岗位、班\n组）及职工姓名，加盖公司人力资源管理部门印章后，方能启用。 \n（二） 考勤表要保持字迹工整、表面洁净、不得乱涂乱画，不能有涂改的\n痕迹。 \n（三） 考勤表须用墨水笔考记；不得用圆珠笔、铅笔等易污易除的文具用\n笔考记。 \n（四） 职工的月考勤表，不得出现空白。 \n（五） 单位行政主管、考勤员对考勤记录负责。考勤表上须有考勤员签字，\n单位行政主管领导审核签字，才能作为支付工资的依据。否则，工资员有权拒付\n工资。 \n第八条 考勤凭证。考勤凭证是按规定格式证明职工不能出勤或因其它情",
+          "hasText": true
+        },
+        {
+          "pageNumber": 3,
+          "text": "3 / 21 \n况离开本岗位从事规定工作内容以外活动的一种书面凭据。凡是职工因各种原因\n不能在规定岗位上从事规定工作内容活动时，都应向单位出示考勤凭证。考勤凭\n证一般有经批准的各种请假条、公出外借等有关领导、机关的批示、合同、证明\n等。考勤凭证要附在同期考勤表后，考勤要依据考勤凭证考记，反映在考勤表上。 \n第九条 零星请假登记本。零星请假登记本是记载职工因各种原因请假时\n间不足半天（4 小时）的登记本。零星请假登记本应按页编码，按月分类累计缺\n勤工时，并合并计算为工日（8 小时为一个工日），分类考记在日考勤表合计栏\n内。 \n第十条 考勤考记内容。考勤考记内容有：出勤、迟到、早退、中缺、旷\n工、夜班、病假、事假、探亲假、婚假、产假、计育假、丧假、年休假、工伤假、\n哺乳假、长假、开会、学习、季度假、换（补）休、内借、公差、节日、息工、\n协议离岗等。 \n第十一条  考勤档案的管理。考勤表、考勤凭证、零星请假登记本，要作\n为职工考勤档案，由工资立户单位专人统一管理，五年内不得毁坏、丢失、或自\n行处理。 \n第三章 考勤员 \n第十二条  考勤员的设置。在考勤管理中，子公司、车间以行政建制的班\n组为一考勤单位，设一名考勤员；机关管理部、室为一考勤单位，设一名考勤员；\n人员较多的，可划分为若干个小组为考勤单位，每组设一名考勤员。 \n第十三条  考勤员的基本条件 \n（一） 考勤员必须热爱企业，热爱本职工作，思想纯正，作风正派，敢于\n严格管理，敢于坚持原则，为人表率，是遵章守纪的楷模。 \n（二） 考勤员必须熟知考勤管理制度，经过考勤知识的学习和培训。 \n（三） 考勤员为兼职。考勤员可民主选举产生，也可以由单位主管领导聘\n任或指定。 \n第十四条   建立考勤员任职资格审查制度 \n（一） 考勤员必须经过单位考察、试用、登记、并报业务主管部门审定备\n案。 \n（二） 对未经资格审定或审定不合格的，不能担任考勤工作。",
+          "hasText": true
+        },
+        {
+          "pageNumber": 4,
+          "text": "4 / 21 \n（三） 考勤员因故不能继续从事考勤工作，单位应及时更换，并报业务主\n管部门审定备案。 \n第四章 请  假 \n    第十五条  职工休假须办理请假手续。在工作时间内职工不能正常出勤时，\n均须按本制度规定的程序办理请假手序。职工请假须经申请、审批、登记、销假\n四个程序。 \n    第十六条  假类申请。职工休假应由本人事先提出书面申请。 \n（一） 职工请事假、婚丧假、探亲假、季度假均须填写《职工请假条》以\n示申请。 \n（二） 职工休病假（疾病医疗期）、产假、计育假、工伤假（工伤医疗期）\n直接出示医院休假证明申请。 \n（三） 职工借调（内借、外借）、女工休长假须出示有关合同或申请。 \n（四） 公司内部调整住房，女工哺乳，职工直系亲属远道来厂探望接送等\n请假，均须出示有关证明申请。 \n    第十七条  请假的审批。请假的审批应按管理权限和请假种类及本制度规定\n程序审批。 \n（一） 公司高管人员请假。董事长请假经董事会批准。总经理、监事会主\n席、董事会秘书请假由董事长批准。副董事长、三总师、董事、监事、副总经理\n请假，分别由董事长、总经理、监事会主席按管理职权和管理分工批准。 \n（二） 中层管理人员请假。中层管理人员正职请假，须经总经理批准。中\n层管理人员副职，休假在三天以内的由主管副总经理批准；超过三天的还须经总\n经理批准。 \n（三） 一般职工请假应经班组、车间（部、室）行政主管领导批准。 \n（四） 上述各类人员除按以上程序审批外，对请婚假、丧假、探亲假、长\n假、超过三天以上的事假的还须经人力资源管理部门审批备案。 \n    第十八条  休假登记。职工休假前，应将审批后的请假手续交单位办事员记\n入职工休假台帐后交考勤员考勤。 \n    第十九条  假后销假。职工休假完毕上班后，应在半天内向考勤员和单位领\n导销假，销假中要对职工假期使用情况进行结算。除年休假外，其余各类假计算",
+          "hasText": true
+        },
+        {
+          "pageNumber": 5,
+          "text": "5 / 21 \n均含双休日，法定节日在内，不得超假。职工若因特殊情况不能按时上班，要提\n前续办请假手续，且经批准，才能继续休假，否则，按旷工处理。 \n第二十条  几类人员的请假处理 \n（一） 试用期内人员，一般不得请事假。不能享受婚假、产假、年休假、\n探亲假待遇。试用期满考核合格后方可按有关假期规定享受假期待遇。上半年试\n用期满并考核合格的下半年享受，下半年的下年度享受。 \n（二） 调入职工（含招聘，下同）及新安置的复转军人，如果符合年休假、\n探亲假条件但处于考核期的，当年不得休年休假、探亲假。在调入的下一年度方\n可按有关规定享受该项待遇。 \n（三） 凡休长假、医疗期、协议或自动离岗及解除劳教人员，在恢复工作\n的当年不享受公假待遇，从下一年度起，享受公假待遇。 \n第五章 工作时间、工作班和休息 \n    第二十一条  本公司实行两种工时制度。根据《国务院关于职工工作时间的\n规定》及陕西省政府制定的实施办法，结合我公司实际，主要实行标准工时制和\n综合计算工时制，并据此安排工作班。 \n第二十二条  标准工时制度和常日班 \n（一） 标准工时制度，是每天工作 8小时，每周工作 40 小时，星期六、星\n期日为休息日，即“双休日”。常日班又称白班，是员工只担任白班工作，而不\n进行工作班次轮换的劳动组织形式。常日班执行标准工时制度。 \n（二） 适用范围。凡从事管理、工程技术、科研、机关部、室和生产维修\n保全工作以及不需从事夜间工作的人员均按常日班运行。 \n第二十三条  综合计算工时工作制和轮班制 \n（一） 综合计算工时工作制是针对工作性质特殊、需连续作业或受季节及\n自然条件限制的部分职工，所采用的以周、月、季、年等为周期综合计算工作时\n间的一种工时制度。轮班是为保证生产和工作连续进行的劳动组织形式，各班职\n工按照一定时间间隔和顺序，进行工作班次的反复轮换运转。轮班执行综合计算\n工时工作制。 \n（二） 适用范围 \n四班三运转制。公司所属的化工以及为化工生产服务的运行班组,还有随化",
+          "hasText": true
+        },
+        {
+          "pageNumber": 6,
+          "text": "6 / 21 \n工班组运转的值班性岗位；铁路专线、产品保管员、服务性倒班的岗位均实行四\n班三运转。目前，这种倒班运转形式是我公司所有倒班形式的主体。 \n第二十四条  不得擅自延长或缩短职工的工作时间。 \n（一） 轮班作业的职工，必须提前 15 分钟到达工作岗位交接班。如果接班\n职工不能按时到达工作岗位接班时，在岗职工应将此情况向本单位领导或调度报\n告，同时必须坚守岗位保证生产和工作正常运行，不允许私自停车或擅离职守。 \n（二） 统一上下班时间。各单位对常日班和轮班，不得自行改变上下班时\n间，更不得随意延长或缩短工作时间。如有特殊情况必须改变上下班时间的，应\n报公司人力资源管理部门或总经理批准。 \n（三） 出现特殊和紧急情况，需要延长职工工作时间的，须按《中华人民\n共和国劳动法》第四十二条、公司《集体合同》中有关规定执行。 \n第二十五条  法定节日 \n（一）法定节日是指《中华人民共和国劳动法》规定的依法安排劳动者应\n当休息的节日。具体时间为： \n1. 元旦（1月 1日） \n2. 春节（农历除夕、正月初一、初二） \n3. 清明节（农历清明当日） \n4. 国际劳动节（5月 1 日） \n5. 端午节（农历端午当日） \n6. 中秋节（农历中秋当日） \n7. 国庆节（10 月 1 日、2日、3 日） \n8. 法律、法规规定的其他休假节日，如：“三八”妇女节、开斋节等少数\n民族节日。 \n（二）公司应依法安排职工在法定节日休息。 \n（三）轮班制职工在法定节日轮班出勤，视为正常当班，但按节日加班对\n待。 \n第六章 罚  则 \n    第二十六条  对职工违规的处理。职工采取欺骗手段，违反规定，在考勤凭\n证上弄虚作假，私自更改考勤表，造成考勤虚假的，除按有关规定纠正考勤外，",
+          "hasText": true
+        },
+        {
+          "pageNumber": 7,
+          "text": "7 / 21 \n发现一次，扣发一个月岗位工资；职工对考勤有意见，应逐级反映，无理取闹，\n或毁坏考勤记录、谩骂、侮辱、甚至以暴力威胁领导或考勤员者，视情节扣发三\n至六个月的岗位工资。 \n    第二十七条  对考勤员违规的处理。考勤员违反本规定在考勤中丧失原则、\n滥用职权、徇私舞弊、造成考勤虚假的，除按有关规定纠正外，发现一次，扣发\n一个月岗位工资。 \n    第二十八条  对单位行政主管人员违规的处理。单位行政主管违反规定，在\n审核考勤中玩忽职守，不负责任，造成考勤虚假者，扣发其一个月岗位工资；滥\n用职权、徇私舞弊，在考勤上弄虚作假或打击报复举报人者；对严重违纪职工需\n解除劳动合同，但单位主管人员拖延不报或有意包庇者，视情节扣发其三至六个\n月岗位工资。 \n第七章 夜班 加班 换休 \n    第二十九条  夜班。凡在 20:00——8:00 期间从事工作和生产的职工,在考\n勤的同时,可考记夜班。 \n（一） 实行轮班制的四班三运转中的一班和三班职工在当班考勤时，可考\n记一个夜班。 \n（二） 除上述人员以外的人员，不论是上夜班还是值夜班（12 小时），在考\n勤的同时，只考记一个夜班。 \n（三） 晚上加班的职工，加班时间超过零点，可考记一个夜班；加班时间\n为 20:00——8:00 者，可考记两个夜班。 \n（四） 职工夜间（含休息日、法定节日夜间）加班后，其夜班津贴不计加\n班倍数。 \n（五） 不论何种原因，非化工职工月考记夜班的数额不得超过轮班化工，\n即每月最多不得超过 15 个夜班。 \n第三十条  加班（加点）和加班的基本原则。 \n（一） 加班（加点）是指职工在国家法定工作时间（即每日工作时间不超\n过 8 小时，平均每周工作时间不超过 40 小时的工作制度）外仍需从事工作的时\n间。超过法定工作时间不满 8 小时，称为加点，超过法定工作时间满 8 小时者，\n称加班。",
+          "hasText": true
+        },
+        {
+          "pageNumber": 8,
+          "text": "8 / 21 \n（二） 加班的基本原则。为了贯彻《劳动法》，兼顾职工的工作时间和休息\n时间，使职工的身心健康得到保障，公司加班基本原则是： \n1． 非工作急需，一般不安排职工加班。 \n2． 因工作急需而安排职工加班，一般不支付加班工资，而是给职工安排\n相应时间的换休（补休）。 \n3． 因工作急需而加班，月内又无法安排职工换休（补休）的，均依法支\n付加班加点工资。 \n第三十一条  加班的考记 \n（一） 职工加班不满 8 小时，考勤按加点考记；职工加班满 8 小时，考勤\n可考记一个加班。 \n（二）从事机关和非生产性岗位的职工，平时加班加点，一般不考记加班，\n每季度享受 2天季度假。季度假过年度作废。 \n（三） 实行季度假的职工，不论在休息时间、休息日（双休日）还是法定\n节日，因工作急需必须加班加点的，都须经主管该单位的公司高管人员签字同意，\n报公司人力资源管理部门审批，批准后方可按加班考记。 \n（四） 法定节日，除轮班制当班人员外，其它人员需加班的或临时值班，\n均要经主管单位的公司领导签字同意，报人力资源管理部门审批，批准后方可按\n节日加班考记。 \n（五） 凡在法定节日昼夜 24 小时内，当班或经批准加班值班的职工，均可\n考记一个节日加班；轮班制职工在法定节日昼夜 24 小时内轮不上当班者，可按\n0.5 个节日加班考记。 \n（六） 部分人员的法定节日，如“三八妇女节”以及少数民族节等，应享\n受该节日休假的职工因工作需要未能享受该节日休假的，其工作时间按正常出勤\n对待，不作加班和节日（加班）考记，但可作为换（补）休使用。 \n（七） 职工因公出差期间，遇有休息日或法定节日，不以加班或节日加班\n考记。 \n第三十二条 换休（补休） \n（一） 休息日（双休日）安排职工加班加点的，累计加班加点满 8 小时可\n安排职工换休（补休）二天。",
+          "hasText": true
+        },
+        {
+          "pageNumber": 9,
+          "text": "9 / 21 \n（二） 公司值班巡岗的人员的换休（补休） \n1. 休息时间夜间值班的职工，第二天换休（补休）半天。 \n2. 休息日（双休日）白天值班的换休（补休）一天；夜间值班的换休半天。 \n（三） 换休的管理 \n1. 单位将职工当月的换休（补休）时间争取在当月内安排补休完，一般情\n况下换休不得跨年度使用。 \n2. 单位过去流行的“待休票”沉积几年使用的作法一律作废。 \n第八章 迟到 早退 中缺 旷工 \n第三十三条 迟到。职工在规定的上班时间之后才到达岗位的为迟到。迟\n到属一种违纪行为，迟到的量化单位为分钟。 \n（一） 迟到的认定。职工事前未向单位领导请假，如发生下列行为视为迟\n到： \n1. 职工未按时上班，在上班后一小时内到达工作（生产）地点或岗位，\n才从事工作或生产。 \n2. 职工在规定的时间内应该接班而未接班，随后又接班的。 \n3. 职工在班前值勤人员点名、考勤时不在现场，后又出现在现场。 \n（二） 职工因公或确因其他突发的，不可抗拒的情况，事前来不及请假迟\n到的，事后说明原由后仍视为迟到但不作违纪处理。 \n第三十四条  早退。职工未到达下班时间自行停止工作，擅自离开工作岗\n位下班的为早退。早退属一种违纪行为，早退记录量化单位为分钟。 \n（一） 早退的认定。职工未经管理人员同意，或未办理任何手续，发生下\n列行为的视为早退： \n1. 职工在规定工作时间内，在下班前一小时内，提前擅自停止工作，离开\n岗位的。 \n2. 职工在未到下班时间，脱岗等待下班或收拾自行车等提前做下班准备\n的。 \n3. 职工在班后值勤人员点名，考勤时不在现场的。 \n4. 未办理任何手续提前出公司大门的。 \n（二） 职工在上班期间出公司大门，因私事未持出门凭证而被值勤人员挡",
+          "hasText": true
+        },
+        {
+          "pageNumber": 10,
+          "text": "10 / 21 \n回；或口头阐明“因公”出门，而未持出门凭证强行出门的，均按早退处理。 \n第三十五条  中缺，即工作中间缺勤。职工在规定的工作时间内未办理请\n假手续而停止工作，擅自离开工作岗位后又回到工作岗位继续工作的为中缺。中\n缺属一种违纪行为，中缺记录量化为分钟。 \n（一） 中缺的认定，职工未经管理人员同意，未办理任何手续，发生下列行\n为且行为时间在一小时以内的，视为中缺： \n1. 职工在工作时间内，私自停止正在继续的工作，或离开工作地点，或离\n开岗位去向不明，后又返回继续工作的。 \n2. 职工在工作时间内干私活,或从事与本质工作内容无关的其他事情,或\n看非业务书刊杂志的。 \n3. 职工在上班期间，擅自脱岗去吃饭、串岗、聚岗、扎堆、闲聊的。 \n（二） 非化工工种的职工在上班时间，因抢险救急擅自离开岗位或从事管理\n分配的其他事情的，不属中缺。 \n第三十六条 旷工。职工在应该当班的工作日内，未办理任何请假手续，\n或请假未被批准而缺勤的为旷工。旷工属于一种严重违纪行为。旷工记录量化单\n位为：工时（60 分钟）、工日（8 小时）。 \n（一） 旷工的认定 \n1. 违反本制度第四章有关规定而缺勤的。 \n2. 职工休假（含休医疗期）超过规定假期，又未办理续假手续而继续缺勤\n的。 \n3. 职工迟到、早退、中缺分别在一小时及其以上的。 \n4. 工作时间内，因私人纠纷占用工作时间的。 \n5. 被查证确属伪造、涂改休假证明而休息未出勤的。 \n（二） 职工连续旷工时间超过15天，或者一年内累计旷工时间超过30天的，\n应由单位书面报告公司人力资源管理部门，解除劳动合同。 \n第九章  事假  息工  离岗 \n第三十七条 事假。职工因个人私事，在工作时间内需请假不能出勤的，\n经批准休假的称为事假。 \n（一） 休事假的注意事项：",
+          "hasText": true
+        },
+        {
+          "pageNumber": 11,
+          "text": "11 / 21 \n1. 职工休事假，需本人亲自办理。其他职工和亲属不得代理请假手续。 \n2. 职工休事假，须有正当理由。职工经商、上学、从业其他单位、或戒毒、\n拘审、判刑等，均不得以休事假名目请假且考勤。 \n3. 一般职工请假，假期未超过三天的，由单位行政主管领导批准；超过三\n天的，经公司人力资源管理部门批准。公司中层以上管理人员请事假按本制度第\n十七条第（一）、（二）、（四）款办理。 \n（二） 下列情况按事假考勤，比照公假处理： \n1. 职工在公司内部调整（装修、搬迁）住房，持住房证可给搬家假 3天。 \n2. 职工配偶、父母来公司探视，经单位领导批准，允许职工一年一次车（机）\n站接送。接送各给假半天。 \n3. 职工因各类案件依法出厅作证等，凭公、检、法部门证明等函件办理事\n假手续。 \n第三十八条 息工。企业因故停产、限产（减负荷单套运行）、间歇性生\n产，造成部分职工在岗待命时间，称息工。息工期间可集训，可轮休。 \n（一） 息工集训。职工息工集中进行政治、业务、技术等内容的培训和学\n习。息工集训期间，出勤管理按“学习”名目考勤。 \n（二） 息工轮休。职工息工后可轮流休息。 \n1. 职工息工轮休，按“息工”名目考勤。 \n2. 职工息工轮休，当年不再享受公休假待遇。当年应享受探亲假的，可\n按规定报销一次往返路费。 \n3. 息工轮休人员必须随时接受单位领导的指令管理。做到“召之即来，\n随叫随到，令行禁止”。凡假满后不按时回公司的，或接到返回指令迟迟不归者，\n按旷工论处。 \n4. 各单位息工轮休人员名单，必须月初 5 日前报公司人力资源管理部门，\n以备人力资源管理部门对休假人员的审核。 \n第三十九条 离岗（待工）。凡单位经过优化组合后的富余人员，凡因技\n术业务素质、思想道德素质、身体健康素质等不适应或暂不能胜任本职工作的职\n工，可以在册离岗待工。 \n（一） 离岗待工人员在参加公司业务培训时，以本管理制度考勤。",
+          "hasText": true
+        },
+        {
+          "pageNumber": 12,
+          "text": "12 / 21 \n（二） 离岗待工人员自愿申请，自谋职业、自费深造或转业学习时，以所签\n的协议进行考勤。 \n（三） 离岗待工人员本人要求解除劳动合同的，或公司决定与其解除劳动合\n同的，可以解除劳动合同。 \n第十章  年休假  探亲假 \n第四十条 年休假的基本规定 \n（一） 享受年休假的条件。公司职工连续工作满 12 个月以上的，享受年休\n假。 \n（二） 年休假期限。职工工作满 1 年不满 10 年的，年休假 5天；已满 10 年\n不满 20 年的，年休假 10 天；已满 20 年的，年休假 15 天。国家法定休假日、休\n息日不计入年休假的假期。 \n第四十一条 休年休假应注意的几个问题 \n（一） 年休假的方式。就地休假。 \n（二） 年休假的请假手续。所有休假人员必须填写正式请假条，履行审批\n手续。一般职工须经单位主管行政领导批准。中层以上管理人员休假，按本制度\n第十七条执行。 \n（三） 年休假统筹安排。 \n1. 单位对全体职工当年年休假做出计划安排。职工个人不按单位安排的年\n休假计划时间休假，单位领导又不同意变更计划的，当年年休假作废。 \n2. 当年年休假一律不得跨年度使用。 \n3. 职工年休假，原则上当年内一次休完，确因工作需要，不能一次休完的，\n经领导批准可在当年内再补休一次，但不得超过本人应休的年休假期限。 \n（四） 职工在休年休假前，当年发生下列情况之一者，当年不得休年休假；\n职工在当年休完年休假后，发生下列情况之一者，下一年度不得休年休假： \n1. 职工因工作原因轮休的，其休假天数多于应休年休假天数的； \n2. 累计工作满 1年不满 10 年的职工，请病假累计 2 个月以上的； \n3. 累计工作满 10 年不满 20 年的职工，请病假累计 3个月以上的； \n4. 累计工作满 20 年以上的职工，请病假累计 4个月以上的。 \n第四十二条 探亲假。凡符合国发（1981）36 号《国务院关于职工探亲待",
+          "hasText": true
+        },
+        {
+          "pageNumber": 13,
+          "text": "13 / 21 \n遇的规定》、陕政发（1981）130 号《陕西省人民政府执行国务院关于职工探亲\n待遇规定的实施细则》的职工，均可享受探亲假。 \n第四十三条 已婚职工一年一次探配偶。 \n（一） 职工与配偶两地生活，又不能在公休假日团聚的，每年给予一方探\n亲假一次，假期为 30 天，另加路程假。 \n（二） 职工探望配偶，配偶若系在职职工，须出示配偶“当年没有探亲且\n不再探亲”的劳资人事部门的证明，职工方能请假探亲。 \n（三） 职工结婚后，当年不再享受探亲假，按规定在下一年度内才可享受\n一年一次探配偶假。 \n（四） 女职工到配偶工作地生育，不再享受当年的探亲假期，但可按规定\n报销一次往返路费。 \n（五） 职工因病到配偶工作地点看病，休养超过 3 个月的，不再享受当年\n探亲假，但可按规定报销一次往返路费。 \n（六） 符合探望配偶条件的职工，因工作需要当年不能探望配偶时，其不\n实行探亲制度的配偶，可以到职工工作地点探亲，职工所在单位按规定报销一次\n往返路费，职工本人当年不再享受探亲待遇。 \n（七） 职工配偶是军队干部的，其探亲待遇按劳动部《劳动部关于配偶是\n军官的工人、职员是否享受探亲假待遇问题的通知》（[64]中劳薪字第 296 号）\n规定“如果军队干部一方已经利用年休假期探亲，职工一方因有特殊情况需要到\n部队探亲时，经所在单位领导批准，可给一次探亲假，假期最多不超过 30 天。\n假期内工资照发，往返路费由职工自理。在同一年内，如果职工已经享受探亲待\n遇，而军队干部一方又利用年休假期进行探亲时，职工原报销的路费应予以退回”\n办理。 \n（八） 职工具备一年一次探配偶的条件，职工因故当年未休探望配偶假，\n当年探亲假过年度不补。 \n（九） 职工当年由于出差、学习、开会、外单位借用等原因和配偶团聚 30\n天及其以上者，不再享受当年探亲假待遇。 \n（十） 符合探配偶条件的职工，其配偶被劳改的，只要没有被剥夺公民权\n利的并取得劳改部门的同意，可准许职工去探望并享受探亲待遇。",
+          "hasText": true
+        },
+        {
+          "pageNumber": 14,
+          "text": "14 / 21 \n第四十五条 未婚职工一年一次探父母。 \n（一） 未婚职工与父亲、母亲都不在一地，又不能在公休假日团聚的，每\n年给假一次，假期为 20 天，另加路程假。 \n1. 职工因为工作需要,本单位当年不能给予假期,或者职工自愿两年探亲\n一次的,可以两年给假一次,假期为 45 天。 \n2. 职工与父亲或者母亲一方能够在公休假日团聚的，不享受探望父母假。 \n（二） 已婚职工丧偶，或离异后，符合未婚职工一年一次探父母条件的，\n当年不得享受一年一次探父母假期，待下一年度仍未再婚时方可享受一年一次探\n父母假期。办理请假手续时，须出示离婚证及父母所在地机关“其父母健在”的\n证明。 \n第四十六条  已婚职工四年一次探父母 \n（一） 已婚职工与父亲、母亲都不住在一地，又不能在公休假日团聚的，\n每四年给假一次，假期为 20 天，另加路程假。但是，职工与父亲或母亲一方能\n够在公休假日团聚的，不享受探望父母假。 \n（二） 为便于管理，已婚职工四年一次探父母假按轮管理。本公司从 1981\n年开始，每一轮为四年，凡已婚且符合探亲条件的职工，在每轮可探望父母一次。 \n1. 每轮的四年中的任何一年,经批准即可探亲。 \n2. 符合四年一次探父母的条件，当轮不探，过轮作废，不补假。 \n3. 在每一轮中，凡初婚或再婚的职工四年一次探父母假，应从下一轮开始\n执行四年一次探亲假。 \n（三） 凡申请四年一次探亲假的职工，须同时出示父母所在地机关（或工\n作单位、或居民委员会、或村民委员会）的证明，证明其父母户口就在该地，且\n健在。单位领导及人力资源管理部门见证明才能审批假条。 \n（四） 具备探望父母条件的已婚职工，职工的父亲或母亲和职工的配偶同\n居一地（指同一市、县）的，职工在探望配偶时，即可同时探望父亲或母亲，因\n此不能再享受四年一次探父母假。 \n（五） 具备探望父母条件的已婚职工，职工的父母亲和职工的配偶不在一\n地，在探望配偶时经过父母居住地的地方，或者绕道不超过 100 公里的，也可以\n在探望配偶的同时探望父母，每年给增加探亲假日 5 天，报销绕道探望父母的往",
+          "hasText": true
+        },
+        {
+          "pageNumber": 15,
+          "text": "15 / 21 \n返路费，不享受四年一次探望父母假。 \n第四十七条 探亲假中其他具体问题的解释和处理 \n（一） 本制度所称“不能在公休假日团聚”是指不能利用公休假日（即双\n休日、法定节假日）在家居住一夜和休息半个白天。 \n（二） 本制度所称“探亲地址”是指职工父母、配偶的户口所在地。 \n（三） 本制度所称探亲对象“父母”，包括自幼（16 周岁以前，下同）由于\n父母双亡或离异而抚养职工长大，现在由职工供养的亲属或抚养人。 \n1. 职工从小过继给人或被人领养抚养大,已改变了亲属关系,养父养母死\n亡后,亲生父母由职工供养的，该职工可享受探亲假。 \n2. 职工自幼由兄嫂、或姐抚养大，现在由职工供养的可享受探亲假待遇；\n现在非由职工供养的不得享受探亲假待遇。 \n3. 职工的父母和配偶均死亡，尚未再婚，如果外地留有 16 周岁以下的未\n成年子女，需要职工抚养且又不能利用公休假日团聚的，可享受 20 天的探亲假\n待遇。 \n（四） 符合探亲条件的职工，遇有婚丧等较大的事情，在当年内公司可给\n予享受探亲假的方便，也可以加给 3天之内的婚丧假；原来符合探亲条件并在父\n母去世的当年又未探亲的职工，请假去料理父母丧事时，可以按探亲待遇处理。\n不符合探亲条件或者虽符合探亲条件，但当年已享受探亲待遇的职工，请假去料\n理父母丧事的，都不能按探亲假待遇处理。 \n（五） 符合探亲条件申请去港澳探亲的职工，申请出国探亲的职工，持当\n地公安部门批准的证件申请，其探亲假期及国内路费等，均可按职工境内探亲规\n定办理。 \n（六） 职工犯了错误，受了处分，但没有解除劳动同的，仍可以享受探亲\n假待遇。 \n（七） 职工在探亲往返途中，遇到意外交通事故，例如车（机）祸、坍方、\n洪水冲毁道路等，造成交通停顿，以致职工不能按期返回工作岗位的，在持有当\n地交通部门证明，经批准，其在路途多耽误的时间可以算作探亲路程假期。 \n（八） 家住公司驻地，毗邻市、县的职工，因交通不便不能利用公休假日\n回家团聚的，可以享受探亲待遇。这些职工如因工作需要等原因，经单位领导批",
+          "hasText": true
+        },
+        {
+          "pageNumber": 16,
+          "text": "16 / 21 \n准，也可以分开使用假期，但只能报销一次往返路费。 \n 西安市东郊霸桥河东岸以东，南郊长安县管辖区域、北郊红旗机械厂以北，\n确因交通不便不能利用公休假日回家团聚的职工，可享受探亲假待遇。 \n（九） 职工通勤。凡我公司职工的父母或配偶住在咸阳、西安、武功、杨\n凌、马嵬、茂陵、店张、桑镇的，不享受探亲待遇者需利用公休假日和家属团聚，\n经基层单位主管领导批准，可实行通勤，每月给报销一次往返路费。 \n第十一章  丧假  婚假  产假 \n第四十八条  丧假 \n（一） 职工的直系亲属死亡给假 3天。 \n（二） 直系亲属指：祖父母、父母、岳父母、公公婆婆、夫妻、子女。 \n（三） 职工在外地的直系亲属死亡时需要职工本人去外地料理丧事的，根\n据路程远近，另给路程假。 \n（四） 职工请丧假，需持直系亲属死亡的有关证件（如死亡证、火化证、\n及有关单位出据的证明等）。 \n第四十九条  婚假 \n（一） 请婚假，必须出示《结婚证》。 \n（二） 婚假期限。 \n1. 职工符合法定结婚年龄（男 22 周岁、女 20 周岁）的，婚假 3天。 \n2. 职工按法定婚龄推迟 3年以上初婚的为晚婚（男 25 周岁，女 23 周岁），\n婚假 23 天。 \n3. 再婚假。男女双方均系再婚的，给婚假 3天；如果一方属再婚，另一方\n属初婚，初婚的按 1、2 项处理。 \n（三） 职工结婚，如其配偶不在本地（县、市）工作，按路程远近，可给路\n程假。 \n（四） 职工婚假应在本人登记结婚（领取结婚证）的一年内休完，过期不再\n享受。 \n第五十条 产假 \n依据国家《婚姻法》、《女职工劳动保护规定》和《陕西省人口与计划生育条\n例》精神，产假规定如下：",
+          "hasText": true
+        },
+        {
+          "pageNumber": 17,
+          "text": "17 / 21 \n（一） 符合法定婚龄和生育规定的女工，其产假（含计划内二胎）为 90 天。\n多胞胎生育者，每多生一个婴儿增加产假 15 天，对于难产的，依据医院证明，\n再增加产假 15 天。其中，在产假期间领取独生子女证的，再增加产假 30 天。 \n（二） 24 周岁以上的已婚女工生育第一胎的为晚育，晚育者除按上款规定执\n行外，再增加产假 15 天，同时给予男方护理假 10 天。 \n（三） 婚后女工怀孕流产的，根据医院证明给予产假。怀孕不满 2个月的，\n产假 15 天；怀孕 2 个月至 4 个月的，产假 30 天；怀孕 4 个月以上的，产假 42\n天。 \n（四） 符合生育规定的职工怀孕，怀孕5个月及其以上的每月一次产前检查，\n怀孕 7个月及其以上的每月两次产前检查。每次检查时间为 2小时。检查时间算\n作劳动时间。 \n第五十一条  哺乳假 \n（一） 符合生育规定的女工产假期满后上班，在每班劳动时间（8小时）给\n予其两次哺乳（含人工喂养）时间，每次 30 分钟。多胞胎生育的，每多哺乳一\n个婴儿，每次增加 30 分钟。婴儿在一公里以外的，加给路程假。哺乳时间和路\n程时间算作劳动时间。 \n（二） 哺乳假期限以婴儿一周岁为界。哺乳期满，一般不再延长哺乳期，\n如确因婴儿身体特别虚弱，有病，持定点医院证明，人力资源管理部门批准，可\n酌情延长哺乳期 1—6个月。 \n（三） 女工休哺乳假，需在公司人力资源管理部门办理《哺乳证》，女工持\n《哺乳证》出入公司大门休假。 \n第五十二条  长假 \n（一） 根据《陕西省劳动人事厅关于对女职工哺乳期放假规定的通知》（陕\n劳人险发[1983]59 号）文件精神，结合我公司实际，凡符合计划生育条例规定\n并领取了独生子女证的，公司又无哺乳设施的女职工，在其工作又能离开，可由\n本人自愿申请，单位领导同意，公司女工委员会审核，公司人力资源管理部门批\n准，在其产假满后给予一年的哺婴长假。 \n（二） 长假期间，发给本人基本工资（基础工资、技能工资、年功津贴）的\n60%，其他工资及津补贴停发。",
+          "hasText": true
+        },
+        {
+          "pageNumber": 18,
+          "text": "18 / 21 \n（三） 长假期间，不享受其它公假。夫妻分居两地，当年又未享受探亲假者，\n可以报销一次往返路费。 \n第五十三条  计育假 \n（一） 根据卫生部、国家计生委关于《节育手术常规》（[84]卫妇字第 1 号）\n和我公司有关计划生育管理的规定休计育假。申请休计育假时，必须出示医院证\n明，并经计划生育部门审核。 \n1. 放置宫内节育器，给假 3 天； \n2. 符合计育规定取宫内节育器，给假 1天； \n3. 女方做绝育手术系第一胎生育后绝育的给假 45 天，系第二台生育后绝\n育的给假 30 天；男方做绝育手术的给假 15 天。 \n4. 夫妻一方接受绝育手术，以手术实施单位证明，确需护理的，给另一方\n护理假 2—10 天。 \n（二） 人流假。对无生育指标或避孕失败而怀孕的女工，为达到计划生育目\n的采取人工流产措施的，应参照本制度第五十条第（四）款给予计育假。 \n第十二章  医疗期 \n第五十四条  公司实行医疗期制度。医疗期制度是指职工患病或非因工负\n伤医疗期（以下简称疾病医疗期）和职工因工负伤或患职业病医疗期（以下简称\n工伤医疗期）。 \n第五十五条  疾病医疗期。疾病医疗期是指公司职工因患病或非因工负伤\n停止工作治病不得解除劳动合同的时限。 \n第五十六条  疾病医疗期时限。公司职工因患病或非因工负伤，需要停止\n工作医疗时，根据本人实际参加工作年限和本人在本公司工作年限，给予三个月\n到二十四个月的医疗期： \n（一） 实际工作年限十年以下的，在本单位工作年限五年以下的为三个月；\n五年以上的为六个月。 \n（二） 实际工作年限十年以上的，在本单位工作年限五年以下的为六个月；\n五年以上十年以下的为九个月；十年以上十五年以下的为十二月；十五年以上二\n十年以下的为十八个月；二十年以上的为二十四个月。 \n第五十七条 特殊疾病的医疗期时限",
+          "hasText": true
+        },
+        {
+          "pageNumber": 19,
+          "text": "19 / 21 \n（一）职工非因工致残和经指定的医疗机构认定患有难以治疗的疾病，医疗\n期满，不能从事工作的，由劳动鉴定委员会鉴定为一至四级的，应当退出劳动岗\n位，终止劳动关系，办理退休、退职手续，享受退休、退职待遇；被鉴定为五至\n十级的，医疗期内不得解除劳动合同。 \n（二）对某些患特殊疾病（如癌症、精神病、瘫痪）的职工，在 24 个月内\n尚不能痊愈的，经公司和劳动主管部门批准，可以适当延长医疗期。 \n第五十八条  疾病医疗期时限的计算 \n（一） 医疗期三个月的按六个月内累计病休时间计算；六个月的按十二个\n月累计病休时间计算；九个月的按十五个月内累计病休时间计算；十二个月的按\n十八个月内累计病休时间计算；十八个月的按二十四个月内累计病休时间计算；\n二十四个月的按三十个月内累计病休时间计算。 \n（二） 医疗期计算应从病休第一天开始累计计算。如：应享受三个月医疗\n期的职工，如果从 2008 年 3 月 5 日起第一次病休，那么该职工的医疗期应在 3\n月 5 日至 9月 5日之间确定，在此期间累计病休三个月即视为医疗期满。其他依\n次类推。 \n（三） 医疗期计算中，病休整月的，按日历月数计算。间断病休的，累计\n30 天的为一个整月。 \n第五十九条  职工在疾病医疗期中的工资福利待遇 \n特殊疾病医疗期中的工资待遇按本制度第五十七条执行外，其他疾病医疗\n期中的工资福利待遇，均按本公司《工资管理制度》有关条款执行。 \n第六十条 职工疾病医疗期的管理 \n（一） 职工集中休疾病医疗期，医疗期将满、或已满、或已超期，均由单\n位报人力资源管理部门并提出相应处理意见。 \n（二） 职工集中休疾病医疗期，超期且未办理其它请假手续者；或期满回\n公司后不服从分配者，缺勤按旷工论处。 \n第六十一条  职工休疾病医疗期应注意的问题 \n（一） 职工休疾病医疗期（请病假），需持兴平市医疗保险定点医院出具的\n病假条方可休假。 \n（二） 职工在工作时间内有病去医院门诊，按零星病假对待。在兴平市内",
+          "hasText": true
+        },
+        {
+          "pageNumber": 20,
+          "text": "20 / 21 \n的定点医疗机构诊治的，给假 2小时。去咸阳西安门诊的凭定点医疗机构转院证\n明给假一天。 \n（三） 职工疾病医疗期内，不得从事有收入的第二职业。发现在医疗期内\n从事有收入活动的，应停止医疗期，扣回医疗期已支付的工资福利。经批评教育\n不改的，按公司合同有关规定解除劳动合同。 \n第六十二条  工伤（职业病）医疗期 \n依据国家《工伤保险条例》和《陕西省实施<工伤保险条例>办法》（陕西\n省人民政府令第 97 号）职工负伤或者患职业病需要停止工作接受治疗的，实行\n工伤医疗期。工伤医疗期是指职工因工负伤或者患职业病停止工作接受治疗和领\n取工伤津贴的期限。 \n第六十三条  工伤医疗期限 \n（一） 工伤医疗期应当按照轻伤和重伤的不同情况确定为一个月至二十四\n个月，严重工伤或者职业病需要延长医疗期的，最长不超过三十六个月。 \n（二） 工伤医疗期满仍需治疗的，继续享受工伤待遇。 \n（三） 工伤医疗期的时间由指定治疗工伤的医疗机构提出意见，经劳动鉴\n定委员会确认并通知公司和工伤职工。 \n第六十四条  休工伤医疗期的证明 \n（一） 因工负伤职工休工伤医疗期，在办理休假手续时，必须出示《陕西\n省企业职工工伤确认表》等凭证的复印件。 \n（二） 患职业病职工休工伤医疗期，必须符合卫生部、劳动人事部、财政\n部、全国总工会修订颁发的《职业病范围和职业病患者处理办法的规定》（[1987]\n卫防字第 60 号）所列《职业病名单》范围，职工在办理休假手续时，必须出示\n职业病诊断机构发给的《职业病诊断证明书》复印件。 \n第六十五条 工伤医疗期的其它规定 \n工伤医疗期的其它规定，如：工伤医疗期的标准和计算、工伤范围、劳动\n能力鉴定、工伤保险待遇、工伤医疗期的管理等等，均依据《陕西兴化化学股份\n有限公司职工工伤保险管理制度》执行。 \n第十三章  附  则 \n第六十六条  关于职工因公内借、因公外借、因私内借的考勤管理，比照",
+          "hasText": true
+        },
+        {
+          "pageNumber": 21,
+          "text": "21 / 21 \n本公司《工资管理制度》的有关规定执行。 \n第六十七条  本制度与国家及省政府颁布的有关法规精神相悖时，按国家\n和省政府发布的有关法规执行。 \n第六十八条  本制度由公司人力资源管理部门负责解释，未尽事宜，适时\n研究处理。 \n第六十九条  本制度自发布之日起施行，原《考勤管理制度》同时作废。 \n \n \n \n陕西兴化化学股份有限公司董事会 \n                                       2021 年 3 月",
+          "hasText": true
+        }
+      ],
+      "indexStartPage": 2,
+      "indexEndPage": 21,
+      "indexStatus": "INDEXED",
+      "indexMessage": "向量入库完成，共 39 个分块",
+      "indexVersionKey": "86e4d8ade04100a25c2533a5eb992abb26f2bf72fb2f64aa9784f3b3408186be",
+      "chunkCount": 39,
+      "embeddingModel": "qwen3-embedding:0.6b",
+      "embeddingDimensions": 1024,
+      "indexedAt": "2026-10-09T19:53:02.294278Z",
+      "publishStatus": "PUBLISHED",
+      "publishedAt": "2026-10-09T17:51:15.231939Z",
+      "unpublishedAt": null,
+      "uploadedAt": "2026-10-09T17:51:08.111589Z",
+      "parsedAt": "2026-10-09T17:51:08.111589Z",
+      "chunkingMode": "fixed"
+    }
+  ],
+  "top_k": 5,
+  "repeats": 2,
+  "review_status": "pending_manual_scoring",
+  "index_consistency": "verified",
+  "completed_at": "2026-10-10T04:18:13.655819+00:00",
+  "error_count": 0,
+  "trace_validation": {
+    "schema_version": 2,
+    "records": 4,
+    "requests": 4,
+    "linked_children": 0,
+    "model_calls": 4,
+    "meaning": "Record consistency only; not answer correctness or formal accuracy"
+  }
+}

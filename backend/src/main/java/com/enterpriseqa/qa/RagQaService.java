@@ -216,7 +216,8 @@ public class RagQaService {
         }
 
         long generationStart = System.currentTimeMillis();
-        String answer = generateAnswer(question, context, candidates, onDelta);
+        var trace = TraceContext.root();
+        String answer = generateAnswer(question, context, candidates, onDelta, trace);
         long generationMs = System.currentTimeMillis() - generationStart;
 
         boolean refusal = looksLikeRefusal(answer);
@@ -244,7 +245,7 @@ public class RagQaService {
                 contextTurnCount,
                 null,
                 null
-        );
+        ).withGenerationTraceId(diagnosticTraceId(trace));
     }
 
     private AskResponse generate(
@@ -308,7 +309,8 @@ public class RagQaService {
         }
 
         long generationStart = System.currentTimeMillis();
-        String answer = generateAnswer(question, context, candidates, onDelta);
+        var trace = TraceContext.root();
+        String answer = generateAnswer(question, context, candidates, onDelta, trace);
         long generationMs = System.currentTimeMillis() - generationStart;
 
         boolean refusal = looksLikeRefusal(answer);
@@ -336,7 +338,7 @@ public class RagQaService {
                 contextTurnCount,
                 null,
                 null
-        );
+        ).withGenerationTraceId(diagnosticTraceId(trace));
     }
 
     private String buildAnswerUserPrompt(
@@ -486,25 +488,28 @@ public class RagQaService {
             String question,
             List<ConversationTurn> context,
             List<AskResponse.Evidence> candidates,
-            Consumer<String> onDelta
+            Consumer<String> onDelta,
+            TraceContext trace
     ) {
         var cases = ragProperties.isApprovalCaseDecompositionEnabled()
                 && ApprovalAnswerFocus.applies(question, candidates.stream().map(AskResponse.Evidence::text).toList())
                 ? ApprovalCaseDecomposition.split(question) : List.<ApprovalCaseDecomposition.Case>of();
-        if (cases.isEmpty()) return generateSingleAnswer(question, context, candidates, onDelta);
+        if (cases.isEmpty()) return generateSingleAnswer(question, context, candidates, onDelta, trace);
         List<java.util.Map<String, Object>> caseResults = new ArrayList<>();
         List<String> answers = new ArrayList<>();
         boolean refused = false;
         for (var item : cases) {
+            var childTrace = trace.child(caseResults.size() + 1);
             // Same authorized candidates and citation numbers; no second retrieval or model synthesis.
-            String answer = generateSingleAnswer(item.question(), context, candidates, delta -> {});
-            caseResults.add(java.util.Map.of("duration", item.duration(), "subquestion", item.question(), "answer", answer));
+            String answer = generateSingleAnswer(item.question(), context, candidates, delta -> {}, childTrace);
+            caseResults.add(java.util.Map.of("duration", item.duration(), "subquestion", item.question(),
+                    "answer", answer, "child_trace_id", childTrace.id(), "case_index", childTrace.caseIndex()));
             refused |= looksLikeRefusal(answer);
             answers.add(item.duration() + "：" + answer);
         }
         String combined = refused ? (caseResults.stream().anyMatch(r -> VALIDATION_FAILURE.equals(r.get("answer")))
                 ? VALIDATION_FAILURE : REFUSAL_PHRASE) : String.join("\n", answers);
-        saveGenerationTrace(question, candidates, caseResults, combined);
+        saveGenerationTrace(question, candidates, caseResults, combined, trace, "comparison");
         onDelta.accept(combined);
         return combined;
     }
@@ -513,7 +518,8 @@ public class RagQaService {
             String question,
             List<ConversationTurn> context,
             List<AskResponse.Evidence> candidates,
-            Consumer<String> onDelta
+            Consumer<String> onDelta,
+            TraceContext trace
     ) {
         String userPrompt = buildAnswerUserPrompt(question, context, candidates);
         int evidenceCount = candidates.size();
@@ -539,7 +545,8 @@ public class RagQaService {
         if (answer.isBlank()) {
             throw new ApiException(HttpStatus.BAD_GATEWAY, "Ollama 生成接口返回空结果");
         }
-        saveGenerationTrace(question, candidates, attempts, answer);
+        for (int i = 0; i < attempts.size(); i++) attempts.get(i).put("attempt_index", i + 1);
+        saveGenerationTrace(question, candidates, attempts, answer, trace, "generation");
         onDelta.accept(answer);
         return answer;
     }
@@ -579,18 +586,55 @@ public class RagQaService {
                 "assessment", reason, "retry_needed", needsAnotherAnswerAttempt(normalized));
     }
 
+    private record TraceContext(String id, String rootId, String parentId, int caseIndex) {
+        static TraceContext root() {
+            String id = java.util.UUID.randomUUID().toString();
+            return new TraceContext(id, id, null, 0);
+        }
+        TraceContext child(int index) {
+            return new TraceContext(java.util.UUID.randomUUID().toString(), rootId, id, index);
+        }
+    }
+
+    private String diagnosticTraceId(TraceContext trace) {
+        String directory = ragProperties.getGenerationTraceDirectory();
+        return directory == null || directory.isBlank() ? null : trace.id();
+    }
+
     private void saveGenerationTrace(String question, List<AskResponse.Evidence> candidates,
-                                     List<java.util.Map<String, Object>> attempts, String answer) {
+                                     List<java.util.Map<String, Object>> attempts, String answer,
+                                     TraceContext context, String recordType) {
         String directory = ragProperties.getGenerationTraceDirectory();
         if (directory == null || directory.isBlank()) return;
         try {
             var path = java.nio.file.Path.of(directory);
             java.nio.file.Files.createDirectories(path);
-            var trace = java.util.Map.of("recorded_at", java.time.Instant.now().toString(),
+            var trace = new java.util.LinkedHashMap<String, Object>(java.util.Map.of("recorded_at", java.time.Instant.now().toString(),
                     "question", question, "chat_model", chatService.chatModel(),
                     "candidates", candidates, "attempts", attempts, "final_answer", answer,
-                    "table_diversity_enabled", ragProperties.isTableDiversityEnabled());
-            String filename = java.util.UUID.randomUUID() + ".json";
+                    "table_diversity_enabled", ragProperties.isTableDiversityEnabled()));
+            trace.put("schema_version", 2);
+            trace.put("trace_id", context.id());
+            trace.put("root_trace_id", context.rootId());
+            trace.put("parent_trace_id", context.parentId());
+            trace.put("case_index", context.caseIndex());
+            trace.put("record_type", recordType);
+            trace.put("json_generation_settings", chatService.jsonGenerationSettings());
+            trace.put("configured_retrieval", java.util.Map.of(
+                    "mode", ragProperties.getRetrievalMode().name(), "default_top_k", ragProperties.getTopK(),
+                    "max_distance", ragProperties.getMaxDistance(), "rrf_k", ragProperties.getRrfK(),
+                    "candidate_multiplier", ragProperties.getCandidateMultiplier()));
+            trace.put("research_flags", java.util.Map.ofEntries(
+                    java.util.Map.entry("table_diversity", ragProperties.isTableDiversityEnabled()),
+                    java.util.Map.entry("condition_query_expansion", ragProperties.isConditionQueryExpansionEnabled()),
+                    java.util.Map.entry("condition_evidence_anchor", ragProperties.isConditionEvidenceAnchorEnabled()),
+                    java.util.Map.entry("condition_answer_focus", ragProperties.isConditionAnswerFocusEnabled()),
+                    java.util.Map.entry("document_intent_scope", ragProperties.isDocumentIntentScopeEnabled()),
+                    java.util.Map.entry("approval_answer_focus", ragProperties.isApprovalAnswerFocusEnabled()),
+                    java.util.Map.entry("approval_threshold_check", ragProperties.isApprovalThresholdCheckEnabled()),
+                    java.util.Map.entry("approval_case_decomposition", ragProperties.isApprovalCaseDecompositionEnabled()),
+                    java.util.Map.entry("approval_condition_check", ragProperties.isApprovalConditionCheckEnabled())));
+            String filename = context.id() + ".json";
             java.nio.file.Files.writeString(path.resolve(filename), JSON.writerWithDefaultPrettyPrinter().writeValueAsString(trace),
                     java.nio.file.StandardOpenOption.CREATE_NEW);
         } catch (java.io.IOException ex) {

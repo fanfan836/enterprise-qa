@@ -89,6 +89,13 @@ public class OllamaChatService {
         return ollamaProperties.isChatThinkEnabled();
     }
 
+    public Map<String, Object> jsonGenerationSettings() {
+        return Map.of("num_predict", ollamaProperties.getChatJsonNumPredict(),
+                "temperature", ollamaProperties.getChatTemperature(),
+                "think_option", ollamaProperties.isChatThinkEnabled() ? "model_default" : false,
+                "seed", "not_set");
+    }
+
     private void streamRaw(String systemPrompt, String userPrompt, Consumer<String> onDelta) {
         try {
             String body = objectMapper.writeValueAsString(chatPayload(true, systemPrompt, userPrompt, false));

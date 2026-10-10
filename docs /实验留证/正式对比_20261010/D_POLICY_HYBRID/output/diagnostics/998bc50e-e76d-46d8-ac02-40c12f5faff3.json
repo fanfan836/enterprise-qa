@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:14:01.180619Z",
+  "question" : "仅依据所选公开制度：单位已统一购买交通意外保险，个人还能重复购买报销吗？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "a7a7de173337b880e9942da340ac2b97",
+    "chunkIndex" : 14,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十一条 · 第3页",
+    "text" : "【第十一条】\n【原PDF第3页】\n第十一条乘坐飞机、火车、轮船等交通工具的，每人次可以购买交通意外保\n险一份，所在单位统一购买交通意外保险的，不再重复购买。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 2,
+    "chunkId" : "4476d7e4abe7c784a91811f773055b09",
+    "chunkIndex" : 12,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第九条 · 第3页",
+    "text" : "【第九条】\n【原PDF第3页】\n第九条 出差人员应当按规定标准乘坐交通工具，乘坐交通工具的上限标准\n详见附表1。单位领导出差，因工作需要，随行一人可乘同级交通工具。自带车\n辆不得报销交通费，超标乘坐交通工具超出部分费用自理。",
+    "distance" : 0.9696682464454977,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 3,
+    "chunkId" : "730c4798eec46927979ccfc0dd0a498e",
+    "chunkIndex" : 32,
+    "pageNumber" : 4,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二十六条 · 第4页",
+    "text" : "【第二十六条】\n【原PDF第4页】\n第二十六条 因参加国际商务活动、重大外事活动以及遇紧急情况或特殊情\n形，住宿费、交通费超出上限标准的，经单位主要领导批准后报销。",
+    "distance" : 0.9701218110779132,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 4,
+    "chunkId" : "36368b5c17b638dba547a35d26c2d960",
+    "chunkIndex" : 26,
+    "pageNumber" : 4,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二十条 · 第4页",
+    "text" : "【第二十条】\n【原PDF第4页】\n第二十条 工作人员出差参加会议或培训，举办单位统一安排食宿的，须凭\n票据和批文据实报销食宿费，按出差标准报销往返路途期间的伙食补助和市内交\n通。举办单位不统一安排食宿的，按出差标准报销住宿费和伙食补助。会议或培\n训期间不得报销市内交通费。",
+    "distance" : 0.9710362583136666,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 5,
+    "chunkId" : "9cf045d669952e8a4ed5dd3909ba5114",
+    "chunkIndex" : 22,
+    "pageNumber" : 4,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十七条 · 第4页",
+    "text" : "【第十七条】\n【原PDF第4页】\n第十七条 市内交通费是用于补助出差期间发生的市内交通费（含出发地到\n机场、高铁站时乘坐交通工具费用）。",
+    "distance" : 0.9718079673135853,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  } ],
+  "final_answer" : "单位已统一购买交通意外保险的，个人不再重复购买交通意外保险。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "单位已统一购买交通意外保险的，个人不再重复购买交通意外保险。[1]",
+    "raw_response" : "{\n  \"answer\": \"单位已统一购买交通意外保险的，个人不再重复购买交通意外保险。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "998bc50e-e76d-46d8-ac02-40c12f5faff3",
+  "root_trace_id" : "998bc50e-e76d-46d8-ac02-40c12f5faff3",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

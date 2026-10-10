@@ -59,7 +59,7 @@ class QaHistoryPermissionTest {
         return new QaHistoryRepository.QaMessageRow(id, "s", "问题", "私有回答", true, "ANSWERED", scope,
                 "m", "e", null, null, 1, 1, 1, 1, 1,
                 List.of(new AskResponse.Evidence(1, "chunk", 1, 1, "制度.pdf", "条款", "私有证据", 0.1, "a")),
-                List.of(new AskResponse.Evidence(1, "chunk", 1, 1, "制度.pdf", "条款", "私有证据", 0.1, "a")), now, sources);
+                List.of(new AskResponse.Evidence(1, "chunk", 1, 1, "制度.pdf", "条款", "私有证据", 0.1, "a")), now, sources, "private-trace-root");
     }
     private void seed(QaHistoryRepository.QaMessageRow message) {
         when(history.findMessage("s", message.id())).thenReturn(Optional.of(message));
@@ -100,6 +100,7 @@ class QaHistoryPermissionTest {
     @Test void legacySingleDocumentAllowedAndCarriesSourceToNextTurn() {
         seed(message("m", "a", null));
         assertThat(service.getMyMessage("s", "m").accessRestricted()).isFalse();
+        assertThat(service.getMyMessage("s", "m").generationTraceId()).isEqualTo("private-trace-root");
         assertThat(service.loadConversationContext("s", "__ALL__").get(0).sourceDocumentIds()).containsExactly("a");
     }
     @Test void deniedTurnsAreExcludedWhileAllowedTurnsRemain() {
@@ -123,9 +124,11 @@ class QaHistoryPermissionTest {
     @Test void persistenceAndReturnedResponseKeepContextDependencies() {
         AskResponse response = new AskResponse("__ALL__", "问题", "回答", true, "ANSWERED", "m", "e",
                 null, null, 0, 0, 0, 0, 0, List.of(), List.of(), 1, null, null)
+                .withGenerationTraceId("root-for-history")
                 .withSourceDocumentIds(List.of("a", "b"));
         AskResponse saved = service.recordExchange("__ALL__", new AskRequest("问题", 3, "s"), response);
         assertThat(saved.sourceDocumentIds()).containsExactly("a", "b");
+        assertThat(saved.generationTraceId()).isEqualTo("root-for-history");
         verify(history).insertMessage(anyString(), eq("s"), same(response));
     }
 
@@ -137,6 +140,7 @@ class QaHistoryPermissionTest {
         assertThat(service.loadConversationContext("s", "__KB__:a")).hasSize(1);
         grants.remove("a");
         assertThat(service.getMyMessage("s", "m").answer()).isEmpty();
+        assertThat(service.getMyMessage("s", "m").generationTraceId()).isNull();
         assertThat(service.loadConversationContext("s", "__KB__:a")).isEmpty();
     }
 

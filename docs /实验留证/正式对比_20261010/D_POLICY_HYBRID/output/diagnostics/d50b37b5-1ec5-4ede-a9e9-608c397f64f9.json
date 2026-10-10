@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:15:29.262772Z",
+  "question" : "仅依据所选公开制度：基础岗位工资和绩效岗位工资分别在什么时候发放？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "42ea303a9caa31b7422acf4242cd8af1",
+    "chunkIndex" : 49,
+    "pageNumber" : 7,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第三十一条 · 第7页",
+    "text" : "【第三十一条】\n【原PDF第7页】\n第三十一条 公司岗位工资分为基础岗位工资和绩效岗位工资两部分。基础岗位工资\n在工资表中单列，每月 18 日按时发放。绩效岗位工资根据上月公司生产经营完成情况上\n下浮动，每月底发放。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 2,
+    "chunkId" : "843e71cc0fd0b20957080a02e31385b8",
+    "chunkIndex" : 50,
+    "pageNumber" : 7,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第三十二条 · 第7页",
+    "text" : "【第三十二条】\n【原PDF第7页】\n第三十二条 基础岗位工资和绩效岗位工资的基数相同，新工在入职一年内，岗位工\n资基数按所在岗位下浮一档执行，且试用期享受 70%岗位工资，试用期满且考核合格者享\n受全额岗位工资。",
+    "distance" : 0.9694491219629541,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 3,
+    "chunkId" : "eaffd779cdf50935b17b6e8050af00a7",
+    "chunkIndex" : 51,
+    "pageNumber" : 7,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第三十三条 · 第7页",
+    "text" : "【第三十三条】\n【原PDF第7页】\n第三十三条 基础岗位工资按以下规定考核发放\n（一）职工旷工半个工作日的，扣发月基础岗位工资的 50%；旷工半个工作日以上的，\n扣发全月基础岗位工资。\n（二）职工休病假、事假，每休假一个工作日，扣发月基础岗位工资的 10%，月内休假\n合计十个工作日及其以上的，扣发全月基础岗位工资。\n（三）职工休年休假、探亲假、婚丧假、计育假、工伤医疗期等其他假及其他情况的，\n基础岗位工资按照第三章相关规定执行。\n（四）职工月内违纪（迟到、早退、脱岗、串岗、睡岗、打架斗殴、干与工作无关的事\n情等违规违纪行为的），每违纪一次扣发月基础岗位工资的 15%；月内违纪三次及其以上的，\n扣发全月基础岗位工资。",
+    "distance" : 0.9694638134166867,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 4,
+    "chunkId" : "75763bb4e96d7fef6a6410205c7ddc2d",
+    "chunkIndex" : 53,
+    "pageNumber" : 8,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第三十五条 · 第8页",
+    "text" : "【第三十五条】\n【原PDF第8页】\n第三十五条 几种特殊情况下岗位工资（基础岗位工资和绩效岗位工资对应的基数）\n的支付\n（一）离岗的富余人员、待岗人员、协议离岗人员、非公司委派脱产上学人员、内部\n退养等人员，按实际离岗月数停发绩效岗位工资。上述人员若复工须经 3个月试用期，试\n用期内岗位工资按新工试用期规定支付，试用期满且合格后享受全额岗位工资。\n（二）转岗培训人员培训期间岗位工资按最低档岗位工资标准支付。培训期满考核合\n格者，按新岗位标准支付；不合格者重新培训，重新培训期间无岗位工资。\n（三）职工有打架斗殴、盗窃公物、吸毒贩毒、制黄贩黄、嫖娼卖淫等违纪违法行为\n的，停发 3—6个月岗位工资。\n（四）职工被强制戒毒，或因各类问题被劳动教养、拘审、监视居住、逮捕的，按其\n离岗的月数停发岗位工资；重新上岗须经六个月的试用期，试用期内支付岗位工资的 70%，\n试用期满考核合格后方可享受全额岗位工资。\n（五）职工留用察看、停职检查、被判刑、宣告缓刑或监外执行期间，停发岗位工资，\n期满表现好的，须经六个月试用期；否则一直停发岗位工资，直到表现良好。试用期享受",
+    "distance" : 0.9709579540528825,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 5,
+    "chunkId" : "4b9a9f83590b04809f55a3e577c45da8",
+    "chunkIndex" : 6,
+    "pageNumber" : 1,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf ·  · 第1页",
+    "text" : "【原PDF第1页】\n第五章 岗位工资的支付",
+    "distance" : 0.9712108382726502,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  } ],
+  "final_answer" : "基础岗位工资每月18日发放，绩效岗位工资每月底发放。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "基础岗位工资每月18日发放，绩效岗位工资每月底发放。[1]",
+    "raw_response" : "{\n  \"answer\": \"基础岗位工资每月18日发放，绩效岗位工资每月底发放\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "d50b37b5-1ec5-4ede-a9e9-608c397f64f9",
+  "root_trace_id" : "d50b37b5-1ec5-4ede-a9e9-608c397f64f9",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

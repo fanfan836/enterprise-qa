@@ -1,0 +1,10 @@
+{
+  "kind": "development",
+  "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+  "top_k": 5,
+  "documents": [{"document_id": "57c25f3f-8e9c-4837-8276-8765aff76efc", "file_sha256": "45b49a48b5028178ca2be2ccdf10b3309420995676d32010bb77930c2054a548"}],
+  "questions": [
+    {"id": "TOOL-DEV-01", "document_id": "57c25f3f-8e9c-4837-8276-8765aff76efc", "question": "员工请假包含哪些步骤？", "reference_review_status": "development", "reference_answer": "申请、审批、登记、销假。", "pdf_pages": [4]},
+    {"id": "TOOL-DEV-02", "document_id": "57c25f3f-8e9c-4837-8276-8765aff76efc", "question": "中层副职请事假2天与4天的审批和备案有什么不同？", "reference_review_status": "development", "reference_answer": "2天主管副总经理批准，4天追加总经理；第17条事假超过三天还需人力资源审批备案。", "pdf_pages": [4]}
+  ]
+}

@@ -1,0 +1,70 @@
+server:
+  address: 127.0.0.1
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: enterprise-qa-backend
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 21MB
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://127.0.0.1:5432/enterprise_qa}
+    username: ${SPRING_DATASOURCE_USERNAME:enterprise_qa}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+
+app:
+  auth:
+    # 本地开发默认启用演示账号；生产环境须设为 false（见 application-prod.yml）
+    seed-demo-users: ${APP_AUTH_SEED_DEMO_USERS:true}
+  storage:
+    base-dir: ${APP_STORAGE_BASE_DIR:./data}
+    files-subdir: files
+    metadata-subdir: metadata
+  index:
+    chunk-size: ${APP_INDEX_CHUNK_SIZE:500}
+    chunk-overlap: ${APP_INDEX_CHUNK_OVERLAP:50}
+  ollama:
+    base-url: ${OLLAMA_BASE_URL:http://127.0.0.1:11434}
+    chat-model: ${OLLAMA_CHAT_MODEL:qwen3:4b}
+    embedding-model: ${OLLAMA_EMBEDDING_MODEL:qwen3-embedding:0.6b}
+    # 由本机 Ollama /api/embed 实测得到，勿猜测
+    embedding-dimensions: ${OLLAMA_EMBEDDING_DIMENSIONS:1024}
+    chat-num-predict: ${OLLAMA_CHAT_NUM_PREDICT:384}
+    chat-json-num-predict: ${OLLAMA_CHAT_JSON_NUM_PREDICT:192}
+    chat-think-enabled: ${OLLAMA_CHAT_THINK_ENABLED:false}
+    chat-temperature: ${OLLAMA_CHAT_TEMPERATURE:0.2}
+  rag:
+    top-k: ${APP_RAG_TOP_K:5}
+    max-distance: ${APP_RAG_MAX_DISTANCE:0.75}
+    retrieval-mode: ${APP_RAG_RETRIEVAL_MODE:hybrid}
+    rrf-k: ${APP_RAG_RRF_K:60}
+    candidate-multiplier: ${APP_RAG_CANDIDATE_MULTIPLIER:3}
+    table-diversity-enabled: ${APP_RAG_TABLE_DIVERSITY_ENABLED:false}
+    condition-query-expansion-enabled: ${APP_RAG_CONDITION_QUERY_EXPANSION_ENABLED:false}
+    condition-evidence-anchor-enabled: ${APP_RAG_CONDITION_EVIDENCE_ANCHOR_ENABLED:false}
+    condition-answer-focus-enabled: ${APP_RAG_CONDITION_ANSWER_FOCUS_ENABLED:false}
+    document-intent-scope-enabled: ${APP_RAG_DOCUMENT_INTENT_SCOPE_ENABLED:false}
+    approval-answer-focus-enabled: ${APP_RAG_APPROVAL_ANSWER_FOCUS_ENABLED:false}
+    approval-threshold-check-enabled: ${APP_RAG_APPROVAL_THRESHOLD_CHECK_ENABLED:false}
+    approval-case-decomposition-enabled: ${APP_RAG_APPROVAL_CASE_DECOMPOSITION_ENABLED:false}
+    approval-condition-check-enabled: ${APP_RAG_APPROVAL_CONDITION_CHECK_ENABLED:false}
+    generation-trace-directory: ${APP_RAG_GENERATION_TRACE_DIRECTORY:}
+    max-context-turns: ${APP_RAG_MAX_CONTEXT_TURNS:3}
+    multi-turn-enabled: ${APP_RAG_MULTI_TURN_ENABLED:true}
+
+logging:
+  level:
+    root: INFO
+    com.enterpriseqa: INFO

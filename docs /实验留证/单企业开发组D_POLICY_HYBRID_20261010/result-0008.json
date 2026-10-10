@@ -1,0 +1,146 @@
+{
+  "id": "XH-DEV-08",
+  "repeat": 1,
+  "question": "仅依据所选公开制度：应聘时需要提供哪些证件？",
+  "reference": {
+    "id": "XH-DEV-08",
+    "document_id": "3026760b-5068-4dff-a7bd-f3b46948995d",
+    "corpus_id": "XH-HR",
+    "question": "仅依据所选公开制度：应聘时需要提供哪些证件？",
+    "source_pages": [
+      2
+    ],
+    "required_facts": [
+      "第九条：身份证、毕业证、技能等级证等相关证件，不得借用或伪造证件。"
+    ],
+    "reference_review_status": "development",
+    "manual_score": null,
+    "purpose": "开发核验，非独立正式测试集"
+  },
+  "manual_score": null,
+  "response": {
+    "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d",
+    "question": "仅依据所选公开制度：应聘时需要提供哪些证件？",
+    "answer": "应聘人员应聘时需提供身份证、毕业证、技能等级证等相关证件，不能借用或伪造证件欺骗公司。[1]",
+    "grounded": true,
+    "status": "ANSWERED",
+    "chatModel": "qwen3:4b",
+    "embeddingModel": "qwen3-embedding:0.6b",
+    "indexStartPage": 2,
+    "indexEndPage": 12,
+    "candidateCount": 5,
+    "citedCount": 1,
+    "retrievalMs": 95,
+    "generationMs": 2142,
+    "totalMs": 2240,
+    "candidates": [
+      {
+        "citation": 1,
+        "chunkId": "9155fbdc03e1a516614367cf5e9cbbb5",
+        "chunkIndex": 11,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第九条 · 第2页",
+        "text": "【第九条】\n【原PDF第2页】\n第九条 应聘人员应聘时需提供身份证、毕业证、技能等级证等相关证件，\n不能借用或伪造证件欺骗公司。",
+        "distance": 0.9682539682539683,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      },
+      {
+        "citation": 2,
+        "chunkId": "040f68ec0e214a478f4a57c7e7233f0c",
+        "chunkIndex": 12,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十条 · 第2页",
+        "text": "【第十条】\n【原PDF第2页】\n第十条 在职人员应聘时，必须与其他用人单位合法解除或终止劳动关系，\n并提供相关证明。",
+        "distance": 0.96875,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      },
+      {
+        "citation": 3,
+        "chunkId": "63bb7a03968d64248537505404a33937",
+        "chunkIndex": 13,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十一条 · 第2页",
+        "text": "【第十一条】\n【原PDF第2页】\n第十一条   招聘程序一般包括：发布招聘信息、审查应聘者自荐书、学校\n推荐书、面试、签订就业协议书五个阶段。",
+        "distance": 0.9692307692307693,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      },
+      {
+        "citation": 4,
+        "chunkId": "9fbad6c17ac52ef59b87ad882c3c5968",
+        "chunkIndex": 9,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第七条 · 第2页",
+        "text": "【第七条】\n【原PDF第2页】\n第七条 公司根据工作需要制定招聘计划，通过举办招聘会、参加高校毕\n业生双选会、互联网上发布人才招聘信息等方式招用符合要求的人员。",
+        "distance": 0.9709893916432129,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      },
+      {
+        "citation": 5,
+        "chunkId": "7e61d489711b7cf627d1dcbe99492f93",
+        "chunkIndex": 19,
+        "pageNumber": 3,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十六条 · 第3页",
+        "text": "【第十六条】\n【原PDF第3页】\n第十六条  公司招用员工均实行劳动合同制度，自员工进厂之日起 30 日内\n签订书面劳动合同，劳动合同由双方各执一份。",
+        "distance": 0.9715590616566329,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      }
+    ],
+    "evidences": [
+      {
+        "citation": 1,
+        "chunkId": "9155fbdc03e1a516614367cf5e9cbbb5",
+        "chunkIndex": 11,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第九条 · 第2页",
+        "text": "【第九条】\n【原PDF第2页】\n第九条 应聘人员应聘时需提供身份证、毕业证、技能等级证等相关证件，\n不能借用或伪造证件欺骗公司。",
+        "distance": 0.9682539682539683,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      }
+    ],
+    "contextTurnCount": 0,
+    "sessionId": "b3612f26-b945-47c0-9d44-d606f2725d09",
+    "messageId": "24a1e110-42e1-4f0e-81a2-80935b0d6794",
+    "sourceDocumentIds": [
+      "3026760b-5068-4dff-a7bd-f3b46948995d"
+    ],
+    "generationTraceId": "116dd5fc-5dbd-4c80-84b1-3fd93664f77b"
+  },
+  "error": null,
+  "diagnostic": {
+    "trace_id": "116dd5fc-5dbd-4c80-84b1-3fd93664f77b",
+    "record_type": "generation",
+    "configured_retrieval": {
+      "mode": "HYBRID",
+      "rrf_k": 60,
+      "max_distance": 0.75,
+      "candidate_multiplier": 3,
+      "default_top_k": 5
+    },
+    "research_flags": {
+      "condition_evidence_anchor": false,
+      "condition_answer_focus": false,
+      "approval_threshold_check": false,
+      "approval_case_decomposition": false,
+      "approval_answer_focus": false,
+      "condition_query_expansion": false,
+      "document_intent_scope": false,
+      "approval_condition_check": false,
+      "table_diversity": false
+    },
+    "json_generation_settings": {
+      "num_predict": 192,
+      "seed": "not_set",
+      "think_option": false,
+      "temperature": 0.2
+    }
+  },
+  "history_verified": true,
+  "wall_seconds": 2.268,
+  "completed_at": "2026-10-10T04:43:10.086507+00:00"
+}

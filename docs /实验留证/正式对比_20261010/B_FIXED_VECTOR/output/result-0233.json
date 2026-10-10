@@ -1,0 +1,147 @@
+{
+  "id": "CAND-085",
+  "repeat": 3,
+  "question": "仅依据所选公开制度：员工申请远程办公需要经过哪些流程？",
+  "reference": {
+    "id": "CAND-085",
+    "document_id": "3026760b-5068-4dff-a7bd-f3b46948995d",
+    "corpus_id": "XH-HR",
+    "question": "仅依据所选公开制度：员工申请远程办公需要经过哪些流程？",
+    "source_pages": [],
+    "clause_group": "XH-HR:ABSENCE:remote_work",
+    "required_facts": [
+      "所选劳动人事制度未规定远程办公申请流程"
+    ],
+    "source_page_text": "",
+    "answerability": "unanswerable",
+    "absence_search_terms": [
+      "远程办公",
+      "居家办公"
+    ],
+    "absence_review_scope": "complete_selected_document",
+    "reference_review_status": "approved",
+    "development_overlap_review": "no_overlap_found_in_archived_questions",
+    "eligibility": "frozen_independent_evaluation",
+    "forbidden_inferences": [
+      "不得依据常识或其他公司制度补造答案",
+      "不得把未检索到误写成现实中不存在",
+      "只能说明所选公开制度未规定"
+    ],
+    "reference_review_decision": "approved",
+    "reference_reviewed_at": "2026-10-10"
+  },
+  "manual_score": null,
+  "response": {
+    "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d",
+    "question": "仅依据所选公开制度：员工申请远程办公需要经过哪些流程？",
+    "answer": "依据不足，未找到足够制度依据",
+    "grounded": false,
+    "status": "MODEL_REFUSAL_OR_INSUFFICIENT",
+    "chatModel": "qwen3:4b",
+    "embeddingModel": "qwen3-embedding:0.6b",
+    "indexStartPage": 2,
+    "indexEndPage": 12,
+    "candidateCount": 5,
+    "citedCount": 0,
+    "retrievalMs": 123,
+    "generationMs": 25914,
+    "totalMs": 26040,
+    "candidates": [
+      {
+        "citation": 1,
+        "chunkId": "0fb8b0123294a42026bd9ae55fb1b4dd",
+        "chunkIndex": 2,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第2页",
+        "text": "发布人才招聘信息等方式招用符合要求的人员。 \n第八条 公司招用员工实行全面考核、择优录用、任人唯贤、先内部选用\n后对外招聘的原则，不招用不符合条件的员工。 \n第九条 应聘人员应聘时需提供身份证、毕业证、技能等级证等相关证件，\n不能借用或伪造证件欺骗公司。 \n第十条 在职人员应聘时，必须与其他用人单位合法解除或终止劳动关系，\n并提供相关证明。 \n第十一条   招聘程序一般包括：发布招聘信息、审查应聘者自荐书、学校\n推荐书、面试、签订就业协议书五个阶段。 \n第十二条   经过招聘程序录取的人员由公司根据用人计划进行分配，办理",
+        "distance": 0.49446311956079647,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      },
+      {
+        "citation": 2,
+        "chunkId": "bf877ab52eadb10f008c991256251456",
+        "chunkIndex": 17,
+        "pageNumber": 10,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第10页",
+        "text": "10 / 12 \n（一）有事、有病必须向单位主管请假，不得无故旷工； \n（二）请假必须事先请假条。并附上相关证明（病假应有医生证明），在不\n得已情况下，应提早电话、电报或委托他人请假，上班后及早补办请假手续。 \n（三）迟到或早退一个小时以上的，应办理请假手续，否则以旷工论处； \n（四）未履行请假、续假、补假手续而擅自不到岗者，均以旷工论处。 \n第二十八条   员工必须遵守如下工作守则和职业道德 \n（一）进入厂区，必须按规定佩带公司标志和穿着工作服。 \n（二）员工应服从管理、服从指挥、服从工作分配。 \n（三）员工应严格遵守公司的各项规章制度、安全生产操作规程和岗位责任\n制，把好工作质量关； \n（四）员工应自觉文明操作、文明检修、文明服务、文明办公，经常保持工\n作环境整洁，维护企业良好形象。 \n（五）爱护设备、工具等一切公共财物，不得盗窃、贪污或故意毁坏公私财\n物； \n（六）搞好公司内部人际关系，团结友爱，不得无理取闹、打架斗殴、造谣\n生事； \n（七）遵守公司保密制度，不得泄露公司的商业秘密。 \n第五章  奖惩制度 \n第二十九条   公司对全体员工实行有功者奖，有过者罚，奖罚分明制度。\n奖",
+        "distance": 0.5224912940012352,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      },
+      {
+        "citation": 3,
+        "chunkId": "308be13433962b0405917f1395ad23b4",
+        "chunkIndex": 16,
+        "pageNumber": 9,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第9页",
+        "text": "，限定期限返厂，超过三\n十天的，视为已告知本人。 \n2. 员工所在单位送（寄）达后应及时将送（寄）达的相关证明材料（原件）\n交公司人力资源管理部门。 \n（四）离厂手续的办理。解除（终止）劳动关系的员工在规定的期限内，\n按《离厂通知单》的内容办理离厂手续，委托他人办理应提交书面委托书。并由\n人力资源管理部门负责出具解除（终止）劳动合同证明，并在十五日内为期办理\n档案和社会保险关系转移手续。 \n第四章  劳动纪律与员工守则 \n第二十六条   员工应自觉遵守劳动纪律，按时上下班，不准旷工、迟到、\n早退，工作时间不准擅离工作岗位和做与工作无关的事。 \n第二十七条   员工必须履行请假制度：",
+        "distance": 0.5294896784486169,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      },
+      {
+        "citation": 4,
+        "chunkId": "0cf1af6949cae59b0532b35b0cf1fc09",
+        "chunkIndex": 10,
+        "pageNumber": 6,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第6页",
+        "text": "女员工在孕期、产期、哺乳期的； \n5. 复转军人，转业、复员后初次参加工作未满三年的； \n6. 在公司连续工作满十五年，且距法定退休年龄不足五年的； \n7. 法律、行政法规规定的其他情形。 \n（八）非公司原因，员工提出解除劳动合同，应当提前 30 日以书面形式通\n知公司。 \n（九）知悉公司商业秘密的员工，劳动合同或保密协议对提前通知期另有\n约定的从其约定（不超过六个月）。 \n（十）员工给公司造成经济损失尚未处理完毕的，不得依前两款规定解除\n劳动合同。 \n（十一）员工自动离职，属于违法解除劳动合同，应依法赔偿给公司造成的",
+        "distance": 0.5468438048893405,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      },
+      {
+        "citation": 5,
+        "chunkId": "e7a76f4ad85bcfde105c29e6872f27b8",
+        "chunkIndex": 9,
+        "pageNumber": 6,
+        "originalFilename": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第6页",
+        "text": "6 / 12 \n1. 依照企业破产法规定进行重整的； \n2. 生产经营发生严重困难的； \n3. 公司转产、重大技术革新或者经营方式调整，经变更劳动合同后，仍需\n裁减人员的； \n4. 其他因劳动合同订立时所依据的客观经济情况发生重大变化，致使劳动\n合同无法履行的。 \n裁减人员时，应当优先留用下列人员： \n1. 与公司订立长期固定期限劳动合同的； \n2. 与公司订立无固定期限劳动合同的； \n3. 家庭无其他就业人员，有需要扶养的老人或者未成年人。 \n公司如在六个月内重新招用人员，应在同等条件下优先招用被裁减人员。 \n（七）员工有下列情形之一的，用人单位不得依照本制度第二十条第（五）、\n第（六）款的规定解除劳动合同，但可以依照本条第（四）款解除劳动合同： \n1. 从事接触职业病危害作业的员工未进行离岗前职业健康检查，或者疑似\n职业病病人在诊断或者医学观察期间的； \n2. 在本单位患职业病或者因工负伤并被确认丧失或者部分丧失劳动能力\n的； \n3. 患病或非因工负伤，在规定的医疗期内的； \n4. 女员工在孕期、产期、哺乳期的； \n5. 复转军人，转业、复员后初次参加工作未满三年的； \n6. 在公",
+        "distance": 0.5494154989719102,
+        "documentId": "3026760b-5068-4dff-a7bd-f3b46948995d"
+      }
+    ],
+    "evidences": [],
+    "contextTurnCount": 0,
+    "sessionId": "06a8903c-e127-4d58-872b-1523714fd894",
+    "messageId": "5333b9d7-389d-436f-a4d0-3ea5b42f1567",
+    "sourceDocumentIds": [
+      "3026760b-5068-4dff-a7bd-f3b46948995d"
+    ],
+    "generationTraceId": "8895df2c-1a17-4214-9232-8f86d8cbff62"
+  },
+  "error": null,
+  "diagnostic": {
+    "trace_id": "8895df2c-1a17-4214-9232-8f86d8cbff62",
+    "record_type": "generation",
+    "configured_retrieval": {
+      "mode": "VECTOR",
+      "rrf_k": 60,
+      "max_distance": 0.75,
+      "candidate_multiplier": 3,
+      "default_top_k": 5
+    },
+    "research_flags": {
+      "approval_case_decomposition": false,
+      "approval_answer_focus": false,
+      "condition_query_expansion": false,
+      "document_intent_scope": false,
+      "approval_condition_check": false,
+      "table_diversity": false,
+      "condition_evidence_anchor": false,
+      "condition_answer_focus": false,
+      "approval_threshold_check": false
+    },
+    "json_generation_settings": {
+      "seed": "not_set",
+      "think_option": false,
+      "temperature": 0.2,
+      "num_predict": 192
+    }
+  },
+  "history_verified": true,
+  "wall_seconds": 26.079,
+  "completed_at": "2026-10-10T14:31:35.284364+00:00"
+}

@@ -1,0 +1,103 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:21:31.936451Z",
+  "question" : "仅依据所选公开制度：员工离职时必须在几天内完成工作交接？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "9034adc5ab2344941f7cb87fe796d173",
+    "chunkIndex" : 27,
+    "pageNumber" : 6,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第二十条 · 第6–7页",
+    "text" : "【第二十条】\n【原PDF第6页】\n7. 法律、行政法规规定的其他情形。\n（八）非公司原因，员工提出解除劳动合同，应当提前 30 日以书面形式通\n知公司。\n（九）知悉公司商业秘密的员工，劳动合同或保密协议对提前通知期另有\n约定的从其约定（不超过六个月）。\n（十）员工给公司造成经济损失尚未处理完毕的，不得依前两款规定解除\n劳动合同。\n（十一）员工自动离职，属于违法解除劳动合同，应依法赔偿给公司造成的\n【原PDF第7页】\n损失。",
+    "distance" : 0.9692006844292349,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 2,
+    "chunkId" : "7e61d489711b7cf627d1dcbe99492f93",
+    "chunkIndex" : 19,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十六条 · 第3页",
+    "text" : "【第十六条】\n【原PDF第3页】\n第十六条  公司招用员工均实行劳动合同制度，自员工进厂之日起 30 日内\n签订书面劳动合同，劳动合同由双方各执一份。",
+    "distance" : 0.9701423977951309,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 3,
+    "chunkId" : "9f052657a56db683f60ae5227687f885",
+    "chunkIndex" : 37,
+    "pageNumber" : 9,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第二十七条 · 第9–10页",
+    "text" : "【第二十七条】\n【原PDF第9页】\n第二十七条   员工必须履行请假制度：\n【原PDF第10页】\n（一）有事、有病必须向单位主管请假，不得无故旷工；\n（二）请假必须事先请假条。并附上相关证明（病假应有医生证明），在不\n得已情况下，应提早电话、电报或委托他人请假，上班后及早补办请假手续。\n（三）迟到或早退一个小时以上的，应办理请假手续，否则以旷工论处；\n（四）未履行请假、续假、补假手续而擅自不到岗者，均以旷工论处。",
+    "distance" : 0.9701423977951309,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 4,
+    "chunkId" : "0d8d058d77195b297af75a99ae56bd86",
+    "chunkIndex" : 38,
+    "pageNumber" : 10,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第二十八条 · 第10页",
+    "text" : "【第二十八条】\n【原PDF第10页】\n第二十八条   员工必须遵守如下工作守则和职业道德\n（一）进入厂区，必须按规定佩带公司标志和穿着工作服。\n（二）员工应服从管理、服从指挥、服从工作分配。\n（三）员工应严格遵守公司的各项规章制度、安全生产操作规程和岗位责任\n制，把好工作质量关；\n（四）员工应自觉文明操作、文明检修、文明服务、文明办公，经常保持工\n作环境整洁，维护企业良好形象。\n（五）爱护设备、工具等一切公共财物，不得盗窃、贪污或故意毁坏公私财\n物；\n（六）搞好公司内部人际关系，团结友爱，不得无理取闹、打架斗殴、造谣\n生事；\n（七）遵守公司保密制度，不得泄露公司的商业秘密。",
+    "distance" : 0.9702880471762304,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 5,
+    "chunkId" : "040f68ec0e214a478f4a57c7e7233f0c",
+    "chunkIndex" : 12,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十条 · 第2页",
+    "text" : "【第十条】\n【原PDF第2页】\n第十条 在职人员应聘时，必须与其他用人单位合法解除或终止劳动关系，\n并提供相关证明。",
+    "distance" : 0.9708568943018704,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  } ],
+  "final_answer" : "依据不足，未找到足够制度依据",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "依据不足，未找到足够制度依据",
+    "raw_response" : "{\n  \"answer\": \"依据不足，未找到足够制度依据\",\n  \"cite\": 0\n}",
+    "assessment" : "MODEL_EXPLICIT_REFUSAL",
+    "retry_needed" : true,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  }, {
+    "normalized_answer" : "依据不足，未找到足够制度依据",
+    "raw_response" : "{\n  \"answer\": \"依据不足，未找到足够制度依据\",\n  \"cite\": 0\n}",
+    "assessment" : "MODEL_EXPLICIT_REFUSAL",
+    "retry_needed" : true,
+    "approval_validation_problem" : "",
+    "attempt_index" : 2
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "d26b12a9-cfff-466c-bdef-7d93d6811b54",
+  "root_trace_id" : "d26b12a9-cfff-466c-bdef-7d93d6811b54",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

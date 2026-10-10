@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:13:03.563642Z",
+  "question" : "仅依据所选公开制度：劳动人事制度与国家或省政府法律法规相悖时如何处理？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "5ddc1ab8bb4edd6bf6cfd36e67b6af52",
+    "chunkIndex" : 45,
+    "pageNumber" : 12,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第三十三条 · 第12页",
+    "text" : "【第三十三条】\n【原PDF第12页】\n第三十三条   本制度如与国家、省政府颁布的法律、法规相悖，按国家和\n省政府的法律、法规执行。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 2,
+    "chunkId" : "e89d28bba28bdfdfc84473ecf669bffa",
+    "chunkIndex" : 2,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第一条 · 第2页",
+    "text" : "【第一条】\n【原PDF第2页】\n第一条  为规范陕西兴化化学股份有限公司（以下简称“公司”）和员工行\n为，维护公司和员工双方的合法权益，根据《劳动法》《劳动合同法》及其配套\n法规制度的规定，结合公司的实际情况，制定本制度。",
+    "distance" : 0.9694638134166867,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 3,
+    "chunkId" : "72e42bad739631836c752d58445aa3d1",
+    "chunkIndex" : 43,
+    "pageNumber" : 11,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第三十二条 · 第11–12页",
+    "text" : "【第三十二条】\n【原PDF第11页】\n第三十二条   对以下违反劳动纪律和规章制度的员工，经批评教育无效的，\n公司可与其解除劳动关系：\n（一）聚众赌博，打架斗殴，屡教不改，影响公司生产秩序和员工的生活\n秩序；\n（二）擅自挪用、盗窃公司资金和财产，情节恶劣的；\n（三）无故旷工，经教育不改的；\n（四）玩忽职守，造成事故，使公司财产遭受重大损失的；\n【原PDF第12页】\n（五）无正当理由不服从公司正常工作调动或领导工作安排的；\n（六）提供与录用有关的虚假证书或劳动关系状况证明，骗取公司录用的；\n（七）违反公司保密制度，泄露公司技术秘密，造成公司经济损失的；\n（八）触犯国家刑事法律的。",
+    "distance" : 0.9705619982158787,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 4,
+    "chunkId" : "9704590b377c0b42113ecca168a9fc31",
+    "chunkIndex" : 26,
+    "pageNumber" : 6,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第二十条 · 第6页",
+    "text" : "【第二十条】\n【原PDF第6页】\n2. 生产经营发生严重困难的；\n3. 公司转产、重大技术革新或者经营方式调整，经变更劳动合同后，仍需\n裁减人员的；\n4. 其他因劳动合同订立时所依据的客观经济情况发生重大变化，致使劳动\n合同无法履行的。\n裁减人员时，应当优先留用下列人员：\n1. 与公司订立长期固定期限劳动合同的；\n2. 与公司订立无固定期限劳动合同的；\n3. 家庭无其他就业人员，有需要扶养的老人或者未成年人。\n公司如在六个月内重新招用人员，应在同等条件下优先招用被裁减人员。\n（七）员工有下列情形之一的，用人单位不得依照本制度第二十条第（五）、\n第（六）款的规定解除劳动合同，但可以依照本条第（四）款解除劳动合同：\n1. 从事接触职业病危害作业的员工未进行离岗前职业健康检查，或者疑似\n职业病病人在诊断或者医学观察期间的；\n2. 在本单位患职业病或者因工负伤并被确认丧失或者部分丧失劳动能力\n的；\n3. 患病或非因工负伤，在规定的医疗期内的；\n4. 女员工在孕期、产期、哺乳期的；\n5. 复转军人，转业、复员后初次参加工作未满三年的；\n6. 在公司连续工作满十五年，且距法定退休年龄不足五年的；",
+    "distance" : 0.9733284618195104,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 5,
+    "chunkId" : "101082ebc17697abad08551e506a71d2",
+    "chunkIndex" : 47,
+    "pageNumber" : 12,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第三十五条 · 第12页",
+    "text" : "【第三十五条】\n【原PDF第12页】\n第三十五条   本制度由人力资源管理部门负责解释。\n陕西兴化化学股份有限公司董事会\n2021 年 3 月",
+    "distance" : 0.9841269841269842,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  } ],
+  "final_answer" : "当劳动人事制度与国家、省政府颁布的法律、法规相悖时，应优先执行国家和省政府的法律、法规。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "当劳动人事制度与国家、省政府颁布的法律、法规相悖时，应优先执行国家和省政府的法律、法规。[1]",
+    "raw_response" : "{\n  \"answer\": \"当劳动人事制度与国家、省政府颁布的法律、法规相悖时，应优先执行国家和省政府的法律、法规。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "57fa61c5-5e56-4cee-b815-e66213f7e728",
+  "root_trace_id" : "57fa61c5-5e56-4cee-b815-e66213f7e728",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

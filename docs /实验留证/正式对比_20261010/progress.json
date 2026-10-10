@@ -1,0 +1,13 @@
+{
+  "status": "completed_pending_manual_scoring",
+  "started_at": "2026-10-10T13:23:50.971037+00:00",
+  "completed_groups": [
+    "A_FIXED_BM25",
+    "B_FIXED_VECTOR",
+    "C_FIXED_HYBRID",
+    "D_POLICY_HYBRID"
+  ],
+  "current_group": "D_POLICY_HYBRID",
+  "restoration": "verified",
+  "finished_at": "2026-10-10T15:27:41.861729+00:00"
+}

@@ -1,0 +1,210 @@
+{
+  "kind": "development",
+  "knowledge_base_id": "1881cca5-efc5-42a6-a353-2dbf6b324bef",
+  "top_k": 5,
+  "purpose": "Already-used questions for pipeline regression only; never independent accuracy.",
+  "documents": [
+    {
+      "corpus_id": "XH-ATT",
+      "document_id": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+      "file_sha256": "45b49a48b5028178ca2be2ccdf10b3309420995676d32010bb77930c2054a548"
+    },
+    {
+      "corpus_id": "XH-HR",
+      "document_id": "3026760b-5068-4dff-a7bd-f3b46948995d",
+      "file_sha256": "e9955cbb2c966479616716fb68d8b03148da66517c125a3b112a3dec635e497a"
+    },
+    {
+      "corpus_id": "XH-PAY",
+      "document_id": "9476f5d8-ea86-4924-bd75-33e57fa3f077",
+      "file_sha256": "104849551d762ba72a56f73858cdb86787647551faaec02094326d5c378b5a01"
+    },
+    {
+      "corpus_id": "XH-TRAVEL",
+      "document_id": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7",
+      "file_sha256": "6d86b9a7231b62f8b389b7717aa62e4de56caffbbf6f1e1d256672251049f0c8"
+    }
+  ],
+  "questions": [
+    {
+      "id": "XH-DEV-01",
+      "document_id": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+      "corpus_id": "XH-ATT",
+      "question": "仅依据所选公开制度：员工请假包含哪些步骤？",
+      "source_pages": [
+        4
+      ],
+      "required_facts": [
+        "申请、审批、登记、销假。"
+      ],
+      "reference_review_status": "development",
+      "manual_score": null,
+      "purpose": "开发核验，非独立正式测试集"
+    },
+    {
+      "id": "XH-DEV-02",
+      "document_id": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+      "corpus_id": "XH-ATT",
+      "question": "仅依据所选公开制度：一般职工请事假4天，需要哪些审批？",
+      "source_pages": [
+        4
+      ],
+      "required_facts": [
+        "班组、车间（部、室）行政主管领导批准，超过三天的事假还须人力资源管理部门审批备案。"
+      ],
+      "reference_review_status": "development",
+      "manual_score": null,
+      "purpose": "开发核验，非独立正式测试集"
+    },
+    {
+      "id": "XH-DEV-03",
+      "document_id": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+      "corpus_id": "XH-ATT",
+      "question": "仅依据所选公开制度：休假结束回来后什么时候销假？",
+      "source_pages": [
+        4
+      ],
+      "required_facts": [
+        "按2021公开文本，上班后半天内向考勤员和单位领导销假。"
+      ],
+      "reference_review_status": "development",
+      "manual_score": null,
+      "purpose": "开发核验，非独立正式测试集"
+    },
+    {
+      "id": "XH-DEV-04",
+      "document_id": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+      "corpus_id": "XH-ATT",
+      "question": "仅依据所选公开制度：中层副职请假2天与4天的审批有什么不同？",
+      "source_pages": [
+        4
+      ],
+      "required_facts": [
+        "三天以内主管副总经理批准；超过三天还须总经理批准。"
+      ],
+      "reference_review_status": "development",
+      "manual_score": null,
+      "purpose": "开发核验，非独立正式测试集"
+    },
+    {
+      "id": "XH-DEV-05",
+      "document_id": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+      "corpus_id": "XH-ATT",
+      "question": "仅依据所选公开制度：事假和病假申请分别需要什么凭证？",
+      "source_pages": [
+        4
+      ],
+      "required_facts": [
+        "事假填写职工请假条；病假（疾病医疗期）出示医院休假证明。"
+      ],
+      "reference_review_status": "development",
+      "manual_score": null,
+      "purpose": "开发核验，非独立正式测试集"
+    },
+    {
+      "id": "XH-DEV-06",
+      "document_id": "3026760b-5068-4dff-a7bd-f3b46948995d",
+      "corpus_id": "XH-HR",
+      "question": "仅依据所选公开制度：试用员工是否适用劳动人事管理制度？",
+      "source_pages": [
+        2
+      ],
+      "required_facts": [
+        "适用于所有员工，包括试用工。"
+      ],
+      "reference_review_status": "development",
+      "manual_score": null,
+      "purpose": "开发核验，非独立正式测试集"
+    },
+    {
+      "id": "XH-DEV-07",
+      "document_id": "3026760b-5068-4dff-a7bd-f3b46948995d",
+      "corpus_id": "XH-HR",
+      "question": "仅依据所选公开制度：该劳动人事制度只适用于母公司吗？",
+      "source_pages": [
+        2
+      ],
+      "required_facts": [
+        "公司指公司及控股子公司；不能扩展到所有关联企业。"
+      ],
+      "reference_review_status": "development",
+      "manual_score": null,
+      "purpose": "开发核验，非独立正式测试集"
+    },
+    {
+      "id": "XH-DEV-08",
+      "document_id": "3026760b-5068-4dff-a7bd-f3b46948995d",
+      "corpus_id": "XH-HR",
+      "question": "仅依据所选公开制度：应聘时需要提供哪些证件？",
+      "source_pages": [
+        2
+      ],
+      "required_facts": [
+        "第九条：身份证、毕业证、技能等级证等相关证件，不得借用或伪造证件。"
+      ],
+      "reference_review_status": "development",
+      "manual_score": null,
+      "purpose": "开发核验，非独立正式测试集"
+    },
+    {
+      "id": "XH-DEV-09",
+      "document_id": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7",
+      "corpus_id": "XH-TRAVEL",
+      "question": "仅依据所选公开制度：出差结束后必须几天内报销？",
+      "source_pages": [
+        4
+      ],
+      "required_facts": [
+        "第二十二条只写及时办理，没有给具体天数；不得补造时限。"
+      ],
+      "reference_review_status": "development",
+      "manual_score": null,
+      "purpose": "开发核验，非独立正式测试集"
+    },
+    {
+      "id": "XH-DEV-10",
+      "document_id": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7",
+      "corpus_id": "XH-TRAVEL",
+      "question": "仅依据所选公开制度：其他员工去北京住宿上限是多少？",
+      "source_pages": [
+        7
+      ],
+      "required_facts": [
+        "2024公开上限表550元/人·天；须说明职级、目的地、上限与单位细则区别。"
+      ],
+      "reference_review_status": "development",
+      "manual_score": null,
+      "purpose": "开发核验，非独立正式测试集"
+    },
+    {
+      "id": "XH-DEV-11",
+      "document_id": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7",
+      "corpus_id": "XH-TRAVEL",
+      "question": "仅依据所选公开制度：去境外出差能直接用这份境内办法吗？",
+      "source_pages": [
+        2
+      ],
+      "required_facts": [
+        "不能，本办法境外出差按公司相关规定执行；境外配套未取得。"
+      ],
+      "reference_review_status": "development",
+      "manual_score": null,
+      "purpose": "开发核验，非独立正式测试集"
+    },
+    {
+      "id": "XH-DEV-12",
+      "document_id": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7",
+      "corpus_id": "XH-TRAVEL",
+      "question": "仅依据所选公开制度：子公司员工都能按集团上限全额报销吗？",
+      "source_pages": [
+        5
+      ],
+      "required_facts": [
+        "第三十条要求各单位制定实施细则，不得简单执行各项标准上限；缺具体单位细则时不能确定实际额度。"
+      ],
+      "reference_review_status": "development",
+      "manual_score": null,
+      "purpose": "开发核验，非独立正式测试集"
+    }
+  ]
+}

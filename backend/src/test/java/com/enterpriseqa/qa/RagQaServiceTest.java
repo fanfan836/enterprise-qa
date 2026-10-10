@@ -444,6 +444,82 @@ class RagQaServiceTest {
         assertThat(prompts.getAllValues().get(1)).contains("遗漏原文同一主体的审批行为", "超过三天以上的事假");
     }
 
+    @Test
+    void repeatedComparisonsHaveUnambiguousParentChildTraces() throws Exception {
+        DocumentRecord record = indexedDocument();
+        documentRepository.save(record);
+        seedChunk(record.getId(), "副职休假在三天以内由主管批准，超过三天还须经理批准。");
+        ragProperties.setApprovalCaseDecompositionEnabled(true);
+        Path directory = tempDir.resolve("traces");
+        ragProperties.setGenerationTraceDirectory(directory.toString());
+        when(chatService.chatOnceJson(anyString(),anyString()))
+                .thenReturn("{\"answer\":\"请假须按照制度由主管批准\",\"cite\":1}");
+        for (int i = 0; i < 2; i++) ragQaService.ask(record.getId(),
+                new AskRequest("副职请假2天与4天的审批有什么不同？",3,null),List.of());
+        var mapper = new com.fasterxml.jackson.databind.ObjectMapper();
+        var records = new java.util.HashMap<String, com.fasterxml.jackson.databind.JsonNode>();
+        try (var files = java.nio.file.Files.list(directory)) {
+            for (Path file : files.toList()) {
+                var trace = mapper.readTree(file.toFile());
+                assertThat(file.getFileName().toString()).isEqualTo(trace.path("trace_id").asText() + ".json");
+                assertThat(trace.path("schema_version").asInt()).isEqualTo(2);
+                records.put(trace.path("trace_id").asText(),trace);
+            }
+        }
+        assertThat(records).hasSize(6);
+        var roots = records.values().stream().filter(t -> t.path("parent_trace_id").isNull()).toList();
+        assertThat(roots).hasSize(2);
+        for (var root : roots) {
+            assertThat(root.path("record_type").asText()).isEqualTo("comparison");
+            assertThat(root.path("root_trace_id").asText()).isEqualTo(root.path("trace_id").asText());
+            for (var item : root.path("attempts")) {
+                var child = records.get(item.path("child_trace_id").asText());
+                assertThat(child).isNotNull();
+                assertThat(child.path("parent_trace_id").asText()).isEqualTo(root.path("trace_id").asText());
+                assertThat(child.path("root_trace_id").asText()).isEqualTo(root.path("trace_id").asText());
+                assertThat(child.path("case_index").asInt()).isEqualTo(item.path("case_index").asInt());
+                assertThat(child.path("question").asText()).isEqualTo(item.path("subquestion").asText());
+                assertThat(child.path("final_answer").asText()).isEqualTo(item.path("answer").asText());
+                assertThat(child.path("candidates")).isEqualTo(root.path("candidates"));
+            }
+        }
+    }
+
+    @Test
+    void traceKeepsRetryOrderAndDisabledDiagnosticsWriteNothing() throws Exception {
+        DocumentRecord record = indexedDocument();
+        documentRepository.save(record);
+        seedChunk(record.getId(), "超过三天以上的事假的还须经行政部门审批备案。");
+        ragProperties.setApprovalConditionCheckEnabled(true);
+        Path directory = tempDir.resolve("retry-traces");
+        ragProperties.setGenerationTraceDirectory(directory.toString());
+        when(chatService.chatOnceJson(anyString(),anyString()))
+                .thenReturn("{\"answer\":\"需主管批准；行政部门备案\",\"cite\":1}",
+                        "{\"answer\":\"需行政部门审批备案\",\"cite\":1}");
+        var response = ragQaService.ask(record.getId(),new AskRequest("请事假4天需要哪些审批和备案？",3,null),List.of());
+        try (var files = java.nio.file.Files.list(directory)) {
+            var traces = files.toList();
+            assertThat(traces).hasSize(1);
+            var trace = new com.fasterxml.jackson.databind.ObjectMapper().readTree(traces.get(0).toFile());
+            assertThat(trace.path("record_type").asText()).isEqualTo("generation");
+            assertThat(trace.path("parent_trace_id").isNull()).isTrue();
+            assertThat(trace.path("attempts").size()).isEqualTo(2);
+            assertThat(trace.path("attempts").get(0).path("attempt_index").asInt()).isEqualTo(1);
+            assertThat(trace.path("attempts").get(0).path("approval_validation_problem").asText()).contains("同一主体");
+            assertThat(trace.path("attempts").get(1).path("attempt_index").asInt()).isEqualTo(2);
+            assertThat(trace.path("final_answer").asText()).isEqualTo(response.answer());
+            assertThat(response.generationTraceId()).isEqualTo(trace.path("root_trace_id").asText());
+            assertThat(trace.path("research_flags").path("approval_condition_check").asBoolean()).isTrue();
+            assertThat(trace.path("configured_retrieval").path("mode").asText()).isEqualTo("VECTOR");
+        }
+        ragProperties.setGenerationTraceDirectory("");
+        var withoutDiagnostics = ragQaService.ask(record.getId(),new AskRequest("请事假4天需要哪些审批和备案？",3,null),List.of());
+        assertThat(withoutDiagnostics.generationTraceId()).isNull();
+        try (var files = java.nio.file.Files.list(directory)) {
+            assertThat(files.count()).isEqualTo(1);
+        }
+    }
+
     private DocumentRecord indexedDocument() {
         DocumentRecord record = new DocumentRecord();
         record.setId("doc-qa-1");

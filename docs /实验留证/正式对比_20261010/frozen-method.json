@@ -1,0 +1,223 @@
+{
+  "status": "method_and_dataset_frozen",
+  "research_scope": "single-enterprise clause retrieval and evidence-condition constrained QA",
+  "scope_confirmed_at": "2026-10-10",
+  "parent_child_retrieval_in_core_scope": false,
+  "dataset": {
+    "path": "独立题集正式冻结_20261010.json",
+    "proposed_split": "独立题集拟封存划分_20261010.json",
+    "sha256": "db15eb4c3ce83fd890639ebfeb8bc123669aafe210d2fd29b48d1b7383e8fb42",
+    "reviewed_by": "project_author_user",
+    "review_completed_at": "2026-10-10",
+    "frozen_at": "2026-10-10",
+    "review_ledger": "独立题集人工复核_20261010/复核决定.json",
+    "review_ledger_sha256": "49b9ed5278ff7c6af994850d8584ad3d72216219926fe099d133e2bc273accd3"
+  },
+  "required_preflight": [
+    "Every retained question has approved PDF reference facts",
+    "Clause groups are not split across development and independent sets",
+    "Answerable, unanswerable, cross-page and reviewed-table strata are declared",
+    "Document file hashes and index version keys match the frozen manifest",
+    "All research flags and model generation settings are explicit",
+    "Scoring records start with null human judgments",
+    "A smoke run completes before the independent dataset is exposed to outputs"
+  ],
+  "proposed_groups": [
+    {
+      "id": "A_FIXED_BM25",
+      "chunking": "fixed",
+      "retrieval": "BM25",
+      "condition_guard": false
+    },
+    {
+      "id": "B_FIXED_VECTOR",
+      "chunking": "fixed",
+      "retrieval": "VECTOR",
+      "condition_guard": false
+    },
+    {
+      "id": "C_FIXED_HYBRID",
+      "chunking": "fixed",
+      "retrieval": "HYBRID",
+      "condition_guard": false
+    },
+    {
+      "id": "D_POLICY_HYBRID",
+      "chunking": "policy",
+      "retrieval": "HYBRID",
+      "condition_guard": false
+    },
+    {
+      "id": "E_POLICY_GUARD_OFF",
+      "chunking": "policy",
+      "retrieval": "HYBRID",
+      "enhanced_prompt": true,
+      "condition_guard": false,
+      "conditional": "requires sufficient eligible independent questions"
+    },
+    {
+      "id": "F_POLICY_GUARD_ON",
+      "chunking": "policy",
+      "retrieval": "HYBRID",
+      "enhanced_prompt": true,
+      "condition_guard": true,
+      "conditional": "requires sufficient eligible independent questions"
+    }
+  ],
+  "repeats": 3,
+  "parameters": {
+    "top_k": 5,
+    "rrf_k": 60,
+    "candidate_multiplier": 3,
+    "chat_model": "qwen3:4b",
+    "embedding_model": "qwen3-embedding:0.6b",
+    "generation": {
+      "temperature": 0.2,
+      "num_predict": 192,
+      "think_option": false,
+      "seed": "not_set"
+    },
+    "hardware": {
+      "hw.model": "MacBookPro18,3",
+      "hw.memsize": "17179869184",
+      "hw.ncpu": "8"
+    },
+    "concurrency": 1,
+    "warmup": "one excluded warmup request per model/index configuration"
+  },
+  "metrics": [
+    "complete_correct_rate",
+    "mean_manual_score",
+    "required_fact_recall",
+    "citation_fact_support",
+    "false_rejection_rate_on_answerable",
+    "unsafe_answer_rate_on_unanswerable",
+    "run_error_rate",
+    "model_calls",
+    "wall_seconds"
+  ],
+  "freeze_approvals": {
+    "method_reviewed_by": null,
+    "dataset_primary_reviewer": "project_author_user",
+    "dataset_review_completed_at": "2026-10-10",
+    "frozen_by": "scripts/freeze_independent_dataset.py"
+  },
+  "groups": [
+    {
+      "id": "A_FIXED_BM25",
+      "chunking": "fixed",
+      "retrieval": "BM25",
+      "research_flags": "all_false"
+    },
+    {
+      "id": "B_FIXED_VECTOR",
+      "chunking": "fixed",
+      "retrieval": "VECTOR",
+      "research_flags": "all_false"
+    },
+    {
+      "id": "C_FIXED_HYBRID",
+      "chunking": "fixed",
+      "retrieval": "HYBRID",
+      "research_flags": "all_false"
+    },
+    {
+      "id": "D_POLICY_HYBRID",
+      "chunking": "policy",
+      "retrieval": "HYBRID",
+      "research_flags": "all_false"
+    }
+  ],
+  "method_decisions": {
+    "guard_groups": "development_only_no_eligible_independent_coverage",
+    "cross_page_questions": 0,
+    "table_specific_evaluation": "not_in_core_80"
+  },
+  "model_tags": {
+    "models": [
+      {
+        "name": "qwen2.5:3b",
+        "model": "qwen2.5:3b",
+        "modified_at": "2026-10-08T12:55:38.647200204+08:00",
+        "size": 1929912432,
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "3.1B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 32768,
+          "embedding_length": 2048,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools"
+        ]
+      },
+      {
+        "name": "qwen3-embedding:0.6b",
+        "model": "qwen3-embedding:0.6b",
+        "modified_at": "2026-10-07T22:08:51.588234141+08:00",
+        "size": 639150858,
+        "digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+        "details": {
+          "parent_model": "/Users/ollama/.ollama/models/blobs/sha256-06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "595.78M",
+          "quantization_level": "Q8_0",
+          "context_length": 32768,
+          "embedding_length": 1024,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "tools",
+          "thinking",
+          "embedding"
+        ]
+      },
+      {
+        "name": "qwen3:4b",
+        "model": "qwen3:4b",
+        "modified_at": "2026-10-07T22:08:12.542376649+08:00",
+        "size": 2497293931,
+        "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 262144,
+          "embedding_length": 2560,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ]
+      }
+    ]
+  },
+  "method_frozen_at": "2026-10-10T13:24:55.555526+00:00",
+  "jar_sha256": "d7ac5fbf8598c84bc99d2091fd024c3263cc0a96f5c9fb8e025dac06a459dfe9",
+  "group_order": [
+    "A_FIXED_BM25",
+    "B_FIXED_VECTOR",
+    "C_FIXED_HYBRID",
+    "D_POLICY_HYBRID"
+  ],
+  "order_limitation": "Groups run sequentially A-D; latency is descriptive, not a causal speed claim"
+}

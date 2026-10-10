@@ -137,13 +137,17 @@ class QaHistoryAccessTest {
         var response = new com.enterpriseqa.qa.dto.AskResponse("__ALL__", "问题", "回答", true,
                 "ANSWERED", "m", "e", null, null, 1, 1, 0, 0, 0,
                 java.util.List.of(evidence), java.util.List.of(evidence), 1, null, null)
+                .withGenerationTraceId("test-root-trace")
                 .withSourceDocumentIds(java.util.List.of("doc-a", "context-doc-b"));
         String id = UUID.randomUUID().toString();
         historyRepository.insertMessage(id, sessionId, response);
         var saved = historyRepository.findMessage(sessionId, id).orElseThrow();
+        org.assertj.core.api.Assertions.assertThat(saved.generationTraceId()).isEqualTo("test-root-trace");
         org.assertj.core.api.Assertions.assertThat(saved.sourceDocumentIds())
                 .containsExactly("doc-a", "context-doc-b");
         org.assertj.core.api.Assertions.assertThat(saved.evidences().get(0).documentId()).isEqualTo("doc-a");
+        org.assertj.core.api.Assertions.assertThat(historyRepository.listMessages(sessionId))
+                .anyMatch(row -> id.equals(row.id()) && "test-root-trace".equals(row.generationTraceId()));
         org.assertj.core.api.Assertions.assertThat(historyRepository.listMessages(sessionId))
                 .anyMatch(row -> id.equals(row.id()) && row.sourceDocumentIds().size() == 2);
     }

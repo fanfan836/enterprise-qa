@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:18:30.163588Z",
+  "question" : "仅依据所选公开制度：考勤记录由哪三类材料组成？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "192bce25f65c7b3bb7be26d0e0eaf3cf",
+    "chunkIndex" : 8,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第六条 · 第2页",
+    "text" : "【第六条】\n【原PDF第2页】\n第六条 考勤记录是由考勤表、考勤凭证、零星请假登记本组成。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 2,
+    "chunkId" : "bc1885fc00b7506742f57711f11d7a6d",
+    "chunkIndex" : 4,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第三条 · 第2页",
+    "text" : "【第三条】\n【原PDF第2页】\n第三条 考勤是考核劳动者的出勤情况和工作效率的原始记录。考勤是向\n职工正确支付劳动报酬和其它待遇的重要依据。考勤是衡量和评价职工劳动态\n度、劳动绩效的重要凭证。",
+    "distance" : 0.96875,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 3,
+    "chunkId" : "af6344400c81a8be19fb42af32c4781d",
+    "chunkIndex" : 9,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第七条 · 第2页",
+    "text" : "【第七条】\n【原PDF第2页】\n第七条 考勤表是记录职工每天实际出勤情况的结论性报表。实行标准工\n时制度岗位的职工，其日考勤按上午和下午分别考记；实行非标准工时制度岗位\n的职工，其日考勤按天、按班考记。\n（一） 考勤表启用前，考勤员或劳资员须在考勤表上填写单位（岗位、班\n组）及职工姓名，加盖公司人力资源管理部门印章后，方能启用。\n（二） 考勤表要保持字迹工整、表面洁净、不得乱涂乱画，不能有涂改的\n痕迹。\n（三） 考勤表须用墨水笔考记；不得用圆珠笔、铅笔等易污易除的文具用\n笔考记。\n（四） 职工的月考勤表，不得出现空白。\n（五） 单位行政主管、考勤员对考勤记录负责。考勤表上须有考勤员签字，\n单位行政主管领导审核签字，才能作为支付工资的依据。否则，工资员有权拒付\n工资。",
+    "distance" : 0.9699230589881092,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 4,
+    "chunkId" : "8c98810fbe10d45db662bbf77562a9ed",
+    "chunkIndex" : 7,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf ·  · 第2页",
+    "text" : "【原PDF第2页】\n第二章 考勤记录",
+    "distance" : 0.9703284258210646,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 5,
+    "chunkId" : "7f25ccec7f0481e78efa90b4cbfe6210",
+    "chunkIndex" : 16,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十三条 · 第3页",
+    "text" : "【第十三条】\n【原PDF第3页】\n第十三条  考勤员的基本条件\n（一） 考勤员必须热爱企业，热爱本职工作，思想纯正，作风正派，敢于\n严格管理，敢于坚持原则，为人表率，是遵章守纪的楷模。\n（二） 考勤员必须熟知考勤管理制度，经过考勤知识的学习和培训。\n（三） 考勤员为兼职。考勤员可民主选举产生，也可以由单位主管领导聘\n任或指定。",
+    "distance" : 0.9722167096646159,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  } ],
+  "final_answer" : "考勤记录由考勤表、考勤凭证、零星请假登记本组成。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "考勤记录由考勤表、考勤凭证、零星请假登记本组成。[1]",
+    "raw_response" : "{\n  \"answer\": \"考勤记录由考勤表、考勤凭证、零星请假登记本组成。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "6efcbccd-c819-41b0-9ec6-dfaae22a43a1",
+  "root_trace_id" : "6efcbccd-c819-41b0-9ec6-dfaae22a43a1",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

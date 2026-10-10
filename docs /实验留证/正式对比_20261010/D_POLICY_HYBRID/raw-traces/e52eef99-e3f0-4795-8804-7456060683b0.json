@@ -1,0 +1,103 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:27:14.845262Z",
+  "question" : "仅依据所选公开制度：出差订票必须使用哪一个指定平台？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "bd721207ae1c066424addb3d3195ad6f",
+    "chunkIndex" : 28,
+    "pageNumber" : 4,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二十二条 · 第4页",
+    "text" : "【第二十二条】\n【原PDF第4页】\n第二十二条 工作人员出差结束后应及时办理报销手续，提供真实合法的交\n通费、住宿费等票据和相关审批手续。出差过程中因工作原因发生的订票费、退\n票费及改签费等凭据报销。",
+    "distance" : 0.9692232535417684,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 2,
+    "chunkId" : "e4c5adf85d88811922565020ecad427b",
+    "chunkIndex" : 5,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第四条 · 第2页",
+    "text" : "【第四条】\n【原PDF第2页】\n第四条 公司及所属各单位应当建立建全出差审批制度。工作人员出差必须\n按规定报单位有关领导批准，从严控制出差人数和天数；严格差旅费预算管理，\n控制差旅费支出规模。",
+    "distance" : 0.9694196966048639,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 3,
+    "chunkId" : "463bcab4b728509158bc781dd1a0b1e6",
+    "chunkIndex" : 3,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二条 · 第2页",
+    "text" : "【第二条】\n【原PDF第2页】\n第二条 本办法适用于公司及所属全资、控股子公司的境内出差管理。境外\n出差按照公司相关规定执行。",
+    "distance" : 0.9696682464454977,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 4,
+    "chunkId" : "b66fe4aac9bec45edff555586bb32e89",
+    "chunkIndex" : 13,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十条 · 第3页",
+    "text" : "【第十条】\n【原PDF第3页】\n第十条 到出差目的地有多种交通工具可选择时，出差人在不影响公务、确保\n安全的前提下，应当选择经济便捷的交通工具。",
+    "distance" : 0.9700391795344548,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 5,
+    "chunkId" : "45855570ee7975537aac591e0951b5b2",
+    "chunkIndex" : 18,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十四条 · 第3页",
+    "text" : "【第十四条】\n【原PDF第3页】\n第十四条 出差人员前往出差地，若有集团公司内部酒店的，原则上须入\n住集团公司内部酒店，按照结算价格据实报销。",
+    "distance" : 0.9701218110779132,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  } ],
+  "final_answer" : "依据不足，未找到足够制度依据",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "依据不足，未找到足够制度依据",
+    "raw_response" : "{\n  \"answer\": \"仅依据所选公开制度：出差订票必须使用哪一个指定平台？\",\n  \"cite\": 0\n}",
+    "assessment" : "MODEL_ZERO_CITATION",
+    "retry_needed" : true,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  }, {
+    "normalized_answer" : "依据不足，未找到足够制度依据",
+    "raw_response" : "{\n  \"answer\": \"仅依据所选公开制度，出差订票必须使用哪一个指定平台？\",\n  \"cite\": 0\n}",
+    "assessment" : "MODEL_ZERO_CITATION",
+    "retry_needed" : true,
+    "approval_validation_problem" : "",
+    "attempt_index" : 2
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "e52eef99-e3f0-4795-8804-7456060683b0",
+  "root_trace_id" : "e52eef99-e3f0-4795-8804-7456060683b0",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

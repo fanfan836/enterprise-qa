@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:19:20.180051Z",
+  "question" : "仅依据所选公开制度：因公出差遇休息日或法定节日，考勤是否记加班？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "62694325d8274e3ffdc34373effa6bc5",
+    "chunkIndex" : 39,
+    "pageNumber" : 8,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第三十一条 · 第8页",
+    "text" : "【第三十一条】\n【原PDF第8页】\n（七） 职工因公出差期间，遇有休息日或法定节日，不以加班或节日加班\n考记。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 2,
+    "chunkId" : "b637e977aa5541642b940f01beabdd61",
+    "chunkIndex" : 38,
+    "pageNumber" : 8,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第三十一条 · 第8页",
+    "text" : "【第三十一条】\n【原PDF第8页】\n第三十一条  加班的考记\n（一） 职工加班不满 8 小时，考勤按加点考记；职工加班满 8 小时，考勤\n可考记一个加班。\n（二）从事机关和非生产性岗位的职工，平时加班加点，一般不考记加班，\n每季度享受 2天季度假。季度假过年度作废。\n（三） 实行季度假的职工，不论在休息时间、休息日（双休日）还是法定\n节日，因工作急需必须加班加点的，都须经主管该单位的公司高管人员签字同意，\n报公司人力资源管理部门审批，批准后方可按加班考记。\n（四） 法定节日，除轮班制当班人员外，其它人员需加班的或临时值班，\n均要经主管单位的公司领导签字同意，报人力资源管理部门审批，批准后方可按\n节日加班考记。\n（五） 凡在法定节日昼夜 24 小时内，当班或经批准加班值班的职工，均可\n考记一个节日加班；轮班制职工在法定节日昼夜 24 小时内轮不上当班者，可按\n0.5 个节日加班考记。\n（六） 部分人员的法定节日，如“三八妇女节”以及少数民族节等，应享\n受该节日休假的职工因工作需要未能享受该节日休假的，其工作时间按正常出勤\n对待，不作加班和节日（加班）考记，但可作为换（补）休使用。",
+    "distance" : 0.96875,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 3,
+    "chunkId" : "e918f0929e7e721a4beeab5bd74a8fe6",
+    "chunkIndex" : 36,
+    "pageNumber" : 7,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第二十九条 · 第7页",
+    "text" : "【第二十九条】\n【原PDF第7页】\n第二十九条  夜班。凡在 20:00——8:00 期间从事工作和生产的职工,在考\n勤的同时,可考记夜班。\n（一） 实行轮班制的四班三运转中的一班和三班职工在当班考勤时，可考\n记一个夜班。\n（二） 除上述人员以外的人员，不论是上夜班还是值夜班（12 小时），在考\n勤的同时，只考记一个夜班。\n（三） 晚上加班的职工，加班时间超过零点，可考记一个夜班；加班时间\n为 20:00——8:00 者，可考记两个夜班。\n（四） 职工夜间（含休息日、法定节日夜间）加班后，其夜班津贴不计加\n班倍数。\n（五） 不论何种原因，非化工职工月考记夜班的数额不得超过轮班化工，\n即每月最多不得超过 15 个夜班。",
+    "distance" : 0.9711476811284463,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 4,
+    "chunkId" : "6ee93275a6a304f0d2b62e08e773ffa5",
+    "chunkIndex" : 37,
+    "pageNumber" : 7,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第三十条 · 第7–8页",
+    "text" : "【第三十条】\n【原PDF第7页】\n第三十条  加班（加点）和加班的基本原则。\n（一） 加班（加点）是指职工在国家法定工作时间（即每日工作时间不超\n过 8 小时，平均每周工作时间不超过 40 小时的工作制度）外仍需从事工作的时\n间。超过法定工作时间不满 8 小时，称为加点，超过法定工作时间满 8 小时者，\n称加班。\n【原PDF第8页】\n（二） 加班的基本原则。为了贯彻《劳动法》，兼顾职工的工作时间和休息\n时间，使职工的身心健康得到保障，公司加班基本原则是：\n1． 非工作急需，一般不安排职工加班。\n2． 因工作急需而安排职工加班，一般不支付加班工资，而是给职工安排\n相应时间的换休（补休）。\n3． 因工作急需而加班，月内又无法安排职工换休（补休）的，均依法支\n付加班加点工资。",
+    "distance" : 0.971738685234487,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 5,
+    "chunkId" : "bc1885fc00b7506742f57711f11d7a6d",
+    "chunkIndex" : 4,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第三条 · 第2页",
+    "text" : "【第三条】\n【原PDF第2页】\n第三条 考勤是考核劳动者的出勤情况和工作效率的原始记录。考勤是向\n职工正确支付劳动报酬和其它待遇的重要依据。考勤是衡量和评价职工劳动态\n度、劳动绩效的重要凭证。",
+    "distance" : 0.9719927463227886,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  } ],
+  "final_answer" : "因公出差遇休息日或法定节日，不记加班或节日加班。适用对象为职工，前提为因公出差期间，例外为工作急需且经审批后可按加班考记。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "因公出差遇休息日或法定节日，不记加班或节日加班。适用对象为职工，前提为因公出差期间，例外为工作急需且经审批后可按加班考记。[1]",
+    "raw_response" : "{\n  \"answer\": \"因公出差遇休息日或法定节日，不记加班或节日加班。适用对象为职工，前提为因公出差期间，例外为工作急需且经审批后可按加班考记。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "1d4f85a2-83c6-424b-95f4-d7bb8895eb45",
+  "root_trace_id" : "1d4f85a2-83c6-424b-95f4-d7bb8895eb45",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

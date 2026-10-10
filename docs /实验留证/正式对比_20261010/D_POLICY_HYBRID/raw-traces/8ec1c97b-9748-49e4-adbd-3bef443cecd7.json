@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:23:49.319132Z",
+  "question" : "仅依据所选公开制度：委托别人办离厂手续需提交什么，档案社保转移由谁在多久内办理？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "80ccf72367d87cdc48c1857c519848c7",
+    "chunkIndex" : 34,
+    "pageNumber" : 9,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第二十五条 · 第9页",
+    "text" : "【第二十五条】\n【原PDF第9页】\n终止意见，经公司人力资源管理部门审核，符合续签条件的，继续签订劳动合同。\n（二）公司人力资源管理部门审核符合解除（终止）劳动合同的有关规定\n后，下达《解除（终止）劳动合同通知书》，经征求公司工会意见后，报公司主\n管领导批准行文。\n（三）解除劳动合同通知文件的送（寄）达\n1. 员工所在单位负责将《解除（终止）劳动合同通知书》送达员工本人，\n送达时员工应履行签收手续。无法直接送达的可交其成年亲属签收或通过特快专\n递寄达。仍无音讯的可在本地区市级报纸刊登告知启事，限定期限返厂，超过三\n十天的，视为已告知本人。\n2. 员工所在单位送（寄）达后应及时将送（寄）达的相关证明材料（原件）\n交公司人力资源管理部门。\n（四）离厂手续的办理。解除（终止）劳动关系的员工在规定的期限内，\n按《离厂通知单》的内容办理离厂手续，委托他人办理应提交书面委托书。并由\n人力资源管理部门负责出具解除（终止）劳动合同证明，并在十五日内为期办理\n档案和社会保险关系转移手续。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 2,
+    "chunkId" : "9f052657a56db683f60ae5227687f885",
+    "chunkIndex" : 37,
+    "pageNumber" : 9,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第二十七条 · 第9–10页",
+    "text" : "【第二十七条】\n【原PDF第9页】\n第二十七条   员工必须履行请假制度：\n【原PDF第10页】\n（一）有事、有病必须向单位主管请假，不得无故旷工；\n（二）请假必须事先请假条。并附上相关证明（病假应有医生证明），在不\n得已情况下，应提早电话、电报或委托他人请假，上班后及早补办请假手续。\n（三）迟到或早退一个小时以上的，应办理请假手续，否则以旷工论处；\n（四）未履行请假、续假、补假手续而擅自不到岗者，均以旷工论处。",
+    "distance" : 0.9692232535417684,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 3,
+    "chunkId" : "6d0636045c3b942a64b90ad19fc54e73",
+    "chunkIndex" : 14,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十二条 · 第2–3页",
+    "text" : "【第十二条】\n【原PDF第2页】\n第十二条   经过招聘程序录取的人员由公司根据用人计划进行分配，办理\n【原PDF第3页】\n有关手续签订《劳动合同书》并如实填写《员工任职登记表》。",
+    "distance" : 0.9699090272918125,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 4,
+    "chunkId" : "700208ba7b400c3464ed4793f88dfff1",
+    "chunkIndex" : 33,
+    "pageNumber" : 8,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第二十五条 · 第8–9页",
+    "text" : "【第二十五条】\n【原PDF第8页】\n第二十五条   解除（终止）劳动合同应按以下规定办理相关手续：\n（一）员工所在的单位应以书面形式向人力资源管理部门上报解除（终止）\n劳动合同的有关材料。\n1. 员工提出解除劳动合同的，应提前三十天将解除劳动合同通知或申请交\n给所在单位，由所在单位签署意见后七日内上报；\n2. 员工在试用期内被发现不符合录用条件的，由所在单位上报试用期考核\n意见；\n3. 员工严重违反公司劳动纪律和规章制度或严重失职、营私舞弊给公司利\n益造成重大损害的，由所在单位根据员工犯错误事实提出解除劳动合同意见并征\n【原PDF第9页】\n求同级工会意见后上报；\n4. 员工被劳教或依法追究刑事责任的，由所在单位上报劳动教养通知书或\n判决书；\n5. 员工因本制度第二十条第（五）款规定的情形之一解除劳动合同的，由\n所在单位上报考核意见和经征求同级工会意见后解除劳动合同意见及书面通知\n等有关证明材料；\n6. 经双方协商一致解除劳动合同的，由所在单位上报其与员工双方签字的\n记录。\n7. 劳动合同终止前，员工或所在单位应于合同期限届满前三十日提出书面",
+    "distance" : 0.9703284258210646,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 5,
+    "chunkId" : "9155fbdc03e1a516614367cf5e9cbbb5",
+    "chunkIndex" : 11,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第九条 · 第2页",
+    "text" : "【第九条】\n【原PDF第2页】\n第九条 应聘人员应聘时需提供身份证、毕业证、技能等级证等相关证件，\n不能借用或伪造证件欺骗公司。",
+    "distance" : 0.9707628050120906,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  } ],
+  "final_answer" : "委托他人办理离厂手续需提交书面委托书；档案社保转移由人力资源管理部门负责，在十五日内办理。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "委托他人办理离厂手续需提交书面委托书；档案社保转移由人力资源管理部门负责，在十五日内办理。[1]",
+    "raw_response" : "{\n  \"answer\": \"委托他人办理离厂手续需提交书面委托书；档案社保转移由人力资源管理部门负责，在十五日内办理。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "8ec1c97b-9748-49e4-adbd-3bef443cecd7",
+  "root_trace_id" : "8ec1c97b-9748-49e4-adbd-3bef443cecd7",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

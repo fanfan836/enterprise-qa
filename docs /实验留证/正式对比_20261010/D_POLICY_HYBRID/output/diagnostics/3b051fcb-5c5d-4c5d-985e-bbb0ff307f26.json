@@ -1,0 +1,103 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:15:52.413151Z",
+  "question" : "仅依据所选公开制度：招聘面试达到多少分才算通过？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "63bb7a03968d64248537505404a33937",
+    "chunkIndex" : 13,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十一条 · 第2页",
+    "text" : "【第十一条】\n【原PDF第2页】\n第十一条   招聘程序一般包括：发布招聘信息、审查应聘者自荐书、学校\n推荐书、面试、签订就业协议书五个阶段。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 2,
+    "chunkId" : "9fbad6c17ac52ef59b87ad882c3c5968",
+    "chunkIndex" : 9,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第七条 · 第2页",
+    "text" : "【第七条】\n【原PDF第2页】\n第七条 公司根据工作需要制定招聘计划，通过举办招聘会、参加高校毕\n业生双选会、互联网上发布人才招聘信息等方式招用符合要求的人员。",
+    "distance" : 0.9689903249813943,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 3,
+    "chunkId" : "2fc9b00ce9b4191f533a72788c49e667",
+    "chunkIndex" : 10,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第八条 · 第2页",
+    "text" : "【第八条】\n【原PDF第2页】\n第八条 公司招用员工实行全面考核、择优录用、任人唯贤、先内部选用\n后对外招聘的原则，不招用不符合条件的员工。",
+    "distance" : 0.9696682464454977,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 4,
+    "chunkId" : "6d0636045c3b942a64b90ad19fc54e73",
+    "chunkIndex" : 14,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十二条 · 第2–3页",
+    "text" : "【第十二条】\n【原PDF第2页】\n第十二条   经过招聘程序录取的人员由公司根据用人计划进行分配，办理\n【原PDF第3页】\n有关手续签订《劳动合同书》并如实填写《员工任职登记表》。",
+    "distance" : 0.970801317233809,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 5,
+    "chunkId" : "df010ed6a7105f0eb37cb90919c01846",
+    "chunkIndex" : 46,
+    "pageNumber" : 12,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第三十四条 · 第12页",
+    "text" : "【第三十四条】\n【原PDF第12页】\n第三十四条   本制度经董事会审议通过后，发布实施。",
+    "distance" : 0.9709138267853268,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  } ],
+  "final_answer" : "依据不足，未找到足够制度依据",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "依据不足，未找到足够制度依据",
+    "raw_response" : "{\n  \"answer\": \"仅依据所选公开制度：招聘面试达到多少分才算通过？\",\n  \"cite\": 0\n}",
+    "assessment" : "MODEL_ZERO_CITATION",
+    "retry_needed" : true,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  }, {
+    "normalized_answer" : "依据不足，未找到足够制度依据",
+    "raw_response" : "{\n  \"answer\": \"仅依据所选公开制度，招聘面试达到多少分才算通过的问题未在证据中找到具体分数要求\",\n  \"cite\": 0\n}",
+    "assessment" : "MODEL_ZERO_CITATION",
+    "retry_needed" : true,
+    "approval_validation_problem" : "",
+    "attempt_index" : 2
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "3b051fcb-5c5d-4c5d-985e-bbb0ff307f26",
+  "root_trace_id" : "3b051fcb-5c5d-4c5d-985e-bbb0ff307f26",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

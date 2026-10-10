@@ -1,0 +1,64 @@
+{
+  "meaning": "运行状态与成本统计；未人工评分，不代表正确率",
+  "groups": {
+    "A_FIXED_BM25": {
+      "planned": 240,
+      "retained": 240,
+      "run_errors": 0,
+      "statuses": {
+        "ANSWERED": 210,
+        "MODEL_REFUSAL_OR_INSUFFICIENT": 30
+      },
+      "model_calls": 275,
+      "wall_seconds_median": 6.7015,
+      "wall_seconds_mean": 6.8652041666666666,
+      "wall_seconds_max": 10.453,
+      "manual_quality_scores": null
+    },
+    "B_FIXED_VECTOR": {
+      "planned": 240,
+      "retained": 240,
+      "run_errors": 0,
+      "statuses": {
+        "ANSWERED": 214,
+        "MODEL_REFUSAL_OR_INSUFFICIENT": 26
+      },
+      "model_calls": 277,
+      "wall_seconds_median": 8.006499999999999,
+      "wall_seconds_mean": 10.326920833333332,
+      "wall_seconds_max": 30.905,
+      "manual_quality_scores": null
+    },
+    "C_FIXED_HYBRID": {
+      "planned": 240,
+      "retained": 240,
+      "run_errors": 0,
+      "statuses": {
+        "ANSWERED": 209,
+        "MODEL_REFUSAL_OR_INSUFFICIENT": 31
+      },
+      "model_calls": 278,
+      "wall_seconds_median": 7.223000000000001,
+      "wall_seconds_mean": 8.916604166666668,
+      "wall_seconds_max": 33.831,
+      "manual_quality_scores": null
+    },
+    "D_POLICY_HYBRID": {
+      "planned": 240,
+      "retained": 240,
+      "run_errors": 0,
+      "statuses": {
+        "ANSWERED": 220,
+        "MODEL_REFUSAL_OR_INSUFFICIENT": 20
+      },
+      "model_calls": 279,
+      "wall_seconds_median": 4.014,
+      "wall_seconds_mean": 4.0720833333333335,
+      "wall_seconds_max": 8.275,
+      "manual_quality_scores": null
+    }
+  },
+  "planned_total": 960,
+  "quality_scoring": "pending",
+  "blind_packets": 80
+}

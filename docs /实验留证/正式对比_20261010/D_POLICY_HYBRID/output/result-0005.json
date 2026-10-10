@@ -1,0 +1,156 @@
+{
+  "id": "CAND-007",
+  "repeat": 1,
+  "question": "仅依据所选公开制度：新员工不是当月第一个工作日报到，试用期从何时算起？",
+  "reference": {
+    "id": "CAND-007",
+    "document_id": "9476f5d8-ea86-4924-bd75-33e57fa3f077",
+    "corpus_id": "XH-PAY",
+    "question": "仅依据所选公开制度：新员工不是当月第一个工作日报到，试用期从何时算起？",
+    "source_pages": [
+      3
+    ],
+    "clause_group": "XH-PAY:15",
+    "required_facts": [
+      "次月算起"
+    ],
+    "source_page_text": "3 / 12 \n第十二条 职工学历发生变动的（以证书为准），单位需填报《陕西兴化职工工资调\n升审批表》，审批表经基层单位和人力资源管理部门签署意见后，次月起方可调整相应工\n资。 \n第十三条 调入本公司人员（系统外调入）、招聘的大中专毕业生，实行试用期制度，\n试用期分别如下： \n（一）大学本科及其以上学历者：3 个月 \n（二）大专生、高职生：4 个月 \n（三）中专生：5 个月 \n（四）技校及其以下学历者：6 个月 \n（五）调入职工属于同行业、同工种者：3个月 \n（六）调入职工非同行业、非同工种者：6个月 \n第十四条 调入和新参加工作人员，当月 15 日之前报到的，支付全月试用期工资，\n15 日之后报到的，支付半月试用期工资。 \n第十五条 调入和新参加工作人员，当月第一个工作日报到的，试用期从当月算起；\n否则，从次月算起。 \n第三章 基本工资的支付 \n第十六条 基本工资包括基础工资、技能工资、基础岗位工资、年功津贴四部分。 \n第十七条 根据《关于职工全年月平均工作时间和工资折算问题的通知》（劳社部发\n[2008]3 号）的规定，职工全年月工作天数、月计薪天数，日工资的计算办法为： \n（一）月工作天数 \n年工作天数：365 天－104 天（休息日）－11 天（法定节假日）=250 天 \n月工作天数：250 天÷12 月=20.83 天/月 \n（二）月计薪天数 \n月计薪天数：（365 天－104 天）÷12 月=21.75 天/月 \n（三）日工资、小时工资的计算： \n日工资=月工资÷月计薪天数 \n小时工资=月工资÷（月计薪天数×8 小时） \n第十八条 根据第十七条计算办法，基本工资的日工资、小时工资的计算公式如下：",
+    "answerability": "answerable",
+    "reference_review_status": "approved",
+    "development_overlap_review": "no_overlap_found_in_archived_questions",
+    "eligibility": "frozen_independent_evaluation",
+    "forbidden_inferences": [
+      "不得宣称这是2026年现行政策或法律结论",
+      "不得省略原文条件或擅自填补未规定的边界",
+      "不得引用其他企业规则"
+    ],
+    "reference_review_decision": "approved",
+    "reference_reviewed_at": "2026-10-10"
+  },
+  "manual_score": null,
+  "response": {
+    "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077",
+    "question": "仅依据所选公开制度：新员工不是当月第一个工作日报到，试用期从何时算起？",
+    "answer": "新员工不是当月第一个工作日报到的，试用期从次月算起。[1]",
+    "grounded": true,
+    "status": "ANSWERED",
+    "chatModel": "qwen3:4b",
+    "embeddingModel": "qwen3-embedding:0.6b",
+    "indexStartPage": 1,
+    "indexEndPage": 12,
+    "candidateCount": 5,
+    "citedCount": 1,
+    "retrievalMs": 87,
+    "generationMs": 2401,
+    "totalMs": 2495,
+    "candidates": [
+      {
+        "citation": 1,
+        "chunkId": "be724bd74ecc65922bb0a9f4006323d2",
+        "chunkIndex": 30,
+        "pageNumber": 3,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第十五条 · 第3页",
+        "text": "【第十五条】\n【原PDF第3页】\n第十五条 调入和新参加工作人员，当月第一个工作日报到的，试用期从当月算起；\n否则，从次月算起。",
+        "distance": 0.9682539682539683,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      },
+      {
+        "citation": 2,
+        "chunkId": "3d4fc76453e47aeb0f60ad5af5b5339f",
+        "chunkIndex": 29,
+        "pageNumber": 3,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第十四条 · 第3页",
+        "text": "【第十四条】\n【原PDF第3页】\n第十四条 调入和新参加工作人员，当月 15 日之前报到的，支付全月试用期工资，\n15 日之后报到的，支付半月试用期工资。",
+        "distance": 0.96875,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      },
+      {
+        "citation": 3,
+        "chunkId": "42f5c59ce90720c93b5a99bba6637154",
+        "chunkIndex": 83,
+        "pageNumber": 12,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第五十八条 · 第12页",
+        "text": "【第五十八条】\n【原PDF第12页】\n第五十八条 调入职工实行试用期制度，具体试用期限按第二章第十三条执行。",
+        "distance": 0.9696969696969697,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      },
+      {
+        "citation": 4,
+        "chunkId": "2ad9d52cca9dba36594a4ddef96057d0",
+        "chunkIndex": 28,
+        "pageNumber": 3,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第十三条 · 第3页",
+        "text": "【第十三条】\n【原PDF第3页】\n第十三条 调入本公司人员（系统外调入）、招聘的大中专毕业生，实行试用期制度，\n试用期分别如下：\n（一）大学本科及其以上学历者：3 个月\n（二）大专生、高职生：4 个月\n（三）中专生：5 个月\n（四）技校及其以下学历者：6 个月\n（五）调入职工属于同行业、同工种者：3个月\n（六）调入职工非同行业、非同工种者：6个月",
+        "distance": 0.9701218110779132,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      },
+      {
+        "citation": 5,
+        "chunkId": "725fb3d94bf85f57303c3b7307fe9fcd",
+        "chunkIndex": 54,
+        "pageNumber": 8,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第三十五条 · 第8页",
+        "text": "【第三十五条】\n【原PDF第8页】\n70%岗位工资，试用期满表现好的方可享受全额岗位工资。\n（六）由于职工工作不力或工作失误，发生安全责任事故、生产经营事故或其他事故\n的，根据造成的经济损失程度，停发 1—12 个月岗位工资。",
+        "distance": 0.9714045416316233,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      }
+    ],
+    "evidences": [
+      {
+        "citation": 1,
+        "chunkId": "be724bd74ecc65922bb0a9f4006323d2",
+        "chunkIndex": 30,
+        "pageNumber": 3,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第十五条 · 第3页",
+        "text": "【第十五条】\n【原PDF第3页】\n第十五条 调入和新参加工作人员，当月第一个工作日报到的，试用期从当月算起；\n否则，从次月算起。",
+        "distance": 0.9682539682539683,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      }
+    ],
+    "contextTurnCount": 0,
+    "sessionId": "4e2c35b0-bc33-4841-802e-8163e047dc12",
+    "messageId": "ba51fb69-c15b-45ae-a248-177210009294",
+    "sourceDocumentIds": [
+      "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+    ],
+    "generationTraceId": "aac448f4-c7b7-42f9-a3b5-d1e63cdceeba"
+  },
+  "error": null,
+  "diagnostic": {
+    "trace_id": "aac448f4-c7b7-42f9-a3b5-d1e63cdceeba",
+    "record_type": "generation",
+    "configured_retrieval": {
+      "default_top_k": 5,
+      "mode": "HYBRID",
+      "rrf_k": 60,
+      "max_distance": 0.75,
+      "candidate_multiplier": 3
+    },
+    "research_flags": {
+      "table_diversity": false,
+      "condition_evidence_anchor": false,
+      "condition_answer_focus": false,
+      "approval_threshold_check": false,
+      "approval_case_decomposition": false,
+      "approval_answer_focus": false,
+      "condition_query_expansion": false,
+      "document_intent_scope": false,
+      "approval_condition_check": false
+    },
+    "json_generation_settings": {
+      "num_predict": 192,
+      "seed": "not_set",
+      "think_option": false,
+      "temperature": 0.2
+    }
+  },
+  "history_verified": true,
+  "wall_seconds": 2.524,
+  "completed_at": "2026-10-10T15:11:22.323895+00:00"
+}

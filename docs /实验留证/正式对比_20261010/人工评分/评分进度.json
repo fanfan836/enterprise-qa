@@ -1,0 +1,13 @@
+{
+  "question_id": "CAND-002",
+  "reviewer": "project_author_user",
+  "reviewed_at": "2026-10-11",
+  "outputs_reviewed": 12,
+  "score_counts": {
+    "2": 12
+  },
+  "source_packet_sha256": "51e3e603b549b8c1090a23cacd07e64b2125cadf26b8e2c1e99a08b98fc46d31",
+  "total_scored": 12,
+  "total_pending": 948,
+  "limitations": "Only one question reviewed; no overall accuracy or group superiority conclusion."
+}

@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:15:40.637158Z",
+  "question" : "仅依据所选公开制度：年终奖固定在哪一天或哪个月发放？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "42ea303a9caa31b7422acf4242cd8af1",
+    "chunkIndex" : 49,
+    "pageNumber" : 7,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第三十一条 · 第7页",
+    "text" : "【第三十一条】\n【原PDF第7页】\n第三十一条 公司岗位工资分为基础岗位工资和绩效岗位工资两部分。基础岗位工资\n在工资表中单列，每月 18 日按时发放。绩效岗位工资根据上月公司生产经营完成情况上\n下浮动，每月底发放。",
+    "distance" : 0.9685019206145966,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 2,
+    "chunkId" : "7e19b77fb66c6cd6e703c750d86f73a1",
+    "chunkIndex" : 22,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第八条 · 第2页",
+    "text" : "【第八条】\n【原PDF第2页】\n第八条 公司每月 18 日提前支付当月工资，如遇双休日或节假日可提前支付工资。\n当月工资的考核依据上月考勤。当月新增人员，工资按规定标准支付，上月无考勤免于考\n核。",
+    "distance" : 0.9706725468577729,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 3,
+    "chunkId" : "6f617b228c94f1506219d72ca493fe16",
+    "chunkIndex" : 60,
+    "pageNumber" : 9,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第四十条 · 第9–10页",
+    "text" : "【第四十条】\n【原PDF第9页】\n第四十条 有毒有害作业津贴的支付\n（一）有毒有害作业津贴以出勤的实际天数计算，随工资表按月发放。\n（二）有毒有害作业津贴支付，坚持“岗变薪变”的原则。\n（三）职工因下列情况离岗的，仍可享受原岗位有毒有害作业津贴。\n1. 公司全面停车检修或局部停车检修期间职工照常出勤；\n2. 职工因公外出开会；\n3. 职工因公外出，完成其他任务；\n4. 职工因工伤在停工留薪期间；\n（四）因工作需要加班加点的职工，加班加点满一个工日或加点超过 4 小时不满一个\n工日的，均计发一个工日的有毒有害作业津贴。法定节日上班，值班或加班的，按日计发\n【原PDF第10页】\n有毒有害作业津贴，不按加班倍数计发津贴。\n（五）职工在退养、退休、退职期间，有毒有害津贴可随退养、退休、退职费一同发\n放。发放时统一按每人每月 25 元标准发放。",
+    "distance" : 0.9838709677419355,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 4,
+    "chunkId" : "e737d1ae043a601f276d68c49375f596",
+    "chunkIndex" : 17,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第三条 · 第2页",
+    "text" : "【第三条】\n【原PDF第2页】\n第三条 本制度所称工资，是指公司以货币形式支付给职工的劳动报酬。具体包括基\n本工资、绩效岗位工资、奖金、津补贴、延长工作时间的工资报酬以及特殊情况下支付的\n工资等。",
+    "distance" : 0.984375,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 5,
+    "chunkId" : "0ed4fe86121df9ff81c60d6bfc91ad94",
+    "chunkIndex" : 59,
+    "pageNumber" : 9,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第三十九条 · 第9页",
+    "text" : "【第三十九条】\n【原PDF第9页】\n第三十九条 有毒有害作业津贴等级和标准\n（一）依据有关文件精神，公司有毒有害作业岗位津贴分为甲、乙、丙、丁、戊五个\n等级。\n（二）津贴标准\n等 级 甲 等 乙 等 丙 等 丁 等 戊 等\n危害程度 极 度 高 度 中 度 低 度 轻 度\n津贴标准 3.00 元 2.50 元 2.00 元 1.50 元 1.20 元",
+    "distance" : 0.984375,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  } ],
+  "final_answer" : "年终奖固定在制度中未明确规定具体发放日期或月份，仅规定基础岗位工资每月18日发放，绩效岗位工资每月底发放，但年终奖不属于工资范畴，制度中未涉及年终奖发放时间。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "年终奖固定在制度中未明确规定具体发放日期或月份，仅规定基础岗位工资每月18日发放，绩效岗位工资每月底发放，但年终奖不属于工资范畴，制度中未涉及年终奖发放时间。[1]",
+    "raw_response" : "{\n  \"answer\": \"年终奖固定在制度中未明确规定具体发放日期或月份，仅规定基础岗位工资每月18日发放，绩效岗位工资每月底发放，但年终奖不属于工资范畴，制度中未涉及年终奖发放时间。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "aad17013-6626-41af-82da-08d93f60af77",
+  "root_trace_id" : "aad17013-6626-41af-82da-08d93f60af77",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

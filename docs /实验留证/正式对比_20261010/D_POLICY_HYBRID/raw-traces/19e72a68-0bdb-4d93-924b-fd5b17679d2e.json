@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:17:21.458875Z",
+  "question" : "仅依据所选公开制度：技术及检修人员夜间加班领取夜班津贴需要哪些审批材料？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "763152c8af7642cc927b6dcaf9814c88",
+    "chunkIndex" : 73,
+    "pageNumber" : 11,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第五十条 · 第11页",
+    "text" : "【第五十条】\n【原PDF第11页】\n第五十条 工艺、设备、电仪技术人员及检修人员确需夜间加班的，月底需说明夜班\n原因、夜班人数，夜班人员名单经单位主管领导确认、行政领导签字审批后，方可享受夜\n班津贴。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 2,
+    "chunkId" : "cad4619aa1ee00430ba70a2c980f995f",
+    "chunkIndex" : 75,
+    "pageNumber" : 11,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第五十二条 · 第11页",
+    "text" : "【第五十二条】\n【原PDF第11页】\n第五十二条 除正常倒班职工和以上人员外的人员夜间加班或值班的，均不享受夜班\n津贴。公司中层及以上领导干部一律不享受夜班津贴。",
+    "distance" : 0.96875,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 3,
+    "chunkId" : "45223314bc95fe36a60af775fbefdcbf",
+    "chunkIndex" : 74,
+    "pageNumber" : 11,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第五十一条 · 第11页",
+    "text" : "【第五十一条】\n【原PDF第11页】\n第五十一条 夜间（20:00 起）加班累计满 6小时的享受一个小夜班津贴，超过 6小\n时享受一个大夜班津贴；凌晨 2:00 后加班累计满 4 小时享受一个大夜班津贴。每人每晚\n只能享受一个夜班津贴。",
+    "distance" : 0.9692307692307693,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 4,
+    "chunkId" : "66d003ec9a29b06be923f2da421529bd",
+    "chunkIndex" : 10,
+    "pageNumber" : 1,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf ·  · 第1页",
+    "text" : "【原PDF第1页】\n第九章 夜班津贴的支付",
+    "distance" : 0.9705619982158787,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 5,
+    "chunkId" : "035f39c9487b2beb4d5e2d469e5657c8",
+    "chunkIndex" : 45,
+    "pageNumber" : 5,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第二十八条 · 第5–6页",
+    "text" : "【第二十八条】\n【原PDF第5页】\n第二十八条 加班加点的原则和规定\n（一）为了贯彻《中华人民共和国劳动法》，保障职工的身心健康，合理安排职工工\n作和休息时间，一般不得擅自延长劳动者的工作时间。确因工作需要，需要加班的，按以\n下方法处理：\n（二）工作日延长工作时间的，支付职工本人工资的 150%的加班工资，由所在单位处\n理；\n【原PDF第6页】\n（三）休息日安排职工加班加点的，首先安排职工补休，确实不能补休的，支付 200%\n的加班工资，由所在单位处理；\n（四）法定节假日工作的，支付职工本人 300%的工资；\n（五）平常夜间值班人员，在第二天休息半天，夜间值班不作加班处理；\n（六）法定节假日，除生产线上和倒班的当班人员外，其余人员加班加点、值班，均\n须经公司主管领导签字，人力资源管理部门审批后才能按加班加点支付工资；\n（七）职工因公出差期间，如遇法定节假日，不以加班加点对待，不支付加班加点工\n资。\n（八）倒班职工休公假，如遇法定节假日，不再支付节日加班工资和超时工资。",
+    "distance" : 0.9705619982158787,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  } ],
+  "final_answer" : "技术及检修人员夜间加班领取夜班津贴需提供：夜班原因说明、夜班人数说明、夜班人员名单，经单位主管领导确认并由行政领导签字审批。适用对象为工艺、设备、电仪技术人员及检修人员；前提为确需夜间加班；例外为除正常倒班职工和上述人员外的人员不享受夜班津贴，中层及以上领导干部不享受夜班津贴。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "技术及检修人员夜间加班领取夜班津贴需提供：夜班原因说明、夜班人数说明、夜班人员名单，经单位主管领导确认并由行政领导签字审批。适用对象为工艺、设备、电仪技术人员及检修人员；前提为确需夜间加班；例外为除正常倒班职工和上述人员外的人员不享受夜班津贴，中层及以上领导干部不享受夜班津贴。[1]",
+    "raw_response" : "{\n  \"answer\": \"技术及检修人员夜间加班领取夜班津贴需提供：夜班原因说明、夜班人数说明、夜班人员名单，经单位主管领导确认并由行政领导签字审批。适用对象为工艺、设备、电仪技术人员及检修人员；前提为确需夜间加班；例外为除正常倒班职工和上述人员外的人员不享受夜班津贴，中层及以上领导干部不享受夜班津贴。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "19e72a68-0bdb-4d93-924b-fd5b17679d2e",
+  "root_trace_id" : "19e72a68-0bdb-4d93-924b-fd5b17679d2e",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

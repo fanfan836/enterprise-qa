@@ -1,0 +1,147 @@
+{
+  "id": "CAND-090",
+  "repeat": 3,
+  "question": "仅依据所选公开制度：出差人员最多可以预借多少差旅备用金？",
+  "reference": {
+    "id": "CAND-090",
+    "document_id": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7",
+    "corpus_id": "XH-TRAVEL",
+    "question": "仅依据所选公开制度：出差人员最多可以预借多少差旅备用金？",
+    "source_pages": [],
+    "clause_group": "XH-TRAVEL:ABSENCE:travel_advance_cap",
+    "required_facts": [
+      "所选差旅办法未规定差旅备用金借款上限"
+    ],
+    "source_page_text": "",
+    "answerability": "unanswerable",
+    "absence_search_terms": [
+      "借款限额",
+      "备用金上限"
+    ],
+    "absence_review_scope": "complete_selected_document",
+    "reference_review_status": "approved",
+    "development_overlap_review": "no_overlap_found_in_archived_questions",
+    "eligibility": "frozen_independent_evaluation",
+    "forbidden_inferences": [
+      "不得依据常识或其他公司制度补造答案",
+      "不得把未检索到误写成现实中不存在",
+      "只能说明所选公开制度未规定"
+    ],
+    "reference_review_decision": "approved",
+    "reference_reviewed_at": "2026-10-10"
+  },
+  "manual_score": null,
+  "response": {
+    "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7",
+    "question": "仅依据所选公开制度：出差人员最多可以预借多少差旅备用金？",
+    "answer": "依据不足，未找到足够制度依据",
+    "grounded": false,
+    "status": "MODEL_REFUSAL_OR_INSUFFICIENT",
+    "chatModel": "qwen3:4b",
+    "embeddingModel": "qwen3-embedding:0.6b",
+    "indexStartPage": 2,
+    "indexEndPage": 7,
+    "candidateCount": 5,
+    "citedCount": 0,
+    "retrievalMs": 7,
+    "generationMs": 9585,
+    "totalMs": 9596,
+    "candidates": [
+      {
+        "citation": 1,
+        "chunkId": "489abaaa23109d91d7239093ef833455",
+        "chunkIndex": 1,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+        "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第2页",
+        "text": "第一章  总  则 \n第一条 为加强和规范陕西兴化化学股份有限公司（以下简称“公司”）差\n旅费管理，保证出差人员工作与生活需要，提高办事效率，结合公司实际制定本办\n法。 \n第二条 本办法适用于公司及所属全资、控股子公司的境内出差管理。境外\n出差按照公司相关规定执行。 \n第三条 本办法所称的差旅费是指单位工作人员临时到常驻地以外地区\n公务出差所发生的城市间交通费、住宿费、伙食补助费和市内交通费等。 \n第四条 公司及所属各单位应当建立建全出差审批制度。工作人员出差必须\n按规定报单位有关领导批准，从严控制出差人数和天数；严格差旅费预算管理，\n控制差旅费支出规模。 \n第五条 出差应有明确的目的和任务，应严格落实中央八项规定及其实施细\n则精神，严禁无实质内容、无明确公务目的的差旅活动，严禁以任何名义和方\n式变相旅游，严禁异地单位间无实质内容的学习交流和考察调研。 \n第二章  组织机构及职责 \n第六条 公司财务部是差旅费管理的归口单位，负责制订并组织实施差旅费\n管理规章制度及差旅费报销工作；负责指导监督所属各单位差旅费管理工作。 \n公司内控审计部是差旅费管理的监督部门，负责差旅费管理工作的全过程",
+        "distance": 0.1645880117830612,
+        "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+      },
+      {
+        "citation": 2,
+        "chunkId": "5543e9eea39233a0df8c5191080fdf68",
+        "chunkIndex": 3,
+        "pageNumber": 3,
+        "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+        "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第3页",
+        "text": "第三章  城市间交通费 \n第八条 城市间交通费是指工作人员出差期间乘坐火车、轮船、飞机等交通\n工具所发生的费用。 \n第九条 出差人员应当按规定标准乘坐交通工具，乘坐交通工具的上限标准\n详见附表1。单位领导出差，因工作需要，随行一人可乘同级交通工具。自带车\n辆不得报销交通费，超标乘坐交通工具超出部分费用自理。 \n第十条 到出差目的地有多种交通工具可选择时，出差人在不影响公务、确保\n安全的前提下，应当选择经济便捷的交通工具。 \n第十一条乘坐飞机、火车、轮船等交通工具的，每人次可以购买交通意外保\n险一份，所在单位统一购买交通意外保险的，不再重复购买。 \n第四章  住宿费 \n第十二条 住宿费是指工作人员出差期间入住宾馆（包括饭店、招待所）发\n生的住房费用。 \n第十三条 出差人员应当在职务级别对应的住宿费标准限额内，选择安全、\n经济、便捷的宾馆住宿。超标准住宿超出部分费用自理。省内、省外住宿费上\n限标准详见附表2。 \n第十四条 出差人员前往出差地，若有集团公司内部酒店的，原则上须入\n住集团公司内部酒店，按照结算价格据实报销。 \n第五章  伙食补助费和市内交通费 \n第十五条 伙食补助费是指对工作人",
+        "distance": 0.17155779961414455,
+        "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+      },
+      {
+        "citation": 3,
+        "chunkId": "1e2dea6739735a21dec95461b1548994",
+        "chunkIndex": 5,
+        "pageNumber": 4,
+        "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+        "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第4页",
+        "text": "第十七条 市内交通费是用于补助出差期间发生的市内交通费（含出发地到\n机场、高铁站时乘坐交通工具费用）。 \n第十八条 市内交通费标准按出差自然（日历）天数计算，按规定标准实行包\n干使用，省内每人每天30元（本办法第十六条区域除外），省外每人每天50元。其中\n自带车辆出差的工作人员、驾驶员不得领取市内交通费。 \n第六章  报销管理 \n第十九条 出差人员应当严格按本办法规定开支差旅费，费用由所在单位承\n担。 \n第二十条 工作人员出差参加会议或培训，举办单位统一安排食宿的，须凭\n票据和批文据实报销食宿费，按出差标准报销往返路途期间的伙食补助和市内交\n通。举办单位不统一安排食宿的，按出差标准报销住宿费和伙食补助。会议或培\n训期间不得报销市内交通费。 \n第二十一条 借用外单位（含借、聘用外单位）人员为本单位工作出差进行\n公务活动，除有合同约定外，借用期间的差旅费用应由借入单位承担。 \n第二十二条 工作人员出差结束后应及时办理报销手续，提供真实合法的交\n通费、住宿费等票据和相关审批手续。出差过程中因工作原因发生的订票费、退\n票费及改签费等凭据报销。 \n第二十三条 业务部门应当对出差的真实性负责。财务",
+        "distance": 0.2908096035287779,
+        "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+      },
+      {
+        "citation": 4,
+        "chunkId": "10ec80185c558a70cf34ce1c18bc8680",
+        "chunkIndex": 4,
+        "pageNumber": 3,
+        "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+        "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第3页",
+        "text": "酒店，按照结算价格据实报销。 \n第五章  伙食补助费和市内交通费 \n第十五条 伙食补助费是指对工作人员出差期间误餐给予的伙食补助费用。 \n第十六条 伙食补助费按出差自然（日历）天数计算，按规定标准实行包干使\n用，公司工作人员在兴平周边市区（东至咸阳、西至武功、南至鄂邑区，北至礼\n泉范围）出差并误餐的，按每人每天50元补助。省内上述范围以外每人每天100元，\n省外每人每天150元。",
+        "distance": 0.41679949700519586,
+        "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+      },
+      {
+        "citation": 5,
+        "chunkId": "d621e4a75cc1bdb507e451f2f75ced73",
+        "chunkIndex": 7,
+        "pageNumber": 5,
+        "originalFilename": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+        "title": "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第5页",
+        "text": "第七章  监督问责 \n第二十七条 各单位应当加强对本单位工作人员出差活动和经费报销的内\n控管理，对未经批准擅自出差、不按规定开支和报销差旅费的人员进行严肃处理。 \n第二十八条 财务部门对本单位差旅费管理和使用情况进行监督检查。主\n要内容包括： \n（1）差旅费开支范围和标准是否符合规定； \n（2）差旅费报销是否符合规定； \n（3）差旅费管理和使用的其他情况。 \n第二十九条 违反本办法规定，有下列行为之一的，依法依规追究相关单位\n和人员的责任： \n（1）单位审批控制不严导致虚报冒领差旅费的； \n（2）擅自扩大差旅费开支范围和提高开支标准的； \n（3）不按规定报销差旅费的； \n（4）其他违反本办法行为的。 \n有前款所列行为之一的，由财务部门会同有关部门责令改正，违规资金\n应予追回，并视情况予以通报。对直接责任人和相关负责人，按其所在单位规\n定给予处理。涉嫌违法的，移交司法机关处理。 \n第八章  附则 \n第三十条 各单位应结合自身实际，本着厉行节约、规范管理的原则，以本\n办法规定标准为上限制定实施细则，不得简单执行本办法各项标准上限。连续亏\n损企业应从严从紧控制费用标准。 \n第三十一条 本办法",
+        "distance": 0.4746818428948023,
+        "documentId": "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+      }
+    ],
+    "evidences": [],
+    "contextTurnCount": 0,
+    "sessionId": "db31b6bd-65fb-437b-a930-0315dfbcaeea",
+    "messageId": "455bfb61-d0d2-47a4-8877-7f5ab11f1504",
+    "sourceDocumentIds": [
+      "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+    ],
+    "generationTraceId": "df538a38-9f31-46e6-8fc6-2f1703f74a2c"
+  },
+  "error": null,
+  "diagnostic": {
+    "trace_id": "df538a38-9f31-46e6-8fc6-2f1703f74a2c",
+    "record_type": "generation",
+    "configured_retrieval": {
+      "mode": "BM25",
+      "rrf_k": 60,
+      "max_distance": 0.75,
+      "candidate_multiplier": 3,
+      "default_top_k": 5
+    },
+    "research_flags": {
+      "approval_threshold_check": false,
+      "approval_case_decomposition": false,
+      "approval_answer_focus": false,
+      "condition_query_expansion": false,
+      "document_intent_scope": false,
+      "approval_condition_check": false,
+      "table_diversity": false,
+      "condition_evidence_anchor": false,
+      "condition_answer_focus": false
+    },
+    "json_generation_settings": {
+      "seed": "not_set",
+      "think_option": false,
+      "temperature": 0.2,
+      "num_predict": 192
+    }
+  },
+  "history_verified": true,
+  "wall_seconds": 9.638,
+  "completed_at": "2026-10-10T13:52:27.605430+00:00"
+}

@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:17:26.255789Z",
+  "question" : "仅依据所选公开制度：符合领取条件的人员20点起累计加班恰好6小时，享受哪种夜班津贴？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "45223314bc95fe36a60af775fbefdcbf",
+    "chunkIndex" : 74,
+    "pageNumber" : 11,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第五十一条 · 第11页",
+    "text" : "【第五十一条】\n【原PDF第11页】\n第五十一条 夜间（20:00 起）加班累计满 6小时的享受一个小夜班津贴，超过 6小\n时享受一个大夜班津贴；凌晨 2:00 后加班累计满 4 小时享受一个大夜班津贴。每人每晚\n只能享受一个夜班津贴。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 2,
+    "chunkId" : "cad4619aa1ee00430ba70a2c980f995f",
+    "chunkIndex" : 75,
+    "pageNumber" : 11,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第五十二条 · 第11页",
+    "text" : "【第五十二条】\n【原PDF第11页】\n第五十二条 除正常倒班职工和以上人员外的人员夜间加班或值班的，均不享受夜班\n津贴。公司中层及以上领导干部一律不享受夜班津贴。",
+    "distance" : 0.96875,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 3,
+    "chunkId" : "763152c8af7642cc927b6dcaf9814c88",
+    "chunkIndex" : 73,
+    "pageNumber" : 11,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第五十条 · 第11页",
+    "text" : "【第五十条】\n【原PDF第11页】\n第五十条 工艺、设备、电仪技术人员及检修人员确需夜间加班的，月底需说明夜班\n原因、夜班人数，夜班人员名单经单位主管领导确认、行政领导签字审批后，方可享受夜\n班津贴。",
+    "distance" : 0.9692307692307693,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 4,
+    "chunkId" : "ab70e1447ab1b192035f3d26d25c8821",
+    "chunkIndex" : 71,
+    "pageNumber" : 10,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第四十八条 · 第10页",
+    "text" : "【第四十八条】\n【原PDF第10页】\n第四十八条 夜班津贴的支付标准\n（一）小夜班（二班）每人每班 20 元。\n（二）大夜班（三班）和通宵值班的每人每班 30 元。",
+    "distance" : 0.9701423977951309,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 5,
+    "chunkId" : "3ee72d0f3ad8b79c1b8b5a9906fc3809",
+    "chunkIndex" : 72,
+    "pageNumber" : 11,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第四十九条 · 第11页",
+    "text" : "【第四十九条】\n【原PDF第11页】\n第四十九条 不论系何种原因，非化工人员月享受夜班津贴的数额不得超过倒班化\n工，即每月最多不得超过 15 个班次。",
+    "distance" : 0.9705816804100735,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  } ],
+  "final_answer" : "符合领取条件的人员20点起累计加班恰好6小时，享受小夜班津贴。适用对象为工艺、设备、电仪技术人员及检修人员；前提为月底需说明夜班原因、夜班人数及人员名单经审批；例外为中层及以上领导干部和非化工人员不享受夜班津贴，且非化工人员月最多不超过15个班次。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "符合领取条件的人员20点起累计加班恰好6小时，享受小夜班津贴。适用对象为工艺、设备、电仪技术人员及检修人员；前提为月底需说明夜班原因、夜班人数及人员名单经审批；例外为中层及以上领导干部和非化工人员不享受夜班津贴，且非化工人员月最多不超过15个班次。[1]",
+    "raw_response" : "{\n  \"answer\": \"符合领取条件的人员20点起累计加班恰好6小时，享受小夜班津贴。适用对象为工艺、设备、电仪技术人员及检修人员；前提为月底需说明夜班原因、夜班人数及人员名单经审批；例外为中层及以上领导干部和非化工人员不享受夜班津贴，且非化工人员月最多不超过15个班次。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "21581b46-f7a1-4cab-9a3e-d7b5c93f1906",
+  "root_trace_id" : "21581b46-f7a1-4cab-9a3e-d7b5c93f1906",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "question" : "仅依据所选公开制度：休假结束回来后什么时候销假？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "79f76e920f5af257c79c59ba7858e90e",
+    "chunkIndex" : 23,
+    "pageNumber" : 4,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十九条 · 第4–5页",
+    "text" : "【第十九条】\n【原PDF第4页】\n第十九条  假后销假。职工休假完毕上班后，应在半天内向考勤员和单位领\n导销假，销假中要对职工假期使用情况进行结算。除年休假外，其余各类假计算\n【原PDF第5页】\n均含双休日，法定节日在内，不得超假。职工若因特殊情况不能按时上班，要提\n前续办请假手续，且经批准，才能继续休假，否则，按旷工处理。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 2,
+    "chunkId" : "e6b49846b338f66f08a2f356860eb250",
+    "chunkIndex" : 19,
+    "pageNumber" : 4,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十五条 · 第4页",
+    "text" : "【第十五条】\n【原PDF第4页】\n第十五条  职工休假须办理请假手续。在工作时间内职工不能正常出勤时，\n均须按本制度规定的程序办理请假手序。职工请假须经申请、审批、登记、销假\n四个程序。",
+    "distance" : 0.9689903249813943,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 3,
+    "chunkId" : "80039a7023519d13d8be81c0d641987b",
+    "chunkIndex" : 20,
+    "pageNumber" : 4,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十六条 · 第4页",
+    "text" : "【第十六条】\n【原PDF第4页】\n第十六条  假类申请。职工休假应由本人事先提出书面申请。\n（一） 职工请事假、婚丧假、探亲假、季度假均须填写《职工请假条》以\n示申请。\n（二） 职工休病假（疾病医疗期）、产假、计育假、工伤假（工伤医疗期）\n直接出示医院休假证明申请。\n（三） 职工借调（内借、外借）、女工休长假须出示有关合同或申请。\n（四） 公司内部调整住房，女工哺乳，职工直系亲属远道来厂探望接送等\n请假，均须出示有关证明申请。",
+    "distance" : 0.970801317233809,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 4,
+    "chunkId" : "fb96021196207be306265559bdca5aa2",
+    "chunkIndex" : 12,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十条 · 第3页",
+    "text" : "【第十条】\n【原PDF第3页】\n第十条 考勤考记内容。考勤考记内容有：出勤、迟到、早退、中缺、旷\n工、夜班、病假、事假、探亲假、婚假、产假、计育假、丧假、年休假、工伤假、\n哺乳假、长假、开会、学习、季度假、换（补）休、内借、公差、节日、息工、\n协议离岗等。",
+    "distance" : 0.9714285714285715,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 5,
+    "chunkId" : "17907d2d7a4fa0b01c999f4b7582a37a",
+    "chunkIndex" : 24,
+    "pageNumber" : 5,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第二十条 · 第5页",
+    "text" : "【第二十条】\n【原PDF第5页】\n第二十条  几类人员的请假处理\n（一） 试用期内人员，一般不得请事假。不能享受婚假、产假、年休假、\n探亲假待遇。试用期满考核合格后方可按有关假期规定享受假期待遇。上半年试\n用期满并考核合格的下半年享受，下半年的下年度享受。\n（二） 调入职工（含招聘，下同）及新安置的复转军人，如果符合年休假、\n探亲假条件但处于考核期的，当年不得休年休假、探亲假。在调入的下一年度方\n可按有关规定享受该项待遇。\n（三） 凡休长假、医疗期、协议或自动离岗及解除劳教人员，在恢复工作\n的当年不享受公假待遇，从下一年度起，享受公假待遇。",
+    "distance" : 0.9725815794554934,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  } ],
+  "final_answer" : "休假结束回来后应在半天内销假。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "raw_response" : "{\n  \"answer\": \"休假结束回来后应在半天内销假\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "normalized_answer" : "休假结束回来后应在半天内销假。[1]",
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T04:42:55.097381Z",
+  "schema_version" : 2,
+  "trace_id" : "8636a7a1-3c51-44a4-96c5-dec6c6a6a20b",
+  "root_trace_id" : "8636a7a1-3c51-44a4-96c5-dec6c6a6a20b",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3,
+    "default_top_k" : 5
+  },
+  "research_flags" : {
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false,
+    "table_diversity" : false
+  }
+}

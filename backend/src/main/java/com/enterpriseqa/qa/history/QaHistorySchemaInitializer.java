@@ -62,6 +62,7 @@ public class QaHistorySchemaInitializer {
                 """);
         // 保留 null，旧记录不能被误判成“没有依赖的来源”。
         jdbcTemplate.execute("ALTER TABLE qa_messages ADD COLUMN IF NOT EXISTS source_document_ids_json JSONB");
+        jdbcTemplate.execute("ALTER TABLE qa_messages ADD COLUMN IF NOT EXISTS generation_trace_id TEXT");
         log.info("qa history schema ready");
     }
 }

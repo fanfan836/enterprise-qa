@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:25:08.471573Z",
+  "question" : "仅依据所选公开制度：自带车辆出差的工作人员和驾驶员能否领取市内交通费？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "83df5e23a55ad318bf46bcbd010d863f",
+    "chunkIndex" : 23,
+    "pageNumber" : 4,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十八条 · 第4页",
+    "text" : "【第十八条】\n【原PDF第4页】\n第十八条 市内交通费标准按出差自然（日历）天数计算，按规定标准实行包\n干使用，省内每人每天30元（本办法第十六条区域除外），省外每人每天50元。其中\n自带车辆出差的工作人员、驾驶员不得领取市内交通费。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 2,
+    "chunkId" : "52a2dc57159242a2a25da0264b0a4fd9",
+    "chunkIndex" : 4,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第三条 · 第2页",
+    "text" : "【第三条】\n【原PDF第2页】\n第三条 本办法所称的差旅费是指单位工作人员临时到常驻地以外地区\n公务出差所发生的城市间交通费、住宿费、伙食补助费和市内交通费等。",
+    "distance" : 0.9692232535417684,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 3,
+    "chunkId" : "9cf045d669952e8a4ed5dd3909ba5114",
+    "chunkIndex" : 22,
+    "pageNumber" : 4,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十七条 · 第4页",
+    "text" : "【第十七条】\n【原PDF第4页】\n第十七条 市内交通费是用于补助出差期间发生的市内交通费（含出发地到\n机场、高铁站时乘坐交通工具费用）。",
+    "distance" : 0.9694491219629541,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 4,
+    "chunkId" : "4476d7e4abe7c784a91811f773055b09",
+    "chunkIndex" : 12,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第九条 · 第3页",
+    "text" : "【第九条】\n【原PDF第3页】\n第九条 出差人员应当按规定标准乘坐交通工具，乘坐交通工具的上限标准\n详见附表1。单位领导出差，因工作需要，随行一人可乘同级交通工具。自带车\n辆不得报销交通费，超标乘坐交通工具超出部分费用自理。",
+    "distance" : 0.9696897939853186,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 5,
+    "chunkId" : "19143487a234f8ea3e3b3e7f61be20b8",
+    "chunkIndex" : 11,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第八条 · 第3页",
+    "text" : "【第八条】\n【原PDF第3页】\n第八条 城市间交通费是指工作人员出差期间乘坐火车、轮船、飞机等交通\n工具所发生的费用。",
+    "distance" : 0.9701218110779132,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  } ],
+  "final_answer" : "自带车辆出差的工作人员和驾驶员不得领取市内交通费。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "自带车辆出差的工作人员和驾驶员不得领取市内交通费。[1]",
+    "raw_response" : "{\n  \"answer\": \"自带车辆出差的工作人员和驾驶员不得领取市内交通费。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "c780a25b-4e95-47ca-881b-2d236577a797",
+  "root_trace_id" : "c780a25b-4e95-47ca-881b-2d236577a797",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

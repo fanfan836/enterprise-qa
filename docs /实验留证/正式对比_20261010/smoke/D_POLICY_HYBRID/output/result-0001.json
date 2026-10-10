@@ -1,0 +1,146 @@
+{
+  "id": "XH-DEV-01",
+  "repeat": 1,
+  "question": "仅依据所选公开制度：员工请假包含哪些步骤？",
+  "reference": {
+    "id": "XH-DEV-01",
+    "document_id": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+    "corpus_id": "XH-ATT",
+    "question": "仅依据所选公开制度：员工请假包含哪些步骤？",
+    "source_pages": [
+      4
+    ],
+    "required_facts": [
+      "申请、审批、登记、销假。"
+    ],
+    "reference_review_status": "development",
+    "manual_score": null,
+    "purpose": "开发核验，非独立正式测试集"
+  },
+  "manual_score": null,
+  "response": {
+    "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+    "question": "仅依据所选公开制度：员工请假包含哪些步骤？",
+    "answer": "员工请假包含申请、审批、登记、销假四个步骤。具体流程：职工需本人事先提出书面申请（如填写《职工请假条》或出示医院休假证明），经相应层级审批（高管、中层、一般职工），并完成登记和销假手续。[1]",
+    "grounded": true,
+    "status": "ANSWERED",
+    "chatModel": "qwen3:4b",
+    "embeddingModel": "qwen3-embedding:0.6b",
+    "indexStartPage": 2,
+    "indexEndPage": 21,
+    "candidateCount": 5,
+    "citedCount": 1,
+    "retrievalMs": 196,
+    "generationMs": 5483,
+    "totalMs": 5683,
+    "candidates": [
+      {
+        "citation": 1,
+        "chunkId": "e6b49846b338f66f08a2f356860eb250",
+        "chunkIndex": 19,
+        "pageNumber": 4,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十五条 · 第4页",
+        "text": "【第十五条】\n【原PDF第4页】\n第十五条  职工休假须办理请假手续。在工作时间内职工不能正常出勤时，\n均须按本制度规定的程序办理请假手序。职工请假须经申请、审批、登记、销假\n四个程序。",
+        "distance": 0.9685019206145966,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 2,
+        "chunkId": "80039a7023519d13d8be81c0d641987b",
+        "chunkIndex": 20,
+        "pageNumber": 4,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十六条 · 第4页",
+        "text": "【第十六条】\n【原PDF第4页】\n第十六条  假类申请。职工休假应由本人事先提出书面申请。\n（一） 职工请事假、婚丧假、探亲假、季度假均须填写《职工请假条》以\n示申请。\n（二） 职工休病假（疾病医疗期）、产假、计育假、工伤假（工伤医疗期）\n直接出示医院休假证明申请。\n（三） 职工借调（内借、外借）、女工休长假须出示有关合同或申请。\n（四） 公司内部调整住房，女工哺乳，职工直系亲属远道来厂探望接送等\n请假，均须出示有关证明申请。",
+        "distance": 0.9692232535417684,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 3,
+        "chunkId": "4459801f50e6e1f2661a84da93a88856",
+        "chunkIndex": 21,
+        "pageNumber": 4,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十七条 · 第4页",
+        "text": "【第十七条】\n【原PDF第4页】\n第十七条  请假的审批。请假的审批应按管理权限和请假种类及本制度规定\n程序审批。\n（一） 公司高管人员请假。董事长请假经董事会批准。总经理、监事会主\n席、董事会秘书请假由董事长批准。副董事长、三总师、董事、监事、副总经理\n请假，分别由董事长、总经理、监事会主席按管理职权和管理分工批准。\n（二） 中层管理人员请假。中层管理人员正职请假，须经总经理批准。中\n层管理人员副职，休假在三天以内的由主管副总经理批准；超过三天的还须经总\n经理批准。\n（三） 一般职工请假应经班组、车间（部、室）行政主管领导批准。\n（四） 上述各类人员除按以上程序审批外，对请婚假、丧假、探亲假、长\n假、超过三天以上的事假的还须经人力资源管理部门审批备案。",
+        "distance": 0.9699230589881092,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 4,
+        "chunkId": "b002ba18c00c0fb33c40975109049822",
+        "chunkIndex": 47,
+        "pageNumber": 10,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第三十七条 · 第10–11页",
+        "text": "【第三十七条】\n【原PDF第10页】\n第三十七条 事假。职工因个人私事，在工作时间内需请假不能出勤的，\n经批准休假的称为事假。\n（一） 休事假的注意事项：\n【原PDF第11页】\n1. 职工休事假，需本人亲自办理。其他职工和亲属不得代理请假手续。\n2. 职工休事假，须有正当理由。职工经商、上学、从业其他单位、或戒毒、\n拘审、判刑等，均不得以休事假名目请假且考勤。\n3. 一般职工请假，假期未超过三天的，由单位行政主管领导批准；超过三\n天的，经公司人力资源管理部门批准。公司中层以上管理人员请事假按本制度第\n十七条第（一）、（二）、（四）款办理。\n（二） 下列情况按事假考勤，比照公假处理：\n1. 职工在公司内部调整（装修、搬迁）住房，持住房证可给搬家假 3天。\n2. 职工配偶、父母来公司探视，经单位领导批准，允许职工一年一次车（机）\n站接送。接送各给假半天。\n3. 职工因各类案件依法出厅作证等，凭公、检、法部门证明等函件办理事\n假手续。",
+        "distance": 0.9703686948654151,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 5,
+        "chunkId": "89a695cd77e5dd15aae234e877d1cdbb",
+        "chunkIndex": 10,
+        "pageNumber": 2,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第八条 · 第2–3页",
+        "text": "【第八条】\n【原PDF第2页】\n第八条 考勤凭证。考勤凭证是按规定格式证明职工不能出勤或因其它情\n【原PDF第3页】\n况离开本岗位从事规定工作内容以外活动的一种书面凭据。凡是职工因各种原因\n不能在规定岗位上从事规定工作内容活动时，都应向单位出示考勤凭证。考勤凭\n证一般有经批准的各种请假条、公出外借等有关领导、机关的批示、合同、证明\n等。考勤凭证要附在同期考勤表后，考勤要依据考勤凭证考记，反映在考勤表上。",
+        "distance": 0.9723475191213965,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      }
+    ],
+    "evidences": [
+      {
+        "citation": 1,
+        "chunkId": "e6b49846b338f66f08a2f356860eb250",
+        "chunkIndex": 19,
+        "pageNumber": 4,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十五条 · 第4页",
+        "text": "【第十五条】\n【原PDF第4页】\n第十五条  职工休假须办理请假手续。在工作时间内职工不能正常出勤时，\n均须按本制度规定的程序办理请假手序。职工请假须经申请、审批、登记、销假\n四个程序。",
+        "distance": 0.9685019206145966,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      }
+    ],
+    "contextTurnCount": 0,
+    "sessionId": "9fa09278-3a2a-4073-8b9a-c5886de53ba7",
+    "messageId": "4a86d7a8-567b-44b7-b268-5d9d0ebac2b1",
+    "sourceDocumentIds": [
+      "57c25f3f-8e9c-4837-8276-8765aff76efc"
+    ],
+    "generationTraceId": "3fcae308-26ce-45f5-a662-70639dd9ac82"
+  },
+  "error": null,
+  "diagnostic": {
+    "trace_id": "3fcae308-26ce-45f5-a662-70639dd9ac82",
+    "record_type": "generation",
+    "configured_retrieval": {
+      "rrf_k": 60,
+      "max_distance": 0.75,
+      "candidate_multiplier": 3,
+      "default_top_k": 5,
+      "mode": "HYBRID"
+    },
+    "research_flags": {
+      "approval_answer_focus": false,
+      "condition_query_expansion": false,
+      "document_intent_scope": false,
+      "approval_condition_check": false,
+      "table_diversity": false,
+      "condition_evidence_anchor": false,
+      "condition_answer_focus": false,
+      "approval_threshold_check": false,
+      "approval_case_decomposition": false
+    },
+    "json_generation_settings": {
+      "think_option": false,
+      "temperature": 0.2,
+      "num_predict": 192,
+      "seed": "not_set"
+    }
+  },
+  "history_verified": true,
+  "wall_seconds": 5.771,
+  "completed_at": "2026-10-10T13:24:54.986561+00:00"
+}

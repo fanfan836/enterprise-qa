@@ -561,10 +561,6 @@ onMounted(() => {
         </template>
 
         <div class="history-card__body">
-          <p v-if="auth.isAdmin.value && currentSessionId" class="hint history-hint">
-            当前会话 ID：{{ currentSessionId.slice(0, 8) }}…
-          </p>
-
           <el-empty v-if="sessions.length === 0" class="history-empty" description="暂无历史记录" />
           <div v-else class="history-card__lists">
             <div class="history-sessions">
@@ -579,32 +575,6 @@ onMounted(() => {
                 <div class="session-meta">
                   {{ item.originalFilename }} · {{ item.messageCount }} 条 ·
                   {{ formatTime(item.updatedAt) }}
-                </div>
-              </div>
-            </div>
-
-            <div
-              v-if="auth.isAdmin.value && selectedHistorySession"
-              class="session-messages history-messages"
-            >
-              <div class="evidence-title">会话消息</div>
-              <el-empty
-                v-if="selectedHistorySession.messages.length === 0"
-                description="会话暂无消息"
-              />
-              <div v-else class="history-messages__list">
-                <div
-                  v-for="msg in selectedHistorySession.messages"
-                  :key="msg.id"
-                  class="message-item"
-                  :class="{ active: msg.id === selectedHistoryMessageId }"
-                  @click="loadHistoryMessage(selectedHistorySession.id, msg.id)"
-                >
-                  <div class="message-q">{{ msg.question }}</div>
-                  <div v-if="msg.accessRestricted" class="message-a restricted">
-                    {{ msg.restrictionReason || '内容暂不可展示' }}
-                  </div>
-                  <div v-else class="message-a">{{ msg.answerPreview || '—' }}</div>
                 </div>
               </div>
             </div>
@@ -796,7 +766,7 @@ onMounted(() => {
             </div>
           </template>
 
-          <el-empty v-else description="选择文档并提问，或从左侧历史中选择一条消息" />
+          <el-empty v-else description="选择文档并提问，或从左侧历史中选择一条会话" />
         </div>
       </div>
 
@@ -972,7 +942,7 @@ onMounted(() => {
 
 .qa-layout {
   display: grid;
-  grid-template-columns: minmax(280px, min(22vw, 380px)) minmax(0, 1fr);
+  grid-template-columns: minmax(250px, min(20vw, 320px)) minmax(0, 1fr);
   gap: var(--eq-section-gap, 24px);
   align-items: stretch;
   flex: 1;
@@ -1038,11 +1008,6 @@ onMounted(() => {
   min-height: 0;
 }
 
-.history-hint {
-  margin: 0;
-  flex-shrink: 0;
-}
-
 .history-empty {
   flex: 1;
   display: flex;
@@ -1060,28 +1025,6 @@ onMounted(() => {
 }
 
 .history-sessions {
-  flex: 1;
-  min-height: 0;
-  overflow-y: auto;
-  padding-right: 4px;
-}
-
-.history-card__lists:has(.history-messages) .history-sessions {
-  flex: 0 1 42%;
-  max-height: 42%;
-}
-
-.history-messages {
-  flex: 1;
-  min-height: 0;
-  display: flex;
-  flex-direction: column;
-  margin-top: 0;
-  border-top: 1px solid var(--eq-border);
-  padding-top: 10px;
-}
-
-.history-messages__list {
   flex: 1;
   min-height: 0;
   overflow-y: auto;
@@ -1114,49 +1057,21 @@ onMounted(() => {
   font-weight: 500;
   color: #1f2a37;
   margin-bottom: 4px;
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
 }
 
 .session-meta {
   font-size: 12px;
   color: #6b7280;
-}
-
-.session-messages .evidence-title {
-  flex-shrink: 0;
-  margin-top: 0;
-}
-
-.message-item {
-  padding: 8px 10px;
-  border-radius: 6px;
-  margin-bottom: 6px;
-  cursor: pointer;
-  background: #f9fafb;
-  border: 1px solid transparent;
-}
-
-.message-item:hover {
-  background: #eef2ff;
-}
-
-.message-item.active {
-  border: 1px solid var(--eq-primary);
-  background: linear-gradient(135deg, rgba(14, 165, 233, 0.12), rgba(99, 102, 241, 0.06));
-}
-
-.message-q {
-  font-size: 13px;
-  color: #374151;
-  margin-bottom: 4px;
-}
-
-.message-a {
-  font-size: 12px;
-  color: #6b7280;
-}
-
-.message-a.restricted {
-  color: #b45309;
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
 }
 
 .qa-main {
@@ -1417,7 +1332,7 @@ onMounted(() => {
   flex: 1;
   min-height: 0;
   height: 100%;
-  padding: 16px 18px 18px;
+  padding: 12px 16px 14px;
   border-radius: var(--eq-radius-lg);
   overflow: hidden;
 }
@@ -1426,9 +1341,9 @@ onMounted(() => {
   flex-shrink: 0;
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  padding-bottom: 18px;
-  margin-bottom: 18px;
+  gap: 8px;
+  padding-bottom: 12px;
+  margin-bottom: 10px;
   border-bottom: 1px solid var(--eq-border);
 }
 
@@ -1461,29 +1376,29 @@ onMounted(() => {
 }
 
 .admin-form-hint--inline {
-  margin: -4px 0 0;
+  margin: -2px 0 0;
   font-size: 12px;
   line-height: 1.4;
 }
 
-/* 文档选择、问题输入、提问按钮统一 44px 行高 */
+/* 紧凑控制区，为回答证据留出更多垂直空间 */
 .admin-workspace__form :deep(.admin-control--grow .el-select__wrapper),
 .admin-workspace__form :deep(.admin-control--grow .el-input__wrapper) {
-  min-height: 44px;
-  height: 44px;
+  min-height: 38px;
+  height: 38px;
   box-sizing: border-box;
   border-radius: 12px;
 }
 
 .admin-workspace__form :deep(.admin-control--grow .el-input__inner) {
-  height: 42px;
-  line-height: 42px;
+  height: 36px;
+  line-height: 36px;
 }
 
 .admin-workspace__form .admin-control--btn {
   flex-shrink: 0;
   min-width: 88px;
-  height: 44px !important;
+  height: 38px !important;
   margin: 0;
   padding: 0 20px;
   border-radius: 12px !important;
@@ -1499,8 +1414,11 @@ onMounted(() => {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  overflow: hidden;
+  overflow-y: auto;
+  overflow-x: hidden;
   padding-top: 2px;
+  padding-right: 4px;
+  scrollbar-gutter: stable;
 }
 
 .admin-workspace__detail > .el-empty {
@@ -1532,28 +1450,30 @@ onMounted(() => {
 
 .answer-box--compact {
   flex-shrink: 0;
-  padding: 12px 14px;
+  padding: 10px 12px;
   margin-bottom: 0;
   font-size: 14px;
   line-height: 1.65;
-  min-height: 48px;
-  max-height: 120px;
+  min-height: 44px;
+  max-height: 96px;
   overflow-y: auto;
 }
 
 .admin-evidence-grid {
-  flex: 1;
-  min-height: 0;
+  flex: 0 0 auto;
+  min-height: min-content;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 10px;
+  gap: 14px;
+  align-items: start;
+  padding-bottom: 4px;
 }
 
 .admin-evidence-col {
-  min-height: 0;
+  min-height: min-content;
   display: flex;
   flex-direction: column;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .admin-evidence-col .evidence-title {
@@ -1562,10 +1482,21 @@ onMounted(() => {
 }
 
 .admin-collapse {
-  flex: 1;
-  min-height: 0;
-  overflow-y: auto;
+  flex: 0 0 auto;
+  min-height: min-content;
+  overflow: visible;
   border: none;
+}
+
+.admin-collapse :deep(.el-collapse-item__header) {
+  min-height: 40px;
+  height: auto;
+  line-height: 1.4;
+  padding: 8px 2px;
+}
+
+.admin-collapse :deep(.el-collapse-item__content) {
+  padding-bottom: 10px;
 }
 
 @media (max-width: 960px) {

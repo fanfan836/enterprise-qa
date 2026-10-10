@@ -1,0 +1,157 @@
+{
+  "id": "CAND-074",
+  "repeat": 2,
+  "question": "仅依据所选公开制度：疾病医疗期如何根据实际工作年限和本单位工作年限确定？",
+  "reference": {
+    "id": "CAND-074",
+    "document_id": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+    "corpus_id": "XH-ATT",
+    "question": "仅依据所选公开制度：疾病医疗期如何根据实际工作年限和本单位工作年限确定？",
+    "source_pages": [
+      18
+    ],
+    "clause_group": "XH-ATT:56",
+    "required_facts": [
+      "实际工龄与本单位工龄共同决定",
+      "范围3至24个月"
+    ],
+    "source_page_text": "18 / 21 \n（三） 长假期间，不享受其它公假。夫妻分居两地，当年又未享受探亲假者，\n可以报销一次往返路费。 \n第五十三条  计育假 \n（一） 根据卫生部、国家计生委关于《节育手术常规》（[84]卫妇字第 1 号）\n和我公司有关计划生育管理的规定休计育假。申请休计育假时，必须出示医院证\n明，并经计划生育部门审核。 \n1. 放置宫内节育器，给假 3 天； \n2. 符合计育规定取宫内节育器，给假 1天； \n3. 女方做绝育手术系第一胎生育后绝育的给假 45 天，系第二台生育后绝\n育的给假 30 天；男方做绝育手术的给假 15 天。 \n4. 夫妻一方接受绝育手术，以手术实施单位证明，确需护理的，给另一方\n护理假 2—10 天。 \n（二） 人流假。对无生育指标或避孕失败而怀孕的女工，为达到计划生育目\n的采取人工流产措施的，应参照本制度第五十条第（四）款给予计育假。 \n第十二章  医疗期 \n第五十四条  公司实行医疗期制度。医疗期制度是指职工患病或非因工负\n伤医疗期（以下简称疾病医疗期）和职工因工负伤或患职业病医疗期（以下简称\n工伤医疗期）。 \n第五十五条  疾病医疗期。疾病医疗期是指公司职工因患病或非因工负伤\n停止工作治病不得解除劳动合同的时限。 \n第五十六条  疾病医疗期时限。公司职工因患病或非因工负伤，需要停止\n工作医疗时，根据本人实际参加工作年限和本人在本公司工作年限，给予三个月\n到二十四个月的医疗期： \n（一） 实际工作年限十年以下的，在本单位工作年限五年以下的为三个月；\n五年以上的为六个月。 \n（二） 实际工作年限十年以上的，在本单位工作年限五年以下的为六个月；\n五年以上十年以下的为九个月；十年以上十五年以下的为十二月；十五年以上二\n十年以下的为十八个月；二十年以上的为二十四个月。 \n第五十七条 特殊疾病的医疗期时限",
+    "answerability": "answerable",
+    "reference_review_status": "approved",
+    "development_overlap_review": "no_overlap_found_in_archived_questions",
+    "eligibility": "frozen_independent_evaluation",
+    "forbidden_inferences": [
+      "不得宣称这是2026年现行政策或法律结论",
+      "不得省略原文条件或擅自填补未规定的边界",
+      "不得引用其他企业规则"
+    ],
+    "reference_review_decision": "approved",
+    "reference_reviewed_at": "2026-10-10"
+  },
+  "manual_score": null,
+  "response": {
+    "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+    "question": "仅依据所选公开制度：疾病医疗期如何根据实际工作年限和本单位工作年限确定？",
+    "answer": "根据陕西兴化化学股份有限公司考勤管理制度，疾病医疗期时限根据职工实际工作年限和本单位工作年限确定：实际工作年限十年以下的，在本单位工作年限五年以下为三个月；五年以上为六个月；实际工作年限十年以上的，在本单位工作年限五年以下为六个月；五年以上十年以下为九个月；十年以上十五年以下为十二个月；十五年以上二十年以下为十八个月；二十年以上的为二十四个月。[1]",
+    "grounded": true,
+    "status": "ANSWERED",
+    "chatModel": "qwen3:4b",
+    "embeddingModel": "qwen3-embedding:0.6b",
+    "indexStartPage": 2,
+    "indexEndPage": 21,
+    "candidateCount": 5,
+    "citedCount": 1,
+    "retrievalMs": 135,
+    "generationMs": 5511,
+    "totalMs": 5650,
+    "candidates": [
+      {
+        "citation": 1,
+        "chunkId": "b00ccc5a66547527b839b9ae86f3b9b0",
+        "chunkIndex": 73,
+        "pageNumber": 18,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第五十六条 · 第18页",
+        "text": "【第五十六条】\n【原PDF第18页】\n第五十六条  疾病医疗期时限。公司职工因患病或非因工负伤，需要停止\n工作医疗时，根据本人实际参加工作年限和本人在本公司工作年限，给予三个月\n到二十四个月的医疗期：\n（一） 实际工作年限十年以下的，在本单位工作年限五年以下的为三个月；\n五年以上的为六个月。\n（二） 实际工作年限十年以上的，在本单位工作年限五年以下的为六个月；\n五年以上十年以下的为九个月；十年以上十五年以下的为十二月；十五年以上二\n十年以下的为十八个月；二十年以上的为二十四个月。",
+        "distance": 0.9682539682539683,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 2,
+        "chunkId": "52b4239b79ed59fb6309ea35dcfba71d",
+        "chunkIndex": 72,
+        "pageNumber": 18,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第五十五条 · 第18页",
+        "text": "【第五十五条】\n【原PDF第18页】\n第五十五条  疾病医疗期。疾病医疗期是指公司职工因患病或非因工负伤\n停止工作治病不得解除劳动合同的时限。",
+        "distance": 0.9689903249813943,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 3,
+        "chunkId": "c9ca0bc1bc977544ab55497664ec259e",
+        "chunkIndex": 71,
+        "pageNumber": 18,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第五十四条 · 第18页",
+        "text": "【第五十四条】\n【原PDF第18页】\n第五十四条  公司实行医疗期制度。医疗期制度是指职工患病或非因工负\n伤医疗期（以下简称疾病医疗期）和职工因工负伤或患职业病医疗期（以下简称\n工伤医疗期）。",
+        "distance": 0.9692232535417684,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 4,
+        "chunkId": "0f6d1dbf96bc1fb345d8ff86c6f26c9a",
+        "chunkIndex": 75,
+        "pageNumber": 19,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第五十八条 · 第19页",
+        "text": "【第五十八条】\n【原PDF第19页】\n第五十八条  疾病医疗期时限的计算\n（一） 医疗期三个月的按六个月内累计病休时间计算；六个月的按十二个\n月累计病休时间计算；九个月的按十五个月内累计病休时间计算；十二个月的按\n十八个月内累计病休时间计算；十八个月的按二十四个月内累计病休时间计算；\n二十四个月的按三十个月内累计病休时间计算。\n（二） 医疗期计算应从病休第一天开始累计计算。如：应享受三个月医疗\n期的职工，如果从 2008 年 3 月 5 日起第一次病休，那么该职工的医疗期应在 3\n月 5 日至 9月 5日之间确定，在此期间累计病休三个月即视为医疗期满。其他依\n次类推。\n（三） 医疗期计算中，病休整月的，按日历月数计算。间断病休的，累计\n30 天的为一个整月。",
+        "distance": 0.9696897939853186,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 5,
+        "chunkId": "5e6ce4fb4ba7c7d43e5eb8088d812836",
+        "chunkIndex": 76,
+        "pageNumber": 19,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第五十九条 · 第19页",
+        "text": "【第五十九条】\n【原PDF第19页】\n第五十九条  职工在疾病医疗期中的工资福利待遇\n特殊疾病医疗期中的工资待遇按本制度第五十七条执行外，其他疾病医疗\n期中的工资福利待遇，均按本公司《工资管理制度》有关条款执行。",
+        "distance": 0.9705816804100735,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      }
+    ],
+    "evidences": [
+      {
+        "citation": 1,
+        "chunkId": "b00ccc5a66547527b839b9ae86f3b9b0",
+        "chunkIndex": 73,
+        "pageNumber": 18,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第五十六条 · 第18页",
+        "text": "【第五十六条】\n【原PDF第18页】\n第五十六条  疾病医疗期时限。公司职工因患病或非因工负伤，需要停止\n工作医疗时，根据本人实际参加工作年限和本人在本公司工作年限，给予三个月\n到二十四个月的医疗期：\n（一） 实际工作年限十年以下的，在本单位工作年限五年以下的为三个月；\n五年以上的为六个月。\n（二） 实际工作年限十年以上的，在本单位工作年限五年以下的为六个月；\n五年以上十年以下的为九个月；十年以上十五年以下的为十二月；十五年以上二\n十年以下的为十八个月；二十年以上的为二十四个月。",
+        "distance": 0.9682539682539683,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      }
+    ],
+    "contextTurnCount": 0,
+    "sessionId": "407dd4d3-9b2e-4621-a368-f7d2bf29309b",
+    "messageId": "74136ced-4b46-48db-9d5a-3021a5225ff4",
+    "sourceDocumentIds": [
+      "57c25f3f-8e9c-4837-8276-8765aff76efc"
+    ],
+    "generationTraceId": "9d7f16db-a76b-4855-b34c-ea81f9cf7c80"
+  },
+  "error": null,
+  "diagnostic": {
+    "trace_id": "9d7f16db-a76b-4855-b34c-ea81f9cf7c80",
+    "record_type": "generation",
+    "configured_retrieval": {
+      "default_top_k": 5,
+      "mode": "HYBRID",
+      "rrf_k": 60,
+      "max_distance": 0.75,
+      "candidate_multiplier": 3
+    },
+    "research_flags": {
+      "table_diversity": false,
+      "condition_evidence_anchor": false,
+      "condition_answer_focus": false,
+      "approval_threshold_check": false,
+      "approval_case_decomposition": false,
+      "approval_answer_focus": false,
+      "condition_query_expansion": false,
+      "document_intent_scope": false,
+      "approval_condition_check": false
+    },
+    "json_generation_settings": {
+      "num_predict": 192,
+      "seed": "not_set",
+      "think_option": false,
+      "temperature": 0.2
+    }
+  },
+  "history_verified": true,
+  "wall_seconds": 5.674,
+  "completed_at": "2026-10-10T15:20:40.030557+00:00"
+}

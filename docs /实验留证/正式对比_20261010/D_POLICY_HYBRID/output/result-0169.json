@@ -1,0 +1,156 @@
+{
+  "id": "CAND-012",
+  "repeat": 3,
+  "question": "仅依据所选公开制度：当月旷工16日，基本工资与福利如何处理？",
+  "reference": {
+    "id": "CAND-012",
+    "document_id": "9476f5d8-ea86-4924-bd75-33e57fa3f077",
+    "corpus_id": "XH-PAY",
+    "question": "仅依据所选公开制度：当月旷工16日，基本工资与福利如何处理？",
+    "source_pages": [
+      5
+    ],
+    "clause_group": "XH-PAY:22",
+    "required_facts": [
+      "超过15日停发当月全部基本工资及一切福利待遇"
+    ],
+    "source_page_text": "5 / 12 \n（三）其他情况按工伤保险的有关规定执行。 \n第二十二条 职工当月旷工 15 日以内的，按日、按时扣发本人月基础工资、技能工\n资、年功津贴；职工当月旷工 15 日以上的，停发本人当月全部基本工资及其一切福利待\n遇。 \n第二十三条 因特殊情况办理了停薪待岗的职工，待岗期间停发一切工资及福利待\n遇，并按有关规定缴纳各项社保金。 \n第二十四条 戒毒、停职检查、留用察看等基本工资的处理 \n（一）职工因戒毒、停职检查等造成缺勤者，停发基本工资及一切福利待遇，改发生\n活费。生活费的发放以当年该地区的最低工资为标准，按天计算，按月支付。 \n（二）职工在留用察看期间，基本工资和其他福利待遇按考勤计发。 \n第二十五条 拘审、逮捕、监视居住、取保候审、判刑、缓刑的工资处理。 \n（一）职工因故被拘留审查、收审、逮捕、监视居住、判刑或其他被依法限制人身自\n由，使劳动合同中止履行的，中止期内停发工资及一切福利待遇。其复工的工资支付，\n根据有关组织的结论或处理决定依据法律规定办理。 \n（二）职工被判刑，宣告缓刑或监外执行的，基本工资和其他福利待遇按考勤计发。 \n第二十六条 打架斗殴造成缺勤的工资处理 \n职工在岗或非在岗时间，发生打架斗殴而造成的缺勤又未办理请假手续的，视为旷\n工，其工资按旷工工资处理。 \n第二十七条 脱产学习、上学的工资处理 \n职工由组织委派脱产学习、上学的，工资及一切福利待遇照发；非组织委派的，停发\n工资及一切福利待遇。 \n第四章 加班加点工资的支付 \n第二十八条 加班加点的原则和规定 \n（一）为了贯彻《中华人民共和国劳动法》，保障职工的身心健康，合理安排职工工\n作和休息时间，一般不得擅自延长劳动者的工作时间。确因工作需要，需要加班的，按以\n下方法处理： \n（二）工作日延长工作时间的，支付职工本人工资的 150%的加班工资，由所在单位处\n理；",
+    "answerability": "answerable",
+    "reference_review_status": "approved",
+    "development_overlap_review": "no_overlap_found_in_archived_questions",
+    "eligibility": "frozen_independent_evaluation",
+    "forbidden_inferences": [
+      "不得宣称这是2026年现行政策或法律结论",
+      "不得省略原文条件或擅自填补未规定的边界",
+      "不得引用其他企业规则"
+    ],
+    "reference_review_decision": "approved",
+    "reference_reviewed_at": "2026-10-10"
+  },
+  "manual_score": null,
+  "response": {
+    "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077",
+    "question": "仅依据所选公开制度：当月旷工16日，基本工资与福利如何处理？",
+    "answer": "当月旷工16日，根据《陕西兴化化学股份有限公司工资管理制度》第二十二条，职工当月旷工15日以上的，停发本人当月全部基本工资及其一切福利待遇。[1]",
+    "grounded": true,
+    "status": "ANSWERED",
+    "chatModel": "qwen3:4b",
+    "embeddingModel": "qwen3-embedding:0.6b",
+    "indexStartPage": 1,
+    "indexEndPage": 12,
+    "candidateCount": 5,
+    "citedCount": 1,
+    "retrievalMs": 134,
+    "generationMs": 4216,
+    "totalMs": 4355,
+    "candidates": [
+      {
+        "citation": 1,
+        "chunkId": "10d6184044ecd6e9c2a43a78cd75488b",
+        "chunkIndex": 38,
+        "pageNumber": 5,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第二十二条 · 第5页",
+        "text": "【第二十二条】\n【原PDF第5页】\n第二十二条 职工当月旷工 15 日以内的，按日、按时扣发本人月基础工资、技能工\n资、年功津贴；职工当月旷工 15 日以上的，停发本人当月全部基本工资及其一切福利待\n遇。",
+        "distance": 0.9682539682539683,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      },
+      {
+        "citation": 2,
+        "chunkId": "85fd7333ad4b9c4341dc55e90b52c8ee",
+        "chunkIndex": 37,
+        "pageNumber": 4,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第二十一条 · 第4–5页",
+        "text": "【第二十一条】\n【原PDF第4页】\n第二十一条 工伤、职业病基本工资的处理\n（一）职工因工负伤，患职业病的在停工留薪期内，基本工资及各项福利待遇按正常出\n勤支付。\n（二）停工留薪期满，经劳动鉴定委员会鉴定可从事公司安排的本人力所能及的工作，\n本人拒不上班的，其缺勤按旷工处理。\n【原PDF第5页】\n（三）其他情况按工伤保险的有关规定执行。",
+        "distance": 0.9694638134166867,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      },
+      {
+        "citation": 3,
+        "chunkId": "dad38e3049c662a071d5fa829da7f865",
+        "chunkIndex": 41,
+        "pageNumber": 5,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第二十五条 · 第5页",
+        "text": "【第二十五条】\n【原PDF第5页】\n第二十五条 拘审、逮捕、监视居住、取保候审、判刑、缓刑的工资处理。\n（一）职工因故被拘留审查、收审、逮捕、监视居住、判刑或其他被依法限制人身自\n由，使劳动合同中止履行的，中止期内停发工资及一切福利待遇。其复工的工资支付，\n根据有关组织的结论或处理决定依据法律规定办理。\n（二）职工被判刑，宣告缓刑或监外执行的，基本工资和其他福利待遇按考勤计发。",
+        "distance": 0.9699090272918125,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      },
+      {
+        "citation": 4,
+        "chunkId": "d010ad2ca9d3c66f0e28a240802d8d40",
+        "chunkIndex": 85,
+        "pageNumber": 12,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第六十条 · 第12页",
+        "text": "【第六十条】\n【原PDF第12页】\n第六十条 调出职工的工资处理：\n（一）职工调出公司，所持工资介绍信介绍的工资，以职工最新工资标准为准。\n（二）职工当月 15 日前调出，按其考勤支付上半月工资及一切福利待遇，当月 15 日\n之后调出按其考勤支付全月工资及一切福利待遇。",
+        "distance": 0.9700874367234239,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      },
+      {
+        "citation": 5,
+        "chunkId": "adf41f1c72addf3f49868bf62fb50248",
+        "chunkIndex": 40,
+        "pageNumber": 5,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第二十四条 · 第5页",
+        "text": "【第二十四条】\n【原PDF第5页】\n第二十四条 戒毒、停职检查、留用察看等基本工资的处理\n（一）职工因戒毒、停职检查等造成缺勤者，停发基本工资及一切福利待遇，改发生\n活费。生活费的发放以当年该地区的最低工资为标准，按天计算，按月支付。\n（二）职工在留用察看期间，基本工资和其他福利待遇按考勤计发。",
+        "distance": 0.9701492537313434,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      }
+    ],
+    "evidences": [
+      {
+        "citation": 1,
+        "chunkId": "10d6184044ecd6e9c2a43a78cd75488b",
+        "chunkIndex": 38,
+        "pageNumber": 5,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第二十二条 · 第5页",
+        "text": "【第二十二条】\n【原PDF第5页】\n第二十二条 职工当月旷工 15 日以内的，按日、按时扣发本人月基础工资、技能工\n资、年功津贴；职工当月旷工 15 日以上的，停发本人当月全部基本工资及其一切福利待\n遇。",
+        "distance": 0.9682539682539683,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      }
+    ],
+    "contextTurnCount": 0,
+    "sessionId": "8397e396-7f7b-4127-aef8-6761c496eca5",
+    "messageId": "392ced4a-9131-489f-9c0d-4e44765a3b94",
+    "sourceDocumentIds": [
+      "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+    ],
+    "generationTraceId": "bcced25b-3f39-44df-a4ac-04fc2c9852e5"
+  },
+  "error": null,
+  "diagnostic": {
+    "trace_id": "bcced25b-3f39-44df-a4ac-04fc2c9852e5",
+    "record_type": "generation",
+    "configured_retrieval": {
+      "default_top_k": 5,
+      "mode": "HYBRID",
+      "rrf_k": 60,
+      "max_distance": 0.75,
+      "candidate_multiplier": 3
+    },
+    "research_flags": {
+      "table_diversity": false,
+      "condition_evidence_anchor": false,
+      "condition_answer_focus": false,
+      "approval_threshold_check": false,
+      "approval_case_decomposition": false,
+      "approval_answer_focus": false,
+      "condition_query_expansion": false,
+      "document_intent_scope": false,
+      "approval_condition_check": false
+    },
+    "json_generation_settings": {
+      "num_predict": 192,
+      "seed": "not_set",
+      "think_option": false,
+      "temperature": 0.2
+    }
+  },
+  "history_verified": true,
+  "wall_seconds": 4.388,
+  "completed_at": "2026-10-10T15:22:32.640192+00:00"
+}

@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:11:22.297306Z",
+  "question" : "仅依据所选公开制度：新员工不是当月第一个工作日报到，试用期从何时算起？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "be724bd74ecc65922bb0a9f4006323d2",
+    "chunkIndex" : 30,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第十五条 · 第3页",
+    "text" : "【第十五条】\n【原PDF第3页】\n第十五条 调入和新参加工作人员，当月第一个工作日报到的，试用期从当月算起；\n否则，从次月算起。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 2,
+    "chunkId" : "3d4fc76453e47aeb0f60ad5af5b5339f",
+    "chunkIndex" : 29,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第十四条 · 第3页",
+    "text" : "【第十四条】\n【原PDF第3页】\n第十四条 调入和新参加工作人员，当月 15 日之前报到的，支付全月试用期工资，\n15 日之后报到的，支付半月试用期工资。",
+    "distance" : 0.96875,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 3,
+    "chunkId" : "42f5c59ce90720c93b5a99bba6637154",
+    "chunkIndex" : 83,
+    "pageNumber" : 12,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第五十八条 · 第12页",
+    "text" : "【第五十八条】\n【原PDF第12页】\n第五十八条 调入职工实行试用期制度，具体试用期限按第二章第十三条执行。",
+    "distance" : 0.9696969696969697,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 4,
+    "chunkId" : "2ad9d52cca9dba36594a4ddef96057d0",
+    "chunkIndex" : 28,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第十三条 · 第3页",
+    "text" : "【第十三条】\n【原PDF第3页】\n第十三条 调入本公司人员（系统外调入）、招聘的大中专毕业生，实行试用期制度，\n试用期分别如下：\n（一）大学本科及其以上学历者：3 个月\n（二）大专生、高职生：4 个月\n（三）中专生：5 个月\n（四）技校及其以下学历者：6 个月\n（五）调入职工属于同行业、同工种者：3个月\n（六）调入职工非同行业、非同工种者：6个月",
+    "distance" : 0.9701218110779132,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 5,
+    "chunkId" : "725fb3d94bf85f57303c3b7307fe9fcd",
+    "chunkIndex" : 54,
+    "pageNumber" : 8,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第三十五条 · 第8页",
+    "text" : "【第三十五条】\n【原PDF第8页】\n70%岗位工资，试用期满表现好的方可享受全额岗位工资。\n（六）由于职工工作不力或工作失误，发生安全责任事故、生产经营事故或其他事故\n的，根据造成的经济损失程度，停发 1—12 个月岗位工资。",
+    "distance" : 0.9714045416316233,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  } ],
+  "final_answer" : "新员工不是当月第一个工作日报到的，试用期从次月算起。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "新员工不是当月第一个工作日报到的，试用期从次月算起。[1]",
+    "raw_response" : "{\n  \"answer\": \"新员工不是当月第一个工作日报到的，试用期从次月算起。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "aac448f4-c7b7-42f9-a3b5-d1e63cdceeba",
+  "root_trace_id" : "aac448f4-c7b7-42f9-a3b5-d1e63cdceeba",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

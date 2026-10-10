@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:18:34.258127Z",
+  "question" : "仅依据所选公开制度：标准工时岗位和非标准工时岗位的日考勤如何分别记录？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "af6344400c81a8be19fb42af32c4781d",
+    "chunkIndex" : 9,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第七条 · 第2页",
+    "text" : "【第七条】\n【原PDF第2页】\n第七条 考勤表是记录职工每天实际出勤情况的结论性报表。实行标准工\n时制度岗位的职工，其日考勤按上午和下午分别考记；实行非标准工时制度岗位\n的职工，其日考勤按天、按班考记。\n（一） 考勤表启用前，考勤员或劳资员须在考勤表上填写单位（岗位、班\n组）及职工姓名，加盖公司人力资源管理部门印章后，方能启用。\n（二） 考勤表要保持字迹工整、表面洁净、不得乱涂乱画，不能有涂改的\n痕迹。\n（三） 考勤表须用墨水笔考记；不得用圆珠笔、铅笔等易污易除的文具用\n笔考记。\n（四） 职工的月考勤表，不得出现空白。\n（五） 单位行政主管、考勤员对考勤记录负责。考勤表上须有考勤员签字，\n单位行政主管领导审核签字，才能作为支付工资的依据。否则，工资员有权拒付\n工资。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 2,
+    "chunkId" : "9a1e3a73ee733ff2e5f3bdbdc9567537",
+    "chunkIndex" : 11,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第九条 · 第3页",
+    "text" : "【第九条】\n【原PDF第3页】\n第九条 零星请假登记本。零星请假登记本是记载职工因各种原因请假时\n间不足半天（4 小时）的登记本。零星请假登记本应按页编码，按月分类累计缺\n勤工时，并合并计算为工日（8 小时为一个工日），分类考记在日考勤表合计栏\n内。",
+    "distance" : 0.9701423977951309,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 3,
+    "chunkId" : "9ccda7fae63c3a7170bd814bbe08e35c",
+    "chunkIndex" : 27,
+    "pageNumber" : 5,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第二十二条 · 第5页",
+    "text" : "【第二十二条】\n【原PDF第5页】\n第二十二条  标准工时制度和常日班\n（一） 标准工时制度，是每天工作 8小时，每周工作 40 小时，星期六、星\n期日为休息日，即“双休日”。常日班又称白班，是员工只担任白班工作，而不\n进行工作班次轮换的劳动组织形式。常日班执行标准工时制度。\n（二） 适用范围。凡从事管理、工程技术、科研、机关部、室和生产维修\n保全工作以及不需从事夜间工作的人员均按常日班运行。",
+    "distance" : 0.9710362583136666,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 4,
+    "chunkId" : "d857d809f4d991dcdc547bc83f9d567c",
+    "chunkIndex" : 6,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第五条 · 第2页",
+    "text" : "【第五条】\n【原PDF第2页】\n第五条 考勤须采用公司统一印制的考勤表式、请假条据、零星请假登记\n本。考勤时须用公司统一规定的《考勤标准符号》考记。《考勤标准符号》附后。",
+    "distance" : 0.9714045416316233,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 5,
+    "chunkId" : "87922975f38588157b49af8db2cf1ce5",
+    "chunkIndex" : 5,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第四条 · 第2页",
+    "text" : "【第四条】\n【原PDF第2页】\n第四条 考勤必须坚持公正、公开、真实、准确、及时、标准的原则。",
+    "distance" : 0.9719135178824004,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  } ],
+  "final_answer" : "标准工时岗位的职工日考勤按上午和下午分别记录；非标准工时岗位的职工日考勤按天、按班记录。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "标准工时岗位的职工日考勤按上午和下午分别记录；非标准工时岗位的职工日考勤按天、按班记录。[1]",
+    "raw_response" : "{\n  \"answer\": \"标准工时岗位的职工日考勤按上午和下午分别记录；非标准工时岗位的职工日考勤按天、按班记录。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "fbc308ad-ac4a-40a8-b14d-27b1b5e1c3ef",
+  "root_trace_id" : "fbc308ad-ac4a-40a8-b14d-27b1b5e1c3ef",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

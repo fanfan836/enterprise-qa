@@ -1,0 +1,159 @@
+{
+  "id": "CAND-065",
+  "repeat": 3,
+  "question": "仅依据所选公开制度：连续工作满12个月后，不同累计工龄对应的年休假天数是多少？",
+  "reference": {
+    "id": "CAND-065",
+    "document_id": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+    "corpus_id": "XH-ATT",
+    "question": "仅依据所选公开制度：连续工作满12个月后，不同累计工龄对应的年休假天数是多少？",
+    "source_pages": [
+      12
+    ],
+    "clause_group": "XH-ATT:40",
+    "required_facts": [
+      "满1年不满10年5天",
+      "满10年不满20年10天",
+      "满20年15天",
+      "法定休假日和休息日不计入"
+    ],
+    "source_page_text": "12 / 21 \n（二） 离岗待工人员自愿申请，自谋职业、自费深造或转业学习时，以所签\n的协议进行考勤。 \n（三） 离岗待工人员本人要求解除劳动合同的，或公司决定与其解除劳动合\n同的，可以解除劳动合同。 \n第十章  年休假  探亲假 \n第四十条 年休假的基本规定 \n（一） 享受年休假的条件。公司职工连续工作满 12 个月以上的，享受年休\n假。 \n（二） 年休假期限。职工工作满 1 年不满 10 年的，年休假 5天；已满 10 年\n不满 20 年的，年休假 10 天；已满 20 年的，年休假 15 天。国家法定休假日、休\n息日不计入年休假的假期。 \n第四十一条 休年休假应注意的几个问题 \n（一） 年休假的方式。就地休假。 \n（二） 年休假的请假手续。所有休假人员必须填写正式请假条，履行审批\n手续。一般职工须经单位主管行政领导批准。中层以上管理人员休假，按本制度\n第十七条执行。 \n（三） 年休假统筹安排。 \n1. 单位对全体职工当年年休假做出计划安排。职工个人不按单位安排的年\n休假计划时间休假，单位领导又不同意变更计划的，当年年休假作废。 \n2. 当年年休假一律不得跨年度使用。 \n3. 职工年休假，原则上当年内一次休完，确因工作需要，不能一次休完的，\n经领导批准可在当年内再补休一次，但不得超过本人应休的年休假期限。 \n（四） 职工在休年休假前，当年发生下列情况之一者，当年不得休年休假；\n职工在当年休完年休假后，发生下列情况之一者，下一年度不得休年休假： \n1. 职工因工作原因轮休的，其休假天数多于应休年休假天数的； \n2. 累计工作满 1年不满 10 年的职工，请病假累计 2 个月以上的； \n3. 累计工作满 10 年不满 20 年的职工，请病假累计 3个月以上的； \n4. 累计工作满 20 年以上的职工，请病假累计 4个月以上的。 \n第四十二条 探亲假。凡符合国发（1981）36 号《国务院关于职工探亲待",
+    "answerability": "answerable",
+    "reference_review_status": "approved",
+    "development_overlap_review": "no_overlap_found_in_archived_questions",
+    "eligibility": "frozen_independent_evaluation",
+    "forbidden_inferences": [
+      "不得宣称这是2026年现行政策或法律结论",
+      "不得省略原文条件或擅自填补未规定的边界",
+      "不得引用其他企业规则"
+    ],
+    "reference_review_decision": "approved",
+    "reference_reviewed_at": "2026-10-10"
+  },
+  "manual_score": null,
+  "response": {
+    "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+    "question": "仅依据所选公开制度：连续工作满12个月后，不同累计工龄对应的年休假天数是多少？",
+    "answer": "连续工作满12个月后，累计工龄满1年不满10年的职工年休假5天；满10年不满20年的职工年休假10天；满20年的职工年休假15天。[1]",
+    "grounded": true,
+    "status": "ANSWERED",
+    "chatModel": "qwen3:4b",
+    "embeddingModel": "qwen3-embedding:0.6b",
+    "indexStartPage": 2,
+    "indexEndPage": 21,
+    "candidateCount": 5,
+    "citedCount": 1,
+    "retrievalMs": 121,
+    "generationMs": 5174,
+    "totalMs": 5298,
+    "candidates": [
+      {
+        "citation": 1,
+        "chunkId": "6f489bb497d8a0e812a816ab5d3d5992",
+        "chunkIndex": 51,
+        "pageNumber": 12,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第四十条 · 第12页",
+        "text": "【第四十条】\n【原PDF第12页】\n第四十条 年休假的基本规定\n（一） 享受年休假的条件。公司职工连续工作满 12 个月以上的，享受年休\n假。\n（二） 年休假期限。职工工作满 1 年不满 10 年的，年休假 5天；已满 10 年\n不满 20 年的，年休假 10 天；已满 20 年的，年休假 15 天。国家法定休假日、休\n息日不计入年休假的假期。",
+        "distance": 0.9685019206145966,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 2,
+        "chunkId": "c5865058cafc13413fd08fce839a1a5e",
+        "chunkIndex": 53,
+        "pageNumber": 12,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十七条 · 第12页",
+        "text": "【第十七条】\n【原PDF第12页】\n第十七条执行。\n（三） 年休假统筹安排。\n1. 单位对全体职工当年年休假做出计划安排。职工个人不按单位安排的年\n休假计划时间休假，单位领导又不同意变更计划的，当年年休假作废。\n2. 当年年休假一律不得跨年度使用。\n3. 职工年休假，原则上当年内一次休完，确因工作需要，不能一次休完的，\n经领导批准可在当年内再补休一次，但不得超过本人应休的年休假期限。\n（四） 职工在休年休假前，当年发生下列情况之一者，当年不得休年休假；\n职工在当年休完年休假后，发生下列情况之一者，下一年度不得休年休假：\n1. 职工因工作原因轮休的，其休假天数多于应休年休假天数的；\n2. 累计工作满 1年不满 10 年的职工，请病假累计 2 个月以上的；\n3. 累计工作满 10 年不满 20 年的职工，请病假累计 3个月以上的；\n4. 累计工作满 20 年以上的职工，请病假累计 4个月以上的。",
+        "distance": 0.9685019206145966,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 3,
+        "chunkId": "392d7b924da6c96761bf93a5f4597d0e",
+        "chunkIndex": 52,
+        "pageNumber": 12,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第四十一条 · 第12页",
+        "text": "【第四十一条】\n【原PDF第12页】\n第四十一条 休年休假应注意的几个问题\n（一） 年休假的方式。就地休假。\n（二） 年休假的请假手续。所有休假人员必须填写正式请假条，履行审批\n手续。一般职工须经单位主管行政领导批准。中层以上管理人员休假，按本制度",
+        "distance": 0.9692307692307693,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 4,
+        "chunkId": "0f6d1dbf96bc1fb345d8ff86c6f26c9a",
+        "chunkIndex": 75,
+        "pageNumber": 19,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第五十八条 · 第19页",
+        "text": "【第五十八条】\n【原PDF第19页】\n第五十八条  疾病医疗期时限的计算\n（一） 医疗期三个月的按六个月内累计病休时间计算；六个月的按十二个\n月累计病休时间计算；九个月的按十五个月内累计病休时间计算；十二个月的按\n十八个月内累计病休时间计算；十八个月的按二十四个月内累计病休时间计算；\n二十四个月的按三十个月内累计病休时间计算。\n（二） 医疗期计算应从病休第一天开始累计计算。如：应享受三个月医疗\n期的职工，如果从 2008 年 3 月 5 日起第一次病休，那么该职工的医疗期应在 3\n月 5 日至 9月 5日之间确定，在此期间累计病休三个月即视为医疗期满。其他依\n次类推。\n（三） 医疗期计算中，病休整月的，按日历月数计算。间断病休的，累计\n30 天的为一个整月。",
+        "distance": 0.9699230589881092,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 5,
+        "chunkId": "79f76e920f5af257c79c59ba7858e90e",
+        "chunkIndex": 23,
+        "pageNumber": 4,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十九条 · 第4–5页",
+        "text": "【第十九条】\n【原PDF第4页】\n第十九条  假后销假。职工休假完毕上班后，应在半天内向考勤员和单位领\n导销假，销假中要对职工假期使用情况进行结算。除年休假外，其余各类假计算\n【原PDF第5页】\n均含双休日，法定节日在内，不得超假。职工若因特殊情况不能按时上班，要提\n前续办请假手续，且经批准，才能继续休假，否则，按旷工处理。",
+        "distance": 0.9714225677663374,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      }
+    ],
+    "evidences": [
+      {
+        "citation": 1,
+        "chunkId": "6f489bb497d8a0e812a816ab5d3d5992",
+        "chunkIndex": 51,
+        "pageNumber": 12,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第四十条 · 第12页",
+        "text": "【第四十条】\n【原PDF第12页】\n第四十条 年休假的基本规定\n（一） 享受年休假的条件。公司职工连续工作满 12 个月以上的，享受年休\n假。\n（二） 年休假期限。职工工作满 1 年不满 10 年的，年休假 5天；已满 10 年\n不满 20 年的，年休假 10 天；已满 20 年的，年休假 15 天。国家法定休假日、休\n息日不计入年休假的假期。",
+        "distance": 0.9685019206145966,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      }
+    ],
+    "contextTurnCount": 0,
+    "sessionId": "373b0474-d196-425b-86f2-9a6afd23833b",
+    "messageId": "fd2131e5-d88f-4041-b4b9-1e2c7134454a",
+    "sourceDocumentIds": [
+      "57c25f3f-8e9c-4837-8276-8765aff76efc"
+    ],
+    "generationTraceId": "a45b11b8-c7fa-4a27-942d-9235beb5b9fa"
+  },
+  "error": null,
+  "diagnostic": {
+    "trace_id": "a45b11b8-c7fa-4a27-942d-9235beb5b9fa",
+    "record_type": "generation",
+    "configured_retrieval": {
+      "default_top_k": 5,
+      "mode": "HYBRID",
+      "rrf_k": 60,
+      "max_distance": 0.75,
+      "candidate_multiplier": 3
+    },
+    "research_flags": {
+      "table_diversity": false,
+      "condition_evidence_anchor": false,
+      "condition_answer_focus": false,
+      "approval_threshold_check": false,
+      "approval_case_decomposition": false,
+      "approval_answer_focus": false,
+      "condition_query_expansion": false,
+      "document_intent_scope": false,
+      "approval_condition_check": false
+    },
+    "json_generation_settings": {
+      "num_predict": 192,
+      "seed": "not_set",
+      "think_option": false,
+      "temperature": 0.2
+    }
+  },
+  "history_verified": true,
+  "wall_seconds": 5.322,
+  "completed_at": "2026-10-10T15:25:42.475372+00:00"
+}

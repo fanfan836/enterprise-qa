@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:21:00.584112Z",
+  "question" : "仅依据所选公开制度：新工入职一年内的岗位工资基数和试用期比例如何规定？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "843e71cc0fd0b20957080a02e31385b8",
+    "chunkIndex" : 50,
+    "pageNumber" : 7,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第三十二条 · 第7页",
+    "text" : "【第三十二条】\n【原PDF第7页】\n第三十二条 基础岗位工资和绩效岗位工资的基数相同，新工在入职一年内，岗位工\n资基数按所在岗位下浮一档执行，且试用期享受 70%岗位工资，试用期满且考核合格者享\n受全额岗位工资。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 2,
+    "chunkId" : "725fb3d94bf85f57303c3b7307fe9fcd",
+    "chunkIndex" : 54,
+    "pageNumber" : 8,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第三十五条 · 第8页",
+    "text" : "【第三十五条】\n【原PDF第8页】\n70%岗位工资，试用期满表现好的方可享受全额岗位工资。\n（六）由于职工工作不力或工作失误，发生安全责任事故、生产经营事故或其他事故\n的，根据造成的经济损失程度，停发 1—12 个月岗位工资。",
+    "distance" : 0.9696969696969697,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 3,
+    "chunkId" : "75763bb4e96d7fef6a6410205c7ddc2d",
+    "chunkIndex" : 53,
+    "pageNumber" : 8,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第三十五条 · 第8页",
+    "text" : "【第三十五条】\n【原PDF第8页】\n第三十五条 几种特殊情况下岗位工资（基础岗位工资和绩效岗位工资对应的基数）\n的支付\n（一）离岗的富余人员、待岗人员、协议离岗人员、非公司委派脱产上学人员、内部\n退养等人员，按实际离岗月数停发绩效岗位工资。上述人员若复工须经 3个月试用期，试\n用期内岗位工资按新工试用期规定支付，试用期满且合格后享受全额岗位工资。\n（二）转岗培训人员培训期间岗位工资按最低档岗位工资标准支付。培训期满考核合\n格者，按新岗位标准支付；不合格者重新培训，重新培训期间无岗位工资。\n（三）职工有打架斗殴、盗窃公物、吸毒贩毒、制黄贩黄、嫖娼卖淫等违纪违法行为\n的，停发 3—6个月岗位工资。\n（四）职工被强制戒毒，或因各类问题被劳动教养、拘审、监视居住、逮捕的，按其\n离岗的月数停发岗位工资；重新上岗须经六个月的试用期，试用期内支付岗位工资的 70%，\n试用期满考核合格后方可享受全额岗位工资。\n（五）职工留用察看、停职检查、被判刑、宣告缓刑或监外执行期间，停发岗位工资，\n期满表现好的，须经六个月试用期；否则一直停发岗位工资，直到表现良好。试用期享受",
+    "distance" : 0.9698809245855708,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 4,
+    "chunkId" : "42f5c59ce90720c93b5a99bba6637154",
+    "chunkIndex" : 83,
+    "pageNumber" : 12,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第五十八条 · 第12页",
+    "text" : "【第五十八条】\n【原PDF第12页】\n第五十八条 调入职工实行试用期制度，具体试用期限按第二章第十三条执行。",
+    "distance" : 0.9703284258210646,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 5,
+    "chunkId" : "2ad9d52cca9dba36594a4ddef96057d0",
+    "chunkIndex" : 28,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第十三条 · 第3页",
+    "text" : "【第十三条】\n【原PDF第3页】\n第十三条 调入本公司人员（系统外调入）、招聘的大中专毕业生，实行试用期制度，\n试用期分别如下：\n（一）大学本科及其以上学历者：3 个月\n（二）大专生、高职生：4 个月\n（三）中专生：5 个月\n（四）技校及其以下学历者：6 个月\n（五）调入职工属于同行业、同工种者：3个月\n（六）调入职工非同行业、非同工种者：6个月",
+    "distance" : 0.9703686948654151,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  } ],
+  "final_answer" : "新工入职一年内，岗位工资基数按所在岗位下浮一档执行，试用期享受70%岗位工资，试用期满且考核合格者享受全额岗位工资。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "新工入职一年内，岗位工资基数按所在岗位下浮一档执行，试用期享受70%岗位工资，试用期满且考核合格者享受全额岗位工资。[1]",
+    "raw_response" : "{\n  \"answer\": \"新工入职一年内，岗位工资基数按所在岗位下浮一档执行，试用期享受70%岗位工资，试用期满且考核合格者享受全额岗位工资。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "e8b222b4-af6c-4302-99ad-c3b16600eece",
+  "root_trace_id" : "e8b222b4-af6c-4302-99ad-c3b16600eece",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

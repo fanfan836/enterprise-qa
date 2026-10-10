@@ -1,0 +1,676 @@
+{
+  "status": "reviewed_approved_for_freeze",
+  "source_candidate_sha256": "7be5eac3f4cbcdfbac7fe1b077dbab006308273f0d736605ea4eba9fe4efc454",
+  "selection_policy": [
+    "one question per clause_group",
+    "exclude known development overlap",
+    "68 answerable plus 12 selected-document absence questions",
+    "balance selected counts to ATT 26, PAY 26, HR 14, TRAVEL 14"
+  ],
+  "selected_counts": {
+    "total": 80,
+    "by_corpus": {
+      "XH-PAY": 26,
+      "XH-HR": 14,
+      "XH-ATT": 26,
+      "XH-TRAVEL": 14
+    },
+    "by_answerability": {
+      "answerable": 68,
+      "unanswerable": 12
+    }
+  },
+  "selected": [
+    {
+      "id": "CAND-002",
+      "clause_group": "XH-PAY:8",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-003",
+      "clause_group": "XH-PAY:11",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-004",
+      "clause_group": "XH-PAY:12",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-006",
+      "clause_group": "XH-PAY:14",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-007",
+      "clause_group": "XH-PAY:15",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-008",
+      "clause_group": "XH-PAY:19",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-009",
+      "clause_group": "XH-PAY:20",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-011",
+      "clause_group": "XH-PAY:21",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-012",
+      "clause_group": "XH-PAY:22",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-013",
+      "clause_group": "XH-PAY:27",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-015",
+      "clause_group": "XH-PAY:40",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-016",
+      "clause_group": "XH-PAY:42",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-017",
+      "clause_group": "XH-PAY:47",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-018",
+      "clause_group": "XH-PAY:50",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-019",
+      "clause_group": "XH-PAY:51",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-021",
+      "clause_group": "XH-PAY:52",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-022",
+      "clause_group": "XH-PAY:53",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-023",
+      "clause_group": "XH-PAY:56",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-024",
+      "clause_group": "XH-PAY:61",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-025",
+      "clause_group": "XH-HR:8",
+      "corpus_id": "XH-HR",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-026",
+      "clause_group": "XH-HR:10",
+      "corpus_id": "XH-HR",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-027",
+      "clause_group": "XH-HR:14",
+      "corpus_id": "XH-HR",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-028",
+      "clause_group": "XH-HR:18",
+      "corpus_id": "XH-HR",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-029",
+      "clause_group": "XH-HR:20二",
+      "corpus_id": "XH-HR",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-030",
+      "clause_group": "XH-HR:20六",
+      "corpus_id": "XH-HR",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-031",
+      "clause_group": "XH-HR:22",
+      "corpus_id": "XH-HR",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-032",
+      "clause_group": "XH-HR:24",
+      "corpus_id": "XH-HR",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-034",
+      "clause_group": "XH-HR:25四",
+      "corpus_id": "XH-HR",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-035",
+      "clause_group": "XH-HR:30",
+      "corpus_id": "XH-HR",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-036",
+      "clause_group": "XH-HR:33",
+      "corpus_id": "XH-HR",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-037",
+      "clause_group": "XH-ATT:6",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-038",
+      "clause_group": "XH-ATT:7",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-039",
+      "clause_group": "XH-ATT:7一",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-040",
+      "clause_group": "XH-ATT:7五",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-041",
+      "clause_group": "XH-ATT:9",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-042",
+      "clause_group": "XH-ATT:11",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-043",
+      "clause_group": "XH-ATT:13",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-044",
+      "clause_group": "XH-ATT:14",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-045",
+      "clause_group": "XH-ATT:24一",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-046",
+      "clause_group": "XH-ATT:24二",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-047",
+      "clause_group": "XH-ATT:31二",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-048",
+      "clause_group": "XH-ATT:31七",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-049",
+      "clause_group": "XH-TRAVEL:6",
+      "corpus_id": "XH-TRAVEL",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-050",
+      "clause_group": "XH-TRAVEL:9",
+      "corpus_id": "XH-TRAVEL",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-051",
+      "clause_group": "XH-TRAVEL:11",
+      "corpus_id": "XH-TRAVEL",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-052",
+      "clause_group": "XH-TRAVEL:14",
+      "corpus_id": "XH-TRAVEL",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-053",
+      "clause_group": "XH-TRAVEL:16",
+      "corpus_id": "XH-TRAVEL",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-055",
+      "clause_group": "XH-TRAVEL:18",
+      "corpus_id": "XH-TRAVEL",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-056",
+      "clause_group": "XH-TRAVEL:20",
+      "corpus_id": "XH-TRAVEL",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-057",
+      "clause_group": "XH-TRAVEL:21",
+      "corpus_id": "XH-TRAVEL",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-059",
+      "clause_group": "XH-TRAVEL:26",
+      "corpus_id": "XH-TRAVEL",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-060",
+      "clause_group": "XH-TRAVEL:29",
+      "corpus_id": "XH-TRAVEL",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-061",
+      "clause_group": "XH-ATT:32一",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-062",
+      "clause_group": "XH-ATT:32二",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-063",
+      "clause_group": "XH-ATT:33",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-064",
+      "clause_group": "XH-ATT:36",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-065",
+      "clause_group": "XH-ATT:40",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-066",
+      "clause_group": "XH-ATT:41三",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-071",
+      "clause_group": "XH-ATT:48",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-072",
+      "clause_group": "XH-ATT:51二",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-073",
+      "clause_group": "XH-ATT:52一",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-074",
+      "clause_group": "XH-ATT:56",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-075",
+      "clause_group": "XH-ATT:58",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-076",
+      "clause_group": "XH-ATT:61三",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-077",
+      "clause_group": "XH-PAY:28三四",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-078",
+      "clause_group": "XH-PAY:31",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-079",
+      "clause_group": "XH-PAY:32",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-080",
+      "clause_group": "XH-PAY:36二",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-081",
+      "clause_group": "XH-PAY:ABSENCE:annual_bonus_date",
+      "corpus_id": "XH-PAY",
+      "answerability": "unanswerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-082",
+      "clause_group": "XH-PAY:ABSENCE:salary_dispute_deadline",
+      "corpus_id": "XH-PAY",
+      "answerability": "unanswerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-083",
+      "clause_group": "XH-PAY:ABSENCE:salary_bank_account",
+      "corpus_id": "XH-PAY",
+      "answerability": "unanswerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-084",
+      "clause_group": "XH-HR:ABSENCE:interview_score",
+      "corpus_id": "XH-HR",
+      "answerability": "unanswerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-085",
+      "clause_group": "XH-HR:ABSENCE:remote_work",
+      "corpus_id": "XH-HR",
+      "answerability": "unanswerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-086",
+      "clause_group": "XH-HR:ABSENCE:handover_deadline",
+      "corpus_id": "XH-HR",
+      "answerability": "unanswerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-087",
+      "clause_group": "XH-ATT:ABSENCE:attendance_device",
+      "corpus_id": "XH-ATT",
+      "answerability": "unanswerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-088",
+      "clause_group": "XH-ATT:ABSENCE:archive_after_five_years",
+      "corpus_id": "XH-ATT",
+      "answerability": "unanswerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-089",
+      "clause_group": "XH-TRAVEL:ABSENCE:booking_platform",
+      "corpus_id": "XH-TRAVEL",
+      "answerability": "unanswerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-090",
+      "clause_group": "XH-TRAVEL:ABSENCE:travel_advance_cap",
+      "corpus_id": "XH-TRAVEL",
+      "answerability": "unanswerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-091",
+      "clause_group": "XH-TRAVEL:ABSENCE:hotel_breakfast",
+      "corpus_id": "XH-TRAVEL",
+      "answerability": "unanswerable",
+      "reason": "proposed_for_reference_review"
+    },
+    {
+      "id": "CAND-092",
+      "clause_group": "XH-TRAVEL:ABSENCE:approval_form_name",
+      "corpus_id": "XH-TRAVEL",
+      "answerability": "unanswerable",
+      "reason": "proposed_for_reference_review"
+    }
+  ],
+  "reserve": [
+    {
+      "id": "CAND-067",
+      "clause_group": "XH-ATT:43八",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "corpus_balance_reserve"
+    },
+    {
+      "id": "CAND-068",
+      "clause_group": "XH-ATT:45一",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "corpus_balance_reserve"
+    },
+    {
+      "id": "CAND-069",
+      "clause_group": "XH-ATT:46三",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "corpus_balance_reserve"
+    },
+    {
+      "id": "CAND-070",
+      "clause_group": "XH-ATT:47一",
+      "corpus_id": "XH-ATT",
+      "answerability": "answerable",
+      "reason": "corpus_balance_reserve"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "CAND-001",
+      "clause_group": "XH-PAY:8",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "sibling_variant_reserve"
+    },
+    {
+      "id": "CAND-005",
+      "clause_group": "XH-PAY:14",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "sibling_variant_reserve"
+    },
+    {
+      "id": "CAND-010",
+      "clause_group": "XH-PAY:21",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "sibling_variant_reserve"
+    },
+    {
+      "id": "CAND-014",
+      "clause_group": "XH-PAY:40",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "sibling_variant_reserve"
+    },
+    {
+      "id": "CAND-020",
+      "clause_group": "XH-PAY:51",
+      "corpus_id": "XH-PAY",
+      "answerability": "answerable",
+      "reason": "sibling_variant_reserve"
+    },
+    {
+      "id": "CAND-033",
+      "clause_group": "XH-HR:24",
+      "corpus_id": "XH-HR",
+      "answerability": "answerable",
+      "reason": "sibling_variant_reserve"
+    },
+    {
+      "id": "CAND-054",
+      "clause_group": "XH-TRAVEL:16",
+      "corpus_id": "XH-TRAVEL",
+      "answerability": "answerable",
+      "reason": "sibling_variant_reserve"
+    },
+    {
+      "id": "CAND-058",
+      "clause_group": "XH-TRAVEL:22",
+      "corpus_id": "XH-TRAVEL",
+      "answerability": "answerable",
+      "reason": "known_development_clause_overlap"
+    }
+  ],
+  "reviewed_by": "project_author_user",
+  "reviewed_at": "2026-10-10",
+  "frozen_at": "2026-10-10"
+}

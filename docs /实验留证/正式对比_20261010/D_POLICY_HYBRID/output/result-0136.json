@@ -1,0 +1,158 @@
+{
+  "id": "CAND-064",
+  "repeat": 2,
+  "question": "仅依据所选公开制度：连续旷工和年度累计旷工达到什么条件时，应书面报告解除劳动合同？",
+  "reference": {
+    "id": "CAND-064",
+    "document_id": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+    "corpus_id": "XH-ATT",
+    "question": "仅依据所选公开制度：连续旷工和年度累计旷工达到什么条件时，应书面报告解除劳动合同？",
+    "source_pages": [
+      10
+    ],
+    "clause_group": "XH-ATT:36",
+    "required_facts": [
+      "连续旷工超过15天",
+      "一年累计超过30天",
+      "单位书面报告人力资源管理部门"
+    ],
+    "source_page_text": "10 / 21 \n回；或口头阐明“因公”出门，而未持出门凭证强行出门的，均按早退处理。 \n第三十五条  中缺，即工作中间缺勤。职工在规定的工作时间内未办理请\n假手续而停止工作，擅自离开工作岗位后又回到工作岗位继续工作的为中缺。中\n缺属一种违纪行为，中缺记录量化为分钟。 \n（一） 中缺的认定，职工未经管理人员同意，未办理任何手续，发生下列行\n为且行为时间在一小时以内的，视为中缺： \n1. 职工在工作时间内，私自停止正在继续的工作，或离开工作地点，或离\n开岗位去向不明，后又返回继续工作的。 \n2. 职工在工作时间内干私活,或从事与本质工作内容无关的其他事情,或\n看非业务书刊杂志的。 \n3. 职工在上班期间，擅自脱岗去吃饭、串岗、聚岗、扎堆、闲聊的。 \n（二） 非化工工种的职工在上班时间，因抢险救急擅自离开岗位或从事管理\n分配的其他事情的，不属中缺。 \n第三十六条 旷工。职工在应该当班的工作日内，未办理任何请假手续，\n或请假未被批准而缺勤的为旷工。旷工属于一种严重违纪行为。旷工记录量化单\n位为：工时（60 分钟）、工日（8 小时）。 \n（一） 旷工的认定 \n1. 违反本制度第四章有关规定而缺勤的。 \n2. 职工休假（含休医疗期）超过规定假期，又未办理续假手续而继续缺勤\n的。 \n3. 职工迟到、早退、中缺分别在一小时及其以上的。 \n4. 工作时间内，因私人纠纷占用工作时间的。 \n5. 被查证确属伪造、涂改休假证明而休息未出勤的。 \n（二） 职工连续旷工时间超过15天，或者一年内累计旷工时间超过30天的，\n应由单位书面报告公司人力资源管理部门，解除劳动合同。 \n第九章  事假  息工  离岗 \n第三十七条 事假。职工因个人私事，在工作时间内需请假不能出勤的，\n经批准休假的称为事假。 \n（一） 休事假的注意事项：",
+    "answerability": "answerable",
+    "reference_review_status": "approved",
+    "development_overlap_review": "no_overlap_found_in_archived_questions",
+    "eligibility": "frozen_independent_evaluation",
+    "forbidden_inferences": [
+      "不得宣称这是2026年现行政策或法律结论",
+      "不得省略原文条件或擅自填补未规定的边界",
+      "不得引用其他企业规则"
+    ],
+    "reference_review_decision": "approved",
+    "reference_reviewed_at": "2026-10-10"
+  },
+  "manual_score": null,
+  "response": {
+    "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc",
+    "question": "仅依据所选公开制度：连续旷工和年度累计旷工达到什么条件时，应书面报告解除劳动合同？",
+    "answer": "职工连续旷工时间超过15天，或者一年内累计旷工时间超过30天的，应由单位书面报告公司人力资源管理部门，解除劳动合同。[1]",
+    "grounded": true,
+    "status": "ANSWERED",
+    "chatModel": "qwen3:4b",
+    "embeddingModel": "qwen3-embedding:0.6b",
+    "indexStartPage": 2,
+    "indexEndPage": 21,
+    "candidateCount": 5,
+    "citedCount": 1,
+    "retrievalMs": 155,
+    "generationMs": 3436,
+    "totalMs": 3596,
+    "candidates": [
+      {
+        "citation": 1,
+        "chunkId": "a02f63e9daa2d33cf813eb4f8d3da06c",
+        "chunkIndex": 45,
+        "pageNumber": 10,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第三十六条 · 第10页",
+        "text": "【第三十六条】\n【原PDF第10页】\n第三十六条 旷工。职工在应该当班的工作日内，未办理任何请假手续，\n或请假未被批准而缺勤的为旷工。旷工属于一种严重违纪行为。旷工记录量化单\n位为：工时（60 分钟）、工日（8 小时）。\n（一） 旷工的认定\n1. 违反本制度第四章有关规定而缺勤的。\n2. 职工休假（含休医疗期）超过规定假期，又未办理续假手续而继续缺勤\n的。\n3. 职工迟到、早退、中缺分别在一小时及其以上的。\n4. 工作时间内，因私人纠纷占用工作时间的。\n5. 被查证确属伪造、涂改休假证明而休息未出勤的。\n（二） 职工连续旷工时间超过15天，或者一年内累计旷工时间超过30天的，\n应由单位书面报告公司人力资源管理部门，解除劳动合同。",
+        "distance": 0.9682539682539683,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 2,
+        "chunkId": "84b9f8f9fc8b802eeec190f95d56629b",
+        "chunkIndex": 49,
+        "pageNumber": 11,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第三十九条 · 第11–12页",
+        "text": "【第三十九条】\n【原PDF第11页】\n第三十九条 离岗（待工）。凡单位经过优化组合后的富余人员，凡因技\n术业务素质、思想道德素质、身体健康素质等不适应或暂不能胜任本职工作的职\n工，可以在册离岗待工。\n（一） 离岗待工人员在参加公司业务培训时，以本管理制度考勤。\n【原PDF第12页】\n（二） 离岗待工人员自愿申请，自谋职业、自费深造或转业学习时，以所签\n的协议进行考勤。\n（三） 离岗待工人员本人要求解除劳动合同的，或公司决定与其解除劳动合\n同的，可以解除劳动合同。",
+        "distance": 0.96875,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 3,
+        "chunkId": "52b4239b79ed59fb6309ea35dcfba71d",
+        "chunkIndex": 72,
+        "pageNumber": 18,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第五十五条 · 第18页",
+        "text": "【第五十五条】\n【原PDF第18页】\n第五十五条  疾病医疗期。疾病医疗期是指公司职工因患病或非因工负伤\n停止工作治病不得解除劳动合同的时限。",
+        "distance": 0.9709138267853268,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 4,
+        "chunkId": "e6da5dff318e89279f9257d74f9546de",
+        "chunkIndex": 77,
+        "pageNumber": 19,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第六十条 · 第19页",
+        "text": "【第六十条】\n【原PDF第19页】\n第六十条 职工疾病医疗期的管理\n（一） 职工集中休疾病医疗期，医疗期将满、或已满、或已超期，均由单\n位报人力资源管理部门并提出相应处理意见。\n（二） 职工集中休疾病医疗期，超期且未办理其它请假手续者；或期满回\n公司后不服从分配者，缺勤按旷工论处。",
+        "distance": 0.971452385913732,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      },
+      {
+        "citation": 5,
+        "chunkId": "3bcbdce71a4453967cfd3943f1769314",
+        "chunkIndex": 41,
+        "pageNumber": 9,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf ·  · 第9页",
+        "text": "【原PDF第9页】\n第八章 迟到 早退 中缺 旷工",
+        "distance": 0.971830985915493,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      }
+    ],
+    "evidences": [
+      {
+        "citation": 1,
+        "chunkId": "a02f63e9daa2d33cf813eb4f8d3da06c",
+        "chunkIndex": 45,
+        "pageNumber": 10,
+        "originalFilename": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+        "title": "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第三十六条 · 第10页",
+        "text": "【第三十六条】\n【原PDF第10页】\n第三十六条 旷工。职工在应该当班的工作日内，未办理任何请假手续，\n或请假未被批准而缺勤的为旷工。旷工属于一种严重违纪行为。旷工记录量化单\n位为：工时（60 分钟）、工日（8 小时）。\n（一） 旷工的认定\n1. 违反本制度第四章有关规定而缺勤的。\n2. 职工休假（含休医疗期）超过规定假期，又未办理续假手续而继续缺勤\n的。\n3. 职工迟到、早退、中缺分别在一小时及其以上的。\n4. 工作时间内，因私人纠纷占用工作时间的。\n5. 被查证确属伪造、涂改休假证明而休息未出勤的。\n（二） 职工连续旷工时间超过15天，或者一年内累计旷工时间超过30天的，\n应由单位书面报告公司人力资源管理部门，解除劳动合同。",
+        "distance": 0.9682539682539683,
+        "documentId": "57c25f3f-8e9c-4837-8276-8765aff76efc"
+      }
+    ],
+    "contextTurnCount": 0,
+    "sessionId": "6c21530c-0fc6-4ae7-93bc-06112f5a1e90",
+    "messageId": "703a2c05-658b-4f9a-90aa-3217637dcf5a",
+    "sourceDocumentIds": [
+      "57c25f3f-8e9c-4837-8276-8765aff76efc"
+    ],
+    "generationTraceId": "725ab50a-4099-4393-969e-0038dc38d38a"
+  },
+  "error": null,
+  "diagnostic": {
+    "trace_id": "725ab50a-4099-4393-969e-0038dc38d38a",
+    "record_type": "generation",
+    "configured_retrieval": {
+      "default_top_k": 5,
+      "mode": "HYBRID",
+      "rrf_k": 60,
+      "max_distance": 0.75,
+      "candidate_multiplier": 3
+    },
+    "research_flags": {
+      "table_diversity": false,
+      "condition_evidence_anchor": false,
+      "condition_answer_focus": false,
+      "approval_threshold_check": false,
+      "approval_case_decomposition": false,
+      "approval_answer_focus": false,
+      "condition_query_expansion": false,
+      "document_intent_scope": false,
+      "approval_condition_check": false
+    },
+    "json_generation_settings": {
+      "num_predict": 192,
+      "seed": "not_set",
+      "think_option": false,
+      "temperature": 0.2
+    }
+  },
+  "history_verified": true,
+  "wall_seconds": 3.633,
+  "completed_at": "2026-10-10T15:20:06.934768+00:00"
+}

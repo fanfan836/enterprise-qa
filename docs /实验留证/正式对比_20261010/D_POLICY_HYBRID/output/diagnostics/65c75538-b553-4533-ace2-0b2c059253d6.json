@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:24:17.269223Z",
+  "question" : "仅依据所选公开制度：不足半天的零星请假记录在哪里，如何汇总为工日？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "9a1e3a73ee733ff2e5f3bdbdc9567537",
+    "chunkIndex" : 11,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第九条 · 第3页",
+    "text" : "【第九条】\n【原PDF第3页】\n第九条 零星请假登记本。零星请假登记本是记载职工因各种原因请假时\n间不足半天（4 小时）的登记本。零星请假登记本应按页编码，按月分类累计缺\n勤工时，并合并计算为工日（8 小时为一个工日），分类考记在日考勤表合计栏\n内。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 2,
+    "chunkId" : "192bce25f65c7b3bb7be26d0e0eaf3cf",
+    "chunkIndex" : 8,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第六条 · 第2页",
+    "text" : "【第六条】\n【原PDF第2页】\n第六条 考勤记录是由考勤表、考勤凭证、零星请假登记本组成。",
+    "distance" : 0.9694491219629541,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 3,
+    "chunkId" : "79f76e920f5af257c79c59ba7858e90e",
+    "chunkIndex" : 23,
+    "pageNumber" : 4,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十九条 · 第4–5页",
+    "text" : "【第十九条】\n【原PDF第4页】\n第十九条  假后销假。职工休假完毕上班后，应在半天内向考勤员和单位领\n导销假，销假中要对职工假期使用情况进行结算。除年休假外，其余各类假计算\n【原PDF第5页】\n均含双休日，法定节日在内，不得超假。职工若因特殊情况不能按时上班，要提\n前续办请假手续，且经批准，才能继续休假，否则，按旷工处理。",
+    "distance" : 0.97052913596785,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 4,
+    "chunkId" : "a02f63e9daa2d33cf813eb4f8d3da06c",
+    "chunkIndex" : 45,
+    "pageNumber" : 10,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第三十六条 · 第10页",
+    "text" : "【第三十六条】\n【原PDF第10页】\n第三十六条 旷工。职工在应该当班的工作日内，未办理任何请假手续，\n或请假未被批准而缺勤的为旷工。旷工属于一种严重违纪行为。旷工记录量化单\n位为：工时（60 分钟）、工日（8 小时）。\n（一） 旷工的认定\n1. 违反本制度第四章有关规定而缺勤的。\n2. 职工休假（含休医疗期）超过规定假期，又未办理续假手续而继续缺勤\n的。\n3. 职工迟到、早退、中缺分别在一小时及其以上的。\n4. 工作时间内，因私人纠纷占用工作时间的。\n5. 被查证确属伪造、涂改休假证明而休息未出勤的。\n（二） 职工连续旷工时间超过15天，或者一年内累计旷工时间超过30天的，\n应由单位书面报告公司人力资源管理部门，解除劳动合同。",
+    "distance" : 0.9705816804100735,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 5,
+    "chunkId" : "b54ed2a2d4d6c4e4f917ce5956c086f9",
+    "chunkIndex" : 13,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十一条 · 第3页",
+    "text" : "【第十一条】\n【原PDF第3页】\n第十一条  考勤档案的管理。考勤表、考勤凭证、零星请假登记本，要作\n为职工考勤档案，由工资立户单位专人统一管理，五年内不得毁坏、丢失、或自\n行处理。",
+    "distance" : 0.9707628050120906,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  } ],
+  "final_answer" : "零星请假记录不足半天（4小时）的，需在零星请假登记本中登记，按月累计缺勤工时后，每8小时合并计算为1个工日。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "零星请假记录不足半天（4小时）的，需在零星请假登记本中登记，按月累计缺勤工时后，每8小时合并计算为1个工日。[1]",
+    "raw_response" : "{\n  \"answer\": \"零星请假记录不足半天（4小时）的，需在零星请假登记本中登记，按月累计缺勤工时后，每8小时合并计算为1个工日。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "65c75538-b553-4533-ace2-0b2c059253d6",
+  "root_trace_id" : "65c75538-b553-4533-ace2-0b2c059253d6",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

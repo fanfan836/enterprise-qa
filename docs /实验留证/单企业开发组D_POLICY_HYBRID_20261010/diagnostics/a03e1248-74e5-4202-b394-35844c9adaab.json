@@ -1,0 +1,96 @@
+{
+  "question" : "仅依据所选公开制度：试用员工是否适用劳动人事管理制度？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "279ef4f73c9516a046aef60310669d64",
+    "chunkIndex" : 5,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第四条 · 第2页",
+    "text" : "【第四条】\n【原PDF第2页】\n第四条 本制度适用于公司所有员工，包括试用工。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 2,
+    "chunkId" : "715fada9ceefecc6bf74e12f1f84406c",
+    "chunkIndex" : 4,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第三条 · 第2页",
+    "text" : "【第三条】\n【原PDF第2页】\n第三条 本制度所称的公司是指公司及控股子公司；员工是公司及控股子\n公司招用的所有人员。",
+    "distance" : 0.9689903249813943,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 3,
+    "chunkId" : "2d37b956a012fdcbef691e78d99db3b4",
+    "chunkIndex" : 23,
+    "pageNumber" : 4,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十九条 · 第4页",
+    "text" : "【第十九条】\n【原PDF第4页】\n2. 文化技术或身体素质暂不能胜任本岗位工作的；\n3. 正在受公安、检察部门审查的；\n4. 在签订合同前半年内被公安机关处以拘留的；\n5. 其它不宜签订中期以上合同的。\n（四）以上规定以外的员工可与公司签订中期劳动合同。\n（五）凡被招聘到我公司的员工均实行三至六个月的试用期：\n1. 大学本科及其以上学历者试用期为三个月，大专生、高职生试用期为四\n个月，中专生试用期五个月、技校及其以下毕业生试用期为六个月；\n2. 调入或招聘到本公司的员工，同行业、同工种试用期为三个月，不同行\n业、不同工种试用期为六个月；\n3. 安置到本公司的部队转业干部、复员军人试用期为六个月。",
+    "distance" : 0.9696969696969697,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 4,
+    "chunkId" : "2fc9b00ce9b4191f533a72788c49e667",
+    "chunkIndex" : 10,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第八条 · 第2页",
+    "text" : "【第八条】\n【原PDF第2页】\n第八条 公司招用员工实行全面考核、择优录用、任人唯贤、先内部选用\n后对外招聘的原则，不招用不符合条件的员工。",
+    "distance" : 0.9701492537313434,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 5,
+    "chunkId" : "7e61d489711b7cf627d1dcbe99492f93",
+    "chunkIndex" : 19,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十六条 · 第3页",
+    "text" : "【第十六条】\n【原PDF第3页】\n第十六条  公司招用员工均实行劳动合同制度，自员工进厂之日起 30 日内\n签订书面劳动合同，劳动合同由双方各执一份。",
+    "distance" : 0.9706725468577729,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  } ],
+  "final_answer" : "试用员工适用劳动人事管理制度，本制度适用于公司所有员工，包括试用工。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "raw_response" : "{\n  \"answer\": \"试用员工适用劳动人事管理制度，本制度适用于公司所有员工，包括试用工。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "normalized_answer" : "试用员工适用劳动人事管理制度，本制度适用于公司所有员工，包括试用工。[1]",
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T04:43:05.741491Z",
+  "schema_version" : 2,
+  "trace_id" : "a03e1248-74e5-4202-b394-35844c9adaab",
+  "root_trace_id" : "a03e1248-74e5-4202-b394-35844c9adaab",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3,
+    "default_top_k" : 5
+  },
+  "research_flags" : {
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false,
+    "table_diversity" : false
+  }
+}

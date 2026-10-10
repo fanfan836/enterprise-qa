@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:17:38.762272Z",
+  "question" : "仅依据所选公开制度：销售员工资的考核与支付是否直接套用统一标准？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "5e50b097200da4bcc8c9a6b7d6dd3f3b",
+    "chunkIndex" : 87,
+    "pageNumber" : 12,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第六十一条 · 第12页",
+    "text" : "【第六十一条】\n【原PDF第12页】\n第六十一条 销售员工资具体考核办法和支付方式按公司与其签订的协议执行。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 2,
+    "chunkId" : "9f66ff522614c4e228879940eee57ef2",
+    "chunkIndex" : 55,
+    "pageNumber" : 8,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第三十六条 · 第8页",
+    "text" : "【第三十六条】\n【原PDF第8页】\n第三十六条 考核办法的实施\n（一）本单位当月实发绩效岗位工资总额要等于从公司实领总额。\n（二）各单位可在此考核办法的基础上结合本单位的实际情况制定考核细则，细则在\n上单位二级职代会前要报人力资源管理部门审核，审核合格后方可上会讨论。\n（三）各单位对职工的考核办法或考核细则与本制度不符的，职工可向人力资源管理\n部门或工会部门反映，经调查属实的，扣发单位主管领导当月绩效岗位工资的 50%，扣发\n单位书记当月绩效岗位工资的 30%，扣发单位办事员当月绩效岗位工资的 10%。公司并予\n以通报批评。",
+    "distance" : 0.9694491219629541,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 3,
+    "chunkId" : "7e19b77fb66c6cd6e703c750d86f73a1",
+    "chunkIndex" : 22,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第八条 · 第2页",
+    "text" : "【第八条】\n【原PDF第2页】\n第八条 公司每月 18 日提前支付当月工资，如遇双休日或节假日可提前支付工资。\n当月工资的考核依据上月考勤。当月新增人员，工资按规定标准支付，上月无考勤免于考\n核。",
+    "distance" : 0.9700874367234239,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 4,
+    "chunkId" : "e737d1ae043a601f276d68c49375f596",
+    "chunkIndex" : 17,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第三条 · 第2页",
+    "text" : "【第三条】\n【原PDF第2页】\n第三条 本制度所称工资，是指公司以货币形式支付给职工的劳动报酬。具体包括基\n本工资、绩效岗位工资、奖金、津补贴、延长工作时间的工资报酬以及特殊情况下支付的\n工资等。",
+    "distance" : 0.984375,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 5,
+    "chunkId" : "0ed4fe86121df9ff81c60d6bfc91ad94",
+    "chunkIndex" : 59,
+    "pageNumber" : 9,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第三十九条 · 第9页",
+    "text" : "【第三十九条】\n【原PDF第9页】\n第三十九条 有毒有害作业津贴等级和标准\n（一）依据有关文件精神，公司有毒有害作业岗位津贴分为甲、乙、丙、丁、戊五个\n等级。\n（二）津贴标准\n等 级 甲 等 乙 等 丙 等 丁 等 戊 等\n危害程度 极 度 高 度 中 度 低 度 轻 度\n津贴标准 3.00 元 2.50 元 2.00 元 1.50 元 1.20 元",
+    "distance" : 0.984375,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  } ],
+  "final_answer" : "销售员工资的考核与支付不直接套用统一标准，需按公司与其签订的协议执行。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "销售员工资的考核与支付不直接套用统一标准，需按公司与其签订的协议执行。[1]",
+    "raw_response" : "{\n  \"answer\": \"销售员工资的考核与支付不直接套用统一标准，需按公司与其签订的协议执行。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "c381e69d-9aff-45e5-a254-88c4be14f621",
+  "root_trace_id" : "c381e69d-9aff-45e5-a254-88c4be14f621",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

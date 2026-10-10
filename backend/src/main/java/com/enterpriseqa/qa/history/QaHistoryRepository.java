@@ -96,8 +96,8 @@ public class QaHistoryRepository {
                                 id, session_id, question, answer, grounded, status, document_id,
                                 chat_model, embedding_model, index_start_page, index_end_page,
                                 candidate_count, cited_count, retrieval_ms, generation_ms, total_ms,
-                                candidates_json, evidences_json, source_document_ids_json
-                            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?::jsonb, ?::jsonb, ?::jsonb)
+                                candidates_json, evidences_json, source_document_ids_json, generation_trace_id
+                            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?::jsonb, ?::jsonb, ?::jsonb, ?)
                             """,
                     messageId,
                     sessionId,
@@ -117,7 +117,8 @@ public class QaHistoryRepository {
                     response.totalMs(),
                     candidatesJson,
                     evidencesJson,
-                    sourcesJson
+                    sourcesJson,
+                    response.generationTraceId()
             );
         } catch (Exception ex) {
             throw new IllegalStateException("保存问答消息失败", ex);
@@ -130,7 +131,7 @@ public class QaHistoryRepository {
                         SELECT id, session_id, question, answer, grounded, status, document_id,
                                chat_model, embedding_model, index_start_page, index_end_page,
                                candidate_count, cited_count, retrieval_ms, generation_ms, total_ms,
-                               candidates_json, evidences_json, created_at, source_document_ids_json
+                               candidates_json, evidences_json, created_at, source_document_ids_json, generation_trace_id
                         FROM qa_messages
                         WHERE session_id = ?
                         ORDER BY created_at ASC
@@ -146,7 +147,7 @@ public class QaHistoryRepository {
                         SELECT id, session_id, question, answer, grounded, status, document_id,
                                chat_model, embedding_model, index_start_page, index_end_page,
                                candidate_count, cited_count, retrieval_ms, generation_ms, total_ms,
-                               candidates_json, evidences_json, created_at, source_document_ids_json
+                               candidates_json, evidences_json, created_at, source_document_ids_json, generation_trace_id
                         FROM qa_messages
                         WHERE session_id = ? AND id = ?
                         """,
@@ -197,7 +198,8 @@ public class QaHistoryRepository {
                         candidates,
                         evidences,
                         rs.getTimestamp("created_at").toInstant(),
-                        readSources(rs.getString("source_document_ids_json"))
+                        readSources(rs.getString("source_document_ids_json")),
+                        rs.getString("generation_trace_id")
                 );
             } catch (Exception ex) {
                 throw new IllegalStateException("读取问答消息失败", ex);
@@ -239,7 +241,17 @@ public class QaHistoryRepository {
             List<AskResponse.Evidence> candidates,
             List<AskResponse.Evidence> evidences,
             Instant createdAt,
-            List<String> sourceDocumentIds
+            List<String> sourceDocumentIds,
+            String generationTraceId
     ) {
+        public QaMessageRow(String id, String sessionId, String question, String answer, boolean grounded,
+                String status, String documentId, String chatModel, String embeddingModel,
+                Integer indexStartPage, Integer indexEndPage, int candidateCount, int citedCount,
+                long retrievalMs, long generationMs, long totalMs, List<AskResponse.Evidence> candidates,
+                List<AskResponse.Evidence> evidences, Instant createdAt, List<String> sourceDocumentIds) {
+            this(id, sessionId, question, answer, grounded, status, documentId, chatModel, embeddingModel,
+                    indexStartPage, indexEndPage, candidateCount, citedCount, retrievalMs, generationMs,
+                    totalMs, candidates, evidences, createdAt, sourceDocumentIds, null);
+        }
     }
 }

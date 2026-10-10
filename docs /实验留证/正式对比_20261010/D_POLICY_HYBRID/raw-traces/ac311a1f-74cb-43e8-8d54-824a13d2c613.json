@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:18:53.049151Z",
+  "question" : "仅依据所选公开制度：考勤员是专职还是兼职，可以如何产生？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "7f25ccec7f0481e78efa90b4cbfe6210",
+    "chunkIndex" : 16,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十三条 · 第3页",
+    "text" : "【第十三条】\n【原PDF第3页】\n第十三条  考勤员的基本条件\n（一） 考勤员必须热爱企业，热爱本职工作，思想纯正，作风正派，敢于\n严格管理，敢于坚持原则，为人表率，是遵章守纪的楷模。\n（二） 考勤员必须熟知考勤管理制度，经过考勤知识的学习和培训。\n（三） 考勤员为兼职。考勤员可民主选举产生，也可以由单位主管领导聘\n任或指定。",
+    "distance" : 0.9685019206145966,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 2,
+    "chunkId" : "db5d899f3dfa5f4e55962b1b53d342b6",
+    "chunkIndex" : 17,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十四条 · 第3–4页",
+    "text" : "【第十四条】\n【原PDF第3页】\n第十四条   建立考勤员任职资格审查制度\n（一） 考勤员必须经过单位考察、试用、登记、并报业务主管部门审定备\n案。\n（二） 对未经资格审定或审定不合格的，不能担任考勤工作。\n【原PDF第4页】\n（三） 考勤员因故不能继续从事考勤工作，单位应及时更换，并报业务主\n管部门审定备案。",
+    "distance" : 0.9689903249813943,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 3,
+    "chunkId" : "c4697fed1453b1c4175c0adfa4ee5847",
+    "chunkIndex" : 15,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十二条 · 第3页",
+    "text" : "【第十二条】\n【原PDF第3页】\n第十二条  考勤员的设置。在考勤管理中，子公司、车间以行政建制的班\n组为一考勤单位，设一名考勤员；机关管理部、室为一考勤单位，设一名考勤员；\n人员较多的，可划分为若干个小组为考勤单位，每组设一名考勤员。",
+    "distance" : 0.9692006844292349,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 4,
+    "chunkId" : "af6344400c81a8be19fb42af32c4781d",
+    "chunkIndex" : 9,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第七条 · 第2页",
+    "text" : "【第七条】\n【原PDF第2页】\n第七条 考勤表是记录职工每天实际出勤情况的结论性报表。实行标准工\n时制度岗位的职工，其日考勤按上午和下午分别考记；实行非标准工时制度岗位\n的职工，其日考勤按天、按班考记。\n（一） 考勤表启用前，考勤员或劳资员须在考勤表上填写单位（岗位、班\n组）及职工姓名，加盖公司人力资源管理部门印章后，方能启用。\n（二） 考勤表要保持字迹工整、表面洁净、不得乱涂乱画，不能有涂改的\n痕迹。\n（三） 考勤表须用墨水笔考记；不得用圆珠笔、铅笔等易污易除的文具用\n笔考记。\n（四） 职工的月考勤表，不得出现空白。\n（五） 单位行政主管、考勤员对考勤记录负责。考勤表上须有考勤员签字，\n单位行政主管领导审核签字，才能作为支付工资的依据。否则，工资员有权拒付\n工资。",
+    "distance" : 0.9699230589881092,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 5,
+    "chunkId" : "bc1885fc00b7506742f57711f11d7a6d",
+    "chunkIndex" : 4,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第三条 · 第2页",
+    "text" : "【第三条】\n【原PDF第2页】\n第三条 考勤是考核劳动者的出勤情况和工作效率的原始记录。考勤是向\n职工正确支付劳动报酬和其它待遇的重要依据。考勤是衡量和评价职工劳动态\n度、劳动绩效的重要凭证。",
+    "distance" : 0.9701218110779132,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  } ],
+  "final_answer" : "考勤员为兼职，可民主选举产生，也可以由单位主管领导聘任或指定。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "考勤员为兼职，可民主选举产生，也可以由单位主管领导聘任或指定。[1]",
+    "raw_response" : "{\n  \"answer\": \"考勤员为兼职，可民主选举产生，也可以由单位主管领导聘任或指定。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "ac311a1f-74cb-43e8-8d54-824a13d2c613",
+  "root_trace_id" : "ac311a1f-74cb-43e8-8d54-824a13d2c613",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

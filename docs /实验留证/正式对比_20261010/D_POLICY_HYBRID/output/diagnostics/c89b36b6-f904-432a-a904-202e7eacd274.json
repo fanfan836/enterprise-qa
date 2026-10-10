@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:17:16.258811Z",
+  "question" : "仅依据所选公开制度：生活补贴的月标准是多少？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "96adbcec6e906d47f9fa17690f68f7e4",
+    "chunkIndex" : 69,
+    "pageNumber" : 10,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第四十七条 · 第10页",
+    "text" : "【第四十七条】\n【原PDF第10页】\n第四十七条 生活补贴的发放标准，每人每月 150 元。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 2,
+    "chunkId" : "c7b5742cc628c358470461cc6082d9a3",
+    "chunkIndex" : 9,
+    "pageNumber" : 1,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf ·  · 第1页",
+    "text" : "【原PDF第1页】\n第八章 生活补贴的支付",
+    "distance" : 0.9689903249813943,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 3,
+    "chunkId" : "7ed99dd8ee7b0f6fa11adc2253c44929",
+    "chunkIndex" : 66,
+    "pageNumber" : 10,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf ·  · 第10页",
+    "text" : "【原PDF第10页】\n第八章 生活补贴的支付",
+    "distance" : 0.9692232535417684,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 4,
+    "chunkId" : "610a971418d8cf05c2993d9a8dc774fa",
+    "chunkIndex" : 67,
+    "pageNumber" : 10,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第四十五条 · 第10页",
+    "text" : "【第四十五条】\n【原PDF第10页】\n第四十五条 生活补贴是根据国资监管部门相关文件精神，并参照相应标准，将公司\n原有的洗理费和交通费两项合并后改称生活补贴。",
+    "distance" : 0.9694638134166867,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 5,
+    "chunkId" : "db6e1e60e5c70ce1798d9d3c29eb31e5",
+    "chunkIndex" : 68,
+    "pageNumber" : 10,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第四十六条 · 第10页",
+    "text" : "【第四十六条】\n【原PDF第10页】\n第四十六条 生活补贴的发放范围\n（一）在册在岗的全员合同制职工。\n（二） 公司退休、退职、退养人员。",
+    "distance" : 0.9701492537313434,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  } ],
+  "final_answer" : "生活补贴的月标准为每人每月150元，适用于在册在岗的全员合同制职工及公司退休、退职、退养人员。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "生活补贴的月标准为每人每月150元，适用于在册在岗的全员合同制职工及公司退休、退职、退养人员。[1]",
+    "raw_response" : "{\n  \"answer\": \"生活补贴的月标准为每人每月150元，适用于在册在岗的全员合同制职工及公司退休、退职、退养人员。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "c89b36b6-f904-432a-a904-202e7eacd274",
+  "root_trace_id" : "c89b36b6-f904-432a-a904-202e7eacd274",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

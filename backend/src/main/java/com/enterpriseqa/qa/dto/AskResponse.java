@@ -27,7 +27,9 @@ public record AskResponse(
         String sessionId,
         String messageId,
         /** 回答及其多轮上下文依赖的文档；null 表示旧记录来源不完整 */
-        List<String> sourceDocumentIds
+        List<String> sourceDocumentIds,
+        /** Local diagnostic root ID; null when diagnostics are disabled or generation was skipped. */
+        String generationTraceId
 ) {
     public AskResponse(String documentId, String question, String answer, boolean grounded,
             String status, String chatModel, String embeddingModel, Integer indexStartPage,
@@ -43,7 +45,25 @@ public record AskResponse(
         return new AskResponse(documentId, question, answer, grounded, status, chatModel, embeddingModel,
                 indexStartPage, indexEndPage, candidateCount, citedCount, retrievalMs,
                 generationMs, totalMs, candidates, evidences, contextTurnCount, sessionId, messageId,
-                List.copyOf(sources));
+                List.copyOf(sources), generationTraceId);
+    }
+
+    public AskResponse(String documentId, String question, String answer, boolean grounded,
+            String status, String chatModel, String embeddingModel, Integer indexStartPage,
+            Integer indexEndPage, int candidateCount, int citedCount, long retrievalMs,
+            long generationMs, long totalMs, List<Evidence> candidates, List<Evidence> evidences,
+            int contextTurnCount, String sessionId, String messageId, List<String> sourceDocumentIds) {
+        this(documentId, question, answer, grounded, status, chatModel, embeddingModel,
+                indexStartPage, indexEndPage, candidateCount, citedCount, retrievalMs,
+                generationMs, totalMs, candidates, evidences, contextTurnCount, sessionId, messageId,
+                sourceDocumentIds, null);
+    }
+
+    public AskResponse withGenerationTraceId(String id) {
+        return new AskResponse(documentId, question, answer, grounded, status, chatModel, embeddingModel,
+                indexStartPage, indexEndPage, candidateCount, citedCount, retrievalMs,
+                generationMs, totalMs, candidates, evidences, contextTurnCount, sessionId, messageId,
+                sourceDocumentIds, id);
     }
 
     public record Evidence(

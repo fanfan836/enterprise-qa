@@ -22,6 +22,7 @@ public record QaMessageDetail(
         long totalMs,
         Instant createdAt,
         boolean accessRestricted,
-        String restrictionReason
+        String restrictionReason,
+        String generationTraceId
 ) {
 }

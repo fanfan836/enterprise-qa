@@ -1,0 +1,5762 @@
+[
+  {
+    "blind_id": "c2f3e3c97df2cc8a",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-085"
+  },
+  {
+    "blind_id": "28ac30c7c94ce16b",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-077"
+  },
+  {
+    "blind_id": "b5a30c97633e90d5",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-089"
+  },
+  {
+    "blind_id": "a304f80075ee3b98",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-083"
+  },
+  {
+    "blind_id": "61d14e580c6f1603",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-037"
+  },
+  {
+    "blind_id": "6becf7e6ee54b5c4",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-090"
+  },
+  {
+    "blind_id": "9e966b530bd84024",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-043"
+  },
+  {
+    "blind_id": "8a4cd31bd9385782",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-008"
+  },
+  {
+    "blind_id": "4288641bb2aee84d",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-048"
+  },
+  {
+    "blind_id": "fa6e1a1d4c017804",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-060"
+  },
+  {
+    "blind_id": "aea2fde084cd0c61",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-050"
+  },
+  {
+    "blind_id": "c700c8604e253e67",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-083"
+  },
+  {
+    "blind_id": "cde92acef81cacd9",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-043"
+  },
+  {
+    "blind_id": "b2cd79930d36e10e",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-065"
+  },
+  {
+    "blind_id": "2982bfaddeda4838",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-041"
+  },
+  {
+    "blind_id": "8f45d02842ceae58",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-012"
+  },
+  {
+    "blind_id": "36f05dd7a059e975",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-080"
+  },
+  {
+    "blind_id": "f848b09b0ac36458",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-047"
+  },
+  {
+    "blind_id": "8dacc51f083b046d",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-008"
+  },
+  {
+    "blind_id": "6c5ddc57018852d1",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-073"
+  },
+  {
+    "blind_id": "21b205136249bb08",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-092"
+  },
+  {
+    "blind_id": "8e9656ea7e0f2802",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-074"
+  },
+  {
+    "blind_id": "6f4561cf0b03e084",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-047"
+  },
+  {
+    "blind_id": "41732fbf797c31c4",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-059"
+  },
+  {
+    "blind_id": "cb123fe644573d0c",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-064"
+  },
+  {
+    "blind_id": "4ebbeadd5029be48",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-038"
+  },
+  {
+    "blind_id": "441305fdec95e7c2",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-039"
+  },
+  {
+    "blind_id": "0ca19d063eb404d4",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-061"
+  },
+  {
+    "blind_id": "ce1c3f03d468c5ae",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-080"
+  },
+  {
+    "blind_id": "3bb502f91cee72d5",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-037"
+  },
+  {
+    "blind_id": "0beb76b5bc3ec948",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-060"
+  },
+  {
+    "blind_id": "62f266a400a2f380",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-023"
+  },
+  {
+    "blind_id": "8cc2ee09db1edf08",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-046"
+  },
+  {
+    "blind_id": "7d478bae252059b1",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-040"
+  },
+  {
+    "blind_id": "171b9cee922dc3ff",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-080"
+  },
+  {
+    "blind_id": "7152e65e7f46b737",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-087"
+  },
+  {
+    "blind_id": "0e2db8a091507bd5",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-055"
+  },
+  {
+    "blind_id": "684b84bee7bcad58",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-016"
+  },
+  {
+    "blind_id": "d9884136d4249256",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-015"
+  },
+  {
+    "blind_id": "e64fb58e061f2b19",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-053"
+  },
+  {
+    "blind_id": "1eb67dcf98d15f73",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-021"
+  },
+  {
+    "blind_id": "065e4c5b993df7c1",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-051"
+  },
+  {
+    "blind_id": "e5944ca35f438861",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-027"
+  },
+  {
+    "blind_id": "2b88c6f3f0c0be14",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-081"
+  },
+  {
+    "blind_id": "e4a5d1b4a0c95e06",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-081"
+  },
+  {
+    "blind_id": "420b54762bb13acf",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-029"
+  },
+  {
+    "blind_id": "b137b2fe31ddf860",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-053"
+  },
+  {
+    "blind_id": "30b09228e719d8c0",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-090"
+  },
+  {
+    "blind_id": "9f15430a53f5a226",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-009"
+  },
+  {
+    "blind_id": "78913e8fb4387908",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-036"
+  },
+  {
+    "blind_id": "9377492e2fa5ee0d",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-040"
+  },
+  {
+    "blind_id": "c46ca07fdbdca374",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-049"
+  },
+  {
+    "blind_id": "95d2904190403c6e",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-092"
+  },
+  {
+    "blind_id": "1a54fb5d978b894c",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-086"
+  },
+  {
+    "blind_id": "e600828753bb1211",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-066"
+  },
+  {
+    "blind_id": "25ec08864a0b2712",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-006"
+  },
+  {
+    "blind_id": "13964b8ce108cb82",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-082"
+  },
+  {
+    "blind_id": "f91d6e345673a331",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-088"
+  },
+  {
+    "blind_id": "a630d5bcff2f18ba",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-052"
+  },
+  {
+    "blind_id": "46e8d5dfb72ae4f7",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-072"
+  },
+  {
+    "blind_id": "16c17475161e71f2",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-037"
+  },
+  {
+    "blind_id": "598cff0ac4fb896a",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-031"
+  },
+  {
+    "blind_id": "202014af38f8df6b",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-063"
+  },
+  {
+    "blind_id": "da948483abd374e9",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-086"
+  },
+  {
+    "blind_id": "465d339332441765",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-075"
+  },
+  {
+    "blind_id": "7cc468e7654a9388",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-039"
+  },
+  {
+    "blind_id": "80fb81219e639a33",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-091"
+  },
+  {
+    "blind_id": "7b76569511a87c28",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-046"
+  },
+  {
+    "blind_id": "6a5bfa67bd044a09",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-026"
+  },
+  {
+    "blind_id": "652e6de6bbd7d36d",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-043"
+  },
+  {
+    "blind_id": "7fa0a6c3be29b930",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-088"
+  },
+  {
+    "blind_id": "121b6f99f332acae",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-048"
+  },
+  {
+    "blind_id": "47ef6e6e84eba9ab",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-079"
+  },
+  {
+    "blind_id": "b9dbc8c8f8860f89",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-046"
+  },
+  {
+    "blind_id": "58d6b0919bc262e5",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-092"
+  },
+  {
+    "blind_id": "031a3be02ab57e1d",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-052"
+  },
+  {
+    "blind_id": "c07631f1a29ee820",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-090"
+  },
+  {
+    "blind_id": "ab42f8208d7c5897",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-053"
+  },
+  {
+    "blind_id": "b24e1ffbbce713ba",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-035"
+  },
+  {
+    "blind_id": "2ef2fcf7ea383437",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-074"
+  },
+  {
+    "blind_id": "f6f042547f780216",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-037"
+  },
+  {
+    "blind_id": "b51677e975867e7d",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-049"
+  },
+  {
+    "blind_id": "f0dcb3e94f3e1b91",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-023"
+  },
+  {
+    "blind_id": "8e9073030128fbd8",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-037"
+  },
+  {
+    "blind_id": "c7756bc127fa4810",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-090"
+  },
+  {
+    "blind_id": "b9f60520c6057f8d",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-073"
+  },
+  {
+    "blind_id": "ecb46b5421c8c1a6",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-042"
+  },
+  {
+    "blind_id": "d570190828383639",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-012"
+  },
+  {
+    "blind_id": "547edf9f1dfcafe4",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-061"
+  },
+  {
+    "blind_id": "63f74b8ae9e6f40a",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-051"
+  },
+  {
+    "blind_id": "1274d8874924584b",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-019"
+  },
+  {
+    "blind_id": "f71dce63579ea49b",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-061"
+  },
+  {
+    "blind_id": "10845411023e45c9",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-089"
+  },
+  {
+    "blind_id": "240efde5c780cc86",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-051"
+  },
+  {
+    "blind_id": "8529b762dd87b294",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-063"
+  },
+  {
+    "blind_id": "cacfc52c990bae46",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-032"
+  },
+  {
+    "blind_id": "9b98d57cb3557f1c",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-051"
+  },
+  {
+    "blind_id": "d3f9e97ebed8ee5b",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-019"
+  },
+  {
+    "blind_id": "d31fadd5e359c559",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-072"
+  },
+  {
+    "blind_id": "756c9e169b59015e",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-022"
+  },
+  {
+    "blind_id": "423722dea6bc9fa3",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-040"
+  },
+  {
+    "blind_id": "ebf97885d456f8e5",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-029"
+  },
+  {
+    "blind_id": "38a020ea5eb144ee",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-017"
+  },
+  {
+    "blind_id": "4604f466de0c3397",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-077"
+  },
+  {
+    "blind_id": "94f6ecb07d8d3838",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-078"
+  },
+  {
+    "blind_id": "e9670fb386c33092",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-036"
+  },
+  {
+    "blind_id": "7d8274438088b339",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-049"
+  },
+  {
+    "blind_id": "fc7e23beaef1a8c0",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-084"
+  },
+  {
+    "blind_id": "82902e8dda166a39",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-021"
+  },
+  {
+    "blind_id": "180efd79fdd77bac",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-017"
+  },
+  {
+    "blind_id": "3ea7c046222e86d3",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-009"
+  },
+  {
+    "blind_id": "128d139cee8cca1d",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-036"
+  },
+  {
+    "blind_id": "ab18cd9d801bd63f",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-087"
+  },
+  {
+    "blind_id": "ac7d14a7f5829eb6",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-055"
+  },
+  {
+    "blind_id": "ddd6bd3a9c8afbcb",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-041"
+  },
+  {
+    "blind_id": "fad6d48488ddf5d8",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-028"
+  },
+  {
+    "blind_id": "1f2e8d361e7f46ed",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-050"
+  },
+  {
+    "blind_id": "cb80b79ad5407f3c",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-039"
+  },
+  {
+    "blind_id": "4560c60f22c0278f",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-082"
+  },
+  {
+    "blind_id": "0846a7d63e72deb6",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-002"
+  },
+  {
+    "blind_id": "406d5ee3fde42ee5",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-060"
+  },
+  {
+    "blind_id": "90f16ad8cfc767c1",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-049"
+  },
+  {
+    "blind_id": "b4c38a93eadd3ac5",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-052"
+  },
+  {
+    "blind_id": "9062ddaee299f1cf",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-009"
+  },
+  {
+    "blind_id": "95e336a46096e0ea",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-059"
+  },
+  {
+    "blind_id": "c329da93032711f7",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-050"
+  },
+  {
+    "blind_id": "9059281d4e5a8213",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-073"
+  },
+  {
+    "blind_id": "076ddfc75107175b",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-032"
+  },
+  {
+    "blind_id": "bae3f250068734ca",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-044"
+  },
+  {
+    "blind_id": "16d8bf12562bc11b",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-078"
+  },
+  {
+    "blind_id": "635cd3ce31ab76c2",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-057"
+  },
+  {
+    "blind_id": "a747e325bc5376be",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-062"
+  },
+  {
+    "blind_id": "280ac07c4b004e7c",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-057"
+  },
+  {
+    "blind_id": "654ec6b23cb9539d",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-035"
+  },
+  {
+    "blind_id": "0110cf492ca0b812",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-078"
+  },
+  {
+    "blind_id": "225fdcce1011ef79",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-002"
+  },
+  {
+    "blind_id": "46846cda3493395e",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-084"
+  },
+  {
+    "blind_id": "037ff62bdfc17fab",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-087"
+  },
+  {
+    "blind_id": "2aeb2cb2aae9f4cf",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-091"
+  },
+  {
+    "blind_id": "1141bb83083c7682",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-047"
+  },
+  {
+    "blind_id": "17beeedc4ef8e9ab",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-059"
+  },
+  {
+    "blind_id": "6e118bd256a2e32f",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-012"
+  },
+  {
+    "blind_id": "203f0c4d8ba0c86e",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-065"
+  },
+  {
+    "blind_id": "2c3c9f259b4e198c",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-004"
+  },
+  {
+    "blind_id": "c6b5866aaed0c0cd",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-061"
+  },
+  {
+    "blind_id": "2c12a7e2da61c083",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-047"
+  },
+  {
+    "blind_id": "51e4385a801d4c7e",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-018"
+  },
+  {
+    "blind_id": "34ddf0050e3bd944",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-066"
+  },
+  {
+    "blind_id": "6250e47afa8d22f4",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-040"
+  },
+  {
+    "blind_id": "c028299d6d2b5558",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-092"
+  },
+  {
+    "blind_id": "63a01bea2158634d",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-074"
+  },
+  {
+    "blind_id": "8067d97af2448fb3",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-021"
+  },
+  {
+    "blind_id": "1eee36d9ff9d6b09",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-008"
+  },
+  {
+    "blind_id": "9b9f97d0980bd6cf",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-053"
+  },
+  {
+    "blind_id": "679873caacd28aed",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-027"
+  },
+  {
+    "blind_id": "20dcef2a6233329e",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-052"
+  },
+  {
+    "blind_id": "7f0828fd276eea09",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-072"
+  },
+  {
+    "blind_id": "f3a8acc05a5593e6",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-055"
+  },
+  {
+    "blind_id": "d90cb22ae547c42e",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-079"
+  },
+  {
+    "blind_id": "34307d869df23ed4",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-017"
+  },
+  {
+    "blind_id": "5fa1282fa1051b39",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-034"
+  },
+  {
+    "blind_id": "01f128ecdfc1e9ff",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-015"
+  },
+  {
+    "blind_id": "7551b96361bbc1d7",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-018"
+  },
+  {
+    "blind_id": "a56ec2f74bd2329a",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-079"
+  },
+  {
+    "blind_id": "33ffb1db37df294c",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-089"
+  },
+  {
+    "blind_id": "5c476f388002c4f3",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-042"
+  },
+  {
+    "blind_id": "4f35589f360728a9",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-076"
+  },
+  {
+    "blind_id": "8f76baf78463e7c4",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-051"
+  },
+  {
+    "blind_id": "51ec118cda02e538",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-049"
+  },
+  {
+    "blind_id": "3e5f8e2de45d21ed",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-029"
+  },
+  {
+    "blind_id": "bf848c866f1de2e3",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-047"
+  },
+  {
+    "blind_id": "fd871fbff80d79b3",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-088"
+  },
+  {
+    "blind_id": "1e3b684aa284b8e7",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-053"
+  },
+  {
+    "blind_id": "fce8f8f99d2f8908",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-052"
+  },
+  {
+    "blind_id": "87262f0bf43a960a",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-087"
+  },
+  {
+    "blind_id": "7024b2b09d680ca5",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-018"
+  },
+  {
+    "blind_id": "46582da01daf885f",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-013"
+  },
+  {
+    "blind_id": "92a35de7338dfe96",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-002"
+  },
+  {
+    "blind_id": "7cc43b84526cf48b",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-034"
+  },
+  {
+    "blind_id": "4c91b761bbb6c909",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-003"
+  },
+  {
+    "blind_id": "2ac269fa285fdc0f",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-013"
+  },
+  {
+    "blind_id": "5ed654f43e73e846",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-006"
+  },
+  {
+    "blind_id": "aab0324e378c1ed6",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-091"
+  },
+  {
+    "blind_id": "52c2b91d8dd9130f",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-089"
+  },
+  {
+    "blind_id": "0db7260ae3f3f1ff",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-002"
+  },
+  {
+    "blind_id": "83cae5b6feb50458",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-064"
+  },
+  {
+    "blind_id": "d6c2898bfd1df170",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-053"
+  },
+  {
+    "blind_id": "500f5a2b65683209",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-004"
+  },
+  {
+    "blind_id": "b3a9c367a247e33b",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-078"
+  },
+  {
+    "blind_id": "a6a09a1fa383c919",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-048"
+  },
+  {
+    "blind_id": "d775d9a323bcde40",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-034"
+  },
+  {
+    "blind_id": "a353f79343e29d59",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-019"
+  },
+  {
+    "blind_id": "cbfdc41e7f1460d6",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-083"
+  },
+  {
+    "blind_id": "4dc35f1a720de682",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-092"
+  },
+  {
+    "blind_id": "1f18fc151526735d",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-081"
+  },
+  {
+    "blind_id": "ec228604e51ab5ca",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-056"
+  },
+  {
+    "blind_id": "c70e3eba266bee10",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-045"
+  },
+  {
+    "blind_id": "a18c7c7213b20790",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-055"
+  },
+  {
+    "blind_id": "dccdafc7178e92be",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-076"
+  },
+  {
+    "blind_id": "c6c6824ba2ca4633",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-031"
+  },
+  {
+    "blind_id": "79896e2784c0b434",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-029"
+  },
+  {
+    "blind_id": "3b19cae7607c7ef2",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-092"
+  },
+  {
+    "blind_id": "14bdd3cf1db9de8a",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-051"
+  },
+  {
+    "blind_id": "503fe1ddf1094b94",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-011"
+  },
+  {
+    "blind_id": "e2339dfadaa2d254",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-009"
+  },
+  {
+    "blind_id": "83b211783c5d207f",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-035"
+  },
+  {
+    "blind_id": "c21c53b9f00fcd73",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-076"
+  },
+  {
+    "blind_id": "e87ac26e23ef6e55",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-082"
+  },
+  {
+    "blind_id": "d7ca53b81f59fc6c",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-044"
+  },
+  {
+    "blind_id": "ffea4cdd2cfbd421",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-012"
+  },
+  {
+    "blind_id": "45f464e7e1bc9751",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-025"
+  },
+  {
+    "blind_id": "0913068a519b0b9a",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-085"
+  },
+  {
+    "blind_id": "189cdf95a7372487",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-073"
+  },
+  {
+    "blind_id": "cfa89d1090abb158",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-042"
+  },
+  {
+    "blind_id": "b1e4139fae7ad0e8",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-011"
+  },
+  {
+    "blind_id": "2399691a5ce528f0",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-027"
+  },
+  {
+    "blind_id": "5b22eaf49652c388",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-046"
+  },
+  {
+    "blind_id": "41b7a4c115c02f3c",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-008"
+  },
+  {
+    "blind_id": "7ae2af457de5225d",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-065"
+  },
+  {
+    "blind_id": "b2fc5425dddd4564",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-055"
+  },
+  {
+    "blind_id": "c9e3cdef23eb10a5",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-039"
+  },
+  {
+    "blind_id": "2a723eb9bdcfa176",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-077"
+  },
+  {
+    "blind_id": "45803efb26d6a794",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-035"
+  },
+  {
+    "blind_id": "4d077d9316cf95ce",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-065"
+  },
+  {
+    "blind_id": "f7caf50198cabfe9",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-045"
+  },
+  {
+    "blind_id": "7af289a71e456b84",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-080"
+  },
+  {
+    "blind_id": "88baa869430988a3",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-004"
+  },
+  {
+    "blind_id": "254294b1272d7925",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-066"
+  },
+  {
+    "blind_id": "779a25954b6d7111",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-009"
+  },
+  {
+    "blind_id": "68000c5f45ae682b",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-091"
+  },
+  {
+    "blind_id": "d75051ddbdc35c1a",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-053"
+  },
+  {
+    "blind_id": "27d95e99542eff4b",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-032"
+  },
+  {
+    "blind_id": "126a7e5361085f1a",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-064"
+  },
+  {
+    "blind_id": "071b4945ed288d80",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-074"
+  },
+  {
+    "blind_id": "569ad8763c8f346e",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-059"
+  },
+  {
+    "blind_id": "3d0308064acbd540",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-065"
+  },
+  {
+    "blind_id": "bed16ec5dda60eab",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-021"
+  },
+  {
+    "blind_id": "ae3346a85a7dae45",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-071"
+  },
+  {
+    "blind_id": "ca0f407f5a9d119e",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-027"
+  },
+  {
+    "blind_id": "3ff960a2dd79b7b6",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-066"
+  },
+  {
+    "blind_id": "eb67c4ea7175cddb",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-049"
+  },
+  {
+    "blind_id": "4b727596cfb52140",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-062"
+  },
+  {
+    "blind_id": "6948063d5acd9bd2",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-081"
+  },
+  {
+    "blind_id": "d86b3f5b23ce7c8f",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-031"
+  },
+  {
+    "blind_id": "27665b756c03ebde",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-063"
+  },
+  {
+    "blind_id": "60bacf0b73b45323",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-017"
+  },
+  {
+    "blind_id": "fd13e21985d1e25b",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-061"
+  },
+  {
+    "blind_id": "d60d7c8d56d65b1f",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-019"
+  },
+  {
+    "blind_id": "5c64fc44ac0dc8dd",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-030"
+  },
+  {
+    "blind_id": "681d550e6a096b7d",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-003"
+  },
+  {
+    "blind_id": "45c4f62777bfee05",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-056"
+  },
+  {
+    "blind_id": "1116f60e8c37d3f9",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-082"
+  },
+  {
+    "blind_id": "a145c251cab3e201",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-025"
+  },
+  {
+    "blind_id": "a175abe202bb5f61",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-028"
+  },
+  {
+    "blind_id": "61e531d661ac61dd",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-066"
+  },
+  {
+    "blind_id": "8a4017b028e46d76",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-048"
+  },
+  {
+    "blind_id": "d38b971f1734cf6c",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-031"
+  },
+  {
+    "blind_id": "d40e16b995b32a7d",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-022"
+  },
+  {
+    "blind_id": "97ff8e0e080261e8",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-021"
+  },
+  {
+    "blind_id": "546435d8c4b19bbf",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-037"
+  },
+  {
+    "blind_id": "b32908fb40737b8a",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-064"
+  },
+  {
+    "blind_id": "61c0711670b4034f",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-062"
+  },
+  {
+    "blind_id": "77562ac80de945d6",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-041"
+  },
+  {
+    "blind_id": "5b9a0ddc72b42fbe",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-026"
+  },
+  {
+    "blind_id": "274cc6b9c8974f8d",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-056"
+  },
+  {
+    "blind_id": "da78b949345401f7",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-011"
+  },
+  {
+    "blind_id": "423748ab09d9aca0",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-040"
+  },
+  {
+    "blind_id": "325ee4dd0e20458e",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-051"
+  },
+  {
+    "blind_id": "c9abe7341c35ab69",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-002"
+  },
+  {
+    "blind_id": "826fad918ba5c60e",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-045"
+  },
+  {
+    "blind_id": "f8a7add82fefbc0b",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-085"
+  },
+  {
+    "blind_id": "8e4278b92d1f1440",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-018"
+  },
+  {
+    "blind_id": "1999209dc5005ad2",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-073"
+  },
+  {
+    "blind_id": "a4679998e57ae781",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-044"
+  },
+  {
+    "blind_id": "3ae0ba2c9c7d7e3b",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-065"
+  },
+  {
+    "blind_id": "5cdf531855a34605",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-051"
+  },
+  {
+    "blind_id": "68ae2c31ec7a56e2",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-024"
+  },
+  {
+    "blind_id": "6dbc383f4a1d91b8",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-064"
+  },
+  {
+    "blind_id": "d276456a28d151f2",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-016"
+  },
+  {
+    "blind_id": "5e3b8c0a70be55e2",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-060"
+  },
+  {
+    "blind_id": "e6f0dc93f2153de4",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-043"
+  },
+  {
+    "blind_id": "82f98115a0c1806a",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-073"
+  },
+  {
+    "blind_id": "f533da3ea6c85923",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-034"
+  },
+  {
+    "blind_id": "463610f5ce70a81f",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-092"
+  },
+  {
+    "blind_id": "6212ba301fdb36c4",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-060"
+  },
+  {
+    "blind_id": "0886c1ca3e519bf8",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-083"
+  },
+  {
+    "blind_id": "fefa89d2063a9a95",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-021"
+  },
+  {
+    "blind_id": "b3932d5b81071349",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-026"
+  },
+  {
+    "blind_id": "cd5b738aa6b3d601",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-055"
+  },
+  {
+    "blind_id": "c2aba5cce990dcaf",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-026"
+  },
+  {
+    "blind_id": "34b0fd3525554ed5",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-015"
+  },
+  {
+    "blind_id": "f315ffac59d55fa8",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-061"
+  },
+  {
+    "blind_id": "55fe3a68227b6c4e",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-044"
+  },
+  {
+    "blind_id": "d0c10a1ed1bf3fd7",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-045"
+  },
+  {
+    "blind_id": "7627737fe33221f2",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-013"
+  },
+  {
+    "blind_id": "843552950f360edc",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-030"
+  },
+  {
+    "blind_id": "6877f80865b8bb8d",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-038"
+  },
+  {
+    "blind_id": "ef035b5a8e515508",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-022"
+  },
+  {
+    "blind_id": "3bc29a2d81d3a68d",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-013"
+  },
+  {
+    "blind_id": "ff728102270b6fa0",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-053"
+  },
+  {
+    "blind_id": "f1beb112325c1093",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-072"
+  },
+  {
+    "blind_id": "1ef22474fa8e1d49",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-018"
+  },
+  {
+    "blind_id": "8b0852258faf38fd",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-037"
+  },
+  {
+    "blind_id": "a79483cb8f80c064",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-076"
+  },
+  {
+    "blind_id": "b9b54f67154f7abb",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-090"
+  },
+  {
+    "blind_id": "9396905935da6fe0",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-038"
+  },
+  {
+    "blind_id": "de20c232f33253e2",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-044"
+  },
+  {
+    "blind_id": "f1c7ed2041de2993",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-041"
+  },
+  {
+    "blind_id": "d16e21c79e9febb2",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-078"
+  },
+  {
+    "blind_id": "28ec43f15eacb645",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-084"
+  },
+  {
+    "blind_id": "cb08fb9f1f07752b",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-065"
+  },
+  {
+    "blind_id": "136b4a1f92214b43",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-003"
+  },
+  {
+    "blind_id": "0d1783418b4f7317",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-071"
+  },
+  {
+    "blind_id": "9797446dab509bc4",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-091"
+  },
+  {
+    "blind_id": "525e2b08fdae84e5",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-030"
+  },
+  {
+    "blind_id": "b7961022e219f7ed",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-049"
+  },
+  {
+    "blind_id": "4751bc29f0864f42",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-044"
+  },
+  {
+    "blind_id": "30896c9f11cefd8e",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-004"
+  },
+  {
+    "blind_id": "420632608c4893a1",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-032"
+  },
+  {
+    "blind_id": "c650766fac2fcfb4",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-041"
+  },
+  {
+    "blind_id": "eaee993c0a4cc637",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-012"
+  },
+  {
+    "blind_id": "23ff287bca7b97a3",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-017"
+  },
+  {
+    "blind_id": "5bba42f94a2aeadf",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-084"
+  },
+  {
+    "blind_id": "7b50432871b2e7b9",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-007"
+  },
+  {
+    "blind_id": "dae107835bc670a7",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-041"
+  },
+  {
+    "blind_id": "d28c93cbd81da129",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-075"
+  },
+  {
+    "blind_id": "b91c82d13115b1c2",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-092"
+  },
+  {
+    "blind_id": "a5d0d67d706836f7",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-092"
+  },
+  {
+    "blind_id": "24c50ca770167968",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-083"
+  },
+  {
+    "blind_id": "cc959330f4da4d9a",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-080"
+  },
+  {
+    "blind_id": "1f9c7f2da05ff907",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-063"
+  },
+  {
+    "blind_id": "8ff563d0f49a1b85",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-057"
+  },
+  {
+    "blind_id": "5d5db740daaeeac7",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-050"
+  },
+  {
+    "blind_id": "f0cfe9eed42b2ac1",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-076"
+  },
+  {
+    "blind_id": "273c153d3de78ecd",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-019"
+  },
+  {
+    "blind_id": "c3118f5271e7d469",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-038"
+  },
+  {
+    "blind_id": "15914fc62ee72628",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-017"
+  },
+  {
+    "blind_id": "5e6db3ec6f99163f",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-026"
+  },
+  {
+    "blind_id": "7e4d2695470e3fd6",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-046"
+  },
+  {
+    "blind_id": "72733bfac93d1831",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-036"
+  },
+  {
+    "blind_id": "1913ffdb1c7dd606",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-084"
+  },
+  {
+    "blind_id": "4ff8102db11b06b4",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-048"
+  },
+  {
+    "blind_id": "3cd9c1373a38ec83",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-015"
+  },
+  {
+    "blind_id": "b1e7b2b040949bd3",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-086"
+  },
+  {
+    "blind_id": "c1567461825b7003",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-091"
+  },
+  {
+    "blind_id": "489566137b48fcb7",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-047"
+  },
+  {
+    "blind_id": "bd9f673f1af6c153",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-042"
+  },
+  {
+    "blind_id": "380bca6cc18e7dee",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-050"
+  },
+  {
+    "blind_id": "c343bba0fbaa79a9",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-066"
+  },
+  {
+    "blind_id": "9438445850165d8d",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-046"
+  },
+  {
+    "blind_id": "40775ccacccd3915",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-043"
+  },
+  {
+    "blind_id": "f7be2318c23ee1d7",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-074"
+  },
+  {
+    "blind_id": "44f87ed46557eb3d",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-043"
+  },
+  {
+    "blind_id": "801920e0665552d9",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-044"
+  },
+  {
+    "blind_id": "c3af4cab97a338f7",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-063"
+  },
+  {
+    "blind_id": "914316c231438a64",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-007"
+  },
+  {
+    "blind_id": "b0e25e17fbb7a3c1",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-004"
+  },
+  {
+    "blind_id": "87955a186e4f8a73",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-022"
+  },
+  {
+    "blind_id": "53ae8ebb96bb8554",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-059"
+  },
+  {
+    "blind_id": "d46c396ee7aef281",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-015"
+  },
+  {
+    "blind_id": "09f55536d8a8b1a0",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-079"
+  },
+  {
+    "blind_id": "2bb6dd5af6f97a72",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-023"
+  },
+  {
+    "blind_id": "28c1130f0fe74757",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-040"
+  },
+  {
+    "blind_id": "55fc505b3bcc8dcc",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-081"
+  },
+  {
+    "blind_id": "08c531fe43024d4f",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-080"
+  },
+  {
+    "blind_id": "2b3d772bd8adafa2",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-032"
+  },
+  {
+    "blind_id": "d75cc1088d0fce1b",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-056"
+  },
+  {
+    "blind_id": "f0f5017360988359",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-023"
+  },
+  {
+    "blind_id": "274b6ead81898563",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-025"
+  },
+  {
+    "blind_id": "27f706f4d9e93614",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-078"
+  },
+  {
+    "blind_id": "912e2087ca318b58",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-071"
+  },
+  {
+    "blind_id": "916495971a28899e",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-028"
+  },
+  {
+    "blind_id": "cc4b4038347d8aa2",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-075"
+  },
+  {
+    "blind_id": "59d6ff45cbead52c",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-082"
+  },
+  {
+    "blind_id": "e6386ae2b7120a02",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-028"
+  },
+  {
+    "blind_id": "c8eaa0686fb3751f",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-011"
+  },
+  {
+    "blind_id": "0f567bc4392ed63e",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-055"
+  },
+  {
+    "blind_id": "fd4b559c6f86c192",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-056"
+  },
+  {
+    "blind_id": "6716b2e51fe3485c",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-059"
+  },
+  {
+    "blind_id": "6ff232fe59ca958e",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-072"
+  },
+  {
+    "blind_id": "c977fdd74519d5aa",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-050"
+  },
+  {
+    "blind_id": "9e4bb628300e6d97",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-038"
+  },
+  {
+    "blind_id": "61ced45f499f4f7d",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-087"
+  },
+  {
+    "blind_id": "f987b956d30e80ca",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-032"
+  },
+  {
+    "blind_id": "72ed676329ab5082",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-007"
+  },
+  {
+    "blind_id": "6c0b5db2fd2d4354",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-090"
+  },
+  {
+    "blind_id": "4c3b6df7af249813",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-057"
+  },
+  {
+    "blind_id": "a9c2384789d7a12d",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-027"
+  },
+  {
+    "blind_id": "c2419b3d853c6343",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-017"
+  },
+  {
+    "blind_id": "9f96c06849fee8e2",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-025"
+  },
+  {
+    "blind_id": "1e5c1cf4e61a363b",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-011"
+  },
+  {
+    "blind_id": "691911a91dfa91fd",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-039"
+  },
+  {
+    "blind_id": "034c1345feafdd37",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-006"
+  },
+  {
+    "blind_id": "3c67b5dadba50b7d",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-036"
+  },
+  {
+    "blind_id": "019f20bf2472002f",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-039"
+  },
+  {
+    "blind_id": "666b50ec4afd45a6",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-047"
+  },
+  {
+    "blind_id": "b865891a3468a346",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-049"
+  },
+  {
+    "blind_id": "adf37df47004135d",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-089"
+  },
+  {
+    "blind_id": "8b6ec888a03ab5a4",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-043"
+  },
+  {
+    "blind_id": "cf148f5270770ecc",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-003"
+  },
+  {
+    "blind_id": "336abe7a2f385452",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-024"
+  },
+  {
+    "blind_id": "f9baf51b58375bcb",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-002"
+  },
+  {
+    "blind_id": "edbbb350fbba16d9",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-076"
+  },
+  {
+    "blind_id": "04ee084080f6dec5",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-082"
+  },
+  {
+    "blind_id": "1e1f330b2f6c0205",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-019"
+  },
+  {
+    "blind_id": "c32ace3a574eecfe",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-076"
+  },
+  {
+    "blind_id": "db15ff3bcab58325",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-013"
+  },
+  {
+    "blind_id": "e6a7ff41489d32f5",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-057"
+  },
+  {
+    "blind_id": "b9553912ef0fc830",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-032"
+  },
+  {
+    "blind_id": "4efd8c9c55d88917",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-084"
+  },
+  {
+    "blind_id": "7d0f5bc9a9e26f5e",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-085"
+  },
+  {
+    "blind_id": "20714fbbe4f3e4e2",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-015"
+  },
+  {
+    "blind_id": "15ba86fb111449a5",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-023"
+  },
+  {
+    "blind_id": "b30e3c7c2fcb40e6",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-048"
+  },
+  {
+    "blind_id": "ab60fec09bb1e090",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-057"
+  },
+  {
+    "blind_id": "196cdeb241f3613f",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-030"
+  },
+  {
+    "blind_id": "47506285fe3e8d8b",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-057"
+  },
+  {
+    "blind_id": "cb2eac98b80df3e4",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-046"
+  },
+  {
+    "blind_id": "63329db9a2180ff3",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-027"
+  },
+  {
+    "blind_id": "0d0eff4989c09225",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-066"
+  },
+  {
+    "blind_id": "5d0ac9530a51c2de",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-077"
+  },
+  {
+    "blind_id": "e67a16093bdceed2",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-045"
+  },
+  {
+    "blind_id": "8b19fa2f233bc4ae",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-011"
+  },
+  {
+    "blind_id": "003befc9becc5ee4",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-049"
+  },
+  {
+    "blind_id": "4e614f799b428518",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-015"
+  },
+  {
+    "blind_id": "3ee05c2555dc8a3c",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-008"
+  },
+  {
+    "blind_id": "3a53572a1305ef28",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-043"
+  },
+  {
+    "blind_id": "d44d4a0ece6b428c",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-016"
+  },
+  {
+    "blind_id": "02f979c98d55ddf6",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-011"
+  },
+  {
+    "blind_id": "78cbb5b0dbc1827c",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-084"
+  },
+  {
+    "blind_id": "75111c727d69f7b4",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-027"
+  },
+  {
+    "blind_id": "2eb5e4f774d632bb",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-077"
+  },
+  {
+    "blind_id": "f560da022fb770dd",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-046"
+  },
+  {
+    "blind_id": "a89054ea995a3b85",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-066"
+  },
+  {
+    "blind_id": "6900d062055dad28",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-013"
+  },
+  {
+    "blind_id": "9c215c9298845062",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-007"
+  },
+  {
+    "blind_id": "c198528c4a20ce4b",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-075"
+  },
+  {
+    "blind_id": "54869280ac88539f",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-040"
+  },
+  {
+    "blind_id": "cee83dfb565e448c",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-029"
+  },
+  {
+    "blind_id": "12cc962a4eace0a4",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-012"
+  },
+  {
+    "blind_id": "a9841fd7cd410288",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-072"
+  },
+  {
+    "blind_id": "d36f2ea124050488",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-035"
+  },
+  {
+    "blind_id": "f58b60d737595d0e",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-091"
+  },
+  {
+    "blind_id": "0107c2f654d4f37f",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-051"
+  },
+  {
+    "blind_id": "f8355de113cba449",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-008"
+  },
+  {
+    "blind_id": "30cf6657efff7c8a",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-024"
+  },
+  {
+    "blind_id": "b7cf96730a7fd52e",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-003"
+  },
+  {
+    "blind_id": "d86b38406f98da8f",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-078"
+  },
+  {
+    "blind_id": "cf5fe992b0514814",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-078"
+  },
+  {
+    "blind_id": "ed79e99fae99325b",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-081"
+  },
+  {
+    "blind_id": "f3de6a6662571104",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-007"
+  },
+  {
+    "blind_id": "1551734eef803320",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-064"
+  },
+  {
+    "blind_id": "78154e5212e5d47d",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-022"
+  },
+  {
+    "blind_id": "aca8638fbb886f58",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-055"
+  },
+  {
+    "blind_id": "571c171ed9baae7c",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-083"
+  },
+  {
+    "blind_id": "b95bb32af2d99ca0",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-017"
+  },
+  {
+    "blind_id": "9bdf09a224ebd094",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-025"
+  },
+  {
+    "blind_id": "400f16df259bb7be",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-050"
+  },
+  {
+    "blind_id": "3ccd3904c54377f0",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-049"
+  },
+  {
+    "blind_id": "732bd06a67f0d3c2",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-035"
+  },
+  {
+    "blind_id": "5519b817729b358d",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-047"
+  },
+  {
+    "blind_id": "603156ffd4e1cb0d",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-009"
+  },
+  {
+    "blind_id": "3932c8dfd3d1d399",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-039"
+  },
+  {
+    "blind_id": "e3072f0bc837fb2e",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-079"
+  },
+  {
+    "blind_id": "6f331b5b98893b88",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-084"
+  },
+  {
+    "blind_id": "187b239baa2136dd",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-077"
+  },
+  {
+    "blind_id": "9c6cd12eb9392e7c",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-088"
+  },
+  {
+    "blind_id": "d91875dc91647d9f",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-089"
+  },
+  {
+    "blind_id": "8c0de20c0841c881",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-018"
+  },
+  {
+    "blind_id": "49e71391ece84261",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-085"
+  },
+  {
+    "blind_id": "26df3deb6e020e6c",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-036"
+  },
+  {
+    "blind_id": "87246712777c9d77",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-071"
+  },
+  {
+    "blind_id": "b81207008c56d6aa",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-024"
+  },
+  {
+    "blind_id": "4ceb2629ee6e4f94",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-008"
+  },
+  {
+    "blind_id": "cae2c6d20cfcacbc",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-082"
+  },
+  {
+    "blind_id": "6bb4f8bef6e6d884",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-078"
+  },
+  {
+    "blind_id": "cfa6200156c736dc",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-011"
+  },
+  {
+    "blind_id": "68b481c40a269938",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-062"
+  },
+  {
+    "blind_id": "716acaccd7b4b979",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-032"
+  },
+  {
+    "blind_id": "10c67e83ab7ff290",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-013"
+  },
+  {
+    "blind_id": "0f4db8d868b47673",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-059"
+  },
+  {
+    "blind_id": "d1941422b2ee8f84",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-041"
+  },
+  {
+    "blind_id": "e24271749159c609",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-034"
+  },
+  {
+    "blind_id": "cf97596c322e7917",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-016"
+  },
+  {
+    "blind_id": "e993143157a54da2",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-032"
+  },
+  {
+    "blind_id": "f6a1ac9271f0c00a",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-018"
+  },
+  {
+    "blind_id": "07acda8fdc8182cf",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-090"
+  },
+  {
+    "blind_id": "4d32bcad62a8f898",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-075"
+  },
+  {
+    "blind_id": "eda95aa3f0067766",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-031"
+  },
+  {
+    "blind_id": "8a0264d4ce037946",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-016"
+  },
+  {
+    "blind_id": "1572805281d23910",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-088"
+  },
+  {
+    "blind_id": "1ce014472f600b8e",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-064"
+  },
+  {
+    "blind_id": "3b4fae19e20c30d2",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-059"
+  },
+  {
+    "blind_id": "4e69104e7065c590",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-022"
+  },
+  {
+    "blind_id": "422923868e02ed3f",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-022"
+  },
+  {
+    "blind_id": "4945b09b82567ad3",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-024"
+  },
+  {
+    "blind_id": "aeeb87e61899d0d2",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-091"
+  },
+  {
+    "blind_id": "cc90488c939e51bc",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-088"
+  },
+  {
+    "blind_id": "75f70e08e3569988",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-071"
+  },
+  {
+    "blind_id": "4d4b5e4d89b7a621",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-075"
+  },
+  {
+    "blind_id": "49c10145e1c6db3f",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-046"
+  },
+  {
+    "blind_id": "e350842e4d563fec",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-073"
+  },
+  {
+    "blind_id": "8d571671d06245f1",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-077"
+  },
+  {
+    "blind_id": "1ed51bd4f2ba7fb9",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-078"
+  },
+  {
+    "blind_id": "090c0d4d330814db",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-056"
+  },
+  {
+    "blind_id": "12dfdbb8f012c689",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-006"
+  },
+  {
+    "blind_id": "df3a5b669501636e",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-041"
+  },
+  {
+    "blind_id": "3acd3b749b959ae1",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-034"
+  },
+  {
+    "blind_id": "31224298c7e5ae31",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-089"
+  },
+  {
+    "blind_id": "3f4e6db8d3c4fe84",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-025"
+  },
+  {
+    "blind_id": "f76aec90ba60e587",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-065"
+  },
+  {
+    "blind_id": "29291aabacb0b0aa",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-024"
+  },
+  {
+    "blind_id": "0f8327c834590e1a",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-046"
+  },
+  {
+    "blind_id": "7d7aa06a18c910cb",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-073"
+  },
+  {
+    "blind_id": "d3331c4159fa6fce",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-060"
+  },
+  {
+    "blind_id": "8d6336de3ee506cf",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-018"
+  },
+  {
+    "blind_id": "e5380a331e57e71b",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-024"
+  },
+  {
+    "blind_id": "a1775368c6415045",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-073"
+  },
+  {
+    "blind_id": "1e4ebf42ac3a0a55",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-086"
+  },
+  {
+    "blind_id": "22e247f8c937e560",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-078"
+  },
+  {
+    "blind_id": "28127852ac3515c1",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-088"
+  },
+  {
+    "blind_id": "00cad1e0f38db532",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-029"
+  },
+  {
+    "blind_id": "9ba0dfecb89d8d2f",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-003"
+  },
+  {
+    "blind_id": "d11094f1f9a4d426",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-085"
+  },
+  {
+    "blind_id": "533d81a72fadf0dd",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-087"
+  },
+  {
+    "blind_id": "760d8b1c361eafcd",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-031"
+  },
+  {
+    "blind_id": "68b84f9085d2056b",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-048"
+  },
+  {
+    "blind_id": "553220799c951746",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-074"
+  },
+  {
+    "blind_id": "f5f9c766f30436c4",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-048"
+  },
+  {
+    "blind_id": "76fae90d935f5dfd",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-086"
+  },
+  {
+    "blind_id": "3150ebce3e8bec17",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-082"
+  },
+  {
+    "blind_id": "95662b3fb3e88978",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-071"
+  },
+  {
+    "blind_id": "18203ff9accd9877",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-062"
+  },
+  {
+    "blind_id": "fe1f01cdfe8d417b",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-062"
+  },
+  {
+    "blind_id": "8fe2cd3d56561008",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-081"
+  },
+  {
+    "blind_id": "c9c0536b74c835cd",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-062"
+  },
+  {
+    "blind_id": "8946b9d43147e1f6",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-092"
+  },
+  {
+    "blind_id": "5b3161bd896f2426",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-018"
+  },
+  {
+    "blind_id": "7206c5cb8101e46b",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-056"
+  },
+  {
+    "blind_id": "7f21db2a9386d870",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-085"
+  },
+  {
+    "blind_id": "a5ff586a0e6bdf87",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-051"
+  },
+  {
+    "blind_id": "ea737b784691179d",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-019"
+  },
+  {
+    "blind_id": "61634bf6720210e7",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-008"
+  },
+  {
+    "blind_id": "ff77b65f8f0337bf",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-013"
+  },
+  {
+    "blind_id": "732ece544de5e8cc",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-015"
+  },
+  {
+    "blind_id": "105c7cd1c40358bc",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-050"
+  },
+  {
+    "blind_id": "f3bdbfaeb7c9975b",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-038"
+  },
+  {
+    "blind_id": "23fb471c05e7f478",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-045"
+  },
+  {
+    "blind_id": "c1968d82c5fb5646",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-060"
+  },
+  {
+    "blind_id": "ad8bf006d923565b",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-036"
+  },
+  {
+    "blind_id": "fdb27c5ccad7b9a9",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-003"
+  },
+  {
+    "blind_id": "2ea5f63745799053",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-030"
+  },
+  {
+    "blind_id": "293dcff428cffc50",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-029"
+  },
+  {
+    "blind_id": "b80288be68525ce8",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-063"
+  },
+  {
+    "blind_id": "6c56570d127fe125",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-004"
+  },
+  {
+    "blind_id": "96fd8ec892e15eda",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-036"
+  },
+  {
+    "blind_id": "dcd86247753e53d2",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-056"
+  },
+  {
+    "blind_id": "f8cb06dfec170826",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-026"
+  },
+  {
+    "blind_id": "43800b40e42400ba",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-009"
+  },
+  {
+    "blind_id": "db87e86ccadec56f",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-090"
+  },
+  {
+    "blind_id": "a657dd2660f79534",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-083"
+  },
+  {
+    "blind_id": "8149a91980052d52",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-008"
+  },
+  {
+    "blind_id": "9cb58aded217f8c9",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-083"
+  },
+  {
+    "blind_id": "c0865ca30389e16e",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-027"
+  },
+  {
+    "blind_id": "d3c63c5d37034502",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-091"
+  },
+  {
+    "blind_id": "6d439d15c24e41cd",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-030"
+  },
+  {
+    "blind_id": "3334fdbd4504bbc3",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-016"
+  },
+  {
+    "blind_id": "2e1758047ce9e8dd",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-076"
+  },
+  {
+    "blind_id": "c8381b1e2c0bbb06",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-028"
+  },
+  {
+    "blind_id": "0f4528a35d6d3dc8",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-017"
+  },
+  {
+    "blind_id": "fabb018575ca68a5",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-045"
+  },
+  {
+    "blind_id": "0f31c445b825649c",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-063"
+  },
+  {
+    "blind_id": "df78ce723675f8f3",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-052"
+  },
+  {
+    "blind_id": "f1947b5583df1015",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-024"
+  },
+  {
+    "blind_id": "5a99a19b3472817a",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-090"
+  },
+  {
+    "blind_id": "abaa8e32d7d7614d",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-022"
+  },
+  {
+    "blind_id": "cea2aa67d0a77c55",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-042"
+  },
+  {
+    "blind_id": "9c484761c1478cb0",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-084"
+  },
+  {
+    "blind_id": "705c3d37cd9dbb41",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-013"
+  },
+  {
+    "blind_id": "91a0e4b39d5d6ba4",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-065"
+  },
+  {
+    "blind_id": "f737bef672b791f9",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-062"
+  },
+  {
+    "blind_id": "6bfff84183a741f0",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-081"
+  },
+  {
+    "blind_id": "d42a860b226a7b3b",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-092"
+  },
+  {
+    "blind_id": "c9ff7625823d6177",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-004"
+  },
+  {
+    "blind_id": "6e837bdb2d80a155",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-082"
+  },
+  {
+    "blind_id": "9db3fc575d63844d",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-018"
+  },
+  {
+    "blind_id": "81b9803141835a2c",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-037"
+  },
+  {
+    "blind_id": "6f2f409b39ffff10",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-076"
+  },
+  {
+    "blind_id": "2da69b8475a38223",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-043"
+  },
+  {
+    "blind_id": "4c0ad3cac61db41f",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-023"
+  },
+  {
+    "blind_id": "44c7a82320481648",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-050"
+  },
+  {
+    "blind_id": "2020ad9c77d357d2",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-042"
+  },
+  {
+    "blind_id": "e69aa469566ef14b",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-027"
+  },
+  {
+    "blind_id": "897515cf6827cc42",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-030"
+  },
+  {
+    "blind_id": "988011d5085b972d",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-004"
+  },
+  {
+    "blind_id": "e2c77b7d4e768c8c",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-081"
+  },
+  {
+    "blind_id": "f75a995547164ae5",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-006"
+  },
+  {
+    "blind_id": "fa2afffc54d17516",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-030"
+  },
+  {
+    "blind_id": "513f7b5d0df0a74f",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-026"
+  },
+  {
+    "blind_id": "91084b4cdab628cc",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-060"
+  },
+  {
+    "blind_id": "c97679bd1e85e34a",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-066"
+  },
+  {
+    "blind_id": "72fbaceed0086f38",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-086"
+  },
+  {
+    "blind_id": "ece60734e31ad8cd",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-011"
+  },
+  {
+    "blind_id": "447aa888d8f6ccdf",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-057"
+  },
+  {
+    "blind_id": "370b43a2e30f5cc0",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-082"
+  },
+  {
+    "blind_id": "2c291044383e4ab5",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-042"
+  },
+  {
+    "blind_id": "cdd3c3d3168c1085",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-085"
+  },
+  {
+    "blind_id": "dfa83ac8f5367785",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-035"
+  },
+  {
+    "blind_id": "b0427653dea940da",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-053"
+  },
+  {
+    "blind_id": "2936b3e24165bcf3",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-021"
+  },
+  {
+    "blind_id": "84cfcfaa88cd4844",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-064"
+  },
+  {
+    "blind_id": "3b2d37d5a49b0b26",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-027"
+  },
+  {
+    "blind_id": "6a2858d64b61ef89",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-088"
+  },
+  {
+    "blind_id": "34fd9ea596f1d9fd",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-042"
+  },
+  {
+    "blind_id": "9cd92bc4614175d5",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-031"
+  },
+  {
+    "blind_id": "de06c9cbfcee15cb",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-056"
+  },
+  {
+    "blind_id": "ac980ae3c1db1a3b",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-012"
+  },
+  {
+    "blind_id": "acdccb6b57d528b1",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-029"
+  },
+  {
+    "blind_id": "74e3d23923627f79",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-009"
+  },
+  {
+    "blind_id": "a44c98cfa797af1b",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-050"
+  },
+  {
+    "blind_id": "2216d29cf0513471",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-008"
+  },
+  {
+    "blind_id": "456da7e0dc74b91f",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-075"
+  },
+  {
+    "blind_id": "0d4b8171cd4a03ec",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-039"
+  },
+  {
+    "blind_id": "e4cbc3c985e684c1",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-027"
+  },
+  {
+    "blind_id": "9ba8b4f9e32c32d9",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-042"
+  },
+  {
+    "blind_id": "5cf78d48662ac1f2",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-076"
+  },
+  {
+    "blind_id": "f5f70da5227ac89f",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-036"
+  },
+  {
+    "blind_id": "96ecced4af672efa",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-066"
+  },
+  {
+    "blind_id": "a415a7b66713d6c3",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-064"
+  },
+  {
+    "blind_id": "d720c67fb50b8af7",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-022"
+  },
+  {
+    "blind_id": "612b169d07fead89",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-015"
+  },
+  {
+    "blind_id": "c73ac7ab4d20e6e6",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-008"
+  },
+  {
+    "blind_id": "e376a78c08459cbd",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-006"
+  },
+  {
+    "blind_id": "c2b4d21516bacd62",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-087"
+  },
+  {
+    "blind_id": "5b190334de8ca5c1",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-085"
+  },
+  {
+    "blind_id": "efaa92671e06461a",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-028"
+  },
+  {
+    "blind_id": "b21aa1a840f68f03",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-087"
+  },
+  {
+    "blind_id": "13edef38f1a51dea",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-044"
+  },
+  {
+    "blind_id": "bf71a09c1250c804",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-025"
+  },
+  {
+    "blind_id": "9fb74e0e3d928862",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-024"
+  },
+  {
+    "blind_id": "4942828539c5af99",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-090"
+  },
+  {
+    "blind_id": "76db93238b99deff",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-040"
+  },
+  {
+    "blind_id": "ef51dd611a5e8225",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-062"
+  },
+  {
+    "blind_id": "81311a8c4235f4b9",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-086"
+  },
+  {
+    "blind_id": "cc28977b2f73435e",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-035"
+  },
+  {
+    "blind_id": "3265db06d7d27588",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-025"
+  },
+  {
+    "blind_id": "0755404d02cfa144",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-048"
+  },
+  {
+    "blind_id": "b8d58124b59e7724",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-028"
+  },
+  {
+    "blind_id": "f3433f4a5a3a5de3",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-073"
+  },
+  {
+    "blind_id": "31510ae3e361815a",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-059"
+  },
+  {
+    "blind_id": "c838f981d3edc3d8",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-074"
+  },
+  {
+    "blind_id": "880be0af5db7b605",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-065"
+  },
+  {
+    "blind_id": "768f608c09b42317",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-002"
+  },
+  {
+    "blind_id": "cf51c409dd6102f6",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-038"
+  },
+  {
+    "blind_id": "030ca28fe956cf30",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-003"
+  },
+  {
+    "blind_id": "a16b098c1f4a4296",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-057"
+  },
+  {
+    "blind_id": "f62a43be93bbe056",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-063"
+  },
+  {
+    "blind_id": "1b36c99953c93acf",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-007"
+  },
+  {
+    "blind_id": "8d6037b8ed803caf",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-034"
+  },
+  {
+    "blind_id": "00ca3736a3271a27",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-088"
+  },
+  {
+    "blind_id": "19f573dd1cbf2f7c",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-077"
+  },
+  {
+    "blind_id": "38aeaffe8eb76d58",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-086"
+  },
+  {
+    "blind_id": "0d4d9c585c3eaf10",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-034"
+  },
+  {
+    "blind_id": "7ede63cd2246e5e3",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-009"
+  },
+  {
+    "blind_id": "0619b235d61f458c",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-008"
+  },
+  {
+    "blind_id": "9cd4b8cb3c0dccae",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-061"
+  },
+  {
+    "blind_id": "e897ea4c08274111",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-034"
+  },
+  {
+    "blind_id": "cc9e9497d8b2a008",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-090"
+  },
+  {
+    "blind_id": "78590c08584c0cb2",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-009"
+  },
+  {
+    "blind_id": "57ba8f5dd0c4cb1f",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-063"
+  },
+  {
+    "blind_id": "c82e703019d2d612",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-016"
+  },
+  {
+    "blind_id": "b87a8f2c600dab0a",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-047"
+  },
+  {
+    "blind_id": "a3cd282398ff9051",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-083"
+  },
+  {
+    "blind_id": "2b48674f4ebedc7d",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-056"
+  },
+  {
+    "blind_id": "938d2c808e8ee431",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-085"
+  },
+  {
+    "blind_id": "b485bd10d046f14c",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-071"
+  },
+  {
+    "blind_id": "656badd8527a54e2",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-071"
+  },
+  {
+    "blind_id": "02cc32bab2fd0cc6",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-080"
+  },
+  {
+    "blind_id": "80f608210408eae5",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-028"
+  },
+  {
+    "blind_id": "56d6817ccab4e4e7",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-062"
+  },
+  {
+    "blind_id": "29c93744535f96aa",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-063"
+  },
+  {
+    "blind_id": "917bdc8fa4272212",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-017"
+  },
+  {
+    "blind_id": "1268594f84751ca1",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-061"
+  },
+  {
+    "blind_id": "465b89939e975f79",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-045"
+  },
+  {
+    "blind_id": "cb0602c332e4d6ee",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-029"
+  },
+  {
+    "blind_id": "16ac866423b103aa",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-044"
+  },
+  {
+    "blind_id": "f8eeae9c1bd9053c",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-075"
+  },
+  {
+    "blind_id": "c1373c17d3587ba8",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-091"
+  },
+  {
+    "blind_id": "4ce3e23a465c87ba",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-052"
+  },
+  {
+    "blind_id": "f68c0c9dacd7d69b",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-051"
+  },
+  {
+    "blind_id": "adbc1ea094e4cc58",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-021"
+  },
+  {
+    "blind_id": "9225c01ce8f20bc1",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-036"
+  },
+  {
+    "blind_id": "d8ca22584970ee96",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-002"
+  },
+  {
+    "blind_id": "d1f0a8e8bee26c2a",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-082"
+  },
+  {
+    "blind_id": "0a075eb1d2837c82",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-071"
+  },
+  {
+    "blind_id": "4f87e3afdf70a5c8",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-080"
+  },
+  {
+    "blind_id": "33b4bac270b80675",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-041"
+  },
+  {
+    "blind_id": "958159794a50d1b8",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-002"
+  },
+  {
+    "blind_id": "f100a82d5d0cae17",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-038"
+  },
+  {
+    "blind_id": "108f9e95cf8e648f",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-040"
+  },
+  {
+    "blind_id": "55271947c4f406ef",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-013"
+  },
+  {
+    "blind_id": "019e9ad07a1239a6",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-082"
+  },
+  {
+    "blind_id": "bccfbef945c4b194",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-083"
+  },
+  {
+    "blind_id": "0c1750959150f195",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-072"
+  },
+  {
+    "blind_id": "7ef728dcc2a215cf",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-038"
+  },
+  {
+    "blind_id": "046761ac4fbc07d0",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-086"
+  },
+  {
+    "blind_id": "c9f4f6f31faead8f",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-087"
+  },
+  {
+    "blind_id": "c94545f601205d2b",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-043"
+  },
+  {
+    "blind_id": "3990a1f8c3fe09c9",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-053"
+  },
+  {
+    "blind_id": "b8fe39f71f2699bb",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-037"
+  },
+  {
+    "blind_id": "ccf1b94ec42c4aca",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-086"
+  },
+  {
+    "blind_id": "78f3aecec5e07414",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-039"
+  },
+  {
+    "blind_id": "c0082547bd3e90c5",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-079"
+  },
+  {
+    "blind_id": "080b50340b52f52b",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-089"
+  },
+  {
+    "blind_id": "07bed5ac8a530e0e",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-018"
+  },
+  {
+    "blind_id": "6754fee35b3a5e1f",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-057"
+  },
+  {
+    "blind_id": "b2ecda10185c8dc6",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-034"
+  },
+  {
+    "blind_id": "85dc24e3987ddec4",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-031"
+  },
+  {
+    "blind_id": "6a9e4721584128d0",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-007"
+  },
+  {
+    "blind_id": "ba63eb5230be8b6d",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-037"
+  },
+  {
+    "blind_id": "915238abcc4c801e",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-031"
+  },
+  {
+    "blind_id": "279131bc16e75b34",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-023"
+  },
+  {
+    "blind_id": "d04a69c066dca032",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-059"
+  },
+  {
+    "blind_id": "837d6ac552e56140",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-080"
+  },
+  {
+    "blind_id": "1f71266e9c896815",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-002"
+  },
+  {
+    "blind_id": "642726ab83d4904e",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-011"
+  },
+  {
+    "blind_id": "7895220022446ecf",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-012"
+  },
+  {
+    "blind_id": "74367810ca80a32f",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-055"
+  },
+  {
+    "blind_id": "5ead127400be135d",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-044"
+  },
+  {
+    "blind_id": "7221813e5b6e6656",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-056"
+  },
+  {
+    "blind_id": "232a50f9d5797bf3",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-040"
+  },
+  {
+    "blind_id": "00f0c45dce397355",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-074"
+  },
+  {
+    "blind_id": "0b697ffe86e1639d",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-007"
+  },
+  {
+    "blind_id": "08bf6129922e554d",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-018"
+  },
+  {
+    "blind_id": "d15bad5d51b6d707",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-026"
+  },
+  {
+    "blind_id": "9145873cb4f3fb8a",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-061"
+  },
+  {
+    "blind_id": "06839b512152a473",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-079"
+  },
+  {
+    "blind_id": "46ad03b4cec495ea",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-036"
+  },
+  {
+    "blind_id": "c6e0a5fa239754fb",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-089"
+  },
+  {
+    "blind_id": "ec166314fc451d77",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-076"
+  },
+  {
+    "blind_id": "f2c388c5b707e4b8",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-032"
+  },
+  {
+    "blind_id": "a100cbd125089e6c",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-007"
+  },
+  {
+    "blind_id": "d31fc88564fff37e",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-052"
+  },
+  {
+    "blind_id": "acf8dc63df4aecc7",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-055"
+  },
+  {
+    "blind_id": "d5b48d6dbea667c6",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-049"
+  },
+  {
+    "blind_id": "299d59768de830fd",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-079"
+  },
+  {
+    "blind_id": "f0648b77d45233f2",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-003"
+  },
+  {
+    "blind_id": "cab8aa8c7da92109",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-081"
+  },
+  {
+    "blind_id": "0864f2dddf716767",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-032"
+  },
+  {
+    "blind_id": "94d929d380f7733d",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-086"
+  },
+  {
+    "blind_id": "03905ae3e6ce70b5",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-048"
+  },
+  {
+    "blind_id": "38c1e8b18e4b2f3b",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-065"
+  },
+  {
+    "blind_id": "bf2fd3232e61746c",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-015"
+  },
+  {
+    "blind_id": "05bd35a530037edd",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-047"
+  },
+  {
+    "blind_id": "bb0009975fd52015",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-077"
+  },
+  {
+    "blind_id": "bea91bb1e101bbb5",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-059"
+  },
+  {
+    "blind_id": "b9e29da6951cde0d",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-036"
+  },
+  {
+    "blind_id": "81f3e9b749dae6cf",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-002"
+  },
+  {
+    "blind_id": "2235d43ab22305f3",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-052"
+  },
+  {
+    "blind_id": "facb732bdb71de79",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-021"
+  },
+  {
+    "blind_id": "76b69c8759c3800b",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-059"
+  },
+  {
+    "blind_id": "237e8feefe4eaba8",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-030"
+  },
+  {
+    "blind_id": "b23e8a45bdf450ba",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-025"
+  },
+  {
+    "blind_id": "706d4a77c0ac9d1e",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-087"
+  },
+  {
+    "blind_id": "f29aebad2651ea3f",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-012"
+  },
+  {
+    "blind_id": "7c1a318e6d0f1134",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-089"
+  },
+  {
+    "blind_id": "66df93113fa63975",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-045"
+  },
+  {
+    "blind_id": "159df691ac576413",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-016"
+  },
+  {
+    "blind_id": "603d8709a552c21d",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-057"
+  },
+  {
+    "blind_id": "8ccd5281009d669d",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-080"
+  },
+  {
+    "blind_id": "26cf487aca6cb4ac",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-048"
+  },
+  {
+    "blind_id": "e99e38f2e4199b7c",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-041"
+  },
+  {
+    "blind_id": "9afa41bebdc87752",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-039"
+  },
+  {
+    "blind_id": "e08a2db8f8513340",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-043"
+  },
+  {
+    "blind_id": "29369e665accf8c8",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-072"
+  },
+  {
+    "blind_id": "173cdf7eadd7b337",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-080"
+  },
+  {
+    "blind_id": "e811124e99772444",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-038"
+  },
+  {
+    "blind_id": "c06f4282e1ea6f7a",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-085"
+  },
+  {
+    "blind_id": "5b5b11e391f9c409",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-049"
+  },
+  {
+    "blind_id": "e48d8974d573f837",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-013"
+  },
+  {
+    "blind_id": "9941cba73ae6d91d",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-024"
+  },
+  {
+    "blind_id": "b6c745038207bd23",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-032"
+  },
+  {
+    "blind_id": "18691a6c8c2cab69",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-066"
+  },
+  {
+    "blind_id": "7f72bd7cfacdb68a",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-046"
+  },
+  {
+    "blind_id": "2876d391850abe7c",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-087"
+  },
+  {
+    "blind_id": "297fc81f238ed55d",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-023"
+  },
+  {
+    "blind_id": "9dcd4b5f3eb864bb",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-035"
+  },
+  {
+    "blind_id": "7d7b4cbdfbb3f6e6",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-079"
+  },
+  {
+    "blind_id": "eeeb0a9331098c3d",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-022"
+  },
+  {
+    "blind_id": "f09773298ad01c62",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-030"
+  },
+  {
+    "blind_id": "ec3d07ce7d0e40b1",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-074"
+  },
+  {
+    "blind_id": "a6adc32bd42395c9",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-003"
+  },
+  {
+    "blind_id": "1a6b89bbe9c95e9f",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-006"
+  },
+  {
+    "blind_id": "4a20c888703aa82d",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-084"
+  },
+  {
+    "blind_id": "4087eca58215a18c",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-075"
+  },
+  {
+    "blind_id": "59abdc1aef0316f0",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-079"
+  },
+  {
+    "blind_id": "34667ac3323a8fdc",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-015"
+  },
+  {
+    "blind_id": "4ec4462b43602586",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-053"
+  },
+  {
+    "blind_id": "b1c937c5cceac731",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-042"
+  },
+  {
+    "blind_id": "3b9f2f9689952fbb",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-013"
+  },
+  {
+    "blind_id": "f6c6244719f15d6b",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-016"
+  },
+  {
+    "blind_id": "b42e93a752594512",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-012"
+  },
+  {
+    "blind_id": "334145b1017777f0",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-006"
+  },
+  {
+    "blind_id": "5181d5c89cbcf877",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-024"
+  },
+  {
+    "blind_id": "657f975befeda46d",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-025"
+  },
+  {
+    "blind_id": "09620e05ca2d2a29",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-046"
+  },
+  {
+    "blind_id": "791fd1e2c77947d1",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-019"
+  },
+  {
+    "blind_id": "3bc36937ba51c74c",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-022"
+  },
+  {
+    "blind_id": "7b990cd65f70cee8",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-027"
+  },
+  {
+    "blind_id": "c8cc5bfee586c1be",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-077"
+  },
+  {
+    "blind_id": "2d4d5a7f7f3a3324",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-021"
+  },
+  {
+    "blind_id": "d139d2abff4edfa4",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-003"
+  },
+  {
+    "blind_id": "d9521fcb9e057b64",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-083"
+  },
+  {
+    "blind_id": "d838f24a9317ab6a",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-064"
+  },
+  {
+    "blind_id": "5c2f6c8ccce08501",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-009"
+  },
+  {
+    "blind_id": "515d555e3acc83e7",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-081"
+  },
+  {
+    "blind_id": "1a162207ce683298",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-061"
+  },
+  {
+    "blind_id": "6c4e307e77bc1e59",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-017"
+  },
+  {
+    "blind_id": "06c83cad88dd47ee",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-060"
+  },
+  {
+    "blind_id": "2b7e9373ac77f4e0",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-044"
+  },
+  {
+    "blind_id": "afa46158ae470e36",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-079"
+  },
+  {
+    "blind_id": "e279f71ee95cefda",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-051"
+  },
+  {
+    "blind_id": "9e5e96029b613ff3",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-042"
+  },
+  {
+    "blind_id": "4e484e654b4f71be",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-071"
+  },
+  {
+    "blind_id": "cb27d02aec8fd2ee",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-071"
+  },
+  {
+    "blind_id": "5f5cb2b8c94280f9",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-088"
+  },
+  {
+    "blind_id": "d33d38c9b7c0b668",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-031"
+  },
+  {
+    "blind_id": "9a8f9051f3b2ecb1",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-080"
+  },
+  {
+    "blind_id": "0dead0981d596773",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-081"
+  },
+  {
+    "blind_id": "875ccde2035d5172",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-074"
+  },
+  {
+    "blind_id": "7ba8cdd023437615",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-003"
+  },
+  {
+    "blind_id": "a0fd364c57f292cc",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-048"
+  },
+  {
+    "blind_id": "0008d022f90be0e5",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-062"
+  },
+  {
+    "blind_id": "6925eb65af17b27f",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-031"
+  },
+  {
+    "blind_id": "8551577a3032d208",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-016"
+  },
+  {
+    "blind_id": "611d9bb24892580a",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-084"
+  },
+  {
+    "blind_id": "5501cafca4b5f3fa",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-088"
+  },
+  {
+    "blind_id": "8dd059a8a59785cc",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-045"
+  },
+  {
+    "blind_id": "1f1abf175fe96493",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-072"
+  },
+  {
+    "blind_id": "ef5d66460955f413",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-038"
+  },
+  {
+    "blind_id": "487c859b4fb928c2",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-062"
+  },
+  {
+    "blind_id": "546226abb70b0be3",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-035"
+  },
+  {
+    "blind_id": "9b2b188cdb2a6927",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-011"
+  },
+  {
+    "blind_id": "e3a75920fdf45fe4",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-041"
+  },
+  {
+    "blind_id": "5f8026d0c80c8a08",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-056"
+  },
+  {
+    "blind_id": "452a37d7bf9282ec",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-045"
+  },
+  {
+    "blind_id": "d750e49181874c3c",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-091"
+  },
+  {
+    "blind_id": "e9aa546413b7caa8",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-012"
+  },
+  {
+    "blind_id": "e7009b68244cfe8a",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-041"
+  },
+  {
+    "blind_id": "af496601b8e18ab6",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-055"
+  },
+  {
+    "blind_id": "ec006adfbceaf84b",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-026"
+  },
+  {
+    "blind_id": "64c69a42258143c9",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-026"
+  },
+  {
+    "blind_id": "80ce66dd3233255e",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-037"
+  },
+  {
+    "blind_id": "52f6406569572c2e",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-050"
+  },
+  {
+    "blind_id": "9f3d9303561fc3f5",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-073"
+  },
+  {
+    "blind_id": "b862f7e3c0ec16d6",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-006"
+  },
+  {
+    "blind_id": "7efbd8698822d97a",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-040"
+  },
+  {
+    "blind_id": "032f6d409b184094",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-026"
+  },
+  {
+    "blind_id": "d3eb7a88ac2183c5",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-028"
+  },
+  {
+    "blind_id": "61ca6ba9385abdd8",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-035"
+  },
+  {
+    "blind_id": "7622fe4ef96e2ad6",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-039"
+  },
+  {
+    "blind_id": "74112bdc7fde2a80",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-086"
+  },
+  {
+    "blind_id": "80885b0bec6038c2",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-061"
+  },
+  {
+    "blind_id": "ab1e958bd995a6f1",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-089"
+  },
+  {
+    "blind_id": "1e95af5c257c1659",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-028"
+  },
+  {
+    "blind_id": "baa3a383402d3094",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-006"
+  },
+  {
+    "blind_id": "8f749f5981f48f2c",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-075"
+  },
+  {
+    "blind_id": "bbeb9986b5925e9f",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-024"
+  },
+  {
+    "blind_id": "597866178a75da0c",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-023"
+  },
+  {
+    "blind_id": "f9e57991bc2c9938",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-034"
+  },
+  {
+    "blind_id": "108d2856abc2b44f",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-007"
+  },
+  {
+    "blind_id": "206081964e130deb",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-053"
+  },
+  {
+    "blind_id": "a7f46b408be92bab",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-031"
+  },
+  {
+    "blind_id": "8f6388ec2cabe0b1",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-087"
+  },
+  {
+    "blind_id": "375efc65392acb36",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-022"
+  },
+  {
+    "blind_id": "03086b42e38539d1",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-025"
+  },
+  {
+    "blind_id": "4c5f1ba96c4bd0c3",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-016"
+  },
+  {
+    "blind_id": "efad6739284ee578",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-004"
+  },
+  {
+    "blind_id": "968aae69eb1e9639",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-028"
+  },
+  {
+    "blind_id": "8ea27f735bee1fe8",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-047"
+  },
+  {
+    "blind_id": "80c4558492d62fde",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-017"
+  },
+  {
+    "blind_id": "5690cd89745da782",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-084"
+  },
+  {
+    "blind_id": "0facf47ac8e91086",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-060"
+  },
+  {
+    "blind_id": "25f3103165301c08",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-063"
+  },
+  {
+    "blind_id": "a8b1ac56965bfb22",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-061"
+  },
+  {
+    "blind_id": "1447ac412e52f849",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-034"
+  },
+  {
+    "blind_id": "fff62429156e793e",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-076"
+  },
+  {
+    "blind_id": "1114788a4a9a27d9",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-063"
+  },
+  {
+    "blind_id": "eef8e70225944ce0",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-052"
+  },
+  {
+    "blind_id": "fd13c5f54ba3715e",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-074"
+  },
+  {
+    "blind_id": "b7f14596218dcbb9",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-085"
+  },
+  {
+    "blind_id": "a480d43016cf9801",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-090"
+  },
+  {
+    "blind_id": "7219419c773e7368",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-029"
+  },
+  {
+    "blind_id": "c3c9019f4fc1699d",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-021"
+  },
+  {
+    "blind_id": "c43a7d43386663c7",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-028"
+  },
+  {
+    "blind_id": "34f9571bcd57532a",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-083"
+  },
+  {
+    "blind_id": "762d8d07721ba3a7",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-012"
+  },
+  {
+    "blind_id": "c882722e0ff66cea",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-071"
+  },
+  {
+    "blind_id": "f97bdef86ec96fd9",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-065"
+  },
+  {
+    "blind_id": "63ce1f024b27bef1",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-055"
+  },
+  {
+    "blind_id": "b34ef98940b53427",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-030"
+  },
+  {
+    "blind_id": "8f602a32aa7f078e",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-035"
+  },
+  {
+    "blind_id": "8a5d5032cb21f486",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-092"
+  },
+  {
+    "blind_id": "f2608e61ba020ed1",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-047"
+  },
+  {
+    "blind_id": "04336934b5bc4414",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-089"
+  },
+  {
+    "blind_id": "dbcd749f96a42775",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-019"
+  },
+  {
+    "blind_id": "787afd91a10d81d8",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-007"
+  },
+  {
+    "blind_id": "d48a430b90e1e41f",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-042"
+  },
+  {
+    "blind_id": "a40f10fe0dd4bbc1",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-077"
+  },
+  {
+    "blind_id": "c2b8ae412dad754d",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-072"
+  },
+  {
+    "blind_id": "8b589046dcef8d63",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-088"
+  },
+  {
+    "blind_id": "857624c30bf6d777",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-078"
+  },
+  {
+    "blind_id": "fe71de78ef5949ff",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-072"
+  },
+  {
+    "blind_id": "7dd556a09437f8ea",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-057"
+  },
+  {
+    "blind_id": "60d1c02c5c976997",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-075"
+  },
+  {
+    "blind_id": "5abe60abd6b5553a",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-006"
+  },
+  {
+    "blind_id": "5535cbc84be20bf7",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-030"
+  },
+  {
+    "blind_id": "56318bbdc562f124",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-006"
+  },
+  {
+    "blind_id": "bbf145d950a214d0",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-029"
+  },
+  {
+    "blind_id": "a117dab083fddec3",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-009"
+  },
+  {
+    "blind_id": "ad7eb039178e3ed2",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-039"
+  },
+  {
+    "blind_id": "a720d39aae5514e1",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-011"
+  },
+  {
+    "blind_id": "03b1363c5a8e8408",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-073"
+  },
+  {
+    "blind_id": "c4cc1fb2c22cebb4",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-064"
+  },
+  {
+    "blind_id": "1c634c5233b7f04e",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-019"
+  },
+  {
+    "blind_id": "3bc8fd7f6851ed84",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-064"
+  },
+  {
+    "blind_id": "14d53cbf26dadb5a",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 2,
+    "question_id": "CAND-037"
+  },
+  {
+    "blind_id": "e6fd92b601688df1",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-079"
+  },
+  {
+    "blind_id": "7bba57d0bd2a8099",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-066"
+  },
+  {
+    "blind_id": "589b34866e02cb16",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-040"
+  },
+  {
+    "blind_id": "8107fe34e5bb0c47",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-043"
+  },
+  {
+    "blind_id": "16c36dcc5fe1b879",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-019"
+  },
+  {
+    "blind_id": "da15ec7c9e70874a",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-002"
+  },
+  {
+    "blind_id": "21892f8956100eab",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-072"
+  },
+  {
+    "blind_id": "4f6cdf604df51034",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-060"
+  },
+  {
+    "blind_id": "b049d2255333405a",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-021"
+  },
+  {
+    "blind_id": "d791395c58d8a662",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-074"
+  },
+  {
+    "blind_id": "8b5adebd431c635d",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-052"
+  },
+  {
+    "blind_id": "23f905882a6f04f8",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-023"
+  },
+  {
+    "blind_id": "a1db32a8d192437a",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-007"
+  },
+  {
+    "blind_id": "f448103e0d716786",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-004"
+  },
+  {
+    "blind_id": "8ebbbb6a1bb2afa8",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-077"
+  },
+  {
+    "blind_id": "98b2965d4389417c",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-075"
+  },
+  {
+    "blind_id": "7a6b064f3cbc8d9f",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-004"
+  },
+  {
+    "blind_id": "42ca334ce06109b0",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-015"
+  },
+  {
+    "blind_id": "cd1d888eaf6676c6",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-023"
+  },
+  {
+    "blind_id": "435b17a8e13524bf",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-004"
+  },
+  {
+    "blind_id": "266111647f80e5d2",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-025"
+  },
+  {
+    "blind_id": "34d7215f0120c9de",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-052"
+  },
+  {
+    "blind_id": "43fc5ab58e4fde92",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-019"
+  },
+  {
+    "blind_id": "6a46f6a9f40ff182",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 3,
+    "question_id": "CAND-016"
+  },
+  {
+    "blind_id": "a0506f6439d60e08",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-023"
+  },
+  {
+    "blind_id": "3f74878439d49f7a",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 1,
+    "question_id": "CAND-029"
+  },
+  {
+    "blind_id": "b32ad8fa2bf34ff3",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-060"
+  },
+  {
+    "blind_id": "7570fdd2bd23bc90",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 1,
+    "question_id": "CAND-038"
+  },
+  {
+    "blind_id": "a86700026364cc4d",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 1,
+    "question_id": "CAND-050"
+  },
+  {
+    "blind_id": "c798f1442e13ec5e",
+    "group_id": "D_POLICY_HYBRID",
+    "repeat": 2,
+    "question_id": "CAND-026"
+  },
+  {
+    "blind_id": "72981998be5b290b",
+    "group_id": "C_FIXED_HYBRID",
+    "repeat": 3,
+    "question_id": "CAND-044"
+  },
+  {
+    "blind_id": "83cbea74c25e80c7",
+    "group_id": "A_FIXED_BM25",
+    "repeat": 3,
+    "question_id": "CAND-091"
+  },
+  {
+    "blind_id": "c3c84a6760dc7918",
+    "group_id": "B_FIXED_VECTOR",
+    "repeat": 2,
+    "question_id": "CAND-045"
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:20:34.282138Z",
+  "question" : "仅依据所选公开制度：申请一年哺婴长假需要经过哪些同意、审核和批准？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "9a1b294285395c883e595d66b7bfd3e1",
+    "chunkIndex" : 68,
+    "pageNumber" : 17,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第五十二条 · 第17–18页",
+    "text" : "【第五十二条】\n【原PDF第17页】\n第五十二条  长假\n（一） 根据《陕西省劳动人事厅关于对女职工哺乳期放假规定的通知》（陕\n劳人险发[1983]59 号）文件精神，结合我公司实际，凡符合计划生育条例规定\n并领取了独生子女证的，公司又无哺乳设施的女职工，在其工作又能离开，可由\n本人自愿申请，单位领导同意，公司女工委员会审核，公司人力资源管理部门批\n准，在其产假满后给予一年的哺婴长假。\n（二） 长假期间，发给本人基本工资（基础工资、技能工资、年功津贴）的\n60%，其他工资及津补贴停发。\n【原PDF第18页】\n（三） 长假期间，不享受其它公假。夫妻分居两地，当年又未享受探亲假者，\n可以报销一次往返路费。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 2,
+    "chunkId" : "80039a7023519d13d8be81c0d641987b",
+    "chunkIndex" : 20,
+    "pageNumber" : 4,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第十六条 · 第4页",
+    "text" : "【第十六条】\n【原PDF第4页】\n第十六条  假类申请。职工休假应由本人事先提出书面申请。\n（一） 职工请事假、婚丧假、探亲假、季度假均须填写《职工请假条》以\n示申请。\n（二） 职工休病假（疾病医疗期）、产假、计育假、工伤假（工伤医疗期）\n直接出示医院休假证明申请。\n（三） 职工借调（内借、外借）、女工休长假须出示有关合同或申请。\n（四） 公司内部调整住房，女工哺乳，职工直系亲属远道来厂探望接送等\n请假，均须出示有关证明申请。",
+    "distance" : 0.9696897939853186,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 3,
+    "chunkId" : "33b6a1400bd22b2d12ebe6a6d78887d6",
+    "chunkIndex" : 56,
+    "pageNumber" : 13,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第四十三条 · 第13页",
+    "text" : "【第四十三条】\n【原PDF第13页】\n部队探亲时，经所在单位领导批准，可给一次探亲假，假期最多不超过 30 天。\n假期内工资照发，往返路费由职工自理。在同一年内，如果职工已经享受探亲待\n遇，而军队干部一方又利用年休假期进行探亲时，职工原报销的路费应予以退回”\n办理。\n（八） 职工具备一年一次探配偶的条件，职工因故当年未休探望配偶假，\n当年探亲假过年度不补。\n（九） 职工当年由于出差、学习、开会、外单位借用等原因和配偶团聚 30\n天及其以上者，不再享受当年探亲假待遇。\n（十） 符合探配偶条件的职工，其配偶被劳改的，只要没有被剥夺公民权\n利的并取得劳改部门的同意，可准许职工去探望并享受探亲待遇。",
+    "distance" : 0.9711476811284463,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 4,
+    "chunkId" : "afcec5fd8bc2fbc988a8a64b62df8b06",
+    "chunkIndex" : 57,
+    "pageNumber" : 14,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第四十五条 · 第14页",
+    "text" : "【第四十五条】\n【原PDF第14页】\n第四十五条 未婚职工一年一次探父母。\n（一） 未婚职工与父亲、母亲都不在一地，又不能在公休假日团聚的，每\n年给假一次，假期为 20 天，另加路程假。\n1. 职工因为工作需要,本单位当年不能给予假期,或者职工自愿两年探亲\n一次的,可以两年给假一次,假期为 45 天。\n2. 职工与父亲或者母亲一方能够在公休假日团聚的，不享受探望父母假。\n（二） 已婚职工丧偶，或离异后，符合未婚职工一年一次探父母条件的，\n当年不得享受一年一次探父母假期，待下一年度仍未再婚时方可享受一年一次探\n父母假期。办理请假手续时，须出示离婚证及父母所在地机关“其父母健在”的\n证明。",
+    "distance" : 0.9715117488043252,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  }, {
+    "citation" : 5,
+    "chunkId" : "17907d2d7a4fa0b01c999f4b7582a37a",
+    "chunkIndex" : 24,
+    "pageNumber" : 5,
+    "originalFilename" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_考勤管理制度_公开版2021-03-25.pdf · 第二十条 · 第5页",
+    "text" : "【第二十条】\n【原PDF第5页】\n第二十条  几类人员的请假处理\n（一） 试用期内人员，一般不得请事假。不能享受婚假、产假、年休假、\n探亲假待遇。试用期满考核合格后方可按有关假期规定享受假期待遇。上半年试\n用期满并考核合格的下半年享受，下半年的下年度享受。\n（二） 调入职工（含招聘，下同）及新安置的复转军人，如果符合年休假、\n探亲假条件但处于考核期的，当年不得休年休假、探亲假。在调入的下一年度方\n可按有关规定享受该项待遇。\n（三） 凡休长假、医疗期、协议或自动离岗及解除劳教人员，在恢复工作\n的当年不享受公假待遇，从下一年度起，享受公假待遇。",
+    "distance" : 0.9715590616566329,
+    "documentId" : "57c25f3f-8e9c-4837-8276-8765aff76efc"
+  } ],
+  "final_answer" : "仅依据所选公开制度：申请一年哺婴长假需要经过本人自愿申请、单位领导同意、公司女工委员会审核、公司人力资源管理部门批准。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "依据不足，未找到足够制度依据",
+    "raw_response" : "{\n  \"answer\": \"仅依据所选公开制度：申请一年哺婴长假需要经过哪些同意、审核和批准？\",\n  \"cite\": 0\n}",
+    "assessment" : "MODEL_ZERO_CITATION",
+    "retry_needed" : true,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  }, {
+    "normalized_answer" : "仅依据所选公开制度：申请一年哺婴长假需要经过本人自愿申请、单位领导同意、公司女工委员会审核、公司人力资源管理部门批准。[1]",
+    "raw_response" : "{\n  \"answer\": \"仅依据所选公开制度：申请一年哺婴长假需要经过本人自愿申请、单位领导同意、公司女工委员会审核、公司人力资源管理部门批准。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 2
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "488c5a18-44d3-4347-bc71-ddbfaa3f216a",
+  "root_trace_id" : "488c5a18-44d3-4347-bc71-ddbfaa3f216a",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

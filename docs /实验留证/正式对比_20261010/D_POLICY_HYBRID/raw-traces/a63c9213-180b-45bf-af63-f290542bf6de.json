@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:11:07.699883Z",
+  "question" : "仅依据所选公开制度：当月工资考核依据哪个月的考勤？当月新增人员如何考核？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "7e19b77fb66c6cd6e703c750d86f73a1",
+    "chunkIndex" : 22,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第八条 · 第2页",
+    "text" : "【第八条】\n【原PDF第2页】\n第八条 公司每月 18 日提前支付当月工资，如遇双休日或节假日可提前支付工资。\n当月工资的考核依据上月考勤。当月新增人员，工资按规定标准支付，上月无考勤免于考\n核。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 2,
+    "chunkId" : "9f66ff522614c4e228879940eee57ef2",
+    "chunkIndex" : 55,
+    "pageNumber" : 8,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第三十六条 · 第8页",
+    "text" : "【第三十六条】\n【原PDF第8页】\n第三十六条 考核办法的实施\n（一）本单位当月实发绩效岗位工资总额要等于从公司实领总额。\n（二）各单位可在此考核办法的基础上结合本单位的实际情况制定考核细则，细则在\n上单位二级职代会前要报人力资源管理部门审核，审核合格后方可上会讨论。\n（三）各单位对职工的考核办法或考核细则与本制度不符的，职工可向人力资源管理\n部门或工会部门反映，经调查属实的，扣发单位主管领导当月绩效岗位工资的 50%，扣发\n单位书记当月绩效岗位工资的 30%，扣发单位办事员当月绩效岗位工资的 10%。公司并予\n以通报批评。",
+    "distance" : 0.9689903249813943,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 3,
+    "chunkId" : "be724bd74ecc65922bb0a9f4006323d2",
+    "chunkIndex" : 30,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第十五条 · 第3页",
+    "text" : "【第十五条】\n【原PDF第3页】\n第十五条 调入和新参加工作人员，当月第一个工作日报到的，试用期从当月算起；\n否则，从次月算起。",
+    "distance" : 0.9701423977951309,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 4,
+    "chunkId" : "3d4fc76453e47aeb0f60ad5af5b5339f",
+    "chunkIndex" : 29,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第十四条 · 第3页",
+    "text" : "【第十四条】\n【原PDF第3页】\n第十四条 调入和新参加工作人员，当月 15 日之前报到的，支付全月试用期工资，\n15 日之后报到的，支付半月试用期工资。",
+    "distance" : 0.9702880471762304,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  }, {
+    "citation" : 5,
+    "chunkId" : "5e50b097200da4bcc8c9a6b7d6dd3f3b",
+    "chunkIndex" : 87,
+    "pageNumber" : 12,
+    "originalFilename" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第六十一条 · 第12页",
+    "text" : "【第六十一条】\n【原PDF第12页】\n第六十一条 销售员工资具体考核办法和支付方式按公司与其签订的协议执行。",
+    "distance" : 0.9719588460762557,
+    "documentId" : "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+  } ],
+  "final_answer" : "当月工资考核依据上月考勤；当月新增人员，工资按规定标准支付，上月无考勤免于考核。[1]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "当月工资考核依据上月考勤；当月新增人员，工资按规定标准支付，上月无考勤免于考核。[1]",
+    "raw_response" : "{\n  \"answer\": \"当月工资考核依据上月考勤；当月新增人员，工资按规定标准支付，上月无考勤免于考核。\",\n  \"cite\": 1\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "a63c9213-180b-45bf-af63-f290542bf6de",
+  "root_trace_id" : "a63c9213-180b-45bf-af63-f290542bf6de",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

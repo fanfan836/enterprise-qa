@@ -1,0 +1,103 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:15:58.008959Z",
+  "question" : "仅依据所选公开制度：员工申请远程办公需要经过哪些流程？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "6d0636045c3b942a64b90ad19fc54e73",
+    "chunkIndex" : 14,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十二条 · 第2–3页",
+    "text" : "【第十二条】\n【原PDF第2页】\n第十二条   经过招聘程序录取的人员由公司根据用人计划进行分配，办理\n【原PDF第3页】\n有关手续签订《劳动合同书》并如实填写《员工任职登记表》。",
+    "distance" : 0.9682539682539683,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 2,
+    "chunkId" : "7e61d489711b7cf627d1dcbe99492f93",
+    "chunkIndex" : 19,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第十六条 · 第3页",
+    "text" : "【第十六条】\n【原PDF第3页】\n第十六条  公司招用员工均实行劳动合同制度，自员工进厂之日起 30 日内\n签订书面劳动合同，劳动合同由双方各执一份。",
+    "distance" : 0.9699090272918125,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 3,
+    "chunkId" : "9fbad6c17ac52ef59b87ad882c3c5968",
+    "chunkIndex" : 9,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第七条 · 第2页",
+    "text" : "【第七条】\n【原PDF第2页】\n第七条 公司根据工作需要制定招聘计划，通过举办招聘会、参加高校毕\n业生双选会、互联网上发布人才招聘信息等方式招用符合要求的人员。",
+    "distance" : 0.9725550831078469,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 4,
+    "chunkId" : "2932b689318211a9e6bc8f80fbe0599e",
+    "chunkIndex" : 7,
+    "pageNumber" : 2,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第六条 · 第2页",
+    "text" : "【第六条】\n【原PDF第2页】\n第六条 公司负有支付员工劳动报酬、为员工提供劳动和生活条件、保护\n员工合法权益等义务，同时享有生产经营决策权、劳动用工和人事管理权、工资\n资金分配权、依法制定规章制度权等权利。",
+    "distance" : 0.9727567155648695,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  }, {
+    "citation" : 5,
+    "chunkId" : "9f052657a56db683f60ae5227687f885",
+    "chunkIndex" : 37,
+    "pageNumber" : 9,
+    "originalFilename" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf",
+    "title" : "陕西兴化化学股份有限公司_劳动人事管理制度_公开版2021-03-25.pdf · 第二十七条 · 第9–10页",
+    "text" : "【第二十七条】\n【原PDF第9页】\n第二十七条   员工必须履行请假制度：\n【原PDF第10页】\n（一）有事、有病必须向单位主管请假，不得无故旷工；\n（二）请假必须事先请假条。并附上相关证明（病假应有医生证明），在不\n得已情况下，应提早电话、电报或委托他人请假，上班后及早补办请假手续。\n（三）迟到或早退一个小时以上的，应办理请假手续，否则以旷工论处；\n（四）未履行请假、续假、补假手续而擅自不到岗者，均以旷工论处。",
+    "distance" : 0.9841269841269842,
+    "documentId" : "3026760b-5068-4dff-a7bd-f3b46948995d"
+  } ],
+  "final_answer" : "员工申请远程办公需经由请假制度流程，具体为：有事、有病必须向单位主管请假，不得无故旷工；请假需事先提交请假条并附相关证明（病假需医生证明），在不得已情况下可提前电话、电报或委托他人请假，上班后及早补办请假手续。[5]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "依据不足，未找到足够制度依据",
+    "raw_response" : "{\n  \"answer\": \"依据所选公开制度，员工申请远程办公的流程未明确规定。制度中仅涉及请假制度（第二十七条）和劳动合同签订（第十六条），但未提及远程办公申请的具体流程。\",\n  \"cite\": 0\n}",
+    "assessment" : "MODEL_ZERO_CITATION",
+    "retry_needed" : true,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  }, {
+    "normalized_answer" : "员工申请远程办公需经由请假制度流程，具体为：有事、有病必须向单位主管请假，不得无故旷工；请假需事先提交请假条并附相关证明（病假需医生证明），在不得已情况下可提前电话、电报或委托他人请假，上班后及早补办请假手续。[5]",
+    "raw_response" : "{\n  \"answer\": \"员工申请远程办公需经由请假制度流程，具体为：有事、有病必须向单位主管请假，不得无故旷工；请假需事先提交请假条并附相关证明（病假需医生证明），在不得已情况下可提前电话、电报或委托他人请假，上班后及早补办请假手续。\",\n  \"cite\": 5\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 2
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "10e49eb5-7fb0-42fc-b7f4-20bd8f03b793",
+  "root_trace_id" : "10e49eb5-7fb0-42fc-b7f4-20bd8f03b793",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

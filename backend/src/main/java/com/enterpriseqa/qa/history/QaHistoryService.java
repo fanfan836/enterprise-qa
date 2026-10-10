@@ -296,7 +296,8 @@ public class QaHistoryService {
                 message.totalMs(),
                 message.createdAt(),
                 accessRestricted,
-                restrictionReason
+                restrictionReason,
+                message.generationTraceId()
         );
     }
 
@@ -321,7 +322,8 @@ public class QaHistoryService {
                 message.totalMs(),
                 message.createdAt(),
                 true,
-                reason
+                reason,
+                null
         );
     }
 
@@ -402,7 +404,8 @@ public class QaHistoryService {
                 response.contextTurnCount(),
                 sessionId,
                 messageId,
-                response.sourceDocumentIds()
+                response.sourceDocumentIds(),
+                response.generationTraceId()
         );
     }
 

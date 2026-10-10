@@ -1,0 +1,96 @@
+{
+  "table_diversity_enabled" : false,
+  "recorded_at" : "2026-10-10T15:16:21.516190Z",
+  "question" : "仅依据所选公开制度：酒店房费包含早餐时，应扣减多少伙食补助？",
+  "candidates" : [ {
+    "citation" : 1,
+    "chunkId" : "0b094af73e2f9dc24baa3400109eee68",
+    "chunkIndex" : 20,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十五条 · 第3页",
+    "text" : "【第十五条】\n【原PDF第3页】\n第十五条 伙食补助费是指对工作人员出差期间误餐给予的伙食补助费用。",
+    "distance" : 0.96875,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 2,
+    "chunkId" : "a0f80a701fef000b50c908a4c9bf4360",
+    "chunkIndex" : 19,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf ·  · 第3页",
+    "text" : "【原PDF第3页】\n第五章  伙食补助费和市内交通费",
+    "distance" : 0.9689749317448498,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 3,
+    "chunkId" : "36368b5c17b638dba547a35d26c2d960",
+    "chunkIndex" : 26,
+    "pageNumber" : 4,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第二十条 · 第4页",
+    "text" : "【第二十条】\n【原PDF第4页】\n第二十条 工作人员出差参加会议或培训，举办单位统一安排食宿的，须凭\n票据和批文据实报销食宿费，按出差标准报销往返路途期间的伙食补助和市内交\n通。举办单位不统一安排食宿的，按出差标准报销住宿费和伙食补助。会议或培\n训期间不得报销市内交通费。",
+    "distance" : 0.9692006844292349,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 4,
+    "chunkId" : "b05f5e3443fe7c3e409ecfafcfb77990",
+    "chunkIndex" : 21,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十六条 · 第3页",
+    "text" : "【第十六条】\n【原PDF第3页】\n第十六条 伙食补助费按出差自然（日历）天数计算，按规定标准实行包干使\n用，公司工作人员在兴平周边市区（东至咸阳、西至武功、南至鄂邑区，北至礼\n泉范围）出差并误餐的，按每人每天50元补助。省内上述范围以外每人每天100元，\n省外每人每天150元。",
+    "distance" : 0.9692307692307693,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  }, {
+    "citation" : 5,
+    "chunkId" : "8ac1833dd1474511d0cfa1d005daf3e8",
+    "chunkIndex" : 16,
+    "pageNumber" : 3,
+    "originalFilename" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf",
+    "title" : "陕西兴化化学股份有限公司_差旅费管理办法_公开版2024-10-31.pdf · 第十二条 · 第3页",
+    "text" : "【第十二条】\n【原PDF第3页】\n第十二条 住宿费是指工作人员出差期间入住宾馆（包括饭店、招待所）发\n生的住房费用。",
+    "distance" : 0.9703552840009051,
+    "documentId" : "dfd1f356-ad4b-4f42-9a16-9cc4cb51aef7"
+  } ],
+  "final_answer" : "酒店房费包含早餐时，伙食补助费按出差自然天数计算，但制度未明确规定扣减标准，需根据实际误餐情况确定是否扣减。若酒店包含早餐，通常不误餐，故不需扣减伙食补助费；若误餐，则按每人每天50元（省内）或100元（省外）标准报销。[4]",
+  "chat_model" : "qwen3:4b",
+  "attempts" : [ {
+    "normalized_answer" : "酒店房费包含早餐时，伙食补助费按出差自然天数计算，但制度未明确规定扣减标准，需根据实际误餐情况确定是否扣减。若酒店包含早餐，通常不误餐，故不需扣减伙食补助费；若误餐，则按每人每天50元（省内）或100元（省外）标准报销。[4]",
+    "raw_response" : "{\n  \"answer\": \"酒店房费包含早餐时，伙食补助费按出差自然天数计算，但制度未明确规定扣减标准，需根据实际误餐情况确定是否扣减。若酒店包含早餐，通常不误餐，故不需扣减伙食补助费；若误餐，则按每人每天50元（省内）或100元（省外）标准报销。\",\n  \"cite\": 4\n}",
+    "assessment" : "ACCEPTED_BY_CURRENT_FORMAT_CHECK",
+    "retry_needed" : false,
+    "approval_validation_problem" : "",
+    "attempt_index" : 1
+  } ],
+  "schema_version" : 2,
+  "trace_id" : "03a0af10-cea8-4559-8455-f80d73a30ec8",
+  "root_trace_id" : "03a0af10-cea8-4559-8455-f80d73a30ec8",
+  "parent_trace_id" : null,
+  "case_index" : 0,
+  "record_type" : "generation",
+  "json_generation_settings" : {
+    "num_predict" : 192,
+    "seed" : "not_set",
+    "think_option" : false,
+    "temperature" : 0.2
+  },
+  "configured_retrieval" : {
+    "default_top_k" : 5,
+    "mode" : "HYBRID",
+    "rrf_k" : 60,
+    "max_distance" : 0.75,
+    "candidate_multiplier" : 3
+  },
+  "research_flags" : {
+    "table_diversity" : false,
+    "condition_evidence_anchor" : false,
+    "condition_answer_focus" : false,
+    "approval_threshold_check" : false,
+    "approval_case_decomposition" : false,
+    "approval_answer_focus" : false,
+    "condition_query_expansion" : false,
+    "document_intent_scope" : false,
+    "approval_condition_check" : false
+  }
+}

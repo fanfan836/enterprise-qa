@@ -1,0 +1,157 @@
+{
+  "id": "CAND-022",
+  "repeat": 2,
+  "question": "仅依据所选公开制度：普通员工办理内借或外借需要合同吗，到哪个部门办理？",
+  "reference": {
+    "id": "CAND-022",
+    "document_id": "9476f5d8-ea86-4924-bd75-33e57fa3f077",
+    "corpus_id": "XH-PAY",
+    "question": "仅依据所选公开制度：普通员工办理内借或外借需要合同吗，到哪个部门办理？",
+    "source_pages": [
+      11
+    ],
+    "clause_group": "XH-PAY:53",
+    "required_facts": [
+      "均须借用合同",
+      "其他职工在人力资源管理部门办理"
+    ],
+    "source_page_text": "11 / 12 \n第四十九条 不论系何种原因，非化工人员月享受夜班津贴的数额不得超过倒班化\n工，即每月最多不得超过 15 个班次。 \n第五十条 工艺、设备、电仪技术人员及检修人员确需夜间加班的，月底需说明夜班\n原因、夜班人数，夜班人员名单经单位主管领导确认、行政领导签字审批后，方可享受夜\n班津贴。 \n第五十一条 夜间（20:00 起）加班累计满 6小时的享受一个小夜班津贴，超过 6小\n时享受一个大夜班津贴；凌晨 2:00 后加班累计满 4 小时享受一个大夜班津贴。每人每晚\n只能享受一个夜班津贴。 \n第五十二条 除正常倒班职工和以上人员外的人员夜间加班或值班的，均不享受夜班\n津贴。公司中层及以上领导干部一律不享受夜班津贴。 \n第十章 职工内借、外借的工资支付 \n第五十三条 职工内借、外借均实行合同管理。 \n（一）职工被本公司内单位借用称内借，被本公司以外单位借用称外借，职工不论是\n内借还是外借均须签订借用合同，中层以上干部在党委工作部办理手续，其他职工在人力\n资源管理部门办理手续。 \n（二）违反借用合同，或不签借用合同，职工私下被借用、被借职工的考勤按旷工对\n待，其工资及一切福利待遇按旷工处理。 \n第五十四条 职工因公内借，工资由被借单位照发。岗位工资类别参照借入单位标准。 \n第五十五条 职工因公外借的工资支付以外借协议规定处理。 \n第五十六条 职工因私内借的工资支付 \n（一）职工因私内借只适用于职工的直系亲属因病、伤住院需照顾护理外，其他原因\n均不得被借用。直系亲属因打架斗殴致伤住院需照顾不在此列。 \n（二）职工的直系亲属（父母、配偶、子女）同在本公司工作的直系亲属因病、伤住\n院需照顾护理，经医院出示证明，职工才能被借用。 \n（三）职工因私内借未超过一个月，其工资及一切福利待遇由被借单位照发。 \n（四）职工因私内借超过一个月，其考勤及工资支付按事假工资办法处理。",
+    "answerability": "answerable",
+    "reference_review_status": "approved",
+    "development_overlap_review": "no_overlap_found_in_archived_questions",
+    "eligibility": "frozen_independent_evaluation",
+    "forbidden_inferences": [
+      "不得宣称这是2026年现行政策或法律结论",
+      "不得省略原文条件或擅自填补未规定的边界",
+      "不得引用其他企业规则"
+    ],
+    "reference_review_decision": "approved",
+    "reference_reviewed_at": "2026-10-10"
+  },
+  "manual_score": null,
+  "response": {
+    "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077",
+    "question": "仅依据所选公开制度：普通员工办理内借或外借需要合同吗，到哪个部门办理？",
+    "answer": "普通员工办理内借或外借需要签订借用合同，中层以上干部在党委工作部办理手续，其他职工在人力资源管理部门办理手续。[1]",
+    "grounded": true,
+    "status": "ANSWERED",
+    "chatModel": "qwen3:4b",
+    "embeddingModel": "qwen3-embedding:0.6b",
+    "indexStartPage": 1,
+    "indexEndPage": 12,
+    "candidateCount": 5,
+    "citedCount": 1,
+    "retrievalMs": 102,
+    "generationMs": 2762,
+    "totalMs": 2872,
+    "candidates": [
+      {
+        "citation": 1,
+        "chunkId": "858e6a5bd0e980adca830a7c08ef6110",
+        "chunkIndex": 77,
+        "pageNumber": 11,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第五十三条 · 第11页",
+        "text": "【第五十三条】\n【原PDF第11页】\n第五十三条 职工内借、外借均实行合同管理。\n（一）职工被本公司内单位借用称内借，被本公司以外单位借用称外借，职工不论是\n内借还是外借均须签订借用合同，中层以上干部在党委工作部办理手续，其他职工在人力\n资源管理部门办理手续。\n（二）违反借用合同，或不签借用合同，职工私下被借用、被借职工的考勤按旷工对\n待，其工资及一切福利待遇按旷工处理。",
+        "distance": 0.9682539682539683,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      },
+      {
+        "citation": 2,
+        "chunkId": "da3e4b666064dbff59a9cbc320270e8b",
+        "chunkIndex": 76,
+        "pageNumber": 11,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf ·  · 第11页",
+        "text": "【原PDF第11页】\n第十章 职工内借、外借的工资支付",
+        "distance": 0.9692232535417684,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      },
+      {
+        "citation": 3,
+        "chunkId": "bbc9df9e803e20efed8e3c7aaa9d85f6",
+        "chunkIndex": 11,
+        "pageNumber": 1,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf ·  · 第1页",
+        "text": "【原PDF第1页】\n第十章 职工内借、外借的工资支付",
+        "distance": 0.9696897939853186,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      },
+      {
+        "citation": 4,
+        "chunkId": "8f30bdc0a42222bbc8677811cfe0f14e",
+        "chunkIndex": 80,
+        "pageNumber": 11,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第五十六条 · 第11页",
+        "text": "【第五十六条】\n【原PDF第11页】\n第五十六条 职工因私内借的工资支付\n（一）职工因私内借只适用于职工的直系亲属因病、伤住院需照顾护理外，其他原因\n均不得被借用。直系亲属因打架斗殴致伤住院需照顾不在此列。\n（二）职工的直系亲属（父母、配偶、子女）同在本公司工作的直系亲属因病、伤住\n院需照顾护理，经医院出示证明，职工才能被借用。\n（三）职工因私内借未超过一个月，其工资及一切福利待遇由被借单位照发。\n（四）职工因私内借超过一个月，其考勤及工资支付按事假工资办法处理。",
+        "distance": 0.9712092130518234,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      },
+      {
+        "citation": 5,
+        "chunkId": "7e2d67e3f11b07cb06a93aba89c09cf3",
+        "chunkIndex": 79,
+        "pageNumber": 11,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第五十五条 · 第11页",
+        "text": "【第五十五条】\n【原PDF第11页】\n第五十五条 职工因公外借的工资支付以外借协议规定处理。",
+        "distance": 0.9715117488043252,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      }
+    ],
+    "evidences": [
+      {
+        "citation": 1,
+        "chunkId": "858e6a5bd0e980adca830a7c08ef6110",
+        "chunkIndex": 77,
+        "pageNumber": 11,
+        "originalFilename": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf",
+        "title": "陕西兴化化学股份有限公司_工资管理制度_公开版2020-12-31.pdf · 第五十三条 · 第11页",
+        "text": "【第五十三条】\n【原PDF第11页】\n第五十三条 职工内借、外借均实行合同管理。\n（一）职工被本公司内单位借用称内借，被本公司以外单位借用称外借，职工不论是\n内借还是外借均须签订借用合同，中层以上干部在党委工作部办理手续，其他职工在人力\n资源管理部门办理手续。\n（二）违反借用合同，或不签借用合同，职工私下被借用、被借职工的考勤按旷工对\n待，其工资及一切福利待遇按旷工处理。",
+        "distance": 0.9682539682539683,
+        "documentId": "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+      }
+    ],
+    "contextTurnCount": 0,
+    "sessionId": "139a387d-1e58-4c16-b2cf-7532818ef04f",
+    "messageId": "41f0e722-1600-4755-afda-cdff686e2879",
+    "sourceDocumentIds": [
+      "9476f5d8-ea86-4924-bd75-33e57fa3f077"
+    ],
+    "generationTraceId": "a8e610ba-673b-4504-a4b2-a59b97080473"
+  },
+  "error": null,
+  "diagnostic": {
+    "trace_id": "a8e610ba-673b-4504-a4b2-a59b97080473",
+    "record_type": "generation",
+    "configured_retrieval": {
+      "default_top_k": 5,
+      "mode": "HYBRID",
+      "rrf_k": 60,
+      "max_distance": 0.75,
+      "candidate_multiplier": 3
+    },
+    "research_flags": {
+      "table_diversity": false,
+      "condition_evidence_anchor": false,
+      "condition_answer_focus": false,
+      "approval_threshold_check": false,
+      "approval_case_decomposition": false,
+      "approval_answer_focus": false,
+      "condition_query_expansion": false,
+      "document_intent_scope": false,
+      "approval_condition_check": false
+    },
+    "json_generation_settings": {
+      "num_predict": 192,
+      "seed": "not_set",
+      "think_option": false,
+      "temperature": 0.2
+    }
+  },
+  "history_verified": true,
+  "wall_seconds": 2.904,
+  "completed_at": "2026-10-10T15:17:31.821191+00:00"
+}
